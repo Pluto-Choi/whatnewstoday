@@ -673,6 +673,9 @@ stopwords_sports = stopwords_common | {
     '기회',
     # 여왕: "상금 여왕"·"최종전의 여왕" 등 성취 타이틀 수식어로만 쓰이는 호칭 — 어떤 선수인지가 중요하지 '여왕' 자체는 단독 키워드 가치 없음
     '여왕',
+    # 스타: '슈퍼스타'에서 Kiwi가 '슈퍼'+'스타'로 분리 추출하는 형태소 파편 —
+    # 실제 키워드는 선수명(김도영·이강인 등)이지 '스타' 자체는 단독 스포츠 키워드 가치 없음(stopwords_entertainment와 같은 이유)
+    '스타',
 }
 
 def parse_feed_with_retry(url, retries=3, delay=3):
