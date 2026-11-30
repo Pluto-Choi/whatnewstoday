@@ -1,139 +1,139 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30 05:17",
+  "updated_at": "2026-11-30 17:27",
   "briefing": {
-    "text": "정우성이 이정재와 10년을 함께한 아티스트컴퍼니를 떠나며 연예계 최대 화제를 모은 하루, 스포츠·경제·문화 전반에서도 굵직한 소식이 잇따랐다.\n\n연예계에서는 '청담부부'로 불리던 정우성·이정재 콤비의 결별이 오늘 트렌드 1위에 오른 가운데, KBS '사랑이 온다'에서 하석진이 안희연의 초스피드 청혼을 눈물로 수락하는 장면도 함께 화제를 모았다.\n\n스포츠에서는 LG 트윈스가 1만 7800명의 팬과 함께 잠실구장 44년 역사에 작별을 고했고, 손흥민은 MLS 플레이오프에서 371일 만의 멀티골로 LAFC의 4-1 완파를 이끌었다. 남자배구 삼성화재는 1114일 만에 리그 선두를 탈환하며 존재감을 과시했다.\n\n경제 분야에서는 국민성장펀드가 현대차·두산·대한항공 등에 총 4조 3000억 원을 투입한다고 밝혔고, 10년 고정금리 주담대 확대와 기준금리 추가 인상 가능성이 동시에 거론되며 주택 시장의 향방에 관심이 쏠렸다.",
-    "period": "아침",
-    "generated_at": "2026-11-30 05:17"
+    "text": "코스피가 증안펀드 납입 개시와 미국발 훈풍에 힘입어 6%대 급등하며 단숨에 반등했다.\n\n10.7조 원 규모의 증권시장안정펀드가 오늘부터 본격 납입에 들어갔고, 정부는 추가 확대 방침도 밝혔다. 키움증권이 11% 오르는 등 증권주가 일제히 강세를 보였으며, 코스피는 2,520선에 마감했다.\n\n정치·사법 분야에서는 조희대 대법원장 탄핵 문제가 법관대표회의 핵심 안건으로 떠올랐다. 130명 중 111명이 참석한 가운데 개의된 회의에서 야권의 탄핵 공동추진 움직임이 본격화되는 한편, 국민 여론을 먼저 살펴야 한다는 신중론도 나왔다.\n\n스포츠에서는 이강인의 활약이 아틀레티코 마드리드 원정 6연승을 견인했다는 평가가 나왔고, U-17 월드컵 한일전 성사와 남자농구 대표팀의 사우디 역전패로 본선행이 불투명해지는 등 국제대회 소식이 쏟아졌다.\n\n연예계에서는 에스파 카리나의 산타복 변신이 온라인에서 뜨거운 반응을 얻었고, 디즈니+ '재혼황후'가 디즈니 본사로부터 역대 로컬 오리지널 최고작이라는 극찬을 받으며 화제를 이어갔다.",
+    "period": "저녁",
+    "generated_at": "2026-11-30 17:27"
   },
   "categories": {
     "오늘의 이슈": {
-      "summary": "LG 트윈스, 잠실구장 44년 역사 작별 행사 개최 · 전국법관대표회의, 조희대 탄핵 추진 관련 입장 논의",
+      "summary": "코스피 6%대 급등 · 경찰 수사개혁위 순환인사 제동 및 외부 감찰 강화 권고 · 법관대표회의 조희대 탄핵 안건 논의",
       "keywords": [
         {
           "rank": 1,
-          "word": "연구",
-          "count": 2,
+          "word": "경찰",
+          "count": 3,
           "articles": [
             {
-              "title": "\"연구기획부터 기술사업화까지\"···대한민국 R&D 매니지먼트 전문가 대전 총 집결",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oY1B3T1YwSWJnSHRsV0NHeVBMY1E5UlZ6d3dMSkpxU1B1LWE3M090Vk85cDVPZW5lQVI5aWlQRmVZa1YwdE5jZXhFZXZqQ21jUmxaS01WMVV6Tnc2LXRRNjlNZnpuS19PV2c?oc=5",
-              "source": "헬로디디"
+              "title": "경찰 수사개혁위 ‘획일적 순환인사 제동’…“내·외부 감찰 강화해야”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pdm1RaWVqTG9fbkczOE56TTNoakhGM0JCalcyUDRwd3AwNnVkQ3h4QzlKc2M5N2Y5b3hrek9nNGVGYTZzTkRnODh2bVRQNnBlWUlyZVVTaU1hN00?oc=5",
+              "source": "KBS 뉴스"
             },
             {
-              "title": "대덕연구개발기관장협의회, 대전 석교동에 연탄 1200장 전달",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56QUNackE4OGk2ZHk4SHZGNXByR0FiMFltTFlMSGd4cUZLU1V5bEgyVU9WYzYzVk9NTVIwa2QxdVBxcC1yTEpsUVc2UEttR2w1eE9JVQ?oc=5",
-              "source": "타임뉴스"
+              "title": "경찰 수사개혁위, 경감 이하 순환인사에 제동…외부 통제 강화",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MQ3FaUE03MGNOZEVkZ2NtNUh5MVRqVndpM1BxZHVZbXVXczJDeGwxNm05dGZUdldLTV9uOU5CNE4zd3dTejBtWFBQSWdGWVlqb1RGdWNVeHI5X3k2aGFocdIBeEFVX3lxTFBrSzlnMnBTd3gtUk5nTUlhLV91UEEzQk9MR3NiRTdTdFg0em1NOVFKMFhYSTRJYVRyR2FuaDV4MTNRbTRVeVVULTF6Qlg3ZkNFVzlCZ0ZkZV83aXNGb0t3bmd2dVpnamdjd2FjMUpHVEYwcGd5dENTRA?oc=5",
+              "source": "뉴시스"
             },
             {
-              "title": "대전 자율주행버스 데이터 최초로 개방…교육·연구에 활용",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BbkZjN3dQSWl1bTJGWExDZEwyR1QwZWtVME1hNFpRdURQWHJJSERhSTA4NEg2RDJsYzIzeTZuM1VKUU4yV0E5TjB4QV9VN0Z1QVFGdjFtNVFVU1XSAWBBVV95cUxNVkxNMUpicm1XMlAzczBSTXNpN2VOZW1lUUVFZnUxdWZkMnlBLWVGTTF6U2Y5d2t5TlczMFJhdVZkT2JjVDBNYmgzb3F6bUFQZkREV0lKTktEV2FvNTRudkI?oc=5",
-              "source": "연합뉴스"
+              "title": "경찰 수사개혁위, 실무자급 순환인사 확대에 제동…\"근무지 옮겨도 유착 가능\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55NjNBSWpuYkRUazhDOTB0N01EcjJGcW9uUExRTHlXYkZsSnFzdjAzc0Uza2kyY0hGdmU2bHhCZF9IbXBtRE1rT0hVY2hWOFVQUVhEdlFNOHFLRjc0SnExUFNXOGQ3SWxNdXBJ0gFwQVVfeXFMUGhrY1Z1dnBoYVh5bldDU3huQXdkT1NiQkxTTDAzZUZ1ekl2dXMxSVU4N3JmRlZVU0lLbFFlRFJRMDBpMlQ1Sl9BeGpRWm5jd3lNbXVLbVl0SFlmM0RpamJ3TXdScElEWEZpZTdoVTh3Mg?oc=5",
+              "source": "머니투데이"
             }
           ],
-          "description": "대한민국 R&D 매니지먼트 전문가들이 연구기획부터 기술사업화까지를 주제로 대전에 한자리에 모였다. 대덕연구개발기관장협의회는 지역 사회와의 연대 차원에서 대전 석교동에 연탄 1200장을 전달하기도 했다. 대전시는 자율주행버스 운행 데이터를 최초로 공개해 교육·연구 목적으로 활용할 수 있도록 했다. 연구개발 전문성과 지역 사회 기여, 신기술 데이터 개방이 맞물리며 대전이 R&D 중심지로 주목받고 있다.",
-          "headline": "대한민국 R&D 전문가, 대전 집결"
+          "description": "경찰 수사개혁위원회가 경감 이하 실무자급 순환인사 확대에 제동을 걸었다. 근무지를 옮기더라도 유착 관계가 이어질 수 있다는 이유에서다. 위원회는 획일적 순환인사 대신 내·외부 감찰 강화와 외부 통제 강화를 대안으로 제시했다.",
+          "headline": "경찰 수사개혁위, 순환인사 확대에 제동"
         },
         {
           "rank": 2,
-          "word": "시애틀",
-          "count": 2,
+          "word": "증권",
+          "count": 3,
           "articles": [
             {
-              "title": "정준하, 비싼 요거트 논란에 시애틀 본사 방문 \"양 늘리는 것으로 합의\" - 머니투데이",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CTUhzd2ljSWJaUjhhZ2ZIQ1RZWjBFaFcyTVlxR1pCLXJOQjVYT3ZFam93RENraTFxeGdIOWc5dWNDcDdmNE5nSzhuNW0tdTlZY3lycXVoM1FkSXI3WU0xUFNVenhVNlN1WWlGUmFwcC12Y2hOOGpRUdIBeEFVX3lxTE1CTUhzd2ljSWJaUjhhZ2ZIQ1RZWjBFaFcyTVlxR1pCLXJOQjVYT3ZFam93RENraTFxeGdIOWc5dWNDcDdmNE5nSzhuNW0tdTlZY3lycXVoM1FkSXI3WU0xUFNVenhVNlN1WWlGUmFwcC12Y2hOOGpRUQ?oc=5",
-              "source": "머니투데이"
+              "title": "\"美 훈풍·증안펀드에 날았다\"…코스피, 6%대 급등해 5220선 마감(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IbzM5OGFUUG9fMUVtMmE2VDc5UFAxMGtwU1lKd2RyazN4OGZmZHh0MTl2OThTYmI4SXNzZXVWb2JsVmlLaDM3RlFzNkdZazU1NnhuOGJMSnN0V2dzbkZoVNIBeEFVX3lxTE5VOTBSYm5qeGJ5WmhHZUdIaHBSNVRmN19XOTBIMjZaVU1wU3VQV1dDMWNVUDloVVAtd1RhNFpXME91OWowM3hhT2FCNW1jV2U3a3VMODhoUzFadS1BOUNBQ3JIcGdaMUtLSTd0czR2Q01tSVlVbUltWg?oc=5",
+              "source": "뉴시스"
             },
             {
-              "title": "정준하, 시애틀 요거트 브랜드 국내 선보여…“이제 마지막”",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kZ09sRVRacmFiNk5vMWItWnhaZGp5SVhGc0wzVFdGYldZdzhnTGNtVUNueERLallRcHNISVE3VWl0NVpTVEl1cXhYbGxYNVp1MnR5eE5LMVDSAVRBVV95cUxNbkVZcHMwdl9pd2IzME9LTWFHUEFaZ3RqVmpnTGhVRGVfWGdhSVRCZExYSVgtYnBqS2FrYlFEbDFybktWai1XeHphTnFmbHpSMXRvZWI?oc=5",
-              "source": "세계일보"
+              "title": "모건스탠리, 2027년 코스피 ‘맑음’",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00ckVjenZkNVU4NFp2T3dfWEc5cmpqMU8xNHhvc3l6T04yNzdya2ZTYkVDdUZrMURyUWpQQlRfZjFfM25GS2oyZ3JrTkpfNm52TmZBbkZ5bU1yZW83b0R5OE1Wc1Q1ZXZxSzRMWXZwem51QTDSAXdBVV95cUxOU1pqQmxtb0NkMlFpX3dUR2dlZm1OQTZnRkZndlFGNFdYcFZKcjE3X29MWE5ZbHA0VUtaNS0yRW9Jd2lOTWpSTm9XNlFKaFkyQkZMVHNHU094OVlneUo2TG5iZUdmald6VXdvemtrRTZEb0pORFR6QQ?oc=5",
+              "source": "스트레이트뉴스"
             },
             {
-              "title": "“3년 공들인 마지막 사업”…정준하 새 가게에 유재석·주우재 떴다",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wYWhJZmNEZzVOV0pVY180aG1OSFdteWlRZzZROTVfdEpmbzB1SE45TE1wYTBHVWg4NnZ0SEd2Mno5cFoydHhLWS1MRjU3d1U1YTFPYUdidWg?oc=5",
-              "source": "매일경제"
+              "title": "코스피, 증권시장안정펀드 자금납입 돌입에 '매수 사이드카'",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEQUVCT3IxV2wyTUZDUnVCczQzQzZyZ01nSGVkRkNLT3JyWXAzbW0waV9IbFVuSGtIX3JzRUhjY2lpd294Nk9DNHRySkozeUQxQlVzbno1QldDOVFzNks0b1BqYTRMMzJrNWI0a3BIYw?oc=5",
+              "source": "YTN"
             }
           ],
-          "description": "방송인 정준하가 3년간 공들인 마지막 사업으로 시애틀 본사 요거트 브랜드를 국내에 선보였다. 비싼 가격 논란이 일자 정준하는 직접 시애틀 본사를 방문해 양을 늘리는 방향으로 합의했다고 밝혔다. 가게 오픈에는 유재석, 주우재 등이 찾아 화제를 모았다. 오늘 처음 등장한 키워드다.",
-          "headline": "정준하, 시애틀 요거트 브랜드 국내 론칭"
+          "description": "코스피가 오늘 6%대 급등하며 5220선에 마감했다. 증권시장안정펀드(증안펀드)의 자금 납입 개시와 미국발 훈풍이 맞물리며 매수 사이드카가 발동될 정도로 강한 상승세를 보였다. 모건스탠리는 2027년 코스피 전망을 긍정적으로 제시하기도 했다.",
+          "headline": "코스피, 증안펀드·미국 훈풍에 6%대 급등"
         },
         {
           "rank": 3,
-          "word": "잠실",
-          "count": 2,
-          "articles": [
-            {
-              "title": "13년 만에 유광점퍼 입은 이대형→'우산 아저씨'까지 등장했다! LG의 유쾌했던 44년 잠실 굿바이, 1만 7800명 팬과 함께했다 [잠실 현장] - 머니투데이",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTVno4aWhyY2Q4ME5waFRYbFpPSG4wSVR6T0hUVG5RWUpuYmV1X2UyZGtDQlY0Y3FNc19CZzhLb2NkekZtRmNsbExsUVdTTmF6Z0ZEdU44b3ltcTI2cTdiQmh6Nm5aUF9OaGfSAW9BVV95cUxQMzVCMHVmV1VHbFBUVy1jYkNSTno5T1c3MEQtbTluYWltYUI5YmZkUm45bGJIME1qeWdPTzhtZllTYTJJa25vRllIM05PRk9pRTdvVWJBTUI3aXN2ZmJfaV80VHlkalp0N183UlQ2Z00?oc=5",
-              "source": "머니투데이"
-            },
-            {
-              "title": "'이럴 수가' 슈퍼소닉 잠실 돌아오다...이대형, 13년 만에 핀스트라이프 유니폼 입다 '영구 매치'",
-              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzBwMmNSUFhqbDdGbXctTjYzZWpXTXJLYnJiM2Z0X3dGbGt1dTRTMUVjSzJ5OXMzRkZHVEUwUWFnM3Q4Z3hRR0FsWElyY3VXTmZ0YS1vOHRWUjlrWDRaSXFBX092Uk43ZnhWVks3bUppRTgwR2R3aGZnOHY2MlJZR0Q0Q3V3dWNDcU16cGNuUnNSZ1Q2dndN0gGXAUFVX3lxTE53MHAyY1JQWGpsN0Ztdy1ONjNlaldNckticmIzZnRfd0Zsa3V1NFMxRWNLMnk5czNGRkdURTBRYWczdDhneFFHQWxYSXJjdVdOZnRhLW84dFZSOWtYNFpJcUFfT3ZSTjdmeFZWSzdtSmlFODBHZHdoZmc4djYyUllHRDRDdXd1Y0NxTXpwY25Sc1JnVDZ2d00?oc=5",
-              "source": "Chosunbiz"
-            },
-            {
-              "title": "이대형 '돌아온 잠실 슈퍼소닉' [MK포토]",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05YVZDUGZtSVhMTHpFZDU5SUFRc0pBVjhTSkVoeTh1b2NwTW1yUEtaMWxiTVJEdFd6Qkc4RkpfUnU4ZzBLaldxbElMRklrQTJFd1VUU19EQ25WLVJL?oc=5",
-              "source": "네이트"
-            }
-          ],
-          "description": "LG 트윈스가 44년간 홈으로 사용한 잠실구장에서 고별 행사를 열고 1만 7800명의 팬과 작별을 고했다. 이 자리에서 13년 만에 핀스트라이프 유니폼을 입은 이대형 전 선수가 '잠실 슈퍼소닉'으로 돌아와 큰 환호를 받았으며, '우산 아저씨' 등 추억의 이벤트도 펼쳐져 유쾌한 분위기를 연출했다. 오랜 역사와 팬들의 추억이 서린 잠실구장과의 이별이 화제가 되고 있다.",
-          "headline": "LG, 44년 잠실 홈구장에 굿바이"
-        },
-        {
-          "rank": 4,
-          "word": "리그",
-          "count": 2,
-          "articles": [
-            {
-              "title": "K리그2 화성FC, 1부 리그 승격 위한 첫 관문은 ‘대구’",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pdnBBX00zWE9TQ2FoTTd1Wm82aUdMRXo3LVJHN3R5NUZLMXBJb2M5TUFkV09XZG1wNEpDSGZoSldJczRxRm9WWHZGeDI1VGg1VzQ2QkRZWnhqdXNaenZoS0MyelEwS0xtaEw1RXNoaw?oc=5",
-              "source": "기호일보"
-            },
-            {
-              "title": "대구FC, K리그2 4위로 정규리그 마감…화성FC와 준PO",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jVnUxak1aVUk4YWVGYTVJUnA1QWs2TWNrbm1UdkVkYTZ5aWl1M2RYSTZLank2SWlEVVBoZlo2amlQb0JUUkxEaUJnZU56Tk5GbmZ5YlZEWm5aY3AxLWFaM2FWU3RLVHFDdHJWUC1udw?oc=5",
-              "source": "경북일보"
-            },
-            {
-              "title": "대구FC, K리그2 정규시즌 마지막 경기 무승부로 마무리",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pOTh5RnhFWGo4bHVsOWlUUjJuTEhWUDMxMTlZUUZXZlg3X2JaYXJEYVlMQ2VuQnBfN3JlaFUzRHA5NDY3OTRHRi01NVVRbHV2OHowRDU1SUVoT1JSd3A1T0x3?oc=5",
-              "source": "매일신문"
-            }
-          ],
-          "description": "K리그2 정규시즌이 마무리되면서 대구FC와 화성FC가 플레이오프 준결승에서 맞붙게 됐다. 대구FC는 정규리그 마지막 경기를 무승부로 마치며 4위로 시즌을 마감했고, 화성FC는 1부 리그 승격을 향한 첫 관문으로 대구를 맞이한다. 두 팀의 승격 경쟁이 본격적으로 시작되며 K리그2 팬들의 이목이 집중되고 있다.",
-          "headline": "대구FC·화성FC, K리그2 준PO 맞대결"
-        },
-        {
-          "rank": 5,
           "word": "조희대",
-          "count": 1,
+          "count": 2,
           "articles": [
+            {
+              "title": "법관대표회의 130명 중 111명 참석해 개의…‘조희대 탄핵’ 안건 주목",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXd0c3Z3JLRlJVS1ByZGlYN0RHRDgzMHpWN3h2SVVRdi1LQ2w5aThLeEllVF85QWpTRDl5RFZMa2YzRzJURnZyRWwxdXlMNnRTZk10RTMzd3hXekFPTmIwWWpPc1h0NFlPSFMwZTRZdmFkdw?oc=5",
+              "source": "한겨레"
+            },
             {
               "title": "李 “핵심지 집값 수십억씩 떨어져”…‘조희대 탄핵’엔 “노코멘트”",
               "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBadGEyREtuX0FyVVdPc3V1c2lsRW9ySnBNUVlGMGQwQzVhcDBiQl9Bb1c4c01MODhsa1FGVXlMVDhHdWZ5SFFXeDRGcFVPM0NhLVhtUWh3?oc=5",
               "source": "중앙일보"
             },
             {
-              "title": "전국법관대표회의 오늘 개최…‘조희대 탄핵 추진’ 공동 입장 내놓나",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Lc2txLTNvOG9tZTltQ09zdVpUNFF4bWpIYk45S0FzaWdOQ1FRaEdyZEZvWGFMN1Q2VXJGZ29pZGpDZWJCdFVUNXBYdEJiQVVvY2NqVGh6VEJRdVk?oc=5",
+              "title": "‘조희대 탄핵’ 공동추진 본격화…“국민 여론 살펴야” 주장도 [지금뉴스]",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9icEYxNXRLaHRfcmlucGpxTlNTdUN2OWh1b283VEJrNWNqOGZOY3h4VGFWei1YY0ZoT0ZGRm9XbnRjcXZrZnp4ZFUtdXE2NDNiRU9KXzVod0h0SW8?oc=5",
               "source": "KBS 뉴스"
-            },
-            {
-              "title": "“한동훈, 윤석열 정권 때는 입도 뻥긋 못하더니···조희대 탄핵에 뭘 걸라고 하느냐”",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KdUVudEVlZkF0bzVobHRnb0VWSERwdDlRSXo1ZG45RUtja1NBX00xUmx2R0dMeTl6aW12R0RBSkkyT2d5aXlRc0NDY2RSd0x0V2VLTmJLeXgxVllUY0E?oc=5",
-              "source": "주간경향"
             }
           ],
-          "description": "전국법관대표회의가 오늘 개최되며 조희대 대법원장 탄핵 추진에 대한 공동 입장을 내놓을지 주목받고 있다. 야권이 탄핵을 공론화하는 가운데 한동훈 등 여권 인사들도 관련 발언으로 논쟁에 뛰어들며 정치권 전반으로 파장이 번지고 있다. 이재명 대표는 집값 발언과 함께 탄핵 관련 질문엔 노코멘트로 일관해 입장 표명에 신중한 모습을 보였다. 오늘 처음 등장한 키워드다.",
-          "headline": "조희대 대법원장 탄핵 추진 본격화"
+          "description": "법관대표회의가 130명 중 111명이 참석한 가운데 개의되면서 조희대 대법원장 탄핵 안건이 핵심 의제로 주목받고 있다. 야권에서는 탄핵 공동추진 움직임이 본격화되고 있으며, 일각에서는 국민 여론을 먼저 살펴야 한다는 신중론도 나온다. 이재명 더불어민주당 대표는 탄핵 추진에 대해 공식 언급을 피했다.",
+          "headline": "조희대 탄핵, 법관대표회의 주요 안건으로"
+        },
+        {
+          "rank": 4,
+          "word": "정원오",
+          "count": 2,
+          "articles": [
+            {
+              "title": "'정원오 출장 의혹 제기' 김재섭 의원 공직선거법 위반 혐의 송치",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZejQ3cmUtUmZfWlBOMUNvU09zRFh6cjBBQ3hlZ2NKaF94V2k2eFFvd1ZCeVF4Wi05SkF5elh3QjJUNG1QNi1HU3haQ19odERUTzlZTVpLSjlxOEFUeXptamU1SnBhT084NUR0WHdTODBNazYyZXJj0gF3QVVfeXFMTWRzWWNBSTBTTjUwbnUwcWxvU1pENm9jWk9MUGFicUNaOE5TbE1OX1lPczZNWnpkMmJmcTNiSXU1eGtZOW5YTngweDE0TjlIOU5xQ0J6WmZvbkZJODB3bkhLaHp1SEhKT0xFbXZPd1ZXWWExYnFhVGs?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "‘정원오 후원 강요 의혹’ 서울교통공사 간부 사무실 압수수색",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JaVJaTjVrcHBRcG5uSjFhT04wMEhhUXAxdEN1ZjF0cVhfbk9vemdxY3VWaVJIZnVldTBnWnZRR0VFQW9WSEo3bDFsSmVwczlqY2lENS1lVGZzRkZzLWxrSEtqY1NiLUZ6bVlfR1NYZ2pDYm5ManfSAWZBVV95cUxOQkRMS1RULXFib1FUSWFDZk9yaU41TjdtdU9xNnJfZENmZzZ0MHRvbXJjREZ4cGhpMnpXNGtCZkpEcTdBS1ZoYlA5SWNXYzVzcHA5aWRoSS05Q1Z5N0UyWWNobHVwUHc?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "‘정원오 후원 강요 의혹’ 서울교통공사 압수수색",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2xPdHVQb2c5MV9MdldGTU1Ibko1SGh5SXZmNm5CV2JKdnM4U010dnJIaHJCR1dwYi1vbEplVURfeWFjTFVLREFlVU0xSlUtb1lsa0xKdDZtcXMwWGhYS2pnOXFkX0VYQkVhUVd6dnVZVTZpNm9yNnUwX0xxQTBHcHlYRGVYT3k4NmpqQ0trbFY?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "정원오 성동구청장 관련 의혹을 둘러싼 수사가 동시다발로 진행되고 있다. 검찰은 후원 강요 의혹과 관련해 서울교통공사 간부 사무실을 압수수색했고, 정원오의 출장 의혹을 제기한 김재섭 국민의힘 의원은 공직선거법 위반 혐의로 경찰에 송치됐다. 의혹 제기와 역고발이 맞물리며 사건이 복잡하게 전개되고 있다.",
+          "headline": "정원오 의혹 수사, 압수수색·송치 잇달아"
+        },
+        {
+          "rank": 5,
+          "word": "사우디",
+          "count": 2,
+          "articles": [
+            {
+              "title": "사우디-후티, 홍해 항구 타격전…'제다 보복' 위협에 긴장",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyTmtJd01mVGJ0aW9RUUVZT2dxNFpERHN1UGlnN2ZPQUNOWm8za1FQWjduM2VuM3RDcHVHQmI5MUlfV25qSDNyQk9oWjk0bHBNUEdreFBfZEZMdE3SAWBBVV95cUxNX2dQeklyeGNxTGdfcDViMEY3SVVhTk9VczUtNGhkalBvb3ZPRWZUeGhSbXBPUElaVTZ2UFBrY3U0cF9ZMWQ2OTNObGl4TGZYektDajA5eTBZdmdVMGh6MDk?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "남자농구대표팀, 사우디에 역전패‥월드컵 본선행 '불투명'",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhWG5ZY2J1WWUtekRYOU4ySWJVU2NJdmVYSkx4T1ZtUXMzLTZrWGhESmNfQThMalZhM2p2RHNfZ01GTktLSXdLTDhEdC1NSm9XcWxOSGQtUEhLZVV2NHRQYVEweUtHWEp4R1VGeGk4b0h1TnBIZGfSAXZBVV95cUxOU1JCd1VXOEctZWprZWVDMGxGV0RIbXR0dU9VZ1l2Vnd0Z3NoTEcybk91T05xZU50QXdYOVFYSmw5RUlNaXZBYkw2eXg3TVM5aFpNNFFkUG5FRnNVdThoakZFeDQ4cGctOXlUcjdQR2g0SjZXQlVR?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "근엄한 표정의 사우디 주도 연합군 대변인",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBacTMzTTRHdHpXbFlMRXZrYzVIeUx0aTdNaGt2UlExWGY0ZjUwVDF6TG80SjUxaGlSMms0N2JMcFN0N0Y4a05xSmNMdw?oc=5",
+              "source": "뉴스1"
+            }
+          ],
+          "description": "사우디아라비아 주도 연합군과 예멘 후티 반군이 홍해 항구를 둘러싼 타격전을 벌이며 긴장이 고조되고 있다. 후티 측의 제다 보복 위협까지 나오며 충돌 확산 우려가 커지는 상황이다. 한편 남자농구 국가대표팀은 사우디에 역전패를 당하며 월드컵 본선 진출이 불투명해졌다.",
+          "headline": "사우디-후티, 홍해서 보복 타격전 긴장 고조"
         }
       ]
     },
     "경제": {
-      "summary": "증안펀드 운용지침 개편·주담대 고정금리 확대 추진 · 다나와 해킹으로 개인정보 유출 사흘간 서비스 중단",
+      "summary": "증안펀드 10.7조원 납입 시작에 코스피 6.2% 급등·집값 상승 시 은행 자본부담 강화 추진",
       "keywords": [
         {
           "rank": 1,
@@ -141,369 +141,369 @@
           "count": 4,
           "articles": [
             {
-              "title": "증안펀드 운용지침 바꿨다",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GZjVNcms2ZVo0VGZPUWpibEI5c2RQeTdOalN4Vm9nSHAxZXNMTmZFVlgtdGI0VzZvNWw3NXRPMW1XM0xBWjFkODBtdnhEdXBmcldoNmM3QXZsajhWMTUtVkNYbHJaNXJI?oc=5",
-              "source": "머니투데이"
+              "title": "증안펀드 10.7조원 오늘부터 납입‥펀드 규모도 키운다",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kV2pXMXhkeldRWVNISkNhMEpnU0xhM1l6ckpEaEtOeFBzbUJMMnVWZHBMdUZlOWtkdkxJR0FNWERHM3IxempyY2h3cE4tNThBcjBMR0lFempVWjVTVmpHeUFfS2h3OVh6QWxmcGNJRmRya1Zu0gF0QVVfeXFMTU1EcF92ekhNaXhtSWFNLWJlRzlOcDdDRzBJaDJVNW82d0dNQThRQ05LbWhyUDZCclJ0dGlGaThSdHRSNVI3LU10WkFSc2t3Q1FraVVwamNCZC0xdGlucUtLUHg2ZWdtM1pTN1VFUjJuZW1QbS0?oc=5",
+              "source": "MBC 뉴스"
             },
             {
-              "title": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SSGI0dzlDdFdEU2tvRGc5am5TNC1XQzkzVXdMWXhSRFJ1OFhuUlZyQm9NUjlqTUx5Unc5azB0c0hSaFBQWE5sRXlyMll4R2RYRUU5bl9xZkxIdnPSAWBBVV95cUxNY1FKLVprbzdIT2taeFROaGR3VWJQWjFldldfRW1TNlJ6WjR3NlBOVFhoZTF2YlRSOHdaNjZZT0ZKeXp6S21ZMVMxMHUyZ1NtZWIxTy1ONk9obTdPUTdGSlY?oc=5",
+              "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JdFFBYklkYURETVh1SmlGUWhGeV83Q2VqMDY5am1aTXBia01oSTlaYlY2QnBqN29TYnE0T0tka3h5S1d0b1pvMjN4YXNDQmRGOTJGclZrNGJsZTjSAWBBVV95cUxOQ0thYUZPa3c2d1Z5dWNTRVVRci1PS3czUnBGTU5uam5FMS1odVNST19BdGxjc3VCMk9HOS1sS1JvMm5DRHFSM3FCRjVtOUplNU9QZVZHc19yc3pCd1FTbDc?oc=5",
               "source": "연합뉴스"
             },
             {
-              "title": "국민성장펀드, 현대차 ‘GPU 확보’에 1.2조…두산·대한항공도 지원",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qQ0xxcUlvOHhqak40VGtDT2RJOVBwa2JTdEx5Qmw4R2V0ZE9SZFAyUEpPWVM2Y29vSUttbjVFWFZXRDBQOVFTY1dBME9HYnoxUzRhTjVzTjE3VTJBUUl5TWF0TmZJaGc?oc=5",
-              "source": "한겨레"
+              "title": "증안펀드 규모 확대한다…기존 10.7조원 오늘부터 납입(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0WXk3MWdKZjB4NE11dlllbE9TNy10M3lnUXhlc0JFRUt2LTZZZklhZHMzQS00OFZDM1JmcVh2VktKYmcxN2piVVNMV0VZSndDYUpUZy1zR0VQMUHSAWBBVV95cUxQNDFaVkRhZ1UxRGMyNjBKajNhVk5BLW02Z1JtQlJyc1BCTUNnZDhGenhKTFVzcGhfRkNDbm1lRkVrTHpDSmc4V2RMcmRuSzdIdmpoSi15WHVsNmY2d29hTUM?oc=5",
+              "source": "연합뉴스"
             }
           ],
-          "description": "국민성장펀드가 현대차의 GPU 확보에 1.2조 원을 포함해 현대차·두산·대한항공 등에 총 4.3조 원을 지원한다고 밝혔다. 같은 날 증안펀드(증시안정펀드)의 운용지침도 개정되며 펀드를 둘러싼 정책 움직임이 한꺼번에 주목받고 있다. 대규모 정책 자금이 주요 기업의 AI·항공·중공업 분야에 집중 투입된다는 점에서 산업계의 관심이 쏠린다. 오늘 처음 트렌드에 등장한 키워드다.",
-          "headline": "국민성장펀드, 현대차·두산 등에 4.3조 투입"
+          "description": "증시안정펀드 10.7조 원이 오늘부터 본격 납입에 들어가며, 정부는 펀드 규모를 추가 확대하겠다고 밝혔다. 증안펀드 가동 기대감에 코스피는 6.2% 급등하며 단숨에 반등했다. 증시 급락 국면에서 정부가 대규모 자금을 투입해 시장을 떠받치는 구조로, 투자자들의 시선이 펀드 집행 속도와 규모에 쏠리고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "증안펀드 10.7조, 오늘부터 납입 시작"
         },
         {
           "rank": 2,
-          "word": "금리",
+          "word": "증권",
           "count": 3,
           "articles": [
             {
-              "title": "10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44UFFicGdoSzRZZVQ3ZVBGazZrc1A4M1c3NFlkdkpUbFB1WEdEZm1WVnBzeklZbFd4empHT1FldjdTZ3pUbDAwM3M3eXRPUmNqVldKdkJQQlMzdU3SAWBBVV95cUxQa0pVUm42UWJUc3B3U0hpV3dQS1FRRjdvSWY1eURHOVF1dVEtUGh3RDY2UHp1LVg2cEswYVpoRm1qY19sMVpYMDFabzcxWjIzWjNNcF9tcGZfTmVnYTBidTI?oc=5",
-              "source": "연합뉴스"
+              "title": "“구조대는 옵니다” 낙관한 대신증권…내년 증시 ‘상고하저’라는데",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wcmxlVmNzNnpZUDliaFJMamF3Q1g5ZmFaeDZKM01adWFzZFJwWEpBS3NKeVl4VTVJSTJKRHhiYVBMTXkxQk1hSE1PY3JnMW9JdHc?oc=5",
+              "source": "매일경제"
             },
             {
-              "title": "기준금리 3.25%, 더 올린다는데…김영익 \"내년 하반기 인하 가능성\"",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rR3BwLWptTHFEUGdMaXR2YVlPOXYzS0V4a2ZCZ0luT2xlWEs3U1oyWGJIRFBTUjJHYjdxM21rdDN2X2NnZzlOajBlcDhfMXdfa2Q0QTdLWmJhYURnYmgwRzZn?oc=5",
-              "source": "뉴스1"
-            },
-            {
-              "title": "세 부담·금리 인상에 서울 집값 휘청…상승장 막 내리나",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RczZJVzJaV01zVTRUNDROb2RXMGhwMEFiX19haEhtcFZHRVF2VTZIVDhRcVB1ejRoWUdVd01oMUlaX2hSNHByb1JkVTV3SGpyX1FPLVo3RkctcmtIY1Fha9IBeEFVX3lxTFBZM1ZzMVdHck9XbUxBSFo5SlJ3ZFhwRUt5VGdlZFlUcFdibTg1UkdYTE9OQkQ2RjFNdnVvWWpzMkFNaTByMTFqQUh6Z0FwWGJ4czBXVDdMWTBaSHd0RUJOMXJyMS1XZUNkdzRmNmJJWDZTdEF6NndFSw?oc=5",
-              "source": "뉴시스"
-            }
-          ],
-          "description": "정부와 은행권이 10년 만기 고정금리 주택담보대출 확대를 추진하며 관련 규제 완화를 검토 중인 것으로 전해졌다. 한편 기준금리 3.25% 수준에서 추가 인상 가능성이 거론되는 가운데, 일부 전문가는 내년 하반기에야 인하 여지가 생길 것이라고 전망했다. 세 부담과 금리 인상이 겹치며 서울 집값 상승세가 꺾일 수 있다는 분석도 나와 주택 시장과의 연동 여부에도 눈길이 쏠린다.",
-          "headline": "10년 고정 주담대 확대·기준금리 추가 인상 논의"
-        },
-        {
-          "rank": 3,
-          "word": "아파트",
-          "count": 3,
-          "articles": [
-            {
-              "title": "부수지 않고 새 아파트로... 재초환 없는 리모델링 붐",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzFQOW1sZS1PNE4zVTN6X3ZJNFlMSnhlanJmWk9KNHBqVG54V3JXYm4zalVqTnl1ekRrOG9CU1V3SV9kWUVfQURiVGVudGVCQ0FmX2tHTjZJZEpaME14ekNMSGJwUTJ1a25OaTFqSU9pcDVjcnNuTUcyM1RWNEZIN1hMZ3NoTF9J?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "보유세만 연 7600만원인데 4개월 새 27억 뛴 '그사세' 아파트 - 머니투데이",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zRXozaHJQZ2ZhUHdDOG5ydk5OR29KcjNhYi12WjVEdFJYZHZDcTdMSW0zb2xMbG5LdGRGZ0tIRXJhdVNNTWo4VmlpQXNQQVdidnZWY3hodkVWZHRGMFdNclh0WU4xZzg2NEHSAW9BVV95cUxPZHd6RElIcThCdUtQOF9fMzFKRHdKb1pmUHF1UDNuRFc1M1BBdzZWLWtTOG1teEF4VmxXZ0ZCVEJvamlKLXB2UmlyYmYxYU1Zd1ZJV1IyV3NnWDliNTFVVWdCMmszcjVJb1NSQkpGejQ?oc=5",
-              "source": "머니투데이"
-            },
-            {
-              "title": "거래량 줄고 매물 쌓이는 서울 아파트",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZWVZCLTc3MmptZUxKeUlGNlo0RjRreURuVTBpREN3YTQ4RFIteTlDUWprM3pzaThGQXBhWGxIR3ppMmJlU2Z3SFdzOA?oc=5",
-              "source": "뉴스1"
-            }
-          ],
-          "description": "서울 아파트 시장에서 거래량이 줄고 매물이 쌓이는 흐름이 감지되고 있다. 반면 보유세만 연 7,600만 원에 달하면서도 4개월 새 27억 원이 뛴 초고가 단지 사례가 주목받는 등 양극화도 뚜렷하다. 재건축 대신 철거 없이 새 아파트로 탈바꿈하는 리모델링 수요도 늘고 있어 주거 환경 변화에 대한 관심도 높아졌다. 오늘 처음 트렌드에 등장한 키워드다.",
-          "headline": "서울 아파트, 거래 줄고 매물 쌓이는 흐름"
-        },
-        {
-          "rank": 4,
-          "word": "현대차",
-          "count": 3,
-          "articles": [
-            {
-              "title": "우주서 보이는 현대차 사막 주행시험장…누적 테스트 3540만㎞ 달성",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KRmR0bXhjeFJFR3ctZGRZX1M0NzZheEZLa0lnVmMzazgta01hb2Vsb003ZEZySXoyUDFpUGFtS2l4bHNSaUFDcy1kS3A4TmhfVmxqNzN0MWNkNEJVcjA2UTFn?oc=5",
-              "source": "한겨레"
-            },
-            {
-              "title": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수 [최수진의 모빌리티톡]",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUi1xWGxJVHlyX2o0alRsUUNaejRMUjZJUDFHdEpEY2hTQm1wUU5DWm1jTzJpMFRHcHNEVVRUM181RVlkTnEtV01Ibl9VbnJya1c4YlhxNU1pdw?oc=5",
+              "title": "‘20조 증안펀드’ 기대에 증권주 들썩…키움증권 11% 급등",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wdy1PSXJLbmxadVZOUThSX1JNSVFmaXcwUTE2VzZpMU1QS3JuQzlMd3Z5cXJNcGFhNlFuQW5JeGJLZDBFVEJ4RkxYNXdCTDc2ZjRvdy01ZXRmdw?oc=5",
               "source": "한국경제"
             },
             {
-              "title": "중국 권토중래 외친 현대차 ‘아이오닉V’, 870대 판매…후속은 전기 SUV",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uRFh6ajdlZmI5MkFOeDJ1a2tCZ25TVFhIWjBpVk1tNWFyRnRuTm1lTGswMjhlbV93emx5Tk5hemZVSF9wRjJfal9xbzZ0NlFSUEhRb1RiYXFyWWwzNHdkaWp3?oc=5",
-              "source": "한겨레"
+              "title": "'2030년 주주환원율 50%'…삼성증권, 기업가치 제고계획 공시 - 머니투데이",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOWm9yNGY5VGhQMHJ0amtiLTRXdDRWYXVYRUU3MGxJQ29GdEZwdjVYeWZHRlBWM2lpLUxZbjY2UGwtNVR4T0VXZG52UFZPdWV6YmRhWk5qZVJ1S25VR1Q0RWhNeHF6Q3Bp0gFuQVVfeXFMT3lnSnVMRGcybWpZNXliR0dldVlVVlFYVUtyNDIzYVpUNHVkYlhrelIwNFpqUlRwYmpCZVllVk5wUXJMblZGWEZLbmVKYk4tTkhtald1ZFV6OWNMQUM5N1pjbjlQdVdraFFxZTVvWUE?oc=5",
+              "source": "머니투데이"
             }
           ],
-          "description": "현대차가 중국 시장 재진출을 선언하며 선보인 아이오닉V가 870대 판매에 그치며 현지 반응에 이목이 쏠리고 있다. 한때 중국에서 연간 100만 대 이상을 팔았던 현대차는 최근 급감한 점유율 회복을 위해 전기 SUV 후속 모델로 승부수를 던질 계획이다. 한편 사우디아라비아 사막 주행시험장에서 누적 테스트 거리 3,540만㎞를 달성했다는 소식도 함께 전해지며 글로벌 기술 경쟁력에도 관심이 모인다.",
-          "headline": "현대차, 중국 시장 재공략…아이오닉V 870대 판매"
+          "description": "20조 원 규모의 증안펀드 가동 소식에 증권주가 일제히 강세를 보였으며, 키움증권은 11% 급등했다. 대신증권은 내년 증시 흐름을 '상고하저'로 전망하며 낙관적 시각을 유지했고, 삼성증권은 2030년까지 주주환원율 50%를 목표로 한 기업가치 제고 계획을 공시했다. 증시 반등과 맞물려 증권업종 전반에 투자자 관심이 집중됐다. 오늘 처음 등장한 키워드다.",
+          "headline": "증안펀드 기대에 증권주 급등"
         },
         {
-          "rank": 5,
-          "word": "해킹",
+          "rank": 3,
+          "word": "일본",
           "count": 3,
           "articles": [
             {
-              "title": "사흘간 먹통 된 다나와…\"해킹에 개인정보 유출\" - 머니투데이",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aekF1VEVWNHl4SDBHdGM0Q1RhU09kWTF6MmJNVGd2WEw4d2otWl9uc1ZCdVFYMGNDNXNkbkZwdE9JNTRNVHZpUnY5cmU2T1I0REpVWVpJZkFJbTgzUkFCbVFydWR0TzjSAWxBVV95cUxQZUwyODFfR1RYSWozRGJaVU43VXpjQVEyT2lOcUlfbDYtRVQ1U3ZSX0xUZE5ONEpJWUtDQzJVNm9EN2prcmhuQTZuc1Zyb0pOcllaYUJYc3RzcmdvVmVieWEweHgwbzhyMExocTg?oc=5",
+              "title": "대마도 '마운자로 원정 처방' 논란…일본 정부 \"장기 처방 부적절\"",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1adVlqaFdiaE16TmtpTXI4NXhta19WOExRdkRTempYQlMwdEZMOWhLcnBnVHlqUjU0WGU2MEloRzR6NGNKYVhMSld5czRyMFk5U0h6VkxRenVyU2hLbXpvWGVkMDExSXNEQVIxSQ?oc=5",
+              "source": "약사공론"
+            },
+            {
+              "title": "“중국차 깔보는 사람이 아직 있어요?”…일본에서도 미친듯이 팔린다",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LTy0xeW10WVJ2SWxkdFU5RTY3UUZ3LTlfUlduUFFVeThZME0xOXFxQk1MVkZBMDVJZW1VOW5Fei1Oa0xuaWFOa1FCeVFFRlJRM0E?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "부산보건대 성인학습자 21명, 일본 오키나와서 커피산업 현장연수",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkM4VEw2UnNlcnE2SzZNdmlKeG54UkZHZ3hSc2FtMWZ6VDFNZ1lsbFA0WUZvQUJfdzJNQWdJdi1BV0g1Q2stTU1HNWxqd2FxbzBuVWFSOHhmRzd4SWh0cXRhemJaSDBObEZHVDhRUWtZdklYUWs1allxemk3S2h0N0lFX2JOcHgwLTEtNWd3?oc=5",
+              "source": "국제신문"
+            }
+          ],
+          "description": "중국 자동차가 일본 시장에서 빠르게 판매를 늘리고 있다는 소식이 전해지며 주목받았다. 한편 대마도에서 비만치료제 '마운자로' 원정 처방이 성행하자 일본 정부가 장기 처방은 부적절하다고 공식 입장을 밝혔다. 오늘 처음 등장한 키워드다.",
+          "headline": "중국차, 일본서도 판매 급증"
+        },
+        {
+          "rank": 4,
+          "word": "안정",
+          "count": 2,
+          "articles": [
+            {
+              "title": "정부, 증시안정펀드 가동 본격화...\"증액 규모 확대\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zNk82Zy1WazJicTVFSXk2eGlLaXRkdGl6V21vOGw2cmx1Tlh2MkdEbnBNbDJpYVhGNThNWDRPN3RXS1doeGRtLUc1T19iQWFFaV9ySkUxVjFteWpvQVE?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져‥전월세 장기적 안정\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoSnBWdkdEanZRV2JVUGNOTnpvbWZocXA2VktSbUtIdmFXRk5mcUlIX1BQTmRZcGxHVXBVeUVBSnpVUU5CZ3hSbU9LdG5IeHlTSEtlR3BIVGJyaEtHOVhZa2hNYkFWcndvMVdON2dDUm1xRnoyYnhUbNIBeEFVX3lxTE5rQlR1Z1dIbl9UTjlONHYxaTk4d0ZkSlBZbF9xc210OVA1cWhLTUV3S0RMRGVvQ0k1cVpIMnJhWTdfMzgxeHc1THdySl90ME5KNC1vUEozSkZjbDJXVW5QZmkxYktjNkRlbHR6NnNDbnFnbURUcmdvag?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "속초시, 강원도 물가안정 평가 1위…최우수 기관 선정",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1heEtiUmNBUFkyc0lOaFA5c2tTamZkd3BfZ2RHMGIyUDFxX2RnVzVQUWwwNzlHeDZZdFl1dVhHTDZocTRFWm5Kd2ZObnRKUThoVFNtTE55WU1SeHPSAWBBVV95cUxQVUJZSjJSZWFZVjREbTU1NnhldmxFOF9SNjVvTVlCeUVVN0FDTFBvN2duT0N1ZVNDTnlyUWFVZEV4ZWV4a1ZVSVc0WkROU21MQWxKOGp5b1lFaDcxTjVsTjE?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "정부가 증시안정펀드 운용을 본격화하며 증액 규모도 확대하겠다고 밝혔다. 이 대통령은 핵심 지역 부동산 가격이 눈에 띄게 하락했다며 전월세 시장도 장기적으로 안정될 것이라고 언급했다. 증시와 부동산 양쪽에서 정부의 시장 안정 의지가 동시에 부각된 하루였다. 오늘 처음 등장한 키워드다.",
+          "headline": "정부, 증시·부동산 안정 대책 가동"
+        },
+        {
+          "rank": 5,
+          "word": "은행",
+          "count": 2,
+          "articles": [
+            {
+              "title": "집값 7% 이상 오르면 주담대 많은 은행, 자본부담 최대 1% 늘린다 - 머니투데이",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12a0laelBqUDNHdDVwWWhxYlpsRk5MaGt1NVNqZU9BS2NMblMtNGtDMkk5UzU5bThweElqSm91YVNicGhOTEJCWFBTLU53V1pSZkF2ejFSZjlHbW1ST0FHZFZXaDhmdUwtMlRj0gFwQVVfeXFMTVJvTF9vTXpUdkNQbG5ndk9MY1pUcVNmbk5RRGM3X0JkbmRRRnYwSThrbll0VXQxUTVtUWFfdXc2cFVpcFJiS2Zob3duc3FLS1hLQ3NrZFhBV0tYMHpIR1YzYlZUU2Yzdm5YQmFTdFhseQ?oc=5",
               "source": "머니투데이"
             },
             {
-              "title": "다나와 해킹으로 정보 유출…사흘 만에 PC 가격 조회만 재개",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVhNYUhoRlRBSGRqVXBLNFpFekRPaVRIVjNmMDdmVlJrQmVLVlZlNVZRNkN1TTZja2h6cG9qUzhlZVg4OWhTXy0yaEMtckxURkFMTk1MN2hBR0FoQ1d3TDUtYnhLcDBEcHB3WVM1aHBUc3ZSVF9jX25nT3luaDFKSUl5MA?oc=5",
-              "source": "조선일보"
+              "title": "美 유나이티드피델리티은행 파산…퍼스트시티즌스가 예금·자산 인수",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01SUZkS1Nmb09MVnJSUWEySlZLLXBuUTFSLUtzUFdOTHRYV3pMNUhwOXhna21RRlUyVnFtbzk0Z2tsUFlnNWgyanBFNGl4V0xxQmFyc01xRERDc1kxQWdpbDk3c0hVNUdKV2xCSWl6dE4?oc=5",
+              "source": "연합인포맥스"
             },
             {
-              "title": "다나와 해킹으로 개인정보 유출…사흘째 서비스 중단",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNM2l6ZmhaSFdueWlOWnJUeWgxSGJ6NzQtU2U1UnJLblBObmlFc21TNnNVbjZWTVcwX0Z1N1lhQnpSdV9Jc05RTm1sdFpmUQ?oc=5",
-              "source": "전자신문"
+              "title": "美은행당국, 유나이티드 피델리티은행 폐쇄…2년여만에 최대규모",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04dzNzM3d6TWpRWTJ4dWV6WUVnWG9USUM0a0Fia0VfdGZmUFBwV0ZrcGYzUVQ4MllZTnZEMGhyUXA1VnRuQkdvRVlQblVicGFLajBMZVFqT2ZzaVXSAWBBVV95cUxPMVc3c2ZjOE11ZHZSTUVHLUIxLVJEY2pUakJ0bnFtRFZEUFl1MzBILTNrXy0tZHlUS3YzQVNEOGN2VFdDazVlemF3RUc1UlVMQ3A5ajFWenhOTVgxSGxLeXg?oc=5",
+              "source": "연합뉴스"
             }
           ],
-          "description": "PC 가격 비교 사이트 다나와가 해킹 공격을 받아 개인정보가 유출되고 사흘간 서비스가 중단됐다. 다나와 측은 사흘째 되는 날 PC 가격 조회 기능만 부분 재개했으나 전체 서비스 복구는 이뤄지지 않은 상태다. 이번 사고로 이용자 개인정보 보호 문제와 플랫폼 보안 취약성에 대한 우려가 커지고 있다.",
-          "headline": "다나와 해킹으로 개인정보 유출, 사흘째 서비스 중단"
+          "description": "미국 유나이티드피델리티은행이 당국에 의해 폐쇄됐으며, 예금과 자산은 퍼스트시티즌스가 인수했다. 2년여 만에 최대 규모의 미국 은행 파산 사례로 주목받고 있다. 국내에서는 집값이 7% 이상 오를 경우 주담대 비중이 높은 은행에 최대 1%포인트의 추가 자본 부담이 부과되는 방안이 거론되며 가계대출 관리 압박도 이어지고 있다.",
+          "headline": "美 은행 파산…2년여 만에 최대 규모"
         }
       ]
     },
     "연예": {
-      "summary": "정우성·이정재가 10년 만에 결별한 가운데, KBS '사랑이 온다'에서 하석진이 안희연에게 프러포즈해 수락받았다.",
+      "summary": "성폭행 혐의 남경주를 위해 송승환·유준상이 탄원서를 제출했고, 디즈니+ '재혼황후'가 역대 로컬 오리지널 최고 평가를 받았다.",
       "keywords": [
         {
           "rank": 1,
-          "word": "정우성",
+          "word": "카리나",
           "count": 2,
           "articles": [
             {
-              "title": "‘청담부부’ 정우성·이정재, 갈라섰다…10년 동행 마침표",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XVVByWjRhVUhWWjF6MVdkSDZFbFJmeWdSUUlBby1acUthTHJrbFA0S3p1QWY3dS1OSlhIMV96VTFQVXZac1NsSXFnaXU4eXVE?oc=5",
-              "source": "문화일보"
-            },
-            {
-              "title": "'서태지·정우성과 인연' 이지아…\"후회되는 연애? 욕 좀 할게\" - 머니투데이",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WcW1KWWRRTzlYS3Rpa0k4eU5hanltckY1SXo2dFY1MHROTjVfdnNwZVFCQ1BRdTRxQWZpcVlKOHowUC1KYlF5ajlqTHZLcUw3YXBOb1NzNVZxUnByTjFQOHRLdXZpQlNjcGVqV3hrY1NSbkXSAXhBVV95cUxQTllPeXh6YTI4YjBkaUtUWWdWWWFlMDlxNUhTbTRtUVFPTDJWcnFKd01ULVB5bDBPbW5hSkZEcW9MRnQ4RjZBU1N4NlBzWlBsYVd2Y2RHR1FkQ1dpSG5QR3ZJeTUtV1AwUVYtREo0RGItU0luN1VDQmY?oc=5",
-              "source": "머니투데이"
-            },
-            {
-              "title": "정우성, 이정재와 설립한 아티스트컴퍼니 떠나…10년간의 동업 마무리",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jX1NNa05aaC1DempVc1lYWWFGd01ieU95MC0yaHZkYTBxSnl6WmNEMTVnaFc1ZjV3UFBBdE55ekJhbzUzNzZ2VV92ZVJWZjhWZWg4VlBwWUtaQdIBX0FVX3lxTE8wMFJUZzE2Q1ZvbmxlRlhtRE10ZG1xX2c1cTBiUmZGS2c0d2ZXWG9nR1loQnVlX1ZLWS1MVUF5Q01tRDBkakg2a0hEUkdXRVp6a0tLcTNBaF9YNnRQUGNF?oc=5",
-              "source": "경향신문"
-            }
-          ],
-          "description": "정우성이 이정재와 함께 설립한 아티스트컴퍼니를 떠나며 두 사람의 10년 동업 관계가 마무리됐다. '청담부부'로 불리던 절친 콤비의 결별 소식이 전해지며 팬들의 관심이 쏠렸다. 이지아가 과거 정우성과의 인연을 언급한 인터뷰도 함께 화제가 됐다. 오늘 트렌드 1위로 올라섰다.",
-          "headline": "정우성·이정재, 10년 동업 끝내고 결별"
-        },
-        {
-          "rank": 2,
-          "word": "사랑이 온다",
-          "count": 1,
-          "articles": [
-            {
-              "title": "35화 하이라이트] ＂나의 아내가 되어줄래?＂안희연에게 프러포즈를 하는 하석진 [사랑이 온다] | KBS 261129 방송",
-              "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOVU5aUGhHNFg5YlZ6aktpTmg3dnZkeDk0cVItOGNVQ0VFOEZORTBwQVdoTUF1V25LVC0wVHUzQjFMeGZSbHNOek0wWnJhZ2ZFU0ZoZl9qYlRETzhibmtqdGttTmlGTC1hNnJEeFJmT1FpRVcyUExNck9aTWtlenFkVUk5NFNGX0NsTHBCSUFNVUpja1R4enNiV2hjMy0tR2dXVi14d0VraE93UENSZGNkaWd4T0M5T2xfM0xOM3VNMmpxMTEzMmlnWFZ3RjIzTHFGVkRaUVd1UFBkN3Rlc2RHMUViaTdyS2dQQ0xPQ3BNM0NQTlZpVV9zMkpZM2NOR3ljNEpoYmk2UUphS1RPdlJjVmZFYWxUaXBnQ0RBMmxLNFNTdnl0cUx6c1pGOXNjdTdvR0dJYXhYSTRVRUdtS0p0R1Fn?oc=5",
-              "source": "대한민국 대표 공영미디어 KBS"
-            },
-            {
-              "title": "‘사랑이 온다’ 하석진♥안희연, “내 아들 돌려줘” 친모 등판 속 빛난 ‘기른 정’",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBESnhCOHB3RmFFT2pDd2hLYkdkQ2NqclBXLTBkeDJXLS1sTEh3UUdOZk5ZT2pSTmF2MVJDUzdPVmd3VDJUd0pfeHhrS0NIdzRYcy15cmVPRUFESnFPRmfSAWNBVV95cUxQQ1cwc24yQjAyczVYR09uQkM2cTlwcGZmNG9NQTlDRk0tc2R3TXNKYU5qQ2FpU0tydWpZUHJsbGNacjJyS0Iwdm9FdTFsTTM3azNvN1FSb2JUMk1EMTJfZ1B6V00?oc=5",
+              "title": "‘뼈말라’ 대신 ‘건강미’…에스파 카리나, 산타걸 변신에 온라인 ‘후끈’",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oZy1rM3Q2a3FILW9EUVRUVFJsOWhKaTdvQ0hYS0FDSHE2TDNENzUxeTd6U2JCNWY1OVFxVzdGRXVQS3p3VmtBV3NMUUQ0bk95MkRNek9GMm5nUURCZEHSAWNBVV95cUxPVm81MjVsdDNMNkFybU8taFVfVDEycUx4VVpHckJyUTFOdHkxTGpxN21JWWloUUM5VzE2VUVxY0QxSUVMbkVCay1nVEdZcDhGY3hSSHVzRWR0ZTRyclJSVU02Ylk?oc=5",
               "source": "스포츠경향"
             },
             {
-              "title": "‘사랑이 온다’ 한결, 김무진을 아버지로 소개",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BbVFIaWFNZjU3TFh5UzdseEY2YzNsZ1RrN0gxY1VSdTQ1OUtnbnR0MERqRlA3eHRnT0xraGpEVjlDTHI2ZUFINDc3VUJIbEcwdzB3cjNnRDFSdDgwUG1VaA?oc=5",
-              "source": "제주교통복지신문"
-            }
-          ],
-          "description": "KBS 드라마 '사랑이 온다'가 하석진과 안희연의 프러포즈 장면과 한결의 양육권 갈등이 맞물리며 후반부 최대 긴장감을 끌어올렸다. 하석진이 '사흘 뒤 결혼'이라는 초스피드 청혼을 감행했고 안희연이 이를 수락하는 장면이 방송됐다. 한결의 친모 등판과 김무진을 아버지로 소개하는 전개가 겹치며 재결합 커플의 시험대로 주목받고 있다. 오늘 처음 트렌드에 등장했다.",
-          "headline": "KBS '사랑이 온다', 프러포즈·양육권 갈등 클라이맥스"
-        },
-        {
-          "rank": 3,
-          "word": "하석진",
-          "count": 1,
-          "articles": [
-            {
-              "title": "＂진짜 잘 됐다＂하석진의 결혼을 진심으로 축하해 주는 이주연 [사랑이 온다] | KBS 261129 방송",
-              "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNNm5nUUtRNmg5Nl9uTmNJcTVhVFhqQ0ZCQ2REeDVZUG50ZUR4MmtCeUdERXBPam5XTHZYa2hEY29jSnA5LWVNbjNGcmI2UnJOX3Y0UXQ4aUVjMDg1eVlsMTJJcXdnSUNCM2R4SzNiUEZvZ2tOT2xJWnB1b3k1cVJwR3REVTBpbnVhTk02MTJBc1JlSmh6Yk81dmVJc3hXci1Lclp5d1VqcWoySkxSZUl2V2UyUUJfLWU4Y0hDWEgtQ3lxdmhTazh6cFptYVUzY3V5R0dVWUhtMTBuV0ZuemhCcmZuRUZLbElWbUoxRV9iUXRualcxckN2T1NoYmlfTEFBUk1lb20zT3cyQlliQnhuQmhnWmQ0VExqcTZEUEFQWkF3ODA3QjVYblVqcDFLWEstYmUtMjYzRjJ0YllsR09TZWlB?oc=5",
-              "source": "대한민국 대표 공영미디어 KBS"
-            },
-            {
-              "title": "'사랑이 온다' 하석진, 안희연 청혼 수락에 눈물…윤하빈 \"왕대문자 F예요?\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TZVAxYndCNzYwWHhnSFBBTDR4RWg2NFdySG9VWjBzYThVU1lmVnZscVhoUlFaN0F5VmZWSVFWd3U4ZVlOb25kV1NJY0FZb0Z1RTRnalRURGRrOW8xcEZ0cg?oc=5",
-              "source": "iMBC 연예"
-            },
-            {
-              "title": "‘사랑이 온다’ 윤하빈, 하석진 향해 “우리 아빠다”[종합]",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYR2pLeWEya0dVallnY0g0a0VOeUUxN2NkeC1NelUtUmVELTZFdnh0dE9NNS1jWWMtazFSY2Y1aUU0cTRYZEtqOHRTRnRaNmpYdXVjRzlB?oc=5",
-              "source": "비즈엔터"
-            }
-          ],
-          "description": "배우 하석진이 KBS 예능 '사랑이 온다'에서 안희연의 청혼을 수락하며 눈물을 보여 화제다. 공개 직후 출연진 윤하빈이 하석진을 향해 '우리 아빠다'라고 말하는 장면도 주목받았으며, 동료 이주연이 결혼을 진심으로 축하하는 모습도 함께 전파를 탔다. 오늘 처음 트렌드에 등장한 키워드다.",
-          "headline": "하석진, '사랑이 온다'서 청혼 수락에 눈물"
-        },
-        {
-          "rank": 4,
-          "word": "안희연",
-          "count": 1,
-          "articles": [
-            {
-              "title": "'사랑이 온다' 안희연, 하석진 프러포즈 수락[종합]",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05dXVSUGgxNXJTeWlHRkI2MXJiRGdJLTZvLWE1QTVVcDRKbXgwbENkc0VjaDhBWHJuV3pmQ1J0WU5oTFJtSkprQmtXWWFJMEpGdE5sakJn?oc=5",
-              "source": "비즈엔터"
-            },
-            {
-              "title": "'사랑이 온다' 후반부 최대 뇌관 된 한결 양육권 갈등… 안희연·하석진 재결합 시험대 올랐다",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BOXA0YmZ1Yi05aUp4N0lsLS1fMUZaMGJnb2FveHhlQTd0OUZUOGVfaFNVWGlyTEJud0g1R0Z0TmNYcEItaDZ6OTZSOFJlNzhIOGdMVDBsMXR0MDl6bDNsamJ5YXdYbkFmRWRqTA?oc=5",
-              "source": "뉴스버즈"
-            },
-            {
-              "title": "‘사랑이 온다’ 하석진, 윤하빈 지키려 안희연에 ‘사흘 뒤 결혼’ 초스피드 청혼",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wbHFtNzFoYVY2bXRrTm50OUlnYTRjcjRRVGF4dzR2andNQXgtalFvOFRYVE5YZjN6YTdLYXd2R09rMTIySzl2MXV6eFZjTG5hM1JleVVuRTZxVmxmanfSAWNBVV95cUxNb0kweTNZZDBPOFlPV0RLNVRES2JqelBpVnMwalBjZVQwUGsyWm9GNGl0dDZjQlRyQ2hiY1hydU1TRGRDZXB5a0IwdU5ZSnZkaUlUX2hDVWlSTEhlMkttLUhoX0E?oc=5",
-              "source": "스포츠경향"
-            }
-          ],
-          "description": "'사랑이 온다'에서 안희연이 하석진의 프러포즈를 수락하며 재결합을 확정 지었다. 그러나 한결의 양육권 갈등이 드라마 후반부 최대 뇌관으로 떠오르며 두 사람의 앞날에 긴장감을 더했다. 오늘 처음 트렌드에 등장했다.",
-          "headline": "안희연, 하석진 청혼 수락…양육권 갈등도 변수"
-        },
-        {
-          "rank": 5,
-          "word": "초스피드",
-          "count": 1,
-          "articles": [
-            {
-              "title": "14기 광수, 사상 최초 ‘사계 데이트’ 신청 초스피드 거절 (나솔사계)",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UWkVQc0NOTFlNMEJHT0N5VzFIODhKMnMzMEdFcWdESENrVkxEaU5LSDh3Zmo1Nmw5a3A4UURyV0h6RHJjMlczMzZLSmlFb3Z1UEZXdVFkYlYwLUpL?oc=5",
-              "source": "서플 뉴스"
-            },
-            {
-              "title": "고수, 14년만에 예능 나갔다가... 초스피드 유라인 입성",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFVlRE9oelFLeTZkV1psWENTSlA2V0F2YnRWdDVRbjR0STR2MzF2dU9FTTZMTHhuMTZaYUxQak5lZkNHR1M3V2RXQm5yZVpjWkdQS0pXYXZMNHJZeDBxdVpHM1U1bDBoeXFiZlFfTHk5dkFlZENpM2NzSDRoUktfQVpTRTBKZ2s1dlh3TWg0QQ?oc=5",
+              "title": "'카리나보다 더 예쁜' 친언니 출산, '조카바보' 인증 \"콩깍지 아니고 진짜 예뻐\"",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVp6T3R4cXpzSjJhUjBvS0JuNUJvdzJmX2RlRV8xZWQ4anFrTi0xRlF0RnhMNzlndHE0aGxta005SGtNQVlIeUg1bGZ2VF9qR2hHZ015akM3bV9sS2YteXZkOFZ2N2FmLXlPcFFFM2RFa1h5blEtM0RYLUdlbm9nYkpDaU9YM3VzZ2tyajAtaVBNcElh?oc=5",
               "source": "조선일보"
             },
             {
-              "title": "14기 광수, 사상 최초 ‘사계 데이트’ 신청 초스피드 거절 (나솔사계)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02Qkw5Uk93cExnWjBKbUo1VnpXZVdDbVk4X21VTElaRFFpc0U3ejlJdHVaRjdTOHctUG9sWm9Za3A2LTJpTWFLVHlUaDlnRlBla29IOFBmUUlnUjN6V19GcQ?oc=5",
-              "source": "iMBC 연예"
+              "title": "카리나 '산타복' 화제에 이재욱까지 소환…2년 전 이별곡 1060만뷰 돌파[SC이슈]",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaUtsbkxLNlBuQzlia05JTnF1Z1Z3eWtpTmdfN3YyR1NZRjlsdERUNWc1dXlCWWM2M211anVXVWdEbk1CQU15a1RPekVTX0tuRmZSX1h0VjNwd0wzNE0xaHAtbDRqNkdHWVc5VWVlWmt6aU1hWTJtQk5tTEdYd2pLVFJPdTZCLWNIZjNKTVVFOA?oc=5",
+              "source": "조선일보"
             }
           ],
-          "description": "오늘 '초스피드'는 여러 예능 프로그램에서 순식간에 벌어진 반전 장면들을 관통하는 키워드로 떠올랐다. '나솔사계'에서 14기 광수가 사상 최초 '사계 데이트'를 신청했다가 초스피드로 거절당했고, 배우 고수는 14년 만에 예능에 출연했다가 초스피드로 '유라인'에 합류해 눈길을 끌었다. 오늘 처음 트렌드에 등장했다.",
-          "headline": "예능 속 초스피드 거절·입성 장면들 화제"
+          "description": "에스파 카리나가 산타복 차림으로 등장해 온라인에서 뜨거운 반응을 얻고 있다. '뼈말라' 이미지 대신 건강미 넘치는 비주얼로 화제를 모았으며, 친언니 출산 소식에 조카바보 면모를 드러낸 근황도 함께 주목받았다. 카리나의 산타복 이슈가 커지면서 과거 열애 상대였던 이재욱과의 이별곡이 1060만 뷰를 돌파했다는 사실도 함께 소환되며 관심이 집중됐다.",
+          "headline": "카리나 산타걸 변신, 온라인 후끈"
+        },
+        {
+          "rank": 2,
+          "word": "재혼황후",
+          "count": 2,
+          "articles": [
+            {
+              "title": "‘재혼황후’ 한이수 “신민아와 번호 교환…꿈만 같아 캘린더에 기록” [DA:인터뷰①]",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xOFRFQkJpbWNpYXk3UkNiTmlILXR4SWYyZTJ5M0pOR3NFMHRBaWJPWnQyanJjVkVyYlR3SWZ4SkdOc2xCeFZtRnk2ai03aGw4UnBIUEJVaGVMc0poZGpfdEp2d2N4cFZTV0NtQ0Vn?oc=5",
+              "source": "스포츠동아"
+            },
+            {
+              "title": "디즈니 본사도 놀란 '재혼 황후'…\"역대 로컬 오리지널 중 최고\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zSGlNSUg1aUFZeWNjQktmOGpmVG9XdjB5MFNUaXBUQ0Y5Y1FTMF9UeXB3eEh2UlZGM2dOcGg3RS1RcE5maXk5X3huenJPd3FpQ1ZFUndjWHBKUQ?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "재혼황후 패러디는 하고 싶은데 크레딧을 다 썼을 때",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1REckx3WDlpa0ppRUdjZFpZcS1wdGpnaURKSmhhWDROTHlRV25pSGJlelhIU2RUX01JYzktVFdqOEo1eGd0dWxwUXl1UWxuR1daSHNxa2ZJdzZoVTZaekNUNkxmdmoyVFpfZ1JXVTZ0TUx4STlqYmJqWmxjNUw3TnlR?oc=5",
+              "source": "대한민국 정책브리핑"
+            }
+          ],
+          "description": "디즈니+ 드라마 '재혼황후'가 디즈니 본사로부터 역대 로컬 오리지널 중 최고라는 평가를 받으며 화제를 이어가고 있다. 출연 배우 한이수가 신민아와 번호를 교환한 경험을 캘린더에 기록할 만큼 꿈같았다고 밝혀 팬들의 미소를 자아냈다. 작품에 대한 관심이 높아지면서 패러디 열풍도 이어지는 등 다양한 방면에서 반응이 활발하다.",
+          "headline": "재혼황후, 디즈니 본사도 '역대 최고' 극찬"
+        },
+        {
+          "rank": 3,
+          "word": "김혜수",
+          "count": 2,
+          "articles": [
+            {
+              "title": "최불암 빈소 지킨 김혜수, 故 임지호 셰프 묘소 찾아 조용히 추모",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjQ096Y0ZiRXBKeDBtRDZ2LTJqVEEyZC02OGNLSTR3VXRkYV84NVR4LVpUMXhYWWZiVXplQTFJazdJU2dCY0pGZWktbkxVUGNidlNzampFTU9PNXRTYk5PSG5BV1lFYUNPYWNTUE4wZFIzRGfSAXhBVV95cUxQcldVZ0M5eTRZZ0UySzdKRXNDcW9wUmpMaVFKaHN2alBfOUtXVVZzYUYzdGlmMU9hbEFReGVfS01lazlQUW5jYWhKNTdFX3V2MTZtVDlrejBkSzZPTFpYNnpJbWZtVHhXTkFyalBEeHoxMGFOZktGZ1M?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "‘조진웅 AI 교체 실패’ 김혜수·이제훈 다시 무전…안재홍 합류 (시그널2)",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZcGZSc21ad3RFY1JKYzdvcHd6bDZsMEVQb2N1UUZmLUhpQ056OUU5cHY0UVdiTDJtakk0OXo0WVY1M3VDZkdhcEcwTGtzZTFLSklNX1FhMEhCekNCQV94TkRGRkpFaUJWMWFna0FB?oc=5",
+              "source": "스포츠동아"
+            },
+            {
+              "title": "김혜수, 다 가려도 감출 수 없는 여배우의 자태",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFhOVFk4TXhKVVJiZTNiNU5ESEwzUzQweFNtZEN5S0dNLU0wLS1fRzdWYXFWemlTODA3OFkyTlBPZC1HTmNKRTJDRmZoNTdTVEZRTzdNTEk5OFVCNXVMUlNOUHFsYU9HZ1UtRkx5QjAtRUNNTVltczY3XzFDTXZIZ2lVdUFyOWM4TmxwMXN4MA?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "김혜수가 최불암 빈소를 지키고 고 임지호 셰프의 묘소를 조용히 찾아 추모 행보를 이어가며 오늘 처음 화제 키워드로 등장했다. 한편으로는 드라마 '시그널2' 관련 소식도 전해졌는데, AI로 교체하려던 조진웅 역할이 실패로 돌아가면서 김혜수·이제훈이 다시 무전으로 소통하고 안재홍이 합류한다는 내용이 주목받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "김혜수, 최불암 빈소·故임지호 묘소 추모"
+        },
+        {
+          "rank": 4,
+          "word": "송승환",
+          "count": 1,
+          "articles": [
+            {
+              "title": "남경주, 송승환·유준상 탄원서에 오열..“바른 길 걷도록 곁에서 돕겠다”",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUFZKOHh5N1BmNE9xcEFSNVVKRi1ZSjVxVTZYdFZVNnBzUzJIMXhzZFhIZzNzN3l4XzQ0c3JnajM4OE5YVlVxMlRMZ2RSVXUyMy1vY29neldSWC1KQ0VEN3RWNjJUZ0U2Z19mR0JYbWhtNEdTY1pUd1lGWkF2c3hWT0xWQ28?oc=5",
+              "source": "스포츠조선"
+            },
+            {
+              "title": "송승환·유준상, ’제자 성폭행 혐의’ 남경주 선처 탄원서 제출",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNTNncHQtUE1wTVlSYXFlbkpXYTMyandGTGU0T1R0VGxNdDZweGt1QlNOR2Z2ZkIzX3l5Y3FIZFJfYkkyQl9WZWtxcFpqZjB5b0hXbXBENXRoY3BzUGRUMnJ2UXkwdnM?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "“곁에서 돕겠다”…‘성폭행 혐의’ 남경주, 유준상·송승환 탄원서에 ‘오열’",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnakFfVmxjSmVYZlo5NHpWOUZYOXQxSnVUT29FOHJpSmZZTk0yUnBTQXJaX3o0WEhJdFRuMklzVkphWGJlcHBhU1JiUUpFVkk5ZHJ6d2VSZEo?oc=5",
+              "source": "매일경제"
+            }
+          ],
+          "description": "뮤지컬 프로듀서 송승환이 배우 유준상과 함께 제자 성폭행 혐의를 받고 있는 남경주의 선처를 구하는 탄원서를 제출했다. 탄원서를 전달받은 남경주는 현장에서 오열하며 감정을 주체하지 못한 것으로 전해졌다. 오늘 처음 등장한 키워드다.",
+          "headline": "송승환, 성폭행 혐의 남경주 위해 탄원서 제출"
+        },
+        {
+          "rank": 5,
+          "word": "유준상",
+          "count": 1,
+          "articles": [
+            {
+              "title": "유준상·송승환, `제자 성폭행 혐의` 남경주 위해 탄원서 냈다",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OSXNIbTZRd1FCUHdCcV9KNlE1UjdnQnpMQl84NF9uS2x5SlFDTEU2cFgxdzRsYV8yVnJ4MTFFT2hHNUE1RTJzYmhFQWtIWmtqT2lCR0x5YUpfRlpZOVR5YXJzNjZMZw?oc=5",
+              "source": "마이데일리"
+            },
+            {
+              "title": "송승환·유준상, 남경주 탄원서 제출…남경주는 오열 [자막뉴스]",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zbXk1dGJaQnBUY2hjemVJNVluSHc0RmpEQmhmNUVkZ2c2eXVuNHVfdzZ5a2ZKdUhyMFNyX2c1QVRpM3RjU09wOEkwd2t4dmJDNGFTRzRTQ1R5bmhvakHSAWNBVV95cUxPTzBNanplaEQ5NExDMG9za3o0Ynh5a2ZEbmw1bThRb29oVUNUOVNJODcwak5abkhOajJKLTgtS0tINEMzellJcmZzbC02aUJ0aDFTWFFkUFNpZ0tORnQxZWRiY1E?oc=5",
+              "source": "채널A"
+            },
+            {
+              "title": "유준상, '제자 성폭행' 남경주 선처 위해 '탄원서' 제출..남경주 '입틀막' 오열",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0ySXJHMlJKd1RWVTNkQ2NRYkliLUw4LURiVFNrVVJsUGs0eUFMRnJEWmtXM09xdzA1Y3BHZnNMWi1jTFZXZlA2Y3c4TTVrUF9VbXJVZ2h4WThjcUZIM3BEMHlKZDZBaFV6TUNBOE9sM3hBYjg?oc=5",
+              "source": "스타뉴스"
+            }
+          ],
+          "description": "배우 유준상이 송승환과 함께 제자 성폭행 혐의를 받는 남경주를 위해 선처 탄원서를 제출했다. 탄원서 소식에 남경주가 입을 틀어막으며 오열하는 모습이 전해져 눈길을 끌었다. 오늘 처음 등장한 키워드다.",
+          "headline": "유준상, 성폭행 혐의 남경주 탄원서 제출"
         }
       ]
     },
     "스포츠": {
-      "summary": "손흥민 2골로 LAFC가 세인트루이스를 완파 · 삼성화재 5연승 1위 · LG트윈스 잠실 44년 굿바이",
+      "summary": "19세 김영원 프로당구 5승·U-17 한일전 성사·메시·레반도프스키 MLS 탈락·삼성화재 배구 5연승",
       "keywords": [
         {
           "rank": 1,
-          "word": "잠실",
-          "count": 2,
+          "word": "이강인",
+          "count": 3,
           "articles": [
             {
-              "title": "중개업소 창문마다 '급매'…잠실 '엘리트' 30억선 무너졌다[르포]",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lbENpbE55dnZNWUhGUjgyVkVGRmlxRHNKRm5PSVM0QW5ueW9aNk1SVFJkLW96VWNJVUROZVNITTZHQ3g2ZXJVcWZtSVVSeUtnV05mM1F5cXNpYVd3eDA0ONIBeEFVX3lxTE9MNDB4RWN1RHZTdVFYT21jRWVYeXoxQ1NEbk9HeW5LcThROEN0R0dZV3I1ak1IUEo1WXVTemhTMVU4LVE1c21NM0N2Y19iS3FvbWpuZ09OTlRGajQ0TzZ1SVpLTXJOYm5PcmVlLVNUTDhWVVVrTlhicQ?oc=5",
-              "source": "뉴시스"
+              "title": "'이강인 같은 후배들 나올까?' U-17 월드컵 한일전 성사됐다…일본 언론 \"최근 5경기 3승 2패로 일본 우세\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVFlnQl9JNTFueHA5aF8wSlpEQjFsb0lrTjBCZXIyREZzMk9KLXF4ZGdjcjVDSDNQaU9qeHNQeC14d2tPRktqcF9oNU1aOUs1UzAxYUhWNzJrZWV6NzROVEx1YUhQY0Q0RHfSAW9BVV95cUxQTWN3WHF6YXJjbzdaaWlERjgtX3hreEp5MjNiQTFtaDhqUDlpV2Y3djZaN3dIdjVwQmltOHFBRzZoVXlGaEV3aWtkWVU5Q2t0ZVh3eXJBV28tTUhMU2dhR1ljb1BEMGVlMGNjWllKNFk?oc=5",
+              "source": "머니투데이"
             },
             {
-              "title": "굿바이 잠실… LG트윈스 '2026 러브기빙데이'[뉴시스Pic]",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OREs1Rjg3TjBqT2ZlNVZHMUtuQVNqRGk0TDVoaUFQb0lmck5Ea01FeVlGZW91elVYTWpyVEQ1enQ5NU5SaWNhdlpMY0xHT1FIUHRlUGwyWFp3SXo3bFBKS9IBeEFVX3lxTE83c04ydnhfZDdCRmoxekpCYm1ITVoxSm5sc2l2MEdHNzNmTTFEeDVBNUttbWtsNlI0dkFFalpNQ09LZEpMel9IR1lyQ2lCTXBSbUdQWFR6Y3RsQzdDb0I4WGNZYUkyS01xNXV5YmlpY1ladG1KeV9oUg?oc=5",
-              "source": "뉴시스"
+              "title": "'이강인 덕분에 가능했다'…'원정 6연승' 아틀레티코 마드리드, '바르셀로나 원정, 라리가 선두 경쟁'",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xZG5tQzNlWG02Y3ZiUldUR0t4ZGZfRVZmcERqYkFMRXdpdDdQZXZSZHNOTzNnZnhfeFU1WHBnQi1fYVNqZ1Q0dkVPU1JGQ2N3QWMwR3RmZXpHRDRadWRRWg?oc=5",
+              "source": "마이데일리"
             },
             {
-              "title": "\"반갑다 창기야, 반갑다 동원아\" 몰래온 손님에 잠실구장 '들썩들썩'…FA의 찐의리, \"팬분들께 꼭 인사드리고 싶었다\"[잠실 현장]",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhQ245WGpEdnhpdVZGYm9tcFBTZnZDZ1M3Q09wd0VkS2lXdFdza0hpM09vWGdRalNWQ3VnU0VMVHRLSkVJX3lJTTNFd1d6Q0Fva0l5REVZRFFMdWV2bUd5aUhzYnB2cWk1d2ZsdjNHeFRmYUxBbkhvSzF6V3NpQQ?oc=5",
-              "source": "스포츠조선"
+              "title": "'이강인 같은 후배들 나올까?' U-17 월드컵 한일전 성사됐다…일본 언론 \"최근 5경기 3승 2패로 일본 우세\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ObXVZX2pHM0t6X1hyNUg4S3RLZzh6NDMwaUFIVmdTakZ3YkxsRTc5djd3YU9udkJTTU9PVFQxcElPWnlMTzZvaFJiXzJJdm0ya1Bmag?oc=5",
+              "source": "OSEN"
             }
           ],
-          "description": "LG트윈스가 44년간 홈구장으로 사용한 잠실구장과 작별을 고했다. 1만 7800명의 팬이 함께한 굿바이 행사에는 13년 만에 유광점퍼를 입은 이대형을 비롯해 FA 계약 후 팬들에게 인사를 전하러 몰래 찾아온 선수들까지 등장해 구장을 들썩이게 했다. 한편 잠실 부동산 시장에서는 대표 단지 '엘리트' 아파트가 30억 선이 무너지는 등 급매물이 쏟아지는 분위기도 감지됐다. 오늘 처음 등장한 키워드다.",
-          "headline": "LG트윈스, 잠실구장 44년 작별"
+          "description": "이강인의 활약이 아틀레티코 마드리드의 원정 6연승을 이끌었다는 평가가 나왔다. 아틀레티코는 바르셀로나 원정에서도 승리하며 라리가 선두 경쟁에 뛰어든 상태다. 한편 U-17 월드컵에서 한일전이 성사되면서 '이강인 같은 후배가 나올까'라는 기대감도 함께 화제가 되고 있다. 일본 언론은 최근 5경기 기준 3승 2패로 일본이 우세하다고 분석했다.",
+          "headline": "이강인 덕에 아틀레티코, 원정 6연승"
         },
         {
           "rank": 2,
+          "word": "당구",
+          "count": 2,
+          "articles": [
+            {
+              "title": "'19세 당구 신성' 김영원, 신정주 4-0 완파…통산 5승·최다 우승 공동 2위",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tMmV1bTRjNVFkNl9ST1FWSjkzQjVIYmZkN0NKNWt0aGMtWjAwOXdkOTBuUV9Qekt4OGJXRGc2anVFdy1ZNEJhdm1kSVh5RjFCOU1XRy1QejVQQmZN?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "19세 '신성' 김영원, 프로당구 6차 투어 정상…통산 5승째",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KUnRDVS05WWk2TDlXM0pFNGw4ZlBxVXUzNTBLdzFXb2s5WmZqUlhDbVI0T21DYW9RZU1tZ0lYWmpuWG5WWEpxUGJSVVNON05TdDFnS2tKTWdKVk5ncC1fR9IBYEFVX3lxTE1KUnRDVS05WWk2TDlXM0pFNGw4ZlBxVXUzNTBLdzFXb2s5WmZqUlhDbVI0T21DYW9RZU1tZ0lYWmpuWG5WWEpxUGJSVVNON05TdDFnS2tKTWdKVk5ncC1fRw?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "‘당구 신성’ 김영원, 통산 5승 달성⋯정수빈은 ‘여제’ 김가영 꺾고 시즌 2승",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vLVlyZGhGZ3FtcDctZkVOaHFYNnlLdTF5Ri1iMG9HRGxvdFNyNWJ0aTU1TC1YSUkteHdTLW05UURWOVVRTE1SWGtzRS1uaGQwQW9vOQ?oc=5",
+              "source": "이투데이"
+            }
+          ],
+          "description": "19세 신예 김영원이 프로당구 6차 투어에서 신정주를 4-0으로 완파하며 정상에 올라 통산 5승을 달성했다. 이로써 최다 우승 공동 2위에 이름을 올렸다. 여자부에서는 정수빈이 '여제' 김가영을 꺾고 시즌 2승째를 거두며 주목받았다. 오늘 처음 등장한 키워드다.",
+          "headline": "19세 김영원, 통산 5승으로 공동 2위"
+        },
+        {
+          "rank": 3,
+          "word": "월드컵",
+          "count": 2,
+          "articles": [
+            {
+              "title": "12월 첫날 U17 월드컵서 한국-일본 16강행 외나무다리 맞대결",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ba3MxeDBnV2Z5bDNERzF1Yk9ielNvUDBDQUoxTGcyQkhZU0JBeFVZNmZFdDlMSkIybjBqelRiVEJWTDA2VHZ3aTlGZ0xGcm11RjVuTXhR?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "탁구 혼성단체 월드컵 2026: 신유빈, 장우진 출전 한국 대표팀 경기 결과 모아보기",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSHFVNjBMSExfcUpkUDhiZU5Qa3VGSFZfUDE5eC1XOV9faGlvUXZlN0MxWVhqS21vTGJ1U0hhYXlCN0gyX1lDRmdnVENjWm1hZl9rQmJnR1RWTmd2aG8wclFVb1lwQmUxYjI3MDRMUHd3SDlyeDlsNURkTExBcGE3RVdOc1FRcktxZnlEMHRKYw?oc=5",
+              "source": "Olympic Channel"
+            },
+            {
+              "title": "남자농구대표팀, 사우디에 역전패‥월드컵 본선행 '불투명'",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhWG5ZY2J1WWUtekRYOU4ySWJVU2NJdmVYSkx4T1ZtUXMzLTZrWGhESmNfQThMalZhM2p2RHNfZ01GTktLSXdLTDhEdC1NSm9XcWxOSGQtUEhLZVV2NHRQYVEweUtHWEp4R1VGeGk4b0h1TnBIZGfSAXZBVV95cUxOU1JCd1VXOEctZWprZWVDMGxGV0RIbXR0dU9VZ1l2Vnd0Z3NoTEcybk91T05xZU50QXdYOVFYSmw5RUlNaXZBYkw2eXg3TVM5aFpNNFFkUG5FRnNVdThoakZFeDQ4cGctOXlUcjdQR2g0SjZXQlVR?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "U-17 월드컵에서 한국과 일본이 16강 진출을 놓고 맞대결을 펼치게 됐다. 남자농구 대표팀은 사우디에 역전패를 당하며 월드컵 본선행이 불투명해졌다. 탁구 혼성단체 월드컵 2026에는 신유빈·장우진이 출전해 한국 대표팀의 경기 결과가 주목받고 있다. 여러 종목에 걸쳐 국제대회 소식이 한꺼번에 쏟아지며 화제가 됐다.",
+          "headline": "U-17 월드컵 한일전·농구 본선행 불투명"
+        },
+        {
+          "rank": 4,
+          "word": "제기",
+          "count": 2,
+          "articles": [
+            {
+              "title": "손흥민은 '멀티골' 캐리했는데...메시 이어 레반도프스키도 2연패 충격 탈락! \"MLS 마지막 경기였을 것\" 결별설까지 제기 - 머니투데이",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95RGdSNEppX3FEeGxrdVA0N3lUTkRzQUIyOTFVQWxlVVF0NHNhZ1hQajkwcmZwdTdoazI5NUNIOEhaR09hUDM3YmFtMlZFMmNFWXdmRFZHLXNFQlNYbF9NWUpDMW1tVmJQTHfSAW9BVV95cUxQdnRkcUlJWVhlSC0xT3lFZlFZUmRkVGY0cF9SaWhWMWN6cVUwRm9DVDJVRFlTQ0xVTldhaUpKcEV5dFprLWZINE1tS25YUHRxX29QUEVMOVFBNGozNkpBRzRETXA3V0JtWDlHaVZsclE?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "손흥민 이어 '축구의 신'도 못 버텼다 \"MLS컵 PO 이변\"... 메시의 마이애미, 콜럼버스에 극장골 패배 \"은퇴설 제기\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VY2Zydmg0TEFLNzE3bTczemM4TkJSWlU5UW93aGRJV0JVR1dHRzBaYldPZGV6am1PYkhaejRYZ2NrWUhJOGJiNmxGUHdLZXo1bkphNmlSTlNxeTVjbDBqZHdKRGVHUUNmY0dBMzZqSENDd1pGeFE?oc=5",
+              "source": "스타뉴스"
+            },
+            {
+              "title": "\"이강인은 왜 빠졌나\" 손흥민 포함 韓 국가대표 5인의 입장문 본 中 의문제기…\"한국은 5명이 모든 걸 결정하는 건가\"",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3TE8yX2tnZDBxR2NQM29UeGx1aXNDRU1paUIyLUd4dE11ejFDVGtubTVMbHpVTVAzV0pzcW5ScTdEbDZibXE5OHY5NkdVV0F6aFVUZVFZZnpPcV84LXQzdml2bVVNX0xTYzl0WUJjVW8yYzZjMmVuZ0NvVHJjUQ?oc=5",
+              "source": "스포츠조선"
+            }
+          ],
+          "description": "메시의 인터 마이애미가 MLS컵 플레이오프에서 콜럼버스에 극장골 패배를 당하며 탈락했고, 이를 계기로 메시의 은퇴설이 제기됐다. 레반도프스키도 MLS에서 2연패 충격 탈락을 겪으며 결별설까지 나오는 상황이다. 한편 손흥민 등 한국 대표 5인의 입장문을 본 중국 팬들은 이강인 배제에 의문을 제기하기도 했다.",
+          "headline": "메시·레반도프스키 탈락에 은퇴설 제기"
+        },
+        {
+          "rank": 5,
           "word": "삼성화재",
           "count": 2,
           "articles": [
             {
-              "title": "29일 KOVO 삼성화재-현대캐피탈전, 삼성화재 공격 성공률 51.47%",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hNVBPOXh1c1pidmZuVEFudExTMXNHeWV2U09XVjJJRmREcnl2LXZoOF9mNi1QeW9HRmtQQ1BBSVBra0Y2c3l0Wl9TOEh4ZlpvRGJyTWk5VnZxUDlv?oc=5",
-              "source": "뉴스핌"
-            },
-            {
-              "title": "'와 이걸 결국 잡네' 호키-왕빈 대폭격! 삼성화재 5연승 1위 사수[대전 리뷰]",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDBaQnptdzAyekZ0UVlwZlpuNTVhT212T2IwYktXUkF3Y3BjenNRRFRXdGVFR3ZiVE5rN3M3VVN1YTd2YVU2SHl5MFB3OGxMaThQMGJZdUwyUzkwLXVzS1Z1TDQ0WlI0RDZyRjNFMHZtcFQ2VnRTSV84QjhtU0VBSDlmOFVPQQ?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "남자배구 삼성화재, 우리카드 3-0 완파하고 1114일 만에 선두",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92UEZqUFlYemZ6TGZ3SEcyaV9RTnotYTJlX2U5NXBWalV6UF9RYmlVbFZybU4wUUtMVlduUVNSeHg0MXdMb1VCTXVkaEFVZGZ4TWhzd2RCeTRPYnk4bFhTOWV3?oc=5",
-              "source": "뉴시스"
-            }
-          ],
-          "description": "남자배구 삼성화재가 우리카드를 3-0으로 완파하며 1114일 만에 리그 선두에 올라섰다. 호키와 왕빈의 대폭격을 앞세워 5연승을 질주하며 1위를 사수하고 있으며, 29일 현대캐피탈전에서도 공격 성공률 51.47%를 기록하며 강한 면모를 과시했다. 오랜 침체를 딛고 정상권을 되찾은 삼성화재의 행보에 팬들의 관심이 집중되고 있다.",
-          "headline": "삼성화재, 1114일 만에 배구 선두 탈환"
-        },
-        {
-          "rank": 3,
-          "word": "손흥민",
-          "count": 1,
-          "articles": [
-            {
-              "title": "‘우리가 알던 손’ 2골 터트린 손흥민, 벼랑 끝 LAFC 구했다",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMFhyRWtQRkRvUU12YmZDLUthUkR2UFZKTFNjSG81Sy1FN25nSVJjRUNPWExmWTVYd0c2SmJVWHdlVHRVZkQzSmF6X2o5MTI4Q2U2emNzUDVTckhnS280aUNlREF0cGkwVVNjbDM3M3g2eDdGMEVQWU9aN2Zvd2lEeHFmaXRuSThEVmZF?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "\"손흥민이 가르쳐줬구나!\" 매디슨, 코너킥 원더골로 멀티골 작렬...토트넘, '10분 퇴장' 선덜랜드 2-0 꺾고 8위 도약 - 머니투데이",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80R0QwcnQ0VE01WENNVzc2TWRwbXprVC1PSDVVaDFmNjdnZ3FmUnkwQnlFZ2k4Z09lckFNMDdGQURqdTVwcDNRbkthbzlFS1VKYk9JMld4YUZDLWFBN3oxV3dwNFcxN0toYnfSAW9BVV95cUxQNU1EMFdHUVFibTVvVHdpd3lBODdoZW5YV2FkbDZXY2d2Y0N5SFhmNlA5VzRFRlUzak1fMjBGX2s1eUdqZllMOHpKMnlFdE1pbFN5M2FCa043d2ctYlVEbk5hcGlxWVo4eTZ6cHkxSlU?oc=5",
-              "source": "머니투데이"
-            },
-            {
-              "title": "손흥민 시즌 아직 안끝났다...멀티골로 벼랑 끝 LAFC 구했다",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nbnpPNjA3M2NuM0N2V0gteHBzVUszaFZoYlVIWHdYTWRxODlMbGlFUC1ad0pqTFFlWkhVbTVVdXFOZnFuUFNQNTlYbGZRY3h1NWtSWGR3?oc=5",
-              "source": "중앙일보"
-            }
-          ],
-          "description": "손흥민이 MLS컵 플레이오프 1라운드에서 371일 만에 멀티골을 터뜨리며 LAFC의 세인트루이스 4-1 완파를 이끌었다. 벼랑 끝 상황에서 가장 필요한 순간 제 몫을 해냈다는 MLS 전담 기자의 극찬이 이어졌고, 토트넘 시절 동료 매디슨도 코너킥 원더골을 포함한 멀티골로 선덜랜드전 승리에 기여하며 손흥민의 영향력을 언급해 화제가 됐다. MLS 시즌이 아직 끝나지 않은 가운데 손흥민의 활약에 팬들의 기대가 높아지고 있다.",
-          "headline": "손흥민, 371일 만의 멀티골로 LAFC 구원"
-        },
-        {
-          "rank": 4,
-          "word": "세인트루이스",
-          "count": 1,
-          "articles": [
-            {
-              "title": "MLS컵 PO 1R LAFC 3-0 세인트루이스(전반 22분 손흥민)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04aE51ZkRnNHpnaW10c3BTYm0yXzY2M0NUZ1VRazltQ19CS2lYaHJCWTFoMFJIVGVydUhnbVhCM0Jham1PMmloRFpnNHZlUHpvT1lTdWFFUnFydzl6NE9MVtIBeEFVX3lxTE1QUFhleEE5NFNKdUVobzJuS3dMb3V5am5HVDNNUG96N2ZUT0pQSk1wT0ZXSzJOczlCbm8zUHV4eERKMndBaEszWXZZdzloM0xWOV90NXYydUJwb1JiRjNuTHZKMFVYLVhMbjJMdndKRFlWU0JEajVkbw?oc=5",
+              "title": "'호키 33점' 삼성화재, 현대캐피탈 3-2로 꺾고 선두 수성…5연승",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55ak1md2VQZjg0eHN2VGVXZUR4cGdxb0JaYWdVRXVwMjNhTmpQUWRyVElSamxvYld3clJaU2pjM2FrNVl1ODRRaWRqaHYwdWxqM01ya0p6SGVDVmtSdmpZa9IBeEFVX3lxTFBaYzhndVZiOWhGSUhHX0F6bzZZcWN3MnA3TnV3cC0wTEYxSmNQaUd1UWhYRW1CbWp1d2dhcGhRWEc2ZE1MRFdKblJLaE5kSXBacWRHaGdfMmlHY3BzdHRQRkhmNGVNUXRXVFFRRkpURVZZVlhkaEJIQQ?oc=5",
               "source": "뉴시스"
             },
             {
-              "title": "‘손흥민 2골’ LAFC, 세인트루이스 4-1 완파",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BZ0gzdFFmVFB4a2tpQTJtLTVvM3ltZ3hpMXdvdzBqbE9qSDBWVUF6enFrMzRLaUJFWlFjU1ZKcHpmQ2RSVlJ3SGJkaW5IODlqUmx2Z2paM0pPUFE?oc=5",
-              "source": "KBS 뉴스"
+              "title": "삼성화재, 광주서 '미래 車보험' 필승법 찾는다",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CRloySHVxZzF3Z3hZekc5Tm1rOUZvV05kWjBOeEQwRFRqS2ZCQ1k5SGo1M0xNYnJZblVKai1zSHRFOS1KNE5tNmxxdFFHQW5ZaWFaelMxbmIyTkVjclh4eVhCVHRMTzk0SUE?oc=5",
+              "source": "뉴스웨이"
             },
             {
-              "title": "‘극찬 또 극찬’ 손흥민 371일 만의 멀티골! MLS 전담 기자 “가장 필요한 순간에 제 몫을 했다, 우승 후...",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFTnZLeXJGbG5DX2NHMUhiQXhFV2tPQVczRjZVa0l6bjVXd0FMR0pVTHZEQWJBSlh1NTgzcFF6MDlzd1RUNGUtc2huVmViMk42MG5PaDdGSDE3UXVoRUHSAWNBVV95cUxNUVhrSEsxYmQ3WFNrN1Y5eS1zT3hfc1cyZmJlVU9uNXUwRE1kd2s2YWRRYkIxYkk5M0hZQ2dPdThJN3V3elBhYXdNVVpZY09LWkVOR3JWdUdmSHRRS0ZQNE95cm8?oc=5",
-              "source": "스포츠경향"
+              "title": "삼성화재 주가 상승 중",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zNldNUjZDQjA0Ui1RRHpwUFBORFFoamZIM2xfZk5KRnpuLWxRUnFtQkFWTEEtV3pOX2Naazl3OXZlbDBYdFlpMTU5YmhXM183eFdBazFrelBlNVN0?oc=5",
+              "source": "아시아뉴스통신"
             }
           ],
-          "description": "MLS컵 플레이오프 1라운드에서 LAFC가 세인트루이스를 4-1로 완파하고 다음 라운드에 진출했다. 손흥민이 전반 22분 선제골을 포함해 2골을 넣으며 승리를 이끈 가운데, 세인트루이스는 별다른 반격 없이 무너지며 플레이오프에서 조기 탈락했다. 오늘 처음 등장한 키워드다.",
-          "headline": "LAFC, 세인트루이스 4-1 완파"
-        },
-        {
-          "rank": 5,
-          "word": "점퍼",
-          "count": 1,
-          "articles": [
-            {
-              "title": "13년 만에 유광점퍼 입은 이대형→'우산 아저씨'까지 등장했다! LG의 유쾌했던 44년 잠실 굿바이, 1만 7800명 팬과 함께했다 [잠실 현장] - 머니투데이",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTVno4aWhyY2Q4ME5waFRYbFpPSG4wSVR6T0hUVG5RWUpuYmV1X2UyZGtDQlY0Y3FNc19CZzhLb2NkekZtRmNsbExsUVdTTmF6Z0ZEdU44b3ltcTI2cTdiQmh6Nm5aUF9OaGfSAW9BVV95cUxQMzVCMHVmV1VHbFBUVy1jYkNSTno5T1c3MEQtbTluYWltYUI5YmZkUm45bGJIME1qeWdPTzhtZllTYTJJa25vRllIM05PRk9pRTdvVWJBTUI3aXN2ZmJfaV80VHlkalp0N183UlQ2Z00?oc=5",
-              "source": "머니투데이"
-            },
-            {
-              "title": "인천시교육감 후보 3인 승리향해… 보수·진보 ‘진영 결집’ 주력",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14bXo4ZEhLUE80ZHc3RHJpYTJ0MDhoN1hBNVI2M1RKVV8zbWU4RG1HbjMxdE1fQm55WnFjN3dJcVllR3pqX3NXZ3dRVW9wSTJ4REE?oc=5",
-              "source": "경인일보"
-            },
-            {
-              "title": "'정당색' 진영 논리에 교육 중립성은 '퇴색'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OcjFiem5MMVU3VEw5M252OXJmalJPS0RVQV9GVU5ucDZ0VXB1UzN0Vkh6RjVVMlVsSUhrbjY0akQxRXoxYVFHb3YzbjZLRzFGMkZDTHFjMS0xYmYwTk9NYldoT0ZLeHNmVHF2YW12bmk?oc=5",
-              "source": "인천일보"
-            }
-          ],
-          "description": "LG트윈스의 잠실구장 마지막 행사에서 이대형이 13년 만에 유광점퍼를 입고 등장해 팬들의 뜨거운 환호를 받았다. '우산 아저씨' 등 익숙한 얼굴들까지 나타나며 44년 역사의 홈구장과 작별하는 자리를 더욱 유쾌하게 물들였다. 1만 7800명의 팬과 함께한 이날 행사는 추억과 감동이 어우러진 현장으로 기록됐다. 오늘 처음 등장한 키워드다.",
-          "headline": "13년 만에 유광점퍼, LG 잠실 굿바이 수놓아"
+          "description": "삼성화재 배구단이 호키의 33점 활약을 앞세워 현대캐피탈을 3-2로 꺾고 5연승을 달리며 선두 자리를 지켰다. 치열한 선두 경쟁 속에서 외국인 선수 호키의 득점력이 승부를 갈랐다는 평이다.",
+          "headline": "삼성화재, 현대캐피탈 꺾고 5연승·선두 수성"
         }
       ]
     }
