@@ -1,264 +1,264 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01 17:28",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02 05:16",
   "briefing": {
-    "text": "U-17 월드컵 역사상 첫 한일전이 오늘 밤 열리는 가운데, 국내외 스포츠·문화·산업 전반에서 굵직한 소식이 한꺼번에 쏟아졌다.\n\n스포츠에서는 KIA 김도영이 선수 투표 기반의 리얼글러브 어워드에서 MVP 2관왕에 오르며 시즌을 화려하게 마무리했고, FA 최대어 구자욱은 삼성·SSG·두산 세 구단과 잇달아 협상 테이블에 앉으며 이적 행선지에 이목이 쏠리고 있다. 한화 노시환은 포스팅 마감을 하루 앞두고 MLB 도전을 사실상 포기하고 11년 307억 원 규모의 한화 잔류 계약이 유력한 것으로 전해졌다.\n\n경제·산업 면에서는 삼성전자가 미국 테일러 제2공장 양산 일정을 4년 앞당기기로 했고, 월가에서는 SK하이닉스를 '강화 학습 시대의 엔비디아'로 지목하는 분석이 나오며 반도체 업종에 대한 기대감이 높아졌다. AI 기업 앤트로픽은 차세대 양자내성암호의 잠재적 취약점을 선제 공개해 보안 업계의 주목을 받았다.\n\n문화 분야에서는 이창동 감독의 신작 '가능한 사랑'이 미국 고담어워즈에서 2관왕을 차지하며 오스카 행보에 청신호를 켰고, 전도연은 올해의 여성영화인상을 함께 받았다. 닌텐도는 스위치 2의 2026년 신작 라인업을 공개하며 차기 콘텐츠 계획의 윤곽을 드러냈다.",
-    "period": "저녁",
-    "generated_at": "2026-12-01 17:28"
+    "text": "김정은 북한 국무위원장이 44년 만의 국빈 방문으로 중국을 찾아 시진핑 주석과 정상회담을 갖고, 양측이 북중관계 발전을 '제1전략사업'으로 규정했다.\n\n유시민 전 장관은 민주당의 최민희 징계를 '숙청'으로 규정하며 이재명 대통령이 윤석열 전 대통령을 닮아가고 있다고 경고했다. 트럼프 행정부의 강경 이민정책 여파로 미국 인구가 사상 처음 감소할 수 있다는 전망도 나왔다.\n\n경제 분야에서는 중국의 광물 수출 통제가 반도체 소재·부품·장비 공급망을 직접 위협하는 현실로 다가온 가운데, 앤트로픽과 오픈AI가 나란히 AI 개발 속도조절론을 꺼내 들어 업계의 관심이 쏠렸다. 국회에서는 국산 전기차 세액공제와 중소 게임사 제작비 10% 세액공제안이 잇달아 진전을 보였다.\n\n연예·문화계에서는 이창동 감독의 '가능한 사랑'이 미국 고담어워즈에서 2관왕을 차지하고 전도연이 올해의 여성영화인상을 받은 반면, 배우 유준상이 성폭행 유죄 판결을 받은 뮤지컬 배우의 탄원서에 서명했다가 비판 여론이 거세지자 공개 사과했다.\n\n스포츠에서는 U-17 대표팀이 일본에 패하며 FIFA U-17 월드컵 32강에서 탈락한 충격이 이어진 가운데, 여자 프로배구 흥국생명은 현대건설을 꺾고 5연패를 탈출했으며 축구협회는 긴급 이사회를 열어 모레노 감독의 거취를 논의했다.",
+    "period": "아침",
+    "generated_at": "2026-12-02 05:16"
   },
   "categories": {
     "오늘의 이슈": {
-      "summary": "김도영 KBO MVP·곽빈 선발투수상 수상 · 노시환 MLB 도전 포기 후 한화 잔류 유력",
+      "summary": "김정은 북중 밀착 강화·민주당 최민희 징계 논란·콩고 에볼라 사망 6천명 돌파·뉴욕증시 AI株 반등 상승",
       "keywords": [
         {
           "rank": 1,
-          "word": "게임",
-          "count": 3,
-          "articles": [
-            {
-              "title": "닌텐도 e숍 신작 소프트웨어 정보 | News | 한국닌텐도주식회사",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oM3ZlZ184SXNHNG1xaXFxdzVSNjBqVXEtemxLSzJjeVZ0SHM3YVdmdlRFLXFtUGdiYmhsdV85dFZ5ak9lbVJpazNhTVJIT3c4NDJkNUZpandzeEI4Q0UxRWwweEJuSjJyYnhRS0twb0M?oc=5",
-              "source": "Nintendo"
-            },
-            {
-              "title": "Nintendo Switch 2에서 2026년 12월에 출시되는 모든 게임",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEY1M2hHdkNiVGR4azRxUVNnUEhjYTQ5NXFQczlCVVFwSjdEN1kyZEVtZnJJcV9BZEZwY0Z6NkJvYUIxSkRlTnhrNVNyRzBGNmRxX253QkFHZXF0S29HX3cyb1hTUXdJQVMxc1FhQlpBWS16SktvbFpmc2h1REJMOU9JSkxWR1BYbVZ4akJrdkYtQUdJdGdVSDc4Yw?oc=5",
-              "source": "Mezha.net"
-            },
-            {
-              "title": "『모여봐요 동물의 숲』 무료 촬영 이벤트가 진행됩니다. | News | 한국닌텐도주식회사",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1URWJWUlg2X0QwXzFaMWdOWkU5M1d5YzZvNE0ybm1ReVl0QVJ4cnNSQzFVeHhUaVBPM3BXd2g2eVpWV2dlakotQlBpM1pDWnZvSTNuWHNTWDZPOUR2bWljckhZTVlweXZ2QWJFR290Z2U?oc=5",
-              "source": "Nintendo"
-            }
-          ],
-          "description": "닌텐도가 스위치 2에서 2026년 12월 출시 예정인 게임 목록을 공개하며 관심을 모으고 있다. 한국닌텐도는 e숍 신작 소프트웨어 정보도 함께 안내했으며, '모여봐요 동물의 숲' 무료 촬영 이벤트 진행 소식도 전했다. 스위치 2 출시 이후 차기 라인업에 대한 게이머들의 관심이 높아지는 가운데, 닌텐도의 연말·내년도 콘텐츠 계획이 본격적으로 윤곽을 드러내는 모습이다.",
-          "headline": "닌텐도 스위치 2, 2026년 신작 라인업 공개"
-        },
-        {
-          "rank": 2,
-          "word": "선수",
-          "count": 3,
-          "articles": [
-            {
-              "title": "'MVP' 김도영, 선수들이 뽑은 올해 최고의 선수…리얼글러브 어워드",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kMnV4Vm93V25JSE1JVGNsdXdIMVpUVlk4RXpvbDRSai1GZXhGdS11OHBHLTN3Sm5xNmhpZVd2Tk5VZE9jZnE0b1dHR2dBazBmRU1XTTI5VQ?oc=5",
-              "source": "뉴스1"
-            },
-            {
-              "title": "'MVP' 김도영, 선수들이 뽑은 최고의 선수…국대 에이스 곽빈은 선발투수상",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLY1FINjE1M3BEY0pxOHduZXJSSi1PeElNbU1vblVZalE1MnkzLXJSM1hvcmh4SUZxNWxfVWJxd2ZGYXIyZnR2SGlJWldOTlpuVC11eE9DeGZsVFJyY1lGZHhxR3EwN3drYVl1UW1tOUY?oc=5",
-              "source": "신아일보"
-            },
-            {
-              "title": "김도영, 선수들이 뽑은 '올해의 선수' 영예...'수달 듀오' 박재현도 외야수상",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zUzh6ZUE3ang0WVRWa0p1dmdNNDF0YkxLUVZVOWNSWTJ3MmFUbWc2aGRiUkNZYjl4TW1ncFNmUFNSR19sdV9QeUZtZUpFSWQwUHQwc2xYa1JEYmUxR0NNWg?oc=5",
-              "source": "KBC광주방송"
-            }
-          ],
-          "description": "KIA 김도영이 선수들이 직접 투표하는 리얼글러브 어워드에서 '올해의 선수(MVP)'로 선정됐다. 동료 선수들의 눈으로 뽑는 상인 만큼 그 의미가 더 크다는 평가다. 국가대표 에이스 곽빈은 선발투수상을, '수달 듀오'로 불리는 박재현은 외야수상을 각각 수상하며 KBO 시즌의 마무리를 장식했다. 오늘 처음 등장한 키워드다.",
-          "headline": "김도영, 선수 투표 MVP 2관왕"
-        },
-        {
-          "rank": 3,
-          "word": "도전",
-          "count": 3,
-          "articles": [
-            {
-              "title": "노시환, MLB 도전 사실상 무산…미 매체 “KBO 복귀 예정”",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OaFpkUTRaeVAxS3JtOTIxdEM5OTR3eHgwMmlwWXBMMmd2YVJiWThWOVJHWG5NalBPQ0RYSEhoOWFpRDdDQ0FXXzNmY3paak9JTWFTTUVSTHdVWE9tVGh2cmU2WWpObk0?oc=5",
-              "source": "한겨레"
-            },
-            {
-              "title": "\"노시환, ML 구단과 계약 안 한다\" 포스팅 마감 하루 남기고 미국 진출 포기 소식→한화 '11년 307억' 잔류 유력",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX3JqZHk0WnNfWV9YMnRHWDUtSjhDZFJPNGxaS2NEV2ZVNmU3Z3RDNllRWnBNWXJBZGp6RnFOZURxVFUtRDZfZjB3UkpKbW45WDhPeHNIbU1qSDc1ZGlKeHZvNnNTQ3ppc0xFY0pKSkJSdy1SdHVjYmtLOGswYUw5LTg3VQ?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "‘STL 관심은 헛소문이었나’ 노시환, 왜 ML 도전 실패했나...美매체 지적 “포스팅비가 문제였을 수 있다”",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zWlhKNThkeTdFMUp1ZlFPeUczdmJxR09BQkRTQUlPU3pCaFNxUlZ6bFhON21nbjQwMHpMNWVjZ3hwcGpxUWFLUkhfMG1EN012dWlUU1dXWjkzN0NYaThIYk9LOUo5VnBmUlHSAW9BVV95cUxObEk0aTUzXzhsLU92UTFXeW9qcTRXZWx6MDdIaDhJZWhNeXJnZlB5UkNfaDEwTk12RkRhZ0Z4d3lVRndfcFpWRWJMZkU2WWpja1pRN3Q3dlE1WjYwdGw0OHFpMDhVTGQ2TndraFBQb1E?oc=5",
-              "source": "머니투데이"
-            }
-          ],
-          "description": "한화 이글스 노시환의 메이저리그 도전이 사실상 무산됐다. 포스팅 마감을 하루 앞두고 미국 진출 포기 소식이 전해졌으며, 미국 매체는 'ML 구단과 계약하지 않는다'고 보도했다. 미 매체는 포스팅 금액이 발목을 잡았을 수 있다고 분석했고, 노시환은 한화와 11년 307억 원 규모의 잔류 계약이 유력한 것으로 알려졌다. 오늘 처음 등장한 키워드다.",
-          "headline": "노시환 MLB 도전 사실상 포기, 한화 잔류 유력"
-        },
-        {
-          "rank": 4,
-          "word": "공정",
+          "word": "김정은",
           "count": 2,
           "articles": [
             {
-              "title": "‘조작기소 특검’ 이임성 “원칙대로 공정하게 수사”",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVplWkg0MXJrQkZyTlNHalA5OV8yNFBhamlQSm1ybFBxSXp2V0lrQmNQMk9YVE5TUThOX1I2SGdZMGhLQl9vSjdDWFR3b0NqYjJibnpZalg1RUNRQVhEMTRqRF9FOENYYlpVcjhfVHpPd1dKcGdoZDB3MW5qZ0hNSVRsUzZ3U28?oc=5",
+              "title": "김정은 \"북중관계 발전, 제1전략사업\"‥시진핑 \"북한 확고히 지지\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yY0Zna29nLXp3dXItR3hmUGkxVmFNNkF5OHRwMmxJOExLZ1QxVXZqMHh2ZDMxOGtlNnVYdHluUjdtejRUTWZtRFhuRzZ6Q2Y4VlZObDFyRzdaYXlnU25ZVmZyQTFXMTVPdXN5MXJmNXZpdTRf0gF0QVVfeXFMTmxIVjVyRmctNk40ejRwNDVKMGZpR0thdHZ6U1NDRkRJMDU5LVFRNHZjOENyLWttS2NoeGNkR3I2WDYwbTVhaEE4d1VYSUp3aHUwWGFaa184aElLSi1DN3BkLUNTM01FaWRUaEFjNVV0NkI5UDU?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "민심 잡으려 돈 풀다 ‘폭탄’ 맞았다…中 달려간 김정은 속사정",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FWkxXMWtPbGQ0LVF0ek5rVW1rTGxYSDJ4NTY1QTc2S2JKUmNsMjRGb2ZJMGRKQS0zT1BQdjNHYVVRRUM2b3ROS2F0OGszd1drZTlCYldR?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "김정은 44년 만의 국빈 방문... 시진핑, 환영식 후 정상회담",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHN4QjFZY01qZG0yYUNBZldOWElpNVdNcHVZOTdwbkhLYW02N1dVTjlZNHdYclVCLUEtWXNEQ1RMa01PWFBCd2UxUkxCLXRQY3o3TnoyRDMtWFlEWG5zbzRKSlZJSkEzMk9vVTBmMkpyZjMwQURfTDh4YWtJcTBObFBPMlV2WWs?oc=5",
               "source": "조선일보"
-            },
-            {
-              "title": "이임성 조작기소 특검 \"원칙대로 공정하게 수사\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JY2c2QVhxXzdzUEQ4Ty1IclloeTkwck03dlJUUmJhcGNTYmNaano1U0dPT1RVMUtnZEFpNlozZjZPRXNRM0ZERElUazh5eXhlVUx5Z00tLUp4UHZsZW8xV19kSWktdzA?oc=5",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "이임성 조작기소 특검 “증거가 가리키는 대로 공정하게 수사”",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZZFNKbUQ5TTkwdWdqMGpsYmVUVzFlRXE3X05ocDlfNHotY0t5eDB3alotdXI0UXB6bDNJTHZBNWhiOFRUR0pBYmhSQmxZZ2FYNHcxZ042cVU5NFlzLWNFdU9vaW8wQzZWdXVR?oc=5",
-              "source": "BBS불교방송"
             }
           ],
-          "description": "이임성 조작기소 특별검사가 취임 후 '원칙대로, 증거가 가리키는 대로 공정하게 수사하겠다'는 입장을 밝혔다. 세 건의 보도가 일제히 같은 메시지를 전하면서 특검의 수사 기조와 방향에 대한 관심이 집중됐다. 수사 대상과 범위, 향후 절차에 이목이 쏠리는 상황이다. 오늘 처음 등장한 키워드다.",
-          "headline": "이임성 조작기소 특검 '원칙대로 공정 수사' 천명"
+          "description": "김정은 북한 국무위원장이 44년 만의 국빈 방문으로 중국을 찾아 시진핑 주석과 정상회담을 가졌다. 시진핑은 환영식에서 북한을 확고히 지지한다는 뜻을 밝혔고, 양측은 북중관계 발전을 '제1전략사업'으로 규정했다. 내부 민심 달래기를 위한 무리한 재정 지출로 경제적 압박이 커진 가운데 김정은이 중국행을 택한 배경에도 관심이 쏠린다.",
+          "headline": "김정은, 44년 만에 중국 국빈 방문"
         },
         {
-          "rank": 5,
+          "rank": 2,
           "word": "징계",
           "count": 2,
           "articles": [
             {
-              "title": "정청래 \"최민희 징계 부당‥당 대표 징계도 공정 처리돼야\"",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xaWhjazR1d2dQLVlkc09kOFd4NHZ1NlR2TjNDZ1lpMXU4M2tnTkR3bTRGRDBPOEhDdHE5T1hrTm5VX2o1eWJ0eXFPdThHdFZMYmpOM2ZRbV8ya29DRzRSX1hoN3hLc25SZkVsOFEtWHV2TUlZaFdGLdIBeEFVX3lxTE9EdmE0M0F1TlNTdmZiV0RjajNwYU9xSllGTnVabVRoSGZVbWc3ZDFOMm4yMHZMQXlFY0M3WXk0U3ctcEFaS1gxUkh6YnFTSDU5R1Q2cVB5OV90ZWUtN3Z4Z3M4RjJjN0lYSG1EM3llTXA5WmM4eE5Peg?oc=5",
+              "title": "유시민 \"이 대통령 점점 윤석열 닮아가‥최민희 징계는 숙청\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VZzFaU0tPMmQ4UV9SZ1FOUy1WYkUtSXNDRlFlVVVHZkhZUXZOX1lmcURGZ3Z5endOdTNSZmFSRDl3a3FGX1hkQllZZ1lVVTBBU3V4VnBjLTA0dHVJcm9rcW16d2pKQXpZcWlHSXFVak9oQVR0TlJVctIBeEFVX3lxTFBaUjdkeVhlRFJoaTlFelo2TWMwQ2NiSllDOWpsTE5OY0c1UHh2Wk84bXEwVy1oSHRiNHo0cWxhYjNQUFZhNTBSa3BZSm02YkRydWpZNnVmM0s5S0VvWFBYR2JVM2RXTS1TVDFIODV6S3pHR3FFMEpaSw?oc=5",
               "source": "MBC 뉴스"
             },
             {
-              "title": "최민희“제가 술을 안먹는데 징계 당일 정청래와…”",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56OHQ1RXpqbTRyMDR2U2lJTk9PdnJoalQ3OEJ2QlNIS3Q3a2lXeFF3TGtpZjBtcDk1NXB4d2pOQXEyaDczNkpidVRGMVFGS3ZE?oc=5",
-              "source": "문화일보"
+              "title": "유시민, 민주당·청와대에 작심 비판…\"최민희 징계, 당 망해가는 증상\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rN0pSTnhaOC0wRDZiX1NOLVFRWDE1VjNMN0pCQmdxby1xanZBcWo3SEt0NHJDcW0zX1JHYnAwUklhaVZDWW9NU2hhSTZ3dW9zbUZJTw?oc=5",
+              "source": "JTBC"
             },
             {
-              "title": "정청래 \"최민희 징계, 부당하고 과도…김민석 징계 처리도 공정해야\"",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40SVo5c0NRMGFWOG9DWkN1anVzckNEM3I3VW1ScjBEeGFXczFFQUh1MFpXWHZhUTRKdlFFc2RKcmNpc1lGX0JPMFdwSWRkUGlNckxWOVQwb1EzaDluS0NvSFdSZmtoYXNlUWpPRHZaWdIBc0FVX3lxTE1FaFpIbTBnZHRmOGJBSngxY1pFQ0FZNnhwUWpEUUZ0UEhyMEhPUy1POHhGOFBBUUtNbVh2eUUzNlp2WC04T09QM3cxWks4dnN1dzhScllVMzhQdjdoYUNiZXJHYktObWQ0SFJLSVM2LU9ZSTA?oc=5",
-              "source": "뉴스웍스"
+              "title": "유시민, 최민희 징계에 '동물농장' 꺼내며 \"與 망해가는 증상\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqanlNYzJtSUZjVmItRDhzNEpRN3pZcy0yYjBET21NWUZ5ZXhqRWhiR3hMc01wRDMyN1hCTmlIb3hsMVV5Yk9ZMGhuOGdyU1VHZ0N4OUNyWlJMV3PSAWBBVV95cUxQMFBBbk5Oa0diMXNGUmFZVXNtaWV1X241TEFQYlpiTGRFZ3JTWk9fTVdzVWpFYzNaejkyU01xR2g0dEZYUXo4SXN2cVBsXzduTnVEYzB6SFlkUFVBZkVPNlQ?oc=5",
+              "source": "연합뉴스"
             }
           ],
-          "description": "더불어민주당 정청래 의원이 최민희 의원에 대한 당 징계가 부당하고 과도하다며 공개적으로 반발했다. 정청래는 김민석 의원에 대한 징계 처리도 공정하게 이뤄져야 한다고 주장하며 당 지도부를 압박했다. 최민희 의원은 징계 당일 정청래와의 만남을 직접 언급하며 자신의 입장을 밝히는 등 민주당 내 징계 처리를 둘러싼 갈등이 표면화되고 있다.",
-          "headline": "최민희 징계에 정청래 '부당·과도' 반발"
+          "description": "유시민 전 장관이 민주당의 최민희 징계를 두고 '숙청'이라며 작심 비판에 나섰다. 그는 '동물농장'을 언급하며 이재명 대통령이 점점 윤석열 전 대통령을 닮아가고 있다고 경고했고, 이번 징계를 당이 망해가는 증상으로 규정해 파장이 일고 있다. 어제 5위에서 오늘 2위로 급상승했다.",
+          "headline": "유시민, 최민희 징계에 '민주당 망해가는 증상'"
+        },
+        {
+          "rank": 3,
+          "word": "미국",
+          "count": 2,
+          "articles": [
+            {
+              "title": "미국 인구 사상 첫 감소 예상…강경 이민정책 영향",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BbjRHaEMyZTJ4X0pQWkZlN2pVci1vZUZROWhQTkVwbXBkSnRGenAzc1d6eDVNX3d6VVVGcGNwS0hiSmlwUjZrYzBidEM3Mjg0SkpyeEJCa3ZTYTlkbDhLNGdmRzdwaTBMR216b2F3?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "19세기 미국 행정부의 발전",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IUWNzSWlOMG9jVWVsaFl3WlgxS2Rydml0cXlxa3VHVGNISU8yS0lTOEJMc0JOdGpqS1VGZnZhLWU4NmdWVk9tZ0ZfTF81Z0lfbFZia1RBRW5vQy1kNERCb0d4clNPcGs3U1A00gFuQVVfeXFMTlBWQldLZDlwc1U1ZGdyd1FwRnprc3A4aWR5aGhFcmJwWklMWk0weVZER3VzZXdhb0RzcnJkUzlockJQNmMxWHR1bjlsMGZ6RzlCOGM0V1hkTmIyQnRLOGxqZ0NMTnNVNzlpbmIxQnc?oc=5",
+              "source": "VOA 한국어 홈페이지"
+            },
+            {
+              "title": "생산성 이식 가능할까…한·미 조선협력 ‘초고난도 미션",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XX3BCM0Vqbmtqb3R6VnE5TnktbTJGanJvSjFLMVlhOW1GdnBDMGt6ak5NVV95UW80YWVfbGJlaU00S0RoWlU5UlVleERsV2JLV21CNzZoR0J1QURXVVBfSVV1ZTFjLWRNT1A4VVQyY0ZtZw?oc=5",
+              "source": "한겨레"
+            }
+          ],
+          "description": "트럼프 행정부의 강경 이민정책 영향으로 미국 인구가 사상 처음으로 감소할 수 있다는 전망이 나왔다. 한편 한미 조선 협력 논의도 이어지는 가운데, 생산성 이식이라는 초고난도 과제를 풀어야 한다는 지적이 제기된다.",
+          "headline": "미국 인구, 사상 첫 감소 예상"
+        },
+        {
+          "rank": 4,
+          "word": "확산",
+          "count": 2,
+          "articles": [
+            {
+              "title": "교전으로 콩고 에볼라 확산 차단 노력 차질…사망자 6천 명 넘어",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ydzZXS0MwVEVRRnhmQjZNVEJNcjAzNXR3ekk5aDN6VlMzMl9ITFR4b3NZUW1DMGhkQmI4WGR4bzFVcUV5bjVZdzI5aHZuTU1FdUxXbV9WYU9wcFJrc2VyVVNKb25CTUtxQW9acdIBbEFVX3lxTE4ydzZXS0MwVEVRRnhmQjZNVEJNcjAzNXR3ekk5aDN6VlMzMl9ITFR4b3NZUW1DMGhkQmI4WGR4bzFVcUV5bjVZdzI5aHZuTU1FdUxXbV9WYU9wcFJrc2VyVVNKb25CTUtxQW9acQ?oc=5",
+              "source": "VOA 한국어 홈페이지"
+            },
+            {
+              "title": "민주콩고 에볼라 사망자 6천명 넘어…방역, 확산 속도 못따라가",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZ3plRUUteDBqX2MyUl9US0JFVUVfamtaUlRjdFhsMGUwelk5eTN4TXMzNFRDR2h6c185VXItVW9yMFhIZHBhYnY2XzQ0LTE1MWVUU2Jyel80dU3SAWBBVV95cUxObDZzTkZ1b21yOHJPZWkwVlkwd3FQZVNmSGtWY25mRHZibWlXWmd4NENrQklJbk5JT0xmMmJBcmNwdnc3dVlhZWVaQXFFS3NsZ3VPRi05eGNfU0MtLTVOX2E?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "민주콩고 덮친 에볼라, 사망자 6000명 넘어…치료제 없는 변종 확산",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11akd0UWxWTVNtX3d3cmFqSzMxTXc2cXJfOGlHLW84dFJ4S2gzMjRJX2xvejFvVm1xb2UzcDlwSjRNRFlOekUwcXNZdWhsQUY0ZnZ4aA?oc=5",
+              "source": "JTBC"
+            }
+          ],
+          "description": "민주콩고에서 에볼라 사망자가 6,000명을 넘어섰다. 치료제가 없는 변종이 번지는 데다 교전으로 방역 활동마저 차질을 빚으면서 확산 속도를 방역이 따라가지 못하는 상황이다. 전쟁과 방역의 이중 위기가 맞물려 국제사회의 우려가 커지고 있다.",
+          "headline": "콩고 에볼라 사망자 6천 명 돌파"
+        },
+        {
+          "rank": 5,
+          "word": "출발",
+          "count": 2,
+          "articles": [
+            {
+              "title": "뉴욕증시, AI 관련주 반등 이어지며 상승 출발",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwaVNrYkhrNzlKemJRM2gwV0xDV2lzNHJUV3pwUzV3OUFDaERIM3pqMGhha3hCWklkR2Y4UmxsNFpibHA5Q0ExczFCUTU3YUwtcTk3YnptVmVia0VXeG5mdE96OEw1RGFfM19NVXNGb1A?oc=5",
+              "source": "연합인포맥스"
+            },
+            {
+              "title": "뉴욕증시, AI 관련주 반등에 상승 출발… 엔비디아 3%↑",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3VXNFFzdUVCRWRETFVJakFhdEFIWG9BNXZncU5mb2g5ZWpnTmNPbjNmNWs4WlJzME5ZYmd4UWhSc3RxOWdSdzU4SEtSWTZPZGJwR09TSmt1RDlzVVJfYzE4U3NrNFh6aUhsVXpJYUxLNkRVTmlQTWU5SEp4eUpTMVFsSloxX3VYcTc4UERxUi10c01NeXZlR1BQUUNvUdIBsgFBVV95cUxQUE51Y0hUaXdoRWxRY0FNNlFVa2M0N0pfUFdXREZ2d1U5VF9lT2ZUbWRUQ2NCdHBoX0RCcFJ0YUVQZ3BOUUpaR1RpbFZHY2FUR1ZocFJvZmJHaWVjWmpwckRvVFotYjFETUFNemxEVXp5czY4Y3dRUWJpeXRNSFE2bFJwZ3ZLNUdZU1oyNGNCc2h3R2lMWm9WUTZZWFdJbGZjZzlDUmUwX3o1eG1EQnFQV3FR?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "AI 투자 심리 회복세 속 뉴욕증시 12월 첫 거래일 상승 출발",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUd2lrOS1ZTllycFJheVQwUFdDcmFDRWdFd21wRnBnY2F1UTNwUW1EMzlFNEp5U0ZrbWxoeXVJTzNIczhPWEE4bGtlLTFsSFZlcVhVelVNUEp5QQ?oc=5",
+              "source": "Radio Seoul"
+            }
+          ],
+          "description": "12월 첫 거래일인 오늘 뉴욕증시가 AI 관련주 반등에 힘입어 상승 출발했다. 엔비디아가 3% 오르는 등 AI 투자 심리가 회복세를 보이며 시장 전반을 끌어올렸다.",
+          "headline": "뉴욕증시, AI 관련주 반등에 상승 출발"
         }
       ]
     },
     "경제": {
-      "summary": "삼성·SK하이닉스 반도체 호실적 속 엔비디아 연계 성장 기대 · 유진투자증권, 다올투자증권 3천억에 인수 후 합병 추진",
+      "summary": "중국 광물 수출 통제로 반도체 공급망 위기 고조 · 앤트로픽·오픈AI AI 속도조절론 제기 · 국산 전기차·게임 세액공제 추진",
       "keywords": [
         {
           "rank": 1,
+          "word": "반도체",
+          "count": 4,
+          "articles": [
+            {
+              "title": "中 광물 수출 통제, 반도체 소부장 공급망 위기 현실",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZZGY5NTl3czZuNUF3ZVNsMFYxcDZNZTZhUDRMTzBBVm5Kd2NaMi12ZHlFekZCVXRQMFk0dFhxclNxeGJlV3pKeHhEbDZFUQ?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "\"1년에 36만원, 돈이 문제가 아냐\"…서산 발칵 뒤집힌 이유 [전선의 손익계산서]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ba3hISmRCOXBicV9PX3VlYmdLWXg1SnpWZ1M0NDc5VFZGVjVVbk9PZGxKS2ZmMnRZUFBleEFpVFNOM0RBWTZNalJRUHd5T084MHo1TGQ0UGJ6dw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"서울 집값 하락\" 예상한 전문가도 \"경기는 오른다\"...반도체 훈풍에 '활활'",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaV2lHYnl1VktzVllHVUV2bU5YaHRPUDFWZUQ5aDNZR0VMT2pjMklLT0wwME40b0JsemVJTHVLYmpnUGNUbHVUT00td3htX2NGMlprbXZIT0NfVmExUjVkekdEUGZjR1RYUEHSAW9BVV95cUxPMEhFZzRqa2pNRkhGWjNpSmpEQ0JLT0x6SjZET0d4ZXRlVXhzdG9QUTVscXBTVDM2THFZZXMwSi1MUWhVc0RxYmVoRmY4NVpVbng5dkQ4cFNmemhFU184TmV2YWM1b3p5dk1samItV1E?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "중국의 광물 수출 통제가 반도체 소재·부품·장비 공급망을 직접 위협하는 현실로 다가왔다. 핵심 광물 조달 차질 우려가 커지면서 반도체 업계의 긴장감이 고조되고 있다. 한편 반도체 훈풍이 경기 회복 기대감으로 이어져 수도권 부동산 시장에도 영향을 미친다는 분석도 나왔다.",
+          "headline": "中 광물 통제, 반도체 공급망 위기 현실화"
+        },
+        {
+          "rank": 2,
           "word": "앤트로픽",
           "count": 3,
           "articles": [
             {
-              "title": "앤트로픽, 양자내성암호 취약점 발견...전문가 \"당장 위협은 없어\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43aVo4TUxVRnQxdUtkZ3V0blZWeFdOUE56QkVLV291TGE2VXRldno4dVRFc0ZObUNteW1JT3d2elhyM2N4dEEzQVluNlROZkJCeVhtSGhNd3R1eGlxMFFlYnhGbVFfdTdNYlE?oc=5",
-              "source": "AI타임스"
+              "title": "‘개발 늦추자’ 또 속도조절론 꺼내든 앤트로픽·오픈AI···속내는?",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YVzZXNG02Sm03ZWR1MUJMbnpvMUdWOURhT2NDanhFYjNYTHlVdTl4emgxc2ozdDNOeFFwTGxGS2JjbW5YMFQ4UUxzRUY3S0x1RjAwNm85eE1tQdIBX0FVX3lxTFBlS1NVajdHT3djTUpmZGZNUkFFZ0dIWWU4cUxZS29FbF91Z3B2QmpYclFJYkM2Wl9aR2lOam5GY0hNNkZHRWFkYURKYkJ5S0kzWlQ1ak9GM3NRb2VZMmhR?oc=5",
+              "source": "경향신문"
             },
             {
-              "title": "앤트로픽 “미래 양자컴퓨터 대비한 차세대 암호체계 공격법 발견”",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnc0JIUFdPMjI0MTRuM2xTTDFFVFZ5MWJRY2JpSEpabUFxeGpYR1B4eFdpNGVGMVZSSWRJcHY5S1dqa0tlMTdLZm80VENTNU5ydllVMVVUVmJhNEpyMzd3ODQ5d1NKaE9ISTJtRTBoQQ?oc=5",
+              "title": "“통제밖 AI 개발 않겠다”…앤트로픽·오픈AI, 나란히 속도조절론",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOEZhR3lieTJiTVFoYk9RRGF3aGdDR3hBeUZCLWk5UDdJUVZwaVhDRDVVRXI5amJKOGR0eUV2NjBkdjJJWXJxcHpKa2dSZ2l0cjdqRUEybVNCUXZZZk8wR3U2OTJ0czZZWTloTDFmc3FSTmFoYWVjNUZFYzczQXFNVGJB?oc=5",
               "source": "한겨레"
             },
             {
-              "title": "앤트로픽 AI, 차세대 암호 약점 발견‥\"실제 보안 위협은 없어\"",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfcXR4WEZWQVI4MjBsSE85TEhzb1dxazBfTnJldmt4MWhuUDJQd3FmcmR4WlJkR0Y0aXdEZkZhR3U4M01odEdNYzg0VHNPcHd3Z3dDTjhMb1FBbExOSTFDc3NKMC15T0tWdGJySXZCdW1HRlZR0gF0QVVfeXFMTmVYenljaGtTeWtZNGk1QTBsWlhhN0M1TFhkaFBmYnNHRi1FOFhvTDYzXzIyYXZoVElzalg0dERFOC1QWi1BQm96a2pHczdBT3Jpa2dVVF9vbVNOSVdCQnMzdnRDb2hIdUp2c2dvRXZUQlh5OHc?oc=5",
-              "source": "MBC 뉴스"
+              "title": "\"안전 먼저\" 또 AI 속도조절 띄운 앤트로픽",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hTDN0bUcyUW9hVnZVQ0lzY1dlUVBOUXVSWjhVLWJSbzRvcFpxdEg5ZjhMYWk4alJ6TFJnUzhtYnY1cTBwWEVybzlEWWw4bXFNSGRpaVZzRE9XMGVEbmVEa1h2U2U3OU9i0gFuQVVfeXFMT2xid3BONFRQYUVhUlZrNkMzLUdFcDZaNnh6SnZtLVpOdksxaTRQLV9EVEZLNFJoaTlYYkhLOHVXTEZKSl80S1dRa2V3LTZLdGxQSXRhTktwSzJnbFRKWHRmdXIyTndJZmdoRmVielE?oc=5",
+              "source": "머니투데이"
             }
           ],
-          "description": "AI 기업 앤트로픽이 미래 양자컴퓨터에 대비해 설계된 차세대 암호체계(양자내성암호)의 공격 방법을 발견했다고 밝혔다. 다만 전문가들은 현재 기술 수준에서 당장 실제 보안 위협으로 이어질 가능성은 없다고 선을 그었다. AI 기업이 암호 보안 분야의 잠재적 취약점을 선제적으로 공개했다는 점에서 주목을 받고 있으며, 오늘 처음 화제 키워드로 등장했다.",
-          "headline": "앤트로픽, 양자내성암호 취약점 발견"
-        },
-        {
-          "rank": 2,
-          "word": "반도체",
-          "count": 2,
-          "articles": [
-            {
-              "title": "삼전닉스 역대급 실적에…다시 고개 드는 '국민 K보너스'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4STd2akxucEFTLUhBR2Z2RDVKbWV2UDNETTdTUlFwSnhDRUdVSllaeWlwc0RndWJUQmtwZF9qelBoX2czSG5SVjkzTlgzaXVlbWxMTW91d3F1QQ?oc=5",
-              "source": "한국경제"
-            },
-            {
-              "title": "삼성, 美 테일러 2공장 양산 4년 앞당긴다…AI 반도체 수주에 증설 속도",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vS2p1LUdHNFlkN0FkdHJSeDJ5bXVlWnByU3BlRnc1STZpbGh5Y0ZNSW94dGczRWlYMUdiMzNqWlhhWlc4MTRTZjVLSTd0ZDNkcEJJU29rSmJxRkxq?oc=5",
-              "source": "뉴스핌"
-            },
-            {
-              "title": "호남 반도체 산단에 필요한 물···전남광주, 하루 30만t ‘하수’로 확보한다",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kNnBzcWlOZ1E2OGNOV1R2UmowY2lnR1R3eFhNSEVENUpvYmVaTlp6UU9xdUN5MmZVeFFDMlIwbUFnOWlvNzZid0ZjUG4wa2pScjZwNHhLUF9kQdIBX0FVX3lxTE9QS1NZeEdUWnI1cXlWemNxU1FSbTgyc1RSMmdZd0sxTVFHRmNqZFV2TnBLaEpRelVaRUxIZVVDMEloZ1lfaTF3M1VIZ1dQcC1jemJRMmRIbDBGWUdmdXFN?oc=5",
-              "source": "경향신문"
-            }
-          ],
-          "description": "삼성전자가 미국 텍사스 테일러 제2공장의 양산 일정을 당초 계획보다 4년 앞당기기로 했다. AI 반도체 수주 확대에 대응해 증설 속도를 높이는 것으로, 삼성전자·SK하이닉스의 역대급 실적에 힘입어 'K보너스' 기대감도 다시 커지는 분위기다. 호남 반도체 산단 조성을 위해 하루 30만 톤 규모의 하수를 용수로 활용하는 방안도 추진되는 등 국내 반도체 인프라 확충 움직임도 이어지고 있다.",
-          "headline": "삼성, 美 테일러 2공장 양산 4년 앞당겨"
+          "description": "앤트로픽과 오픈AI가 나란히 'AI 개발 속도를 늦추자'는 속도조절론을 다시 꺼내 들었다. 두 회사 모두 '통제 밖의 AI는 개발하지 않겠다'며 안전을 우선하겠다는 입장을 밝혔다. 세계 최전선의 AI 기업들이 스스로 브레이크를 언급한 배경에 업계의 관심이 쏠리며, 속내를 두고 다양한 해석이 나오고 있다.",
+          "headline": "앤트로픽·오픈AI, AI 속도조절론 재점화"
         },
         {
           "rank": 3,
-          "word": "엔비디아",
-          "count": 2,
+          "word": "공제",
+          "count": 3,
           "articles": [
             {
-              "title": "SK하이닉스·엔비디아 미래는?",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nQ190SzdvTlNyNGtfbFF6N01ZdlNvT1BCTS11TDBZYzNIVTM0VnVJejh3c253OEc0N3JzamhjSlRWdU53V2dmWlpGZHdJZFVnWXFGSjRR?oc=5",
-              "source": "지디넷코리아"
-            },
-            {
-              "title": "엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzT0MzN2pVWmZmVk9pMVppU21Dd3VBYzUxRHlxU2xqWENWYkc5X0pKdEVmNUJ4MTdXa1c2bjdHWmxYNU5OMTFIdE5IZXB3ZUtyRFVUOUxXaVdCZw?oc=5",
-              "source": "한국경제"
-            },
-            {
-              "title": "\"하이닉스, 강화 학습시대의 엔비디아\"",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWXA5Ti0yTE5ac2xhWDdzdUE3azBaaDljZnU5U01pMlBoQnl2RTJha1JhM3hNbHVmOGEwZnNEVE5BbXFheHBRaVBwOVJTMnM2d2lRZHAtandYWllpU2p6eGRub2RGSFpzOTFpaVF1ZFpZbjJkQVdjdG5SNVJINHFpTnQyWQ?oc=5",
-              "source": "조선일보"
-            }
-          ],
-          "description": "월가에서 SK하이닉스를 '강화 학습 시대의 엔비디아'에 빗대는 뜻밖의 전망이 나와 주목받고 있다. 엔비디아의 뒤를 이어 AI 인프라 핵심 수혜주로 SK하이닉스가 부상할 수 있다는 분석으로, 두 기업의 미래 행보에 대한 투자자들의 관심이 집중되고 있다.",
-          "headline": "월가 \"SK하이닉스, 강화학습 시대의 엔비디아\""
-        },
-        {
-          "rank": 4,
-          "word": "규제",
-          "count": 2,
-          "articles": [
-            {
-              "title": "한재연, ‘RE 정책연구소’ 세운다...30개 협단체 함께 규제 개선 추진",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wTFhiMVlyVklCUHk5czQ0eFRsNXRPR1JSaU00NjV0SnotNnhScjFHemhvNGtaNE5oSFllZFV3NzRxRHVMZXctS3JGdVBiV05SQVRjblFkZTA2empvajV2N0VicnhhYjB0X08teNIBcEFVX3lxTFBacGN0NWdZVWMxVGVweTRZNWxVNlJudnZuZEdfLUlQTUxlb1FQeVJTU3BRU05ZZU1McnVwUzh6czhTMUJZNExxOUdwZy1xVmNpTGxrUkd3dkZrYW5SRmVHcTV0by1UcmdxRWdPcUxGOE8?oc=5",
-              "source": "전기신문"
-            },
-            {
-              "title": "경북 규제자유특구 3곳 늘어 전국 최다 8곳…김천, 세 번째 우수특구",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EVmNmN3FZQU1oSk5FNjlkQnJlQ1VjT1ZrUXR1eWlwek9aT3R5RTVRYWxmV2lUajBFREloM3FnMnNRU3dSQjlJeWtQMy1wdTBXMWt1eDQyRVptc3dHLTFr?oc=5",
-              "source": "뉴스1"
-            },
-            {
-              "title": "경북 규제자유특구 8곳으로 늘어…새로운 기술·서비스 실증",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QNG9XTWc4enc3TXBBczZGTmRKT1Byc0lQN05TQzhxV1V1cUlnV21RT3BJVEIxYmo4OWhFQ2tMNUNwZjc2MS1BUkVyM0wtX3pvNi12NG1kRW5QVm8?oc=5",
-              "source": "연합뉴스"
-            }
-          ],
-          "description": "경북 규제자유특구가 3곳 추가되며 총 8곳으로 늘어 전국에서 가장 많은 특구를 보유하게 됐다. 김천은 세 번째 우수특구로 선정되는 등 새로운 기술·서비스 실증 거점이 확대되고 있다. 한편 한국재생에너지산업연합회(한재연)도 'RE 정책연구소'를 설립하고 30개 협단체와 함께 규제 개선에 나선다고 밝혔다. 오늘 처음 화제 키워드로 등장했다.",
-          "headline": "경북 규제자유특구 8곳으로 전국 최다"
-        },
-        {
-          "rank": 5,
-          "word": "합병",
-          "count": 2,
-          "articles": [
-            {
-              "title": "유진투자증권, 다올투자증권 3천억에 인수…2년 내 합병 추진",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84RGppOWxEcnJkdUZMS2tpcDJIT2M5MnMyRF9RbUZpNjVpSXZNVS1HRkVkaXRJWWxyMlYzRTJ0Sm1raExsZmtoajkyOUZQNVR2dVUyaUMxYkZMSkN5X0tlTWpRWWZQWUpL0gFuQVVfeXFMTXFyanpkYkF4NzZrLVJmU1JhbGRoZ1pSTFFJZkZ4Tk85UWRGYnFvUFduWDBQY0pZLU1OUUZBcWpYNl9lWnphMk1wcGEwR3dDbVQ4QWZ5R3hiWDdMek11WnJZVFo3bVI4ZDBQa3RQN0E?oc=5",
+              "title": "국산 전기차 싸진다, 국회 세액공제 가닥…세부조건 막판 조율",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lRHR6SUVSUVV0OXAtVHg1U1lyNHpyOW9nN1p0c3pLeWpGNThKeFNBbGFITC05eHFBVk92Zzh0RzVJY05SNUkyekVzLWVXM3FpTWQ0Z3VGZWpiUDMta2dlVEMyaWxJcEpiVV8yb9IBckFVX3lxTE9sc0xNdXQxTUhxWVJNY0FSaGl2MDdHcmNwOWhwa090enkyVHpGZ2g3ajlncEt5Qms0UkJkajliZVpMa0VBWW0tTGptd2o2cUp5QWZsRXJGNzJXOGlHUldUMDVXSk9fa0FLV1JVQ2JrYlYyZw?oc=5",
               "source": "머니투데이"
             },
             {
-              "title": "유진증권, 다올증권 3천억원에 경영권 인수…2년내 합병 추진(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZdHQxd1VZeEZKNzhfWmhiNGpUVWhPOEtKRGJOUXd1aEtqTGtENlZkQkdWaHpjdENiSGtwQlJ6eUE4TWNDdUw0Q0VKemYxem5faTRxMkpvQl9iLVHSAWBBVV95cUxQNWpWakx5eDhOemV0R1k2R1J2RHYzaGIyUVVsWktKYTlqQllCQW1fVE5yZzhZUmQtS1BCTXlwWVRiYzM2OHVudDJnZktCRGNmekNIN2tzU2RsRjh3eW9XeWw?oc=5",
-              "source": "연합뉴스"
+              "title": "게임 제작비 세액공제 길 열렸다…중소기업 10% 공제안 상임위 통과",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aeWtxUC03U0tmbmpiMUg0ZVNaSy1ZY2JDQ2R5ZzNtZFNDZjJId0FHNEFJaVBKMGNTTDl6NTgtZ1R1NnE5V1ZGNWJZQUR0VEVwSGdxQktB?oc=5",
+              "source": "지디넷코리아"
             },
             {
-              "title": "유진투자증권, 다올증권과의 합병 추진…지분 52.26% 획득",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1peFBPbjE5T0djSFpsYWFWUmhzV2s1cU9EbHZpUUFTOXlONnlHR0ZLOG9JMXBxbklNa3FHUUpHZWZpTVRJT3k4WHFyZWhJNTZHQXpMWW9UVGo4WTdCWmV1VF82VDZxd3NiMU9paFhmNWE?oc=5",
-              "source": "연합인포맥스"
+              "title": "내년부터 중소 게임사 제작비 10% 세액공제… 국회 상임위 통과",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tU2M4NVBDQUFGWE9CdHdrcWxKbm5ueTVyc2l3MEYyTGtnTklMM3lhYXpRUUplZlE1X1VtMWJoN2ttZkctWFREQ1lac2xIYmpJcXFnZmRkTkZQcE9iZEFBT3RvYmNXSks0c09vLXdGZ2fSAXRBVV95cUxObXUzTFd5QWhKWmZ2TXNQT1hBNm9TZGhfb0NmUUFRbS02Y0NRNE9yazJ3dDFFaTVGS2JmczU4X2ltdlBwdlM4S3ZzUXR0UmEwZ0pGVi1MVHdTYXEtLXBKXzZaUDZDbjFaMEUtaFVydjBSMHQ5aA?oc=5",
+              "source": "IT조선"
             }
           ],
-          "description": "유진투자증권이 다올투자증권의 지분 52.26%를 약 3천억 원에 인수해 경영권을 확보하고, 2년 내 합병을 추진한다고 밝혔다. 중소형 증권사 간 대형 인수합병(M&A)으로 업계의 이목이 쏠리며 오늘 처음 화제 키워드로 등장했다. 합병이 완료되면 양사 역량을 결합한 새로운 증권사가 탄생하게 된다.",
-          "headline": "유진투자증권, 다올증권 3천억에 인수·합병 추진"
+          "description": "오늘 처음 화제에 오른 키워드로, 국회에서 세액공제 관련 입법이 잇달아 진전을 보였다. 국산 전기차 구매에 대한 세액공제가 세부 조건 막판 조율 단계에 접어들었고, 중소 게임사 제작비 10% 세액공제안은 국회 상임위를 통과했다. 소비자와 중소기업 모두에 직접적인 비용 절감 효과가 예상되며 후속 절차에 관심이 모인다. 오늘 처음 등장한 키워드다.",
+          "headline": "전기차·게임 제작비 세액공제 국회 통과 가닥"
+        },
+        {
+          "rank": 4,
+          "word": "젠슨 황",
+          "count": 2,
+          "articles": [
+            {
+              "title": "\"젠슨황 불륜은 일탈\" 옹호하던 엔비디아 법률 고문 배신감 토로…왜?",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5keXNlUGhmM0kyNVVpLW1PZlpaclE1cU16RVk0dUVybXg2V3RaRDFYaTRfN1VTVng0LVVBMXUxR2Z5VjBzZ2ZtVkQybFhsLWxncldNa0VsMkFFY1hGcnBPclBmM1d6OWc30gFuQVVfeXFMTU5oMWpqdkczdEtvNzF0aFlGdzRmQkN6dzJNT0gzR2xlX3VMb2VraHN6UUV2cHdQcWN6enczUXBkNFo4WkNidjBOX3RpdUZlLU52eWlES2lOODJRYWdETW1sTjJmbmlVQVd3N3JEM1E?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "젠슨 황 \"中에 반도체 안 빼돌려…앨리스 황, 中 간첩이라 생각 안 해\"",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUVDU1BNQ2txUnNKOTZGWjdGbUVpM2dpcEFEc1dlRk9fRUpxLV9zUTAyeXh6TDVvUDFkVVMtd29kMnVhbU1KTU5nYmNVU0cwZ2ExRDFtRGwwclNxdGQyT2Z1ZUUzR2tqd0xRMmFuSzJldFRmcXFkOEkzRExPOWs2UVNYYXo2MHJkdkxLM2NJNVZlOWJvZDZCRjlhT3B2Zw?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "트럼프 “젠슨황 ‘불륜녀 중국 첩자인줄 몰랐다’ 발언 진실해보여”",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GXzRhZF9wbEdFSHBEc0dkOWkyNnRRdEFhQ3diem1tSmIzUW9WNlhZTFh1QmRWSkJ6SkZwTDhSaF9fM1lDa01YSk9IRFZERGdZeEFBLVVjRFkxRmVQQm9ybU5QSUFYdw?oc=5",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "description": "젠슨 황 엔비디아 CEO가 중국에 반도체를 빼돌렸다는 의혹과 아내 앨리스 황의 중국 간첩설을 모두 부인했다. 트럼프 전 대통령은 그의 발언이 진실해 보인다며 거들었다. 한편 불륜 의혹을 옹호하던 엔비디아 법률 고문이 배신감을 토로하는 등 파장이 이어지고 있어 사태 추이에 이목이 집중된다.",
+          "headline": "젠슨 황, 中 반도체 유출·아내 간첩설 전면 부인"
+        },
+        {
+          "rank": 5,
+          "word": "증시",
+          "count": 2,
+          "articles": [
+            {
+              "title": "증시 바닥론 힘 싣는 월가… \"조정은 오히려 매수 기회\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43OExSSmRvSVpYSDY2WDdxN2xaU2U5WnhoSDZmcVp3bS1WY3BsTHFOeHNCS25wdkdRQUFSamtmTkNmTENmWjR4Y3NzUmdhZUh5b2xRNU03bDlVRlB4X2d5NTJRM0JtV1hs0gFuQVVfeXFMTWswcDhyTm9DalZVdENlVDJoWEhUcHdnLTI4YnkyUGV0b19FU0tTc1Q0SXFmX3J4V3FtT1NEYUFSZzhJQTZuWUJWS2c1M3VacjBMd3N6ZExTM2JYcDJrOERfXzh3OURNOWw5d2E4eWc?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "증시 망치고 뭘 또 주무르나",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51dWtDSk9nbmNYNVQxRmpCMlAtbTlRUUVjODBYS1E3SnpOVEpfb3lfSms3WW94Z2RZR0pRMlIybHBrY0JWS1pLcHV4d2dWd2JXRzlDY2VFSWtsRnd2dXd1NmFhNTQwellFUlB2T3hoMUJCdG5RODczT1VMTjlBNmM?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "홍콩 증시, 기술주 차익매물로 나흘 만에 반락 마감…H주 0.42%↓",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oZE1uNWl5aG9OS2dJT0wwSF9rQWlsV3RrZG5qMHB4WXVDUndqTW9xY090cjZaczUtLWNqYThlWmp0NmtHblZaSWluWkhUWjVHWUExZUtiMnpPTmExcmJ0Q9IBeEFVX3lxTFBYZnJ2ZjJlbGhqTllsa2JUZjgyLXJORjNwTUtLY1FCS1I1NGI2WkVuUW1rMURHYUxXd1QxczNFOW9Bd2p5SnlFd0F5clNuUW5wdWFCSlpSMTJpdzZJZFI1MENmWnFqV1lYU0YwbXpYQm9jTmpJQXhoVw?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "월가 일각에서 현재 증시 조정을 오히려 매수 기회로 봐야 한다는 바닥론이 힘을 얻고 있다. 반면 홍콩 증시는 기술주 차익매물이 쏟아지며 나흘 만에 반락해 H주가 0.42% 하락 마감하는 등 시장 흐름은 엇갈렸다. 정책 불확실성과 반등 기대감이 맞부딪히는 가운데 투자자들의 셈법이 복잡해지는 국면이다.",
+          "headline": "월가 \"증시 조정은 매수 기회\" 바닥론 부상"
         }
       ]
     },
     "연예": {
-      "summary": "이창동·전도연 '가능한 사랑' 고담어워즈 2관왕·남경주 제자 성폭행 1심 징역 1년 6개월·유준상 탄원서 제출 사과·윤수일 '아파트' 저작권 분쟁",
+      "summary": "전도연 주연 '가능한 사랑' 고담어워즈 수상 · 제자 성폭행 남경주 탄원한 유준상·송승환 비판 여론에 사과",
       "keywords": [
         {
           "rank": 1,
@@ -266,9 +266,9 @@
           "count": 2,
           "articles": [
             {
-              "title": "이창동 ‘가능한 사랑’ 미국 고담어워즈 2관왕…오스카 레이스 청신호",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lMmpCaFlVT3pFN3lzeWhGXzFETm9BSVlDY2hGbm9KNFNNOTJKZ0VUWlpUN1lnMXI4elliSVRZd0VVcGZ0OHhhUHJ1OFhTZm9rRF8zMHE1OUl3U1hIcGk5em5kZGxKb3QwcFlUa0J1aW50UQ?oc=5",
-              "source": "한겨레"
+              "title": "'가능한 사랑' 미국 고담어워즈 국제장편영화상·각본상 수상",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QNXpZSXdWYmdNRmFpemtYN1lRZjFQRU9zUDE5Vy1qUTVQeG1fS1BWZXFrcnVGWV9jZllyTjhfT202WXVEZHpOdkJuY1FyNW5lLTJHNHdQY3pYRU9aYUh1YmFoNURnaW9FSEo4NzQ3cXhKWXdVbGo00gF3QVVfeXFMTlFCRFM4VGJYTXMwR0d4RDFIV3liOEs2ZVozV0FmbGZUaUJOTVdsUFM2SzRrMm9iNUFwNFJVcnZXX1dJaHJxclhJcTFsVDJKd0VsM1B1WlQ2eXlUX2VmeExobnVSc1BMcHhVeThqUXJLNUFHenBaYUU?oc=5",
+              "source": "MBC 뉴스"
             },
             {
               "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
@@ -276,37 +276,37 @@
               "source": "연합뉴스"
             },
             {
-              "title": "이창동 감독 ‘가능한 사랑’ 고담 어워즈 2관왕",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHZ3JlOG1BamdTU05BVXY3OWFHbkdoc0tQMEpiWTlsZDRtRXYyUGRBZm5hc2NVUHAweUJLZjRMOVpJbUZ4bXcyT0h6aEYzS2pLVGxOd3F3?oc=5",
-              "source": "중앙일보"
+              "title": "이창동 ‘가능한 사랑’, 美 고담어워즈 2관왕",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3LVFXZHgyMDBMZGRuU1FnRjhTc1hmcW5pZDFGRGZZakJUVUxjeTNYeHVoMUZrTWxmY1FxV2MzWGJVLVdDT0h2ektOcUhEZWRIS1JaTVNmVHE?oc=5",
+              "source": "국민일보"
             }
           ],
-          "description": "이창동 감독의 신작 '가능한 사랑'이 미국 고담어워즈에서 2관왕을 차지하며 오스카 레이스에 청신호를 켰다. 전도연은 이 작품으로 올해의 여성영화인상을 수상해 함께 주목받고 있다. 고담어워즈는 독립·예술 영화를 대상으로 하는 미국의 권위 있는 시상식으로, 아카데미 시상식의 전초전으로 여겨진다. 오늘 처음 화제 키워드에 등장했다.",
-          "headline": "'가능한 사랑' 고담어워즈 2관왕"
+          "description": "이창동 감독의 영화 '가능한 사랑'이 미국 고담어워즈에서 국제장편영화상과 각본상을 동시 수상하며 2관왕을 차지했다. 주연 배우 전도연은 올해의 여성영화인상까지 받아 작품과 배우 모두 현지에서 고루 인정받았다. 고담어워즈는 미국 독립영화계의 권위 있는 시상식으로, 한국 영화의 연이은 수상이 국제적 위상을 다시 한번 확인시켰다.",
+          "headline": "가능한 사랑, 고담어워즈 2관왕"
         },
         {
           "rank": 2,
-          "word": "김혜수",
+          "word": "박진영",
           "count": 2,
           "articles": [
             {
-              "title": "故최불암 이어 故임지호까지... 따뜻한 사람 김혜수가 작별하는 법",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTJ3YjRLazB4R2VGcHY2czRxMHA0bnQzT1BLLTVDaEU3UDFTN25lempscGY4Uy1Nbk5JYmFtNkNyOEJUV2twLVpVQnNpcmhCUU10dG1DcU13ZHNNMHhXb3VKVFdQSXNhTzd2bzZQd2ZGWDhNMUxlQjlTaUZJYjBWZEN3X0NrWjFzdWhMRmx5WQ?oc=5",
-              "source": "조선일보"
+              "title": "박진영, `100일의 거짓말` 종영 후 `유퀴즈` 출연",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwMmRaclVLSXdBMWtZRGwzTThSeERNOGYwczgxeWhKVW9heER1ZnZQQ3hQMndhU0hHNllMVEtTb1RtbWd5bDZOZ0t2VkRDMUQwUHdoTzhvVkZFTWRTelJ2Qg?oc=5",
+              "source": "마이데일리"
             },
             {
-              "title": "'조진웅 리스크' 두번째 시그널...김혜수·이제훈, 안재홍과 무전",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xOVc3dEZQaEt1NXczWGNPYkVrZkRaeXdmV0JWd0dzbk1VVUM4ZDZtT2lfRlFSTzZRVDBNN2pXMWJFbjJlZS1KNmItdnlOR19TcTJJUzd5OFEyeldCTGNMeFZpVDNGLVZwMVFyYXB0THZvRFnSAXhBVV95cUxNSVpSU0FxaUdvWVJqQ0t1U0xGYkR4R2pHdEtiYzJuWWdfd2I5d3VhVmx6bHRScEhJcnhMMF9NaHdTOFFPSEhuMVFDQk5IRzcyUEpXcnpjOWFSMnppVG9jM19FVWVGVFRmcDNtOU16c3Z4X21ad2lSOEQ?oc=5",
-              "source": "머니투데이"
+              "title": "김유정·박진영 ‘100일의 거짓말’, 친일 미화 논란에도 웃었다…14.3% 자체 최고 종영 [돌파구]",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83c2MwbDN2UzZ0RTVfZXFqMnNvQWpqTGQ5djAwU3hlWjNIcVd5clFyU1d0Q0xpY2hLeGJSNVFKSXBlVjhQdEMtYU03ZnMxOThtbVA3aWMyMlh5U3JmNzZlOThmOXMxdw?oc=5",
+              "source": "매일경제"
             },
             {
-              "title": "벌써 5년…배우 김혜수가 말없이 올린 묘소 사진 한 장, 먹먹하다",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fN2RGU1BjSWVWdmh5MVJ3MEw2MzV3Q20xdlhQVVdIZlNLN0FmWXZLNU9tYjRPRTdJR1Vyb0J6UFhXa1c0WTFDWHFNd2NJYVdyRlV5Zl9R?oc=5",
-              "source": "위키트리"
+              "title": "JYP 주가 9만원→4만원대…박진영 \"어마어마한 책임감, 많이 괴롭다\"",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdm9zMnpSOFIzQ0plUXc2YmZkNFNhbXgwQkRYdmtJYjhqdDVhY0h1OFRZejYyNE54Wk13TmFwYlF0bTR0bm94WWtkSFhocHRodFJ3aXQ3VEtITlBuSjVwbHRqeVkwUUdnS3VhcWFVUTBHV1F3dE5kUE9ES3ctb3diVA?oc=5",
+              "source": "이데일리"
             }
           ],
-          "description": "배우 김혜수가 최근 故최불암에 이어 故임지호까지 연이어 작별을 고하며 따뜻한 애도로 화제를 모으고 있다. 5년 전 떠난 고인을 기리는 묘소 사진을 조용히 올린 모습도 전해져 많은 이들의 마음을 울렸다. 한편 조진웅 리스크가 불거진 드라마 '시그널2'에 김혜수·이제훈이 안재홍과 함께한다는 소식도 오늘 보도됐다.",
-          "headline": "김혜수, 故임지호 등 잇단 작별"
+          "description": "박진영이 JYP엔터테인먼트 주가가 9만 원대에서 4만 원대로 급락한 것에 대해 '어마어마한 책임감을 느끼며 많이 괴롭다'고 직접 심경을 밝혀 화제다. 한편 그가 주연한 드라마 '100일의 거짓말'은 친일 미화 논란 속에서도 14.3%의 자체 최고 시청률로 종영해 엇갈린 평가를 받았다. 종영 이후 박진영은 '유 퀴즈 온 더 블럭'에 출연하며 활동을 이어가고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "박진영, JYP 주가 반토막에 책임감 토로"
         },
         {
           "rank": 3,
@@ -314,192 +314,196 @@
           "count": 1,
           "articles": [
             {
-              "title": "유준상, ‘제자 성폭행’ 남경주 선처 탄원서 제출 비난에…\"피해자에 사죄\"",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yTmpHbkJQa2Nwc3hEeVRzYUx3YS1Sdmo5NUh5NnZod201ZWt5M2pZOXdUZjctd3Q4c2xXRDYwUkFlRlFLVmliYUVzb0M4OE5UMmp6cw?oc=5",
-              "source": "JTBC"
+              "title": "‘제자 성폭행’ 남경주 탄원서 제출한 유준상, 결국 사과",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xb1JuVl9IQUREd3p5ejRXdmlFc19nSnctVkZWcmlfbnFZWjh5VlFtbl9Vb1JMQmVEYXRYQnlmLUJsakJNYnZrOXRYYktzZjZCTG1yck0wOGF6VTBzS1HSAWNBVV95cUxNbmRUWU4ydDBkNmhrZUE4NzlFVHZfQ0l6RmVjYmkwQzRwQWVkMlMycVZDZWJwZnpkaFBlR3pBaGNidVlwcnp5Rl9maUpLVEhncWJDWWFienR5RnRyM01aY0x0a00?oc=5",
+              "source": "스포츠경향"
             },
             {
-              "title": "'남경주 탄원서 제출' 빗발치는 비판에 결국 사과한 유준상",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rWmlPQjQyUVVrbFkwOTZHcGdkdEVfLTVPM2tLblF4SC1TZVpCUGxtaWVrUks1al9lSEpWbzBTOGRobXVlVzBIY19qMlBidDdNcGo5QXBwQUlNajRKUWlqTjN6Y3Y1VFZjbHFxYnBlTTB3X04tMHYw0gF0QVVfeXFMTzhRN2swekdlYldzM2FPV0ZhZ1pYR19pX09pd09DdUh2ZURJdjYtV2dGMjFYX1BqS1RCTTJvYUF3LVNtbkdYZldINmRxMXRjUjdwVDFhMHhhbEwtMFVxcE4yaWRHUTJTTUk5RGJTU0NVZ0tVWkg?oc=5",
-              "source": "OhmyNews"
+              "title": "‘제자 성폭행’ 남경주 선처 탄원한 유준상·송승환, 논란 일자 사과",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1faExmZlpHRWgzbVhvd1hlUF9PUDd0S3JfS3NlRno5YzcxZU1yV1lmYlpXM2EzRld3SXBTUVY0NjlqWTUwYmdRU1dHTnNNckNoSThNdHNxMk0tZ9IBX0FVX3lxTE15eC0wSmgwR0RUdkhfeFRKR1VTR1pQenVjM2F1dGxaZ2M2M0tpSGYzaGdyRjlfcXBjUWE2bzlua0ZkNVBEMjZhc3p2T3V0dGJHS05UZ0I5MnV2QkJENHNR?oc=5",
+              "source": "경향신문"
             },
             {
-              "title": "\"피해자에 또 다른 상처\"…유준상, 남경주 선처 탄원서 제출 공개 사과",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHUjRrQVhyakpacWJUbDEtc0lZZ2t4dVh5MHhBNXJMbUozMjh3eXc1SFlOVTNMVVVVQmdnbS1jNWg4Ym9VX2swSklLbk5TYmwzeGZyNk9NcmJuWmNvSkF3Tw?oc=5",
-              "source": "KBC광주방송"
+              "title": "’제자 성폭행’ 남경주 선처 탄원…유준상 등 사과",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mYnI5VjhXUnQ2ZURmMk1LMUJsZkFGU2lKZFF2SkljZndiWEdhRUF5QnZubnV2NS1qNVd1VUtWbnpMX3g4SzdlUG4yMnBieHhVWVRPMDBlZTBMNXB0RE85N0FVNzV1N28?oc=5",
+              "source": "연합뉴스TV"
             }
-          ]
+          ],
+          "description": "배우 유준상이 제자를 성폭행한 혐의로 유죄 판결을 받은 뮤지컬 배우 남경주의 선처를 구하는 탄원서를 제출했다가 거센 비판이 쏟아지자 공개 사과했다. 유준상 외에도 공연계 인사 송승환 등이 같은 탄원서에 이름을 올린 것으로 알려졌으며, 나머지 연명자 30여 명의 명단 공개를 요구하는 목소리도 커지고 있다. 피해자에게 추가적인 고통을 줬다는 점에서 비판 여론은 쉽게 가라앉지 않는 분위기다.",
+          "headline": "유준상, 남경주 탄원서 제출 후 사과"
         },
         {
           "rank": 4,
+          "word": "송승환",
+          "count": 1,
+          "articles": [
+            {
+              "title": "‘제자 성폭행’ 남경주 감쌌던 유준상·송승환…비판 쏟아지자 사과",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xc1U2T0xaWTAxUmN5NlhUNDlDVlZiZXcwRmJ1X0l0MmhkV3JhaXlmNnZIY09ySUh1cnBoc0tfcGV6ZndTVzlKckhkbXBSR2JRa29id25seTV4RlptSFVoVWprUkI2YlVUODhR?oc=5",
+              "source": "주간조선"
+            },
+            {
+              "title": "제자 성폭행 남경주 선처 탄원 후폭풍…“유준상·송승환 외 30명 명단 공개하라”",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMX1BENTRhVG5ZTG9xRXVucENfNFJJN21yWHkwOHpNMjY5cjVxa1lwa3BkUGstRE1lVjBBNnVJcFY0WkFwbnNuNXJDVmVTTDdpdXZYU1EzUENBQXRMT3BhdmJJYjJtek5QTVFCT3VBMUw0TnlxLVHSAWZBVV95cUxNNXdRcElzSGx5Sk4xWnU1M3ZPN1FFOXcwVDkwYjBVcjMwbEp4RUFOa0lSNS1OZjR4LTNES1lHRFJqOURBeDVSNmk4Rk1hUHUwaWM5Sy1kMEdvWVJUaXhjSlhjeG5feWc?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oaDg2STVqSWNHOHg3cUhCYXFTVlh3d1owY20wUmp1RmRlUXYxT25KQnJ3czJIRS1zblVIWFA4WDFDSlBSMHJTRXF1NEJLSjJjOThwUlpPYjMyenJGbUVEadIBYEFVX3lxTE5oaDg2STVqSWNHOHg3cUhCYXFTVlh3d1owY20wUmp1RmRlUXYxT25KQnJ3czJIRS1zblVIWFA4WDFDSlBSMHJTRXF1NEJLSjJjOThwUlpPYjMyenJGbUVEaQ?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "공연 제작자 송승환이 제자 성폭행으로 유죄 판결을 받은 남경주의 선처 탄원서에 서명했다가 비판 여론이 거세지자 유준상과 함께 사과했다. 탄원서에 서명한 인물이 두 사람 외에도 30명에 달한다는 사실이 알려지면서, 연명자 전원의 명단을 공개하라는 요구가 잇따르고 있다. 피해자를 외면한 채 가해자를 감쌌다는 비판은 사과 이후에도 계속되고 있다.",
+          "headline": "송승환, 남경주 탄원 논란에 사과"
+        },
+        {
+          "rank": 5,
           "word": "남경주",
           "count": 1,
           "articles": [
             {
-              "title": "‘제자 성폭력’ 남경주, 징역 1년6개월…“성찰 없어”",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rVnBwaUVzbk1LdFo0SFdXVDJyZDBxdGtHRW1VNXpaVWpJdjFYNDdYTVIyZ0FXMzJwRVpqdGp2SV9YRkVXNVF2VW9iMW1rMHpSTjBoSlEyU01DYXRTQ0NUTlgwX0VDYlVVZjB6QVM4OE85QQ?oc=5",
+              "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nUW5rdWFnelYwVVJnUzQyUm5vU1UzMi0tZlhPcXlGV19vMnVBYkh6cWd3WTYwR3VRS0RDODA5MXFUdDNxTElEUzV6LUtqRUdEZW0zQW5ZUno0YkFyeDFkN3FjZVpFb2VhTlZOVHJuTHFoZw?oc=5",
               "source": "한겨레"
             },
             {
-              "title": "‘제자 성폭행’ 남경주 1심 징역 1년 6개월…배심원 만장일치 유죄",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qTzJWYldDWGJjcC05OEdWSmMwdXMyYzBjanVXT2lBbmctcjZGRWpQeTl3V25reEhKUFJGQ0VWY1dWdk1WZjNTM3V5OG9ISHhfbTlHNlRLX3liTXFJOVVTbXdiQ3dHdw?oc=5",
-              "source": "KBS 뉴스"
+              "title": "‘제자 성폭행’ 남경주 만장일치 유죄…\"결코 대등한 관계 아냐\" [소셜픽]",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QZERvYndQVHpSQ3ZHZ1p4TmxQSHRCdWNrRWk1d3hqSDM3eHJsYU9DR3ZqZ0FLQ1VpLTB5WFh6WVdVOXB0Zlp3YkY3Z3dpdkRvaUR0Qw?oc=5",
+              "source": "JTBC"
             },
             {
-              "title": "'제자 성폭행 혐의' 남경주, 1심서 징역 1년 6개월‥만장일치 유죄",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tNUVLQ0VCVDY4c2hSRW42c0hmTndpWkYyRzlteTcwUC1nNW1vMWs2Z2hLanppX3d1cGlUalBrSWFPYk14bDdwZGpsckRvWEJLSjRuU1VaTWFqSktVQ1RvNU5yNUt6QWNQV0ZHcnZJeFN3SW5FSm9J0gF3QVVfeXFMTkRJbTk3NlhtYXROcWdXU3pQS0ZfLWF5NTBwNFBybGVhY2ZncFFNTGtYa3ktRWNaZFB0TEdYUnVlUzdtN0FDVUJ1NXhNRjVzdmh6eFdwRE5zMmFVRm1ZSHpLeUVsc0QwbWxIWFNwdWE5Q0VFSi1EY2M?oc=5",
-              "source": "MBC 뉴스"
+              "title": "‘제자 성폭력’ 남경주, 징역 1년6개월…“성찰 없어”",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rVnBwaUVzbk1LdFo0SFdXVDJyZDBxdGtHRW1VNXpaVWpJdjFYNDdYTVIyZ0FXMzJwRVpqdGp2SV9YRkVXNVF2VW9iMW1rMHpSTjBoSlEyU01DYXRTQ0NUTlgwX0VDYlVVZjB6QVM4OE85QQ?oc=5",
+              "source": "한겨레"
             }
           ],
-          "description": "뮤지컬 배우 남경주가 제자 성폭행 혐의로 1심에서 징역 1년 6개월을 선고받았다. 배심원 만장일치 유죄 평결이 나왔으며, 재판부는 판결문에서 '성찰이 없다'고 지적했다. 동료 배우 유준상이 선처 탄원서를 제출했다가 뭇매를 맞고 사과하면서 사건에 대한 관심이 더욱 높아졌다.",
-          "headline": "남경주, 제자 성폭행 혐의 징역 1년 6개월"
-        },
-        {
-          "rank": 5,
-          "word": "윤수일",
-          "count": 1,
-          "articles": [
-            {
-              "title": "윤수일, 서울 아파트도 ‘아파트’도 없다···저작권 넘어가",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyTVlQY0pUWmhMdTF0Z3J4NWNfaGZnUmdxRHJwNm5tay14V3pTemt5SlJvMjlRVlhCT2xtVXZrcTMyRmJnd3hEbUduTlRndmNLaG5RX2pCU1hZMkI3R0HSAWNBVV95cUxPa2lUQWVERWpTLWFYUTJpRzhDLXlsaWd6SFFrUmNfX0Rxa21fSlppTHJRbnZ0X25WV1FQVm53QzA5WmFwMXpaTHRaN3EwMUtpYTlKbTJqWmY0azFSTmpmYkF1YWM?oc=5",
-              "source": "스포츠경향"
-            },
-            {
-              "title": "윤수일, '아파트' 저작재산권 이전…\"부당한 부분 있어 소송 중\"",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUU0kwUklKQjl6bWRqV1lDLUI0bF9HSXFONXE4VGVoVy1wd0pwMXRQcEdoYmxLeEgzdHRIN1ZzZkZ3eU5GbktrdjNKRHRBVzBQWEY2OWhON3J6anJ3X0hJU0Jn?oc=5",
-              "source": "뉴스1"
-            },
-            {
-              "title": "로제 APT로 ‘역주행’ 했는데…윤수일 ‘아파트’ 저작권, 채권자에게 넘어가",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kY0pJek5MZ0xMVkpWUWhMUUhqUHBRLUZpQjhSRVZPTkktcjF6RlUya29NRlZ4T1FoM1JjM0lNcjREb3dwOHFmREx6LUpGMmQ5Und5b0ZB?oc=5",
-              "source": "헤럴드경제"
-            }
-          ]
+          "description": "뮤지컬 배우 남경주가 제자를 성폭행한 혐의로 만장일치 유죄 판결을 받아 징역 1년 6개월이 선고됐다. 재판부는 '결코 대등한 관계가 아니었다'며 권력 관계를 명시했고, '성찰이 없다'는 점도 양형에 반영했다. 판결 직후 유준상·송승환 등 공연계 인사들이 제출한 선처 탄원서가 뒤늦게 알려지며 2차 논란으로 번졌다.",
+          "headline": "남경주, 제자 성폭행 징역 1년 6개월 선고"
         }
       ]
     },
     "스포츠": {
-      "summary": "차두리호 화성FC가 승격 플레이오프에 도전하고, U-17 월드컵에서 한국이 오늘 밤 일본과 16강전을 치른다.",
+      "summary": "이강인 아시아 최고 선수 선정·흥국생명 5연패 탈출·모레노 거취 오늘 결정·U-17 월드컵 32강 탈락",
       "keywords": [
         {
           "rank": 1,
-          "word": "승격",
-          "count": 3,
-          "articles": [
-            {
-              "title": "‘차두리호’의 도전은 계속된다…화성FC, 승격 향한 마지막 승부",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzODRMWWR1MDNVLWdGMVpoTDZ3cUxnQmY5QTEzdzFQT1ZzMXB2SzZadkMwRWxENzFtbnNyLVUyNFRITzZpRFg4LWlmTDFHUElvMWd3UjA3OEFVVHM?oc=5",
-              "source": "경기일보"
-            },
-            {
-              "title": "화성FC, 프로 2년 만에 첫 플레이오프…차두리호, 이제 승격을 겨눈다",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XUnI5OHRtYkZldXgtdkQ2N1dqeC1mY0JaQWp5UVk5VHZtYlU4aXpKaXdsWmdWVms0Z0wzV21kSTNlNFhzUXVZYWVJMmpPaUlDZHdqNTVtX2poSWFoeXc?oc=5",
-              "source": "이런뉴스"
-            },
-            {
-              "title": "'2년 만의 승격 도전' 차두리의 화성…\"팀으로 대구 넘겠다\"",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5leU1xckdVTHI3X0pCc2NKQzBZZUpHMlJia2s4cW1ZQVJHUE1teEl6bTlKSjcwNDZrWUxJRzM0eThCeS0yaWhodzdsVnJhdUszSFdGZg?oc=5",
-              "source": "뉴스1"
-            }
-          ],
-          "description": "차두리 감독이 이끄는 화성FC가 창단 2년 만에 첫 플레이오프에 진출하며 프로축구 승격을 향한 마지막 승부에 나선다. 화성FC는 이번 플레이오프에서 대구를 꺾고 상위 리그 승격을 노린다는 각오를 밝혔다. '팀으로 대구를 넘겠다'는 차두리 감독의 말처럼, 단기 토너먼트에서 조직력으로 승부를 가르겠다는 전략이다. 오늘 처음 등장한 키워드다.",
-          "headline": "화성FC, 승격 PO 출격…차두리호 도전"
-        },
-        {
-          "rank": 2,
           "word": "월드컵",
           "count": 2,
           "articles": [
             {
-              "title": "‘아시아 3국 전멸’ U-17 월드컵 32강 첫날 쓴맛 ‘한일전 잡아라’ 특명···사우디·우즈벡·타지키스탄 고배",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55cXBEOVp4eUg2eXhIU3YwNXd0QW02ZzdxUW9ZbUFaWkY1QU1lV1BQYjRjUW9RTFJzTFZqdlhrSVlaYUtBWnNzc2YxRUdsam8tX0RCeXpPc1hxeFNwdFHSAWNBVV95cUxNR3YyVm9tVkdIWnFjSmlaQU5zMWRRVnB3Z25xWmVueXZQdzctbmhNV19HQkpDenJjX3d6cWdlcDE3U3pZUFFiVGwzU0RrWUJaM19BRmxGU3pRLUo3OGNQNUdNTzg?oc=5",
-              "source": "스포츠경향"
+              "title": "스페인 정권 교체에 2030 월드컵 비상?",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnhZV1QyVnlfeER5UTVZYm9CbVQ2RS1IYTVOdmYyRHVsZk8tcHBzN3V5V055UHBUOWt1VVlIT1dCRTZMem9iR2hnR3NJVEJwTThsLXVnOG54UXVZQ0Ruc0tVdGdXTTZrQkZPQW1wRURJNTNlU1pTekFOSHcyWGE1YzBVZmgzLXV2aDdV?oc=5",
+              "source": "조선일보"
             },
             {
-              "title": "U-17 월드컵 사상 첫 한일전⋯김현준호, 오늘 밤 16강 도전",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BMVpqVmdRSHdHa1A4N3pXdXRNc0xLX0RQa3UxX1E2aThLWFFYbjFmalVpaGZxeU1fd0dBNjNwb1EzRjZGOTVuSER3THlpMVgyMG1ZNw?oc=5",
-              "source": "이투데이"
+              "title": "축구 막내들도 일본에 졌다... U-17 월드컵 32강서 탈락",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWTZxMGxwcVlMdjBGVGZzbFNZeDVaUmw0THl1MmlqWGpXQWZXWlZBWUdrc0wyZGY3UHo1cS13TEsyM0hjSy13cWw0VTJFaXpVXzBkR29KRmplbXpweDNObEZTZXJjTXI4TnA0bEdEbVJEQXh4WEY4YlhSVGJIa05tRDlieEFpUTdkMktwN25GdFJNU3ZWUGZvcEJFdlhEUQ?oc=5",
+              "source": "조선일보"
             },
             {
-              "title": "경기도수원월드컵재단 추진 ‘빅버드 NEXT-11’, 독일 전지훈련 성료",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JaTk2WWx2MTRxcmRFMkJkdF93VlFxa0VJelg4a21pc25zMTRDenZrWlp5MXlWTTNKTWVLWHVwc3g0TGVJN0FvMXNsU0J5TnVWUEotMVg4X3daYm5WdVJFYmJBTGxCbHlYcTlnUTFEMA?oc=5",
-              "source": "기호일보"
+              "title": "탁구 혼성단체 월드컵 2026: 신유빈, 장우진 출전 한국 대표팀 경기 결과 모아보기",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSHFVNjBMSExfcUpkUDhiZU5Qa3VGSFZfUDE5eC1XOV9faGlvUXZlN0MxWVhqS21vTGJ1U0hhYXlCN0gyX1lDRmdnVENjWm1hZl9rQmJnR1RWTmd2aG8wclFVb1lwQmUxYjI3MDRMUHd3SDlyeDlsNURkTExBcGE3RVdOc1FRcktxZnlEMHRKYw?oc=5",
+              "source": "Olympic Channel"
             }
           ],
-          "description": "U-17 월드컵 역사상 첫 한일전이 오늘 밤 성사되며 김현준호의 16강 진출 도전이 주목받고 있다. 대회 32강 첫날 사우디·우즈베키스탄·타지키스탄 등 아시아 3개국이 모두 탈락하며 아시아권에 쓴맛을 안긴 가운데, 한국은 일본을 반드시 잡아야 하는 특명을 받았다. 한일전 성사 자체가 이번 대회의 최대 화제로 떠오른 상황이다.",
-          "headline": "U-17 한일전, 오늘 밤 16강 격돌"
+          "description": "한국 U-17 대표팀이 일본에 패하며 FIFA U-17 월드컵 32강에서 탈락했다. 성인 대표팀과 달리 유소년 무대에서도 일본에 밀리며 충격을 안겼다. 한편 탁구 혼성단체 월드컵에서는 신유빈·장우진이 출전한 한국 대표팀의 경기가 이어졌고, 2030 월드컵 개최국 중 하나인 스페인의 정권 교체가 대회 준비에 변수가 될 수 있다는 우려도 나왔다.",
+          "headline": "U-17 대표팀, 월드컵 32강서 탈락"
         },
         {
-          "rank": 3,
-          "word": "두산",
-          "count": 2,
+          "rank": 2,
+          "word": "흥국생명",
+          "count": 1,
           "articles": [
             {
-              "title": "두산에너빌, 5400억원 고양창릉복합 EPC 따냈다",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vNnV5Y0FnSWl0cno2YVRWRV9EYzhLVmFoVFEtTlFjeGxTUTNvVm5GcGY0V2JkZDhuUVFUSzNIajdYWkk4NDQxUEt2STUzVkxIa3BpRE5sYkFzcjlNYzBZQU43M2M0SjVOeFM0ddIBcEFVX3lxTE95aXJjUWNUTGtHM2xQRkdrTHpmeU0tVHc3QnAyT2lFYUtROHlZMnFRaDREV3JqaXNHZzZodFVLTVRJcXVtZE1KT055bUtPSXM2dkVuVVlmNXZRaWdKMXRMQ00zQnV0aktFN2JFQk5kQUo?oc=5",
-              "source": "전기신문"
+              "title": "김연경도 웃었다… 흥국생명, 현대건설 꺾고 5연패 탈출",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLVZmWGsxSTBrS0pTNzBDWG5fRDNsMUJEUGFVTGktMTdCaExJYmR2X1ZVdU1YVGNQdXdBaWwyNEtTbjFqRmRFdWtCZk1CNFctNjdsX1ZCMHVNcHRvbUJhTFNtekpJNmdDSVpfVjRlaWhRLV9zMVZvRmxKQ2RvVzRqYXVNMnUyQQ?oc=5",
+              "source": "조선일보"
             },
             {
-              "title": "진짜 협상은 이제부터…구자욱, 삼성·SSG·두산 다 만났다",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LSWU1bUF2SENMQzYyd2k4SmpNencxQ1B2SVZLazdzY1RNZWJVajFqMFFpZGFsdFQ3YWgydS1OME9VVU5FRHFxNFhQZWQtSDVRUXloZXQtZXc0a2VMek1DVEQtTEtMOHc?oc=5",
+              "title": "흥국생명, 드디어 5연패 벗어났다…우리카드도 연패 탈출",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FckZCRWZqU3B4eU1mRzloVlM5SGstdGZmbmNuR0Vwd1BXTUxyUVlfcUhBQWRLSUUtam1CV184N3RWM3A0a0ZmdnUxbFM1cHNYLWwtVzNhU2RUQjBwX05iZ2M2akhmZ0U?oc=5",
               "source": "연합뉴스TV"
             },
             {
-              "title": "'삼성→두산' 깜짝 트레이드 다시 관심 폭발! MVP 수상 실화? 사령탑 극찬 쏟아내다 \"눈에 보일 정도로 타격 좋아져\"",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQamJyTnJoMlZQcEFiS1NwQnpJakF1dkF1a1N3LURocWlLN0dPU01NdlFzYVRvOGdfX3lzUWpBelhkWHV6S21vVS1sd1NXYTE2cXktZ2k0azdZUVo4aExRUmlZbWRjelhPby1aQTc2dUV6WkY5aHFzdXNBek9HN1RwQnZNbw?oc=5",
-              "source": "조선일보"
+              "title": "'미들블로커 변신' 흥국생명 킨델란 \"놀랐지만 팀을 위해서라면\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UcGZlTTdTM0ljTW5LNmtHVjl5RDJ0RjN6WUZmSHFhTE40YjRpN2V3SjZWS3VKX2gzWkpRbktKT2JDV3RaYkNpRXBvQlJYTzluM1loLUdZZjF1bEhC?oc=5",
+              "source": "뉴스핌"
             }
           ],
-          "description": "FA 시장의 최대 관심주인 구자욱이 삼성·SSG·두산 세 구단을 모두 만나며 협상이 본격화됐다. 여기에 삼성에서 두산으로 이적한 선수가 MVP 수상 후보에 오르며 깜짝 트레이드가 재조명되고, 사령탑의 극찬까지 더해져 두산 야구에 대한 관심이 집중되고 있다. 구자욱의 최종 행선지와 두산의 전력 보강 가능성이 이번 오프시즌의 핵심 변수로 부상했다.",
-          "headline": "구자욱, 두산 포함 3구단과 협상"
+          "description": "여자 프로배구 흥국생명이 현대건설을 꺾으며 5연패의 늪에서 벗어났다. 김연경도 함께 웃었다는 표현이 나올 만큼 팀 전체가 오랜 부진을 털어낸 의미 있는 승리였다. 미들블로커로 포지션을 바꾼 외국인 선수 킨델란이 팀을 위해 변신을 감수했다고 밝힌 것도 화제가 됐다.",
+          "headline": "흥국생명, 현대건설 꺾고 5연패 탈출"
+        },
+        {
+          "rank": 3,
+          "word": "모레노",
+          "count": 1,
+          "articles": [
+            {
+              "title": "축구협회 오늘 긴급 이사회…\"모레노 평가 안건 포함\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wSWtZd0NKNkxBc2FRY0dPd0NKa3JQLWkyX0lFbVI5bjlDS2RMSHRZYzdYaUYwT1JsN1NrSHRDcGhieU40REZCWUlwdVNISGtrUUw1R2xKN1lsRjZjQzJZQjE4bW9LM0U?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "모레노 운명 이르면 오늘 결정...임시 연장 가능성",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SdE85czBKdkt0aS1PY3JtOWhuOEtpTVAxMjJTQzRJOXJxV2hEbzhVcWkybmE4OWVRV1dqSFA0ZXdVOWwybmtaMUt4NFd5djdDUXN3YzdtWHkxQ1N5c3c?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "모레노 감독 거취 내일 결정‥'1년 더 동행하나?'",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xa2tNWTBEYmJVU2xISHlPdjdkcko1NkJ4MmszTF9JazN0UWNaRUozeFQ0MnZjNlp6dnZBMERKbVQxdTFQVWlkaXV1ZjlhcGd1djgxNVV3Q2J1Wi1nbThsdDlLU0JLTVdpTDFuazRfb2J3Wng5Nk9LbtIBeEFVX3lxTFBjYXpScXI4dlowVzdzVTFXUF80dlhDLVFQVzBaOFFZV3E3b201TGxqXzRGeXRORlhXNFRpTDRmQUoyRTB6SGNKSktGbG5sREVMMlpNY1hTV3JzcE9jU0UtWGhOc3VJWUlTQkM1blh0RmViaGJCQ1pySA?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "축구협회가 오늘 긴급 이사회를 열고 모레노 감독 평가 안건을 다루면서 그의 거취가 이르면 오늘 결정될 가능성이 높아졌다. 임시 계약 연장 가능성도 거론되는 가운데 협회의 최종 판단에 관심이 쏠리고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "모레노 감독 거취, 오늘 결론 나나"
         },
         {
           "rank": 4,
-          "word": "약속",
-          "count": 2,
+          "word": "이강인",
+          "count": 1,
           "articles": [
             {
-              "title": "김세진 SOOP 감독 “약속한 플레이가 통했다···쉽게 무너지지 않는 팀 돼야”",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PZ0lYbDdfbkdwNE9fUC1yQV9YcWp0bEsxYmhLV21TZ05EY1RaUlJIeXBGZ0xWbTZwY3F4ZVhVSk1YbFk4bHY2eGJhMDh4eTV0QzIw?oc=5",
-              "source": "무등일보"
+              "title": "'일본 선수 6명 점수 다 합쳐도 이강인 한 명 못 이겼다' 전 세계 83개국 기자들의 압도적 선택...2위 김민재+3위 후사노프 합쳐도 50점 부족",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeGhnMDlCRWRERXNMM3dtT1FKVmZHT2VGTEotN1lxX2haeUdrSFFpMGUtWC1GVFU3aFJkMG5sZnp6SU5WUWlBQ3BzLVFfMzg5S2diMEZKdU1MZGJGY2JpUDR3Tk0ycVF6YzZTRzZ4V2txZUs3TGhfSHZHOXl2VzdURUl1Q01vUWd2ZS1j?oc=5",
+              "source": "조선일보"
             },
             {
-              "title": "김세진이 이끄는 SOOP…디테일 배구로 반란 예고",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHQ0pZZFc2WVJKak1uWmc4MzIwNUQyLWtpd0NjeGJJMGE5YVBBc1d1VDVrbVFkQUlLMGdkal9aTG4wX3Y5d1Vnck9ocWtFelQxcExHYUJSOW1ZeGfSAWBBVV95cUxONnRic3hndTQ2aEFUR1J6dDdZdWFOMy1SUTRCSHBock82X0pNUy1rTG1KMUd2QlNTc1pvTXZhOE1ucGg5NGhZTDBENWp1eklORHE1SS1LeFVWVGZYemI2aWk?oc=5",
-              "source": "연합뉴스"
+              "title": "이강인, 세계스포츠기자 선정 '올해 아시아 최고 축구 선수'",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yWm1TN1dxUXRDX0E2TGFZUEZPaHRYN0RyWjRZRDZybEdIVEtWaFZzMHpDSkNzQ1FMSDJjcVpDNk9TbHk3cnJIZDR3NXp2azNKZWx2WmUxeXZUTUVwRDI1ZNIBeEFVX3lxTFBUYXdnT3hFLXA0ekdZcElibGY5YjZ4M2xoV3E0dnJTMEY0WHdEMnYwZl9ZUnRDZHhLMUwwZ0Q0ak9LOGp4Q0pZeEptRk5lNnc1V2NCWmdaZ1hvenVXbHBicW5hMWR1UUVLMHpUUTJoblpaNWNzZDVFLQ?oc=5",
+              "source": "뉴시스"
             },
             {
-              "title": "“1승부터 해야죠” 김세진이 그리는 SOOP의 첫걸음 [쿠키인터뷰]",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CZTFNY09tTGYxbnNrb3hVbFhuZVBRY3Q2cTByMjdUTWdOcUtBRktnNlhsT181enhIT0VXVFQ3TV9hbFg0aTZNNGJRZDh2SUw4alFQR3NQZkx1ckRhTk1FMzN2cw?oc=5",
-              "source": "쿠키뉴스"
+              "title": "최전방에서도 빛난 이강인… 스페인 언론 “팀 공격 중심 돼야”",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15LVdYUHpoa2txU3dmRWFIa2xUNUVpS3VQQlBud183MllQbC1vbzRjVUhUUWs1XzRpbmxjaDZGUkdEQzY1YkdQZjQzZFk4c205T21MeUNSYkxiZk5fY19JQjlR?oc=5",
+              "source": "스포츠월드"
             }
           ],
-          "description": "김세진 SOOP 감독이 '약속한 플레이가 통했다'며 디테일 배구를 앞세운 팀 구상을 밝혔다. 김세진 감독은 '쉽게 무너지지 않는 팀'을 목표로 내세우며 1승부터 차근히 쌓아가겠다는 뜻을 강조했다. 오늘 처음 화제에 오른 키워드로, 새 시즌을 앞두고 SOOP의 행보에 관심이 모이고 있다.",
-          "headline": "김세진 SOOP 감독, '약속한 플레이'로 반란 예고"
+          "description": "이강인이 전 세계 83개국 스포츠 기자들이 선정한 '올해의 아시아 최고 축구 선수'에 뽑혔다. 2위 김민재와 3위 후사노프의 점수를 합쳐도 50점이 부족할 만큼 압도적인 지지를 받았으며, 일본 선수 6명의 점수를 모두 합쳐도 이강인 한 명에 미치지 못했다. 소속팀 스페인 언론에서도 그를 팀 공격의 중심으로 삼아야 한다는 평가가 나왔다.",
+          "headline": "이강인, 세계 기자단 선정 아시아 최고 선수"
         },
         {
           "rank": 5,
-          "word": "롯데",
-          "count": 2,
+          "word": "김도영",
+          "count": 1,
           "articles": [
             {
-              "title": "2위가 된 롯데마트",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rQTYzS3hEZXZZTGY2TF9ldFBwSjRFNmluVU9NWVRLbTc4bGlqOEtWQndabnNwNzVyWHdNaUlLbTZmRjNULUVBOUhmanQ4VTV4UjRGbHRnYzZicUJrVXRNOGhBdEJVUlYx0gFsQVVfeXFMTUFlR1gyUEtxRG5jTVVlczJxQk5RQUw3cm8wTzdPRVlnWGNKN0dRS3VhSnc3bjR4V1ZmTGxfdXBWR09uLXF5RlFkVzNOdTRNY2pmQzV1dlkwZnhCQkNoSHUzeVM1dTNkZm04Wk83?oc=5",
-              "source": "블로터"
+              "title": "KIA 김도영, 선수들이 뽑은 올해의 선수",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyUy1jOXNXdDFDWS0xc0FaVFNkazI1dHRfX2Z4T3N1Y1JZal8yVHVQd1RXVmtHQ2w1c29LSUUtY1pYaVJTakE4WXVBRERRT2R1aVprUUlvZDdmVENNbGVuVkdpdGgyM3d4TXc?oc=5",
+              "source": "천지일보"
             },
             {
-              "title": "롯데백화점, 화장품 직접 만든다…자체 브랜드 ‘엘트리넬’ 출시",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jYlFSbzJvV0M1cERrOHdXUjNZUXk1LUZwOFdOYm85MS1hTGwwWHZaR2hJUmU0Y3lZRVVwX0M5bmV1NWpJUTBxa3l1anpPNEw4WTh2MkN3?oc=5",
-              "source": "지디넷코리아"
+              "title": "노시환은 포스팅 실패했지만 김주원과 김도영은 다르다? 강정호는 이것을 말했다…韓야구 위상 달라진다",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqeC1uaU5rU1A5dlE3N0JndkMtWFhvSGVkaXZKbEJuUEVUX2tyM0Fid3ExOTMzV05oSGpESHZWcTRNOEI2WkVTUFZKN09sTlNHQW9IWnRQUUE0M1JpLTQ2RA?oc=5",
+              "source": "마이데일리"
             },
             {
-              "title": "첫 '4조 백화점' 늦어지네...신세계 강남점, 롯데 잠실점 '총력전'",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZU05icktvcnRrZGlmSXoxTTlXUFF0WFhyNjZiQ1ZING8yU3ZfOUlkNFdVaHF3QnBnTFBOX3lrX0tNRzVFT0FVMVVKejVCdkU0Y19DY1dtSHB0ZUczSUlwcm9TVVJ5a3VqRlHSAW9BVV95cUxPdWkyNGk3YW1GZ1dHNUxIT1RPVGROZll2elJfaXZ0RC1IRGFjR0NQVkRJME5qWWVVNnU3QWk0OUI0TU5zazJ0Y1dBQTlHZ2drTzFNMUtDbnBqWTVJdWhNZlBXRTMycGtfRW4zZlMwQzA?oc=5",
-              "source": "머니투데이"
+              "title": "슈퍼스타 김도영…올해의 선수 선정",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XLWRRODQ1cTN6aHVoZnRES2dsc0ZLZzlZaEdZaFpKcGhabFFtRnpLQWxRbktPOUhlNlVaZ1Zac1lKRVY3VTdDaV9pN1F3bDIxQWpJV2UxM0VTanpRdWZsaHNsWVh1UQ?oc=5",
+              "source": "KBS 뉴스"
             }
           ],
-          "description": "롯데마트가 업계 2위 자리에 오르며 유통가의 순위 변동이 주목받고 있다. 롯데백화점은 자체 화장품 브랜드 '엘트리넬'을 출시하며 PB 사업을 확장하는 한편, 신세계 강남점과의 '첫 4조 백화점' 타이틀 경쟁도 치열하게 전개되고 있다. 오프라인 유통 전반에서 롯데의 행보가 화제를 모으며 오늘 처음 키워드로 등장했다.",
-          "headline": "롯데마트, 업계 2위로 올라서"
+          "description": "KIA 김도영이 선수들이 직접 뽑은 올해의 선수에 선정되며 리그 최고 슈퍼스타로서의 위상을 재확인했다. 동료 선수들의 선택이라는 점에서 더욱 의미 있는 수상이라는 평가다. 강정호는 김도영이 포스팅 도전에서도 충분히 가능성이 있다고 언급하는 등 한국 야구의 달라진 위상을 보여주는 사례로 주목받고 있다.",
+          "headline": "김도영, 선수단 투표 '올해의 선수' 선정"
         }
       ]
     }
