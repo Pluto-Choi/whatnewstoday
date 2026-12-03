@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04 05:17",
+  "briefing": {
+    "text": "이재명 대통령이 '빛의 혁명'을 선언한 가운데, 12·3 비상계엄의 내란 해당 여부를 둘러싼 논쟁이 세대와 진영을 가로지르며 한국 사회 전면에 떠올랐다.\n\n민주당이 조희대 대법원장 탄핵 발의를 목전에 둔 상황에서 당내 정성호·김상욱 의원이 공개 반대에 나서며 '회군' 가능성이 거론되고 있다. 대법원이 내란 관련 사안에서 갈팡질팡했다는 비판까지 더해지며 사법부 신뢰 문제로 번지는 양상이다.\n\n세종의 한 중학교에서 택배기사로 위장한 흉기난동범이 피해자에게 사전에 스토킹성 문자를 보낸 정황이 확인돼 계획적 범행 가능성이 제기됐고, 유족은 동료 학생들이 위험을 직감해 미리 송곳을 치웠다고 증언해 충격을 더했다.\n\n경제 면에서는 자산 불평등이 역대 최대로 확대됐다는 분석이 나온 가운데, 여야가 총선용 예산 증액을 미래기금으로 충당하기로 합의했다는 사실이 알려지며 예산 나눠먹기 논란이 일었다. 일론 머스크의 전기 수요 발언 한마디에 국내 전력주가 일제히 급등하기도 했다.\n\n스포츠·연예에서는 구자욱이 SSG와 8년 308억 원에 계약하며 KBO 역대 최고액 FA 기록을 새로 쓴 반면, MLB 샐러리캡 갈등 여파로 노시환의 메이저리그 진출이 무산됐다. BTS 월드투어 '아리랑'은 티켓 매출 7억5580만 달러를 돌파하며 1조 원 돌파를 목전에 뒀다.",
+    "period": "아침",
+    "generated_at": "2026-12-04 05:17"
+  },
+  "categories": {
+    "오늘의 이슈": {
+      "summary": "세종 중학교 흉기 피습 사건 유족 증언 공개·김정은 첫 중국 국빈 방문 마치고 귀환·우크라 관련 나토 내 갈등",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "내란",
+          "count": 2,
+          "articles": [
+            {
+              "title": "“12·3 비상계엄 내란인가?” 2030의 놀라운 답변",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYYkZXODBmeGVBOFdSaDFTQVM2TWhhV242dTBKVTMyaml6SjRxTHNMOUZvb1VoNTV2Q2pFUmhMYUNKR0o2cmFLMURfdW9RcUk3?oc=5",
+              "source": "문화일보"
+            },
+            {
+              "title": "이 대통령 “‘빛의 혁명’, 위대한 승리…다시 내란 꿈꿀 수 없는 민주공화국으로”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nVTJmZ08zRDRqUENYYUNGbllPeG5DTWxlTDVnSjNYMU9IU3lBd2IyMjhOMWxTU2syc2pweXJnTklVTXFZMWpRZXI4RkcwSncxazRRbkpzc09zQ3c?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "'내란'에 갈팡질팡했던 대법원‥\"스스로 신뢰 잃어가\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FcGRabzNqS3ViblJzYjN1S2pObG9mTjhsQldqNDN6Y1BPeHg4dHVMWHpXT3R4ZWZnTDR4ZmZPU2JmSVN5cXZCczYwdDVYOFFTTURzSWluMTRWQU8xMTQ0RnR0NDdKMGYta25BelBGVnVrN3p0SmktR9IBeEFVX3lxTE1DNnNINHJrLTJRRVNySmR0bjZwVTAwT1BoUzZldnZETS1MdElLRTVsZU5DdXh1ZUxndGNaMHZsT05zYTJfOHlYWmxwdzZyUzNkbDhmV2ZNTW9WMEFMdDhCa1REZXZhU2NQeDN0eVY2cHk5Z2htMUpLVA?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "이재명 대통령이 '빛의 혁명'을 거론하며 '다시 내란을 꿈꿀 수 없는 민주공화국'을 선언한 가운데, 12·3 비상계엄의 내란 해당 여부를 두고 사회적 논의가 이어지고 있다. 2030 세대의 인식을 조명한 기사가 나오는 등 계엄의 성격 규정은 세대·진영을 가로지르는 화두로 떠올랐다. 한편 대법원이 내란 관련 사안에서 갈팡질팡하는 태도를 보였다는 비판도 제기되며 사법부 신뢰 문제로까지 번지는 양상이다.",
+          "headline": "12·3 계엄, 내란 판단 두고 논쟁 가열"
+        },
+        {
+          "rank": 2,
+          "word": "세종",
+          "count": 1,
+          "articles": [
+            {
+              "title": "“동료들, 위험 느껴 송곳 치웠다고”…세종 중학교 피습 유족 증언",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiV1piZlB3QWdZSkZzeGoyM0cybUxqcGkwZnFYMVlMTFZ6by1VeVJrZXVLazVKWUdWQzd0WGFGbjJPQnZpZTdBLW5oWWg3eW9LbFA3SkxUak1OYnJCV3BhMEpLNHFaMi1B?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "세종 흉기난동범, 택배기사 복장에 박스·가방에 흉기넣고 중학교 침입(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZGRoYkVubmpfSlFkZkc4cTFYVEVrZTVZR0xVZ3ltZlM3RlV0eF9lSVFPMEZsNDFCR2E5Ul9FS2Z1akhfdWJsTDRRcDVQMk8wd0FMM1Z5OV84SFnSAWBBVV95cUxQeFNkRWQ2c0hkc2t6N1RUaFFXOEp3ajB0aGRwMFRBZENpUlNaV3VsXzNzYUYyeGtCWWlMWHBYaUEwRDRZR2pCbV9KRC1fWV9iR0Z6ZmNNdW43Mk1GSTR2aVc?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"감정 불질러 놓고 뭐하는 짓이야?\"‥세종 흉기난동범 스토킹 문자 보니",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZRTkwS3BxYU1qY0JRMjgyQVdTT0Q2dHZhTFdGa2xlTlcxLWlkTVRyMWZCN0JVMHJkYmdNa3Q1N3Rhdlc3MkpTM1VEMXVYMTg4SHRGcDRDbFpxc2d5VTU4cDlaYWRfWHp2TWl3d0RjWW9paVBlVG840gF3QVVfeXFMTTlpMV92RnFCcUJCSkxsY3hHZlIyWHVvMUdVTkpjMU96YlNoejF3elZiVjNtbHJ0SjdEanNYU0ZyWml0SmJ3eEJtWnBSV1V3ejRZT1RBMlNmQ29WcE1UOWJvSFJIWUdJZl8xWlZEUk1wa0lDWFFxWFE?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "세종의 한 중학교에 흉기난동범이 택배기사 복장으로 위장해 박스와 가방에 흉기를 숨긴 채 침입한 사건의 전모가 드러나고 있다. 유족은 동료 학생들이 위험을 느껴 미리 송곳을 치웠다고 증언해 충격을 더했다. 범행 전 범인이 피해자에게 스토킹성 문자를 보낸 정황도 확인돼 계획적 범행 가능성이 제기된다. 오늘 처음 주목받기 시작한 키워드다.",
+          "headline": "세종 중학교 흉기난동, 유족 증언 나와"
+        },
+        {
+          "rank": 3,
+          "word": "조희대",
+          "count": 1,
+          "articles": [
+            {
+              "title": "‘조희대 탄핵 반대’ 김상욱 “민주, 정계은퇴 정도 책임질 각오로 신중해야”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HT3BsdjZzWE04ZHB3V29Pa2JOT0R5aTFwNzZpckxmYldMZ2cyNDRsbldidXcyMndfeDFkS3VXQmJma3I5ak1jd2ZuNE1EQmFPd0tjYl9wZWVIZ1RVbVY0X3hCaDBtbmxLVVJZOUVSdHBVNk5E?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "조희대 자질 비판한 김상욱 울산시장, 민주당에 '정계 은퇴' 각오 주문",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ob0hCTlpjMDN5S2ZZMEU2Ny13dW5ldmNFQ0pwSkpadFZtRjNrS2xENG5mMlRyOUx4TW1JczcxbWxxSjFvdTFjZWpfdFhjeHVnQkt3aXZuTHduQXlsR01HMklDNDZPTUpRUlRn?oc=5",
+              "source": "프레시안"
+            },
+            {
+              "title": "민주당 '대법원장 조희대 탄핵' 발의 임박한데, 정성호·김상욱 공개 반대 : 민주당 '회군' 수순 밟나",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vZFo1LWJCc0lRbkdpSlRvc3NEVld5S0N1Z09XNFZxNVlmdkxhQkMtWmNqQ1MxdGVYMzVrWEQ4VEVkc0xpbVNadXhJX0NhZm1JN05VNlF6WQ?oc=5",
+              "source": "허프포스트코리아"
+            }
+          ],
+          "description": "민주당이 조희대 대법원장 탄핵 발의를 목전에 두고 있는 가운데, 당내에서 정성호·김상욱 의원이 공개적으로 반대 목소리를 냈다. 김상욱 울산시장은 조희대의 자질을 비판하면서도 민주당에 '정계 은퇴를 각오할 만큼 신중해야 한다'고 주문해 주목을 받았다. 당내 반대론이 가시화되면서 탄핵 추진이 '회군' 수순을 밟는 것 아니냐는 관측도 나오고 있다.",
+          "headline": "민주당 조희대 탄핵 발의 임박, 당내 반대론 부상"
+        },
+        {
+          "rank": 4,
+          "word": "김정은",
+          "count": 2,
+          "articles": [
+            {
+              "title": "김정은, 첫 중국 국빈 방문 종료‥톈진 떠나 북한 복귀 중",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zTmRXa1RDamNuVjlaS0Q2Uk9yWHhaOFlwUnVuVXI5ckZ3blRqOE5FMWZxdlZBZGlxOHo5ZGxZSXZVOElKMVVPQUNtUWFFbTQ0bkwxV2s5MHpKR2lGcDFYQ1FvZzNoc0c3cU00RmVTRWVxWEht0gF0QVVfeXFMT1ZvWVRaVl9kQmtNUlJBNC1GcU5DZGhyRGx6VDRUYkNzeGRBN20tV3o2UnBBc0Q0Mkd1a0NOcGZRS0VVaXhUeFktVXdpSlVILUVoc1VDcTZxTkxRaEVsNS1ySUVfWUx0Z1pQcEpuX3ZDd2c0X18?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "\"딸바보 김정은 때문인가\"…김주애 '호화 생활' 공개에 日 매체 의문",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yVmcwUmx1c1lKN3E3Z1hIRVZLZW4xRUNJd0U3ZUxEWV82VDdQQlk1a3k3QVFzVnR2VkxDUkxzenBseWZlMUFUTnctUlRVekQ1a0RBWDRXT3hPeW1SUXFLaNIBeEFVX3lxTFBWeTdidkFhT2w2SU00UHR6aEYyNEcydTRlbmwyZzBBMWdPcWk0a3UteDFJZ01sakZzOWxjN21KaGExOUwtTW5GbGdVaHN5Z1NnQ2p6YUtEdmFJVXRyNERva2RLb19qNWZIRGFaeHRTNUVwN0gtZHRUVQ?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "북한: 44년 만에 첫 '국빈방문'…중국은 왜 김정은의 '격'을 높였나?",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2d2Vna1U5Z3FrRTdCd3FhZzJ5ZXM5NnJ1T2gzS05DaWp0T19WZ1pWc2lnUFdUY1k0WlhTdHRLRl95ZVRxbzVfc3lKQ3hXWWswbEdhUU5UMU5KLVQ2aFHSAWNBVV95cUxQMC1SUWwyMlJiUklFQ3plSXdHQ2NmVjY5YU1NWkJtU19NV1hfdmxMNWtzd2VjMTJRcDZCNlBkVWQ2T1dYU3hydVk0WlNqM24ybmVxd0JLWk1xOXhKNXNYUXlZZ3c?oc=5",
+              "source": "BBC"
+            }
+          ],
+          "description": "김정은 북한 국무위원장이 44년 만의 첫 중국 국빈방문 일정을 마치고 톈진을 떠나 북한으로 복귀 중이다. 중국이 이번 방문에서 김정은의 '격'을 국빈 수준으로 높인 배경에 국제적 관심이 쏠리고 있다. 한편 일본 매체는 김정은이 딸 김주애의 호화 생활을 공개적으로 드러내는 것을 두고 이례적이라는 의문을 제기했다.",
+          "headline": "김정은, 44년 만의 중국 국빈방문 마치고 귀환"
+        },
+        {
+          "rank": 5,
+          "word": "우크라",
+          "count": 2,
+          "articles": [
+            {
+              "title": "\"우크라 영공서 러 미사일 격추 안돼\"…러, 폴란드에 경고",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wdTJDelZWNlhFUkEwb1o4SzU5R2RNblI3Vk1EbF9wdlNpM1R2YXByS1dIN0paQmlNSXVJSDRYeWlhS1Z5NGxVa1BSblpZRE9PN3QtLThyT3BBVk3SAWBBVV95cUxNclYzVTNaVkRkcXhUZnlHNEN4SmVtQS1BZ2h2aUMwUVlSVFczbVRyY2hCUElxR1RZWVZOWVBIQ0xoRzdTeTAzWXlNVkdfQUoyUkoyRU1UQUFXUkFuWWt3ZFI?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "우크라전 확전할라…‘러 미사일 요격’ 두고 갈라진 나토",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORWNuVkxjVnpJT3FKOUJYWXE5Y0dGUU05ZXdMUlNCZ21lbUYwdTZuRTFuelhrSEVVOWhWMkZIQU9vclRVbjNqZTR5MnVnYVNvQ0J2dXV3aUVwcWFRT18zUkdaZEtDMjBwS1NMNS1jN0VqdnZuTXZCU3pXSkZzVnBXZV93?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "루비오 미 국무장관 “우크라전, 나토 영토로 번질 위험 커져”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fUFZ5SERyY2tHZU82ZndfWVJpMTNxcko4b0dudks4UWN1c0pJR24xUV80ZmtTRGgwUlFlVEdhenYtZDY3RnRsTW40b3pReVFCWWJ2Mjd5cUd2eDA?oc=5",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "description": "우크라이나 영공에서 러시아 미사일을 나토 회원국이 격추하는 문제를 둘러싸고 나토 내부에서 의견이 갈리고 있다. 러시아는 폴란드를 향해 자국 미사일을 요격하지 말라고 경고했고, 루비오 미 국무장관은 우크라이나 전쟁이 나토 영토로 번질 위험이 커지고 있다고 경고했다. 확전 우려가 현실화될 수 있다는 긴장감 속에 국제사회의 주목도가 높아지고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "러 미사일 요격 두고 나토 내부 갈등 고조"
+        }
+      ]
+    },
+    "경제": {
+      "summary": "여야 총선용 예산 증액 합의, 머스크 발언에 전력주 급등, 자산 격차 역대 최대 확대.",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "예산",
+          "count": 6,
+          "articles": [
+            {
+              "title": "與野 ‘총선용 예산 증액’ 짬짜미… 미래기금서 충당하기로",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaTVXY0RNUnpiS2YycHdaTk14ZERFUV9ud1VEOFZHd0xVeHIyVWczSWExYlNjeVN6T1doZUZiak9sSVpXRzVYNjJzZU5kamNObXhYVlFhaHhuUGp3R3U4YkpVaU1OcTViMFc4emlnU3BReGFIUXdyd1d2RXFkUC1GMVVuY1pBY2R1V0tuTWNn?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "내년 교육부 예산 119조…‘서울대 10개 만들기’에 경북대 포함",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53Uk5xNE9yVmlVVUpZNEJPZFpwaHBZX21tb2ROWUhVT2V0RXN5YjZCVC05cV9aUVQzS1paY1BibElKbE1PdzBZd0tOQTZtQmZNbFpxSU94VzJ3SkhQLVc2dHU3Ql9YM3JSaEE?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "헤그세스 또 경질설… “트럼프, 국방예산 걸림돌 되자 후임 물색”",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04dmt0QWRjTGVSY1VNN0ZYS2swT0JsaTBSaHVYNTVmSGtrMkYxU3lfZlhsWWZVWWVoTl9jNk9ncmtrV056V1N5MG1qTVBrUUhpWjdfbFJNeURSZTN6YThqSzNfTUlZMEdYVVpVeklHTW51NTDSAWZBVV95cUxQb3V1SHFPTzBZSVpfTkJVVEg5V0w3ZF9TWUZYV3J1c0xzTFRSX1J3V0RNUHJKdXFDYmdZQUpITmhxUUZHcUJHTE1iaXl3c2NkZ1ZjN2ZnMHIyZnpwd1ZScG5EbndPRWc?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "여야가 총선을 겨냥한 예산 증액을 미래기금에서 충당하기로 합의했다는 사실이 알려지며 논란이 일고 있다. 정치권의 예산 나눠먹기 관행이 도마에 오른 가운데, 내년 교육부 예산은 119조 원 규모로 편성되며 '서울대 10개 만들기' 사업에 경북대가 포함됐다. 미국에서는 트럼프 대통령이 국방예산 문제로 헤그세스 국방장관 교체를 검토 중이라는 보도도 나왔다.",
+          "headline": "與野, 총선용 예산 증액 짬짜미 논란"
+        },
+        {
+          "rank": 2,
+          "word": "전기",
+          "count": 3,
+          "articles": [
+            {
+              "title": "“머스크가 전기가 ‘많이’ 급하다네요”…한 마디에 韓 전력주도 급등",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KZVM2aUFuR3d6bkY5RjhieV9ubGpWbVh4X3JDOUJreXpEMDBsUXBJZ1ljLWlYdlNVdTBSWHZSYmRWcndLTXlRTXQ1a3Vta1ZIMUE?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "2027년 전기차 보급 지원 43만대로 확대…전기이륜차 보조금 115만원",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0ySFdndi02cEZlU3dRMDJMT3VmR0tZdDlBYlZHTE1RbjhsQ3drRmREZGhIOFI5SWYtalc1RlV5NHZXQ0hsNFJZeXE2Q290MkJKRTkydU9lM1k4d0tzejJzMm5CYU5YUQ?oc=5",
+              "source": "제민일보"
+            },
+            {
+              "title": "폐수 속 암모니아로 전기 만든다...다기능 분리막 개발",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa2piczV4UlJRRzZnOW1zN3JYdUJkT29RTE9CWTYzWC1TemROM19LaHZFZk1LMDZ1bHVnN3VSNzU0QkRhVGd3NDFvenRzTnFTay1EX0IwdURVeEdBMUl3TlRxU0U4V2MwVXJsM3RMeWZVYnMxVTBOXzZiUUFPWEFSeGxrRWZSczFibHpxUQ?oc=5",
+              "source": "YTN 사이언스"
+            }
+          ],
+          "description": "일론 머스크가 전기 수요 급증을 시사하는 발언을 내놓자 국내 전력 관련 주가가 일제히 급등했다. 정부는 2027년까지 전기차 보급 지원 규모를 43만 대로 확대하고 전기이륜차 보조금을 115만 원으로 책정하는 계획도 발표했다. 한편 폐수 속 암모니아를 활용해 전기를 생산하는 다기능 분리막 기술도 새롭게 개발됐다. 오늘 처음 등장한 키워드다.",
+          "headline": "머스크 발언 한마디에 韓 전력주 급등"
+        },
+        {
+          "rank": 3,
+          "word": "자산",
+          "count": 3,
+          "articles": [
+            {
+              "title": "다들 부자가 됐다는데 나만 빼고?…역대 최대로 벌어진 자산 격차",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUUmw0MXY2TlRNTlljR184WUIxZTVmb3FSRzYtSzkxRHBPY0IzVnU3NTN1STFpSUpsSzJMVGdYUDZIVHZRMTg0RjRENWt1LU1DdFVWTFd6VnVxNGR2MERBcFBaUjk3SWt0ZmRJ?oc=5",
+              "source": "주간조선"
+            },
+            {
+              "title": "전력 과잉에 흔들리는 獨 태양광…석유기업은 발전자산 속속 인수",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3eVBFcGFlV0dsTWRIaC04YUszNHJzMC1oTFdZU2o4Z09zOU93Ykk5YzNjdVYzc3lyQUpIRkZkYVNQTDBYZlVGYmlSR21oYXNkeTQwVFIxMDdmMkRsdThRU1huSVluVzFuR0VhTGY5Z3NVbFk?oc=5",
+              "source": "마켓인"
+            },
+            {
+              "title": "가상자산 해외 이전 한은 보고...환치기 환전소 퇴출",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80aHlVOXE1c0c1N3Z1YXZxMjZGaDZ5Y29HeHFmRkctNllWbWlmLVJLcDhLaTUyN3FGa1VJaGwycl9KUm9qVGdVV01xcTJlYWFOaUh5TGhhRi1wSC1YeFNsRk5sRDg1dmpjakFhQS1wbzB6YlBqa0ZFSGVtVHpUbW8?oc=5",
+              "source": "YTN 사이언스"
+            }
+          ],
+          "description": "자산 불평등이 역대 최대 수준으로 확대됐다는 분석이 나오며 '나만 빼고 부자가 됐다'는 박탈감이 화제다. 독일에서는 전력 과잉 공급으로 태양광 사업이 흔들리는 사이 석유기업들이 발전자산을 속속 인수하며 에너지 판도 변화가 감지된다. 국내에서는 가상자산의 해외 불법 이전 문제가 한국은행에 보고되고 환치기 환전소 퇴출 조치가 추진되는 등 자산 관련 규제 움직임도 이어지고 있다.",
+          "headline": "자산 격차, 역대 최대로 벌어져"
+        },
+        {
+          "rank": 4,
+          "word": "구축",
+          "count": 3,
+          "articles": [
+            {
+              "title": "당정 \"5차 철도망 계획 103.6조원 규모로…비수도권 60% 반영\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2NHQzSFVXalJNWEl0YTdRdXcxSGVLQ04zQzllUGhaS2YzcGpEa3dfUm5aam5FZkVuU3EzdzVHUGtnbzRLdEU0SGpDcTNIcnl1VXNFcEEtU1BZZDjSAWBBVV95cUxQSTh2VkxyS1lCZWo1dmdxbGdXeHFvTnAtRlVSaGlkb2xTZnlzb3NQYjFMOHFYamx6NzdLdVhYNzZpT2I3cnc4bE1vQURZQjhXX1JQRlVvRV9IQkZXVWVhUUo?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "한화시스템, AI 디지털 트윈 기술로 스마트 발전소 구축",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SLXNTREZMRWNZRC01VVRCV1NhZG13TnA3QXdYZEZkQjdqRnhIUmdEdG9JZEVsOHF4M3dWWnExTzNXeG1UYlZ2ckFIZEk5UFFPZ1FBemlQaG9sQ0tUOGdDbGFqTG1FeS1wY2ZZ?oc=5",
+              "source": "일간투데이"
+            },
+            {
+              "title": "2030년까지 로봇 학습데이터 6만 시간 구축…산학연에 공개",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BdGdJV3JNMjA4Y0JmWUY1UFVFN0tDR3ZLNlFxMGp0UUJVdGMyalZRZmwzWVYtSjdvLVJwa1dTX0VvT1N4VTFCYUc4YTBfekxWVV85VXprRC1RZ20wVE1qcnpFYUpLYTVTeXIzTw?oc=5",
+              "source": "대한민국 정책브리핑"
+            }
+          ],
+          "description": "당정이 103.6조 원 규모의 5차 철도망 계획을 발표하며 비수도권 비중을 60%로 반영하기로 했다. 한화시스템은 AI 디지털 트윈 기술을 활용한 스마트 발전소 구축에 나서고, 정부는 2030년까지 로봇 학습데이터 6만 시간을 구축해 산학연에 공개할 계획이다. 인프라·AI·에너지 등 여러 분야에서 대형 구축 사업이 동시에 주목받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "5차 철도망 103.6조·로봇 데이터 구축 추진"
+        },
+        {
+          "rank": 5,
+          "word": "방지",
+          "count": 3,
+          "articles": [
+            {
+              "title": "해남군, 공공시설 유리창 조류 충돌방지 스티커 부착",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14NExDV0RkemhNSldLbS04aUFFVGxidkNNYTlTVjgybDQzV3U1TjRxMTlfU2RlVzVkZzNEMWlwTGJnbDBmSHlCTmZFYjhYWmY2WGVHSTQxckRpUjZOdS1Cek81aWc0bGc5R1FubdIBcEFVX3lxTE9CMVI5OElnZUUzNE5ydWM0NG5hdkc0UWJSeW1tZkJoNHI1ejRYZTJ2Y0pkVlpJVXlkWFRJak1nMGJoV3VueXlZRTZLRl9zc1dacXBtX1NyVU1jSmEzQVFITndiY0ZFQ0M0V04tMW00emk?oc=5",
+              "source": "남도일보"
+            },
+            {
+              "title": "이 대통령 \"내란 사태, 진상규명·재발방지 제대로 이뤄지고 있는지 되돌아볼 때\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNG1scERZX1d1RGRFY1dwMzZVeTJ5bFJGcVVDU0ViSXo1ZEV2OWJDUXdIRmhNY25iMTlqeUdNWjZNS09VeUE0YUcxRFdXVTNQMFJVSWUwQ2xhYXdncGF0Q9IBeEFVX3lxTE9IRFFKSzlfeEZXejZsNkhNaTRFOWRQVWtWYnVYaldwbzRlQkMwMzRsV1B6ZDRRbWpNeWo1OVNGZ3BSNzdiQUZLM05YWlNsOWpKVEJJbEhZSkRqdGhfOXBDNzZpYUxCU3FtYUk3clJFcEkxT29BVDMwcA?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "제천시, 가을철 산불방지 대책회의…6개 기관 대응체계 점검",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1QVBCRTF5c0h1THFrdnVLdUxMZjNvZ1hXNWpkdGNXTHlIc29rSGJhT0g4VnVQNDRaTTlYaG1NS2xLazZEdEVranduekNKRVdqbGd1NzRReTdMc0Vwa0lGQlZQeGxYRzdrZEdzai1n?oc=5",
+              "source": "국제뉴스"
+            }
+          ],
+          "description": "이재명 대통령이 내란 사태의 진상규명과 재발방지가 제대로 이뤄지고 있는지 되돌아볼 때라고 밝히며 관련 논의가 다시 주목받고 있다. 지자체 차원에서도 방지 대책이 잇따라 나오고 있는데, 해남군은 공공시설 유리창에 조류 충돌방지 스티커를 부착하기로 했고, 제천시는 가을철 산불방지 대책회의를 열어 6개 기관의 대응 체계를 점검했다. 오늘 처음 등장한 키워드다.",
+          "headline": "이 대통령, 내란 재발방지 촉구"
+        }
+      ]
+    },
+    "연예": {
+      "summary": "BTS 월드투어 티켓 매출 1조원 돌파 임박 · 서인영 웨딩화보 공개 · 박주호 부부 넷째 딸 출산",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "아리랑",
+          "count": 2,
+          "articles": [
+            {
+              "title": "BTS 월드투어 ‘아리랑’ 티켓 매출 7억5580만달러…방콕 공연 돌입",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56Q2VWT2hFa2xZQUNQU1VCOXBrWEVlb1hZbEtVTThGZ2hJMDlMZDRpRVVKU0FVTE42eGkyX2liTXZEWW41NkdlbUdBeTZqMUs0WEpoSDlhbGhtSkV1RWNpVmFpZll5UQ?oc=5",
+              "source": "제민일보"
+            },
+            {
+              "title": "BTS 월드투어 '아리랑', 티켓 누적 매출 1조원 눈앞",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GOHdKeElBbFpxMlZMODFyRkttdGkxYW42R3dLX2w3M0c3enV2QWRtYmo2ekp4SXNQbkZpVFdFdW13Y0lxN1djV3JPZGdVQlB4UjJkeXJ4bUJWdHfSAWBBVV95cUxPQ09YMTVQazNXczk0STVKOXdaaTZ5LWdiZzNid1E0QXY4MExNd292a2Fpb0JiUzNTd1pZUW8wRzlCbTlJUFQxWWdUOWVkMTlKRHF1WUxVeTVZdG1jSjBJSUw?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "BTS 월드투어 ‘아리랑’ 티켓 380만 장 팔렸다…매출 1조 원 눈앞",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qcnRWWEZyODdnbko2MGhHWkN4ZlhLeURVbTU0cEdQTlBxaFNWSV91eWtCT1hJSk9QclZQTlVDaUdrU2N5RUR2eEp3VExQdTFzbHNqZ0l0THpTenlzLTdCeE12Mkh2aUE?oc=5",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "description": "BTS 월드투어 '아리랑'이 티켓 380만 장 판매에 티켓 매출 7억5580만 달러를 돌파하며 1조 원 돌파를 목전에 뒀다. 현재 방콕 공연이 진행 중이며, 글로벌 팬덤의 뜨거운 반응 속에 누적 매출 신기록이 가시화되고 있다. 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "BTS 월드투어 '아리랑', 티켓 매출 1조 원 눈앞"
+        },
+        {
+          "rank": 2,
+          "word": "서인영",
+          "count": 2,
+          "articles": [
+            {
+              "title": "서인영, 2000만원 드레스 입다가 터져...\"사고야, 사고\" 비명",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TTVJDSk93c2xEa1R1clVTQzJGenJQSXZ1WEw3U0RtTWZBeVI5R0tfOEdEajhvNmVkR2pjX2ZQT2M3b1dGVEFGVF9qM1BRLU9OUThIRG9Zem9sdjR1SG45ekt5RmFFcGtha2RZdi1UeS02LWfSAXhBVV95cUxQS1VqeUhoZDhsdm0wbV96YmtRTjNsdXdESE51N1RERHNDYlJ3aGFES0hEaklQeWEtZ2pJY1Y0cEhsU2hSckwwMVctbGNFaURmclpMUXJqWXBpMkdNWFl4MElOV0g3aU5PaUY1S2E0eE9ScXF2MEhZRXY?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "‘12월 재혼’ 서인영, 웨딩화보 공개…눈부신 신부 자태",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QWkFKQmY0X1I1dkpTOE1GbWJ6TlpBVzAxRjBCbU5JbThWS0ZfUnFlbnBiSkVLS3JFaTdSVTVUd2JDR0QzNUxlOHFsU2ZhV2RwdFFUVnBJdUc?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "“‘거제 야호’ 외쳤을 뿐인데” 충주맨·서인영 다 제쳤다…247만명 사로잡은 유튜버",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WaHZCUlQ4eHd3Vm9fTXl4cTZBMTBPVWktaWQ4aUltam1yc0hIRGw2bG81bTZaNDQyRldYeUd2dlNacFRIYk5NZngzQ051SFR1ZmfSAVNBVV95cUxQSlNkYmJSNEVkU200Mjk0UDg1QXdpNnBKa29HN1RFcG1JNy1pWHZlclFjUnZPRVNKZG52QXJ1SmVtak5Zclh1Q2xNUjFiMWl4R25ncw?oc=5",
+              "source": "서울경제"
+            }
+          ],
+          "description": "오는 12월 재혼을 앞둔 서인영이 웨딩화보를 공개하며 눈부신 신부 자태를 선보였다. 한편 화보 촬영 현장에서는 2000만 원짜리 드레스가 터지는 돌발 사고가 발생해 화제를 모으기도 했다. 최근 충주맨을 제치고 247만 명의 구독자를 사로잡은 유튜버 관련 기사에서도 이름이 언급되는 등 다방면에서 주목받고 있다.",
+          "headline": "서인영, 12월 재혼 앞두고 웨딩화보 공개"
+        },
+        {
+          "rank": 3,
+          "word": "황정민",
+          "count": 1,
+          "articles": [
+            {
+              "title": "황정민·염정아부터 윤경호·임성재…'크로스 2' 개성 만점 캐릭터 총출동",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5obmlZMG1vWmhmR1VXSjlxenduaW1zcVZPT05zSXAybzBTbzlHNTRsVTBDaFBMRWZWeF9CNWN6elIzbXkxcVpFVlFjUVQyRlJ1UktjLU1PaEF0cWR2?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "판 커진 ‘크로스2’, 황정민·염정아 부부에 윤경호·차인표 가세",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52X3d3SHNOTEYxLVo3Z3B2MGZwYXVjc1BYaTNhT3JsTWtqYUtZdEUtVFFPZ0NKVlpELVMyQ1dxNjBhZm9YYmNlS3dMN2FJek0xaU5FdQ?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "‘크로스2’ 캐릭터 스틸 공개…황정민·염정아, 업그레이드된 부부 팀플",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NUGFnZno4TzhmclZ3NThUY1FVNDE4TWdnZWlIUkh3WmxXMWZMNXlNUUZ6M1BickR1dnZTOExmZ281WUdIR3prWlFnSjcwajdIa05DUmdnY2JZT2c?oc=5",
+              "source": "일간스포츠"
+            }
+          ],
+          "description": "'크로스2'가 황정민·염정아 부부 호흡에 윤경호·차인표·임성재까지 가세하며 캐릭터 라인업을 대폭 확장했다. 개성 만점 캐릭터들의 스틸이 공개되며 기대감이 높아지는 가운데, 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "황정민·염정아, '크로스2'로 부부 팀플 재결성"
+        },
+        {
+          "rank": 4,
+          "word": "조관우",
+          "count": 1,
+          "articles": [
+            {
+              "title": "조관우, 이혼 후 홀로 두 아들 키웠다 \"45일간 패스트푸드만 먹여\"[특종세상]",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uNmFZLVl5V3prQVo4b1JLVFFYVDVXNFFvaHYxUmtfVDk2MEgxMkxzUlBxNzNrSmp0ZUo5TzZOVHZLMVNCcS1YMjF5dk90aXgxd2lwclZoN3ZmZ3pBemNzM1YwY3BReHZuY2dGeXBFVnlCQk0?oc=5",
+              "source": "스타뉴스"
+            },
+            {
+              "title": "황정민 옆 배우, 유명 가수였다..조관우, 성대결절로 방황→홀로 두 아들 키운 사연 ('특종세상')",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12RW9YT3hCMjJLN09sMVQzWmUzQ1FtSVhkUElHNEtEMUVzd1RUVjhRc1JaUU5DQkxlTFYyNGlGU0Rlb3N5Wm9MdWUtVkZ0Y25Wbkdv?oc=5",
+              "source": "OSEN"
+            },
+            {
+              "title": "'특종세상' 조관우, 아버지 조통달&아들 조휘 근황 공개",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94OUk1M2Q2QnB0clUxYXVwLXFwalp1MG1JTXFKR2lIZC1Za0lwbHEzRkJfUlVpYzJZdlRBSEhZZVN2ZDJNeDA3QTRiaDVLaXJZa19sb2J3?oc=5",
+              "source": "비즈엔터"
+            }
+          ],
+          "description": "가수 조관우가 TV 프로그램 '특종세상'에 출연해 이혼 후 홀로 두 아들을 키운 사연을 털어놓았다. 45일간 패스트푸드만 먹였다는 고충과 함께 성대결절로 방황했던 시절도 고백해 눈길을 끌었다. 방송에서는 아버지 조통달과 아들 조휘의 근황도 함께 공개됐다. 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "조관우, 이혼 후 홀로 두 아들 양육 사연 공개"
+        },
+        {
+          "rank": 5,
+          "word": "박주호",
+          "count": 1,
+          "articles": [
+            {
+              "title": "박주호♥안나, 넷째 딸 품에 안았다 \"韓서 태어난 첫 아이\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Oc3FoVUszMkdBU2JGTEtobGQtd1piSGk2eVhtb0xDYVZxd0tJLXlJTmZjcEktUGpqRm4yY1E2Ykc3R2xZZndTcUFpU2gybURUV3pPT2VySzc2cWxra1R5ddIBeEFVX3lxTE9tZTJpV21fcUFxMG1zOUhfU25XNlVMM2hxdjdSb3FnVm1rZ1lKV3lUS2hJemg0OXJWbUZWc19vTWRzS2ZaQ2JXTVRhYThWS0hJN3lNSEdpb2phSWg1R2ttVU1XYVZMOWtEVENRSjhhcjVrV1k0bjRodA?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "박주호 아내 안나, 넷째 딸 출산 \"韓서 태어난 첫 아기\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wTk8ycVkwRUFqRTFld2plLXRMcUJsd3NhQVdfb3dZbDQ1Y3VQNm16ZHplNHU2cnBGTEhSdjQ4N1ZSWWt1TG1FWkJXTW80OGdwd0NnVQ?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "스타들의 임신·출산 소식|'암 투병 극복' 박주호♥안나, 건강하게 넷째 딸 출산했다…수술 9시간 만의 벅찬 근황 ('With ANNA')",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tc251U1E3SkNHNGtlUEdfNzlBUFd2SzZvRXZXUWFDckc3MFVQV200d1hoQjNfUWJaNF84SXlydHR3Mkk4U3h3Q0h6QUVteWNTbnRnWjNFSDM?oc=5",
+              "source": "ZUM 뉴스"
+            }
+          ],
+          "description": "전 축구선수 박주호와 아내 안나가 넷째 딸을 품에 안았다. 한국에서 태어난 첫 아이로, 암 투병을 극복한 안나가 9시간의 수술 끝에 건강하게 출산했다고 전해져 많은 팬들의 축하를 받고 있다. 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "박주호·아내 안나, 넷째 딸 출산…한국 첫 아이"
+        }
+      ]
+    },
+    "스포츠": {
+      "summary": "구자욱이 SSG와 역대 최고액 계약을 맺었고, 손흥민은 시즌을 마감했으며, 소노는 SK를 꺾고 4연승을 달성했다.",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "구자욱",
+          "count": 3,
+          "articles": [
+            {
+              "title": "구자욱, 삼성 떠나 SSG와 '8년 308억'에 계약…역대 최고액 新",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaMUZPSW5vZ3VUX29NX0VWXzZDN2lyQzZ2YVpuNHlORzBBd0l4LWxZUXdSWnJwdTdORnJWLURKZjVndVdxMUlBck12YlBkSDdoMmg2eUNUTQ?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "‘308억’ 구자욱 떠난 지 하루 만에…삼성, 페덱마저 잃나 “日 요미우리행 유력” 보도",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10eExRQWU3WnZNeV85ejNZUldoNTEybHBvYm9XTi0yMHJod05qeDdpcDJ5Q0N0eGZXSkozYmFQeVhVMlJCU1Y3aGRBOHNMMDJwbVlsTktYYmIxbERuZktmRVRXYlFMeTlJOXfSAW9BVV95cUxNVWprNk5OOG9KUHFkNGdrbjhSbm5OcHVsQTZzUjRmSlJDV1g2czd0TWgyaUdaZmp6cWQ2Q1R5aVR6NEk0MnlhSjVrMm9lekJvcWxtVVVReTI1eDJGMUJtY1VDODNUT0tUY1kzOEFDZlE?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "대체 왜? 구자욱 떠난 이유 → 두산·삼성과 차이 얼마나 컸길래",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS09RR2VyTy1POTZJQTZQSlNINURGTmMxXzZDR2FzdXZTRkpaLVl3VUVlaEthUnlqN1I3UEVVQ01uQ0RiVWc3Y2tOZnhXTWIwcHpVdTh1akJXWTFPYm5yMXZJa0JvclpxYkdQZjVEQ3EtZF9scDNPdTQ3UXJUS2lQNDFfRQ?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "삼성 라이온즈의 외야수 구자욱이 SSG 랜더스와 8년 308억 원에 계약하며 KBO 역대 최고액 FA 계약 기록을 새로 썼다. 삼성을 떠난 이유로는 두산·삼성과의 조건 차이가 상당했던 것으로 알려졌다. 구자욱이 떠난 삼성은 하루 만에 외국인 투수 페디도 일본 요미우리행이 유력하다는 보도가 나오며 이중 타격을 맞은 형국이다.",
+          "headline": "구자욱, SSG와 8년 308억 역대 최고액 계약"
+        },
+        {
+          "rank": 2,
+          "word": "샐러리캡",
+          "count": 2,
+          "articles": [
+            {
+              "title": "노시환, 메이저리그 진출 무산…‘샐러리캡 갈등’ MLB는 직장폐쇄",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qZV82VEN0OVo2bTJmdlIwZHNBYmxqSnRRSHhTZkpsT2tvaW5kWVVid3pERTlRMjNBTHRJejNxdlpGMnlnZWRLb1lPdHpsY1VOSmNjYzdTZ29OclZ5bXJIYzAzd21xUQ?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "샐러리캡",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OZlBOeGhCcnZ4TW9RSXY5aHBrMjJsZV9LTjhKZ1JlVE1RTElzb2tBd1BrY3c3R2lMLVk4SVNwaDd3YTF6WW9oZmZWYnpVQTF0MVRTc1MzVmFueEp6NnBaSnltM3F2T2pSV0xhb3p3UFYwSkNH?oc=5",
+              "source": "부산일보"
+            },
+            {
+              "title": "샐러리캡 외치며 선수 영입에 4兆 돈질… MLB의 두 얼굴",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44UjNKUlU2TmtkUmFxZ3A3ekJnSUlVNXdkSDNMS0VGTmVMWDgxTG5WSDUzcDJrakVRYWlPdGhFbXB1Z2lIRjlycEhxRmtaT0F0?oc=5",
+              "source": "문화일보"
+            }
+          ],
+          "description": "메이저리그(MLB) 샐러리캡 도입을 둘러싼 노사 갈등이 격화되면서 직장폐쇄(록아웃) 가능성이 거론되고 있으며, 이 여파로 한화 이글스 노시환의 메이저리그 진출이 무산됐다. 샐러리캡은 구단이 선수 연봉에 쓸 수 있는 총액 상한선을 뜻하는 제도로, MLB 구단주 측은 도입을 주장하지만 선수노조는 강하게 반발하고 있다. 한편 선수 영입에 막대한 자금을 쏟아붓는 구단들의 행태와 샐러리캡 주장이 모순된다는 비판도 제기된다. 오늘 처음 등장한 키워드다.",
+          "headline": "MLB 샐러리캡 갈등, 노시환 메이저리그 진출 무산"
+        },
+        {
+          "rank": 3,
+          "word": "마감",
+          "count": 2,
+          "articles": [
+            {
+              "title": "손흥민 시즌 마감…LA, PO 3차전서 0-1 석패",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoM1k5SVpGWldWaUl6SGRVS0Q5M2JkZVpUcHFaVGhqN29lUWk2T1NmVlA2ZlZXNERreDNxdVZheXR0ZGlGM0FwNFNzUlJZbXZuZjB3UHJDdkotQmxSUlZFRDFDMlZYcUk?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "손흥민 시즌 마감",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWm5CWTFsMU8xdEhWQ21ZQm5ldVlqQkpoU3FFMU52QzRadENBX2JkMUg1bURPb21UbTlWN0lUcEVtUTN4N1B4Rmx5RGNWVW5aR3dQQktDWTd1eVFLNm9JZ0xHRmNfQlVMeGtWY212WTdSX2tkNENBUUJ4Y3VyY3I2QmQyNEVjbVR2QVV3?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "손흥민, 11골·22도움으로 MLS 첫 풀시즌 마감…LAFC PO 1라운드 탈락",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85ZXhya3U5QXJLeW9WenZmZlBGZmM4UTQ0R0dVbU1pRm9YWGwtTjZaWW1RWHJtbHlUd2RMM2RhMTdDdUhWRXU1UENVT3UzcnRMQm5EdFctSGNvTVpGWXJ4Sg?oc=5",
+              "source": "아시아경제"
+            }
+          ],
+          "description": "손흥민이 소속된 LAFC가 플레이오프 1라운드 3차전에서 0-1로 패하며 시즌을 마감했다. 손흥민은 MLS 첫 풀시즌을 11골·22도움으로 마무리했다. 개인 성적으로는 괄목할 만한 활약을 펼쳤지만 팀의 플레이오프 조기 탈락으로 아쉬움을 남겼다.",
+          "headline": "손흥민, MLS 첫 풀시즌 마감…LAFC PO 탈락"
+        },
+        {
+          "rank": 4,
+          "word": "소노",
+          "count": 2,
+          "articles": [
+            {
+              "title": "이정현 빠진 프로농구 소노, 안영준 없는 SK 연장서 잡고 4연승",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10N2hHaUprcS1uRjlxTm1sOG9pYlNXbUNVa29GeHQ3YW1iWnByOE14MFhKdk9BdjJidGxzOXk2LU4yTzJ0NW5CU3g5R2praWU2OHEyeUlqNjFJTmfSAWBBVV95cUxObnIxaWNqTlZ0UEpSeU14SWNPa3FYOWhkRExlazhrdGgyRE4wZ3diLVhWcVN1RjJteGVqdmdGM09nZThpOGdWdEF3RDlFSHZjSFJHOGl6TjVOVUNjY3pWZng?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "이정현 빠진 소노, 오브라이언트가 있었다…연장 접전 끝에 SK 꺾고 팀 최다 4연승",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ta1NZLS0zYURsaU5HcVdsNVdHeWM1cjlFRjZ3ZUlJQkZGeFYwdVR2RVo0SGlEZFFnLS1qbDR1S3AxbjZaTGFndTB5R2lmODJZUmVaUldiRFdNME85Qmo5MXZRalE0THhaZjV2R2xIczk?oc=5",
+              "source": "점프볼"
+            },
+            {
+              "title": "이정현 빠진 프로농구 소노, 안영준 없는 SK 연장서 잡고 4연승",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeDVTNmlxUEJqZlhmWmsteHRQX2lOelNaX3V6QWtuT0VvSHNZRUI3QlJ3TFlBQXlBQ2VDdUk5NjJKUWV4bEx1NjQ1ejc0dUlVc2ZqUlBwVGpwaFVpTkd5S0xRWVFmZmVqSDZtVFlpTUR5bFhTYTVsTS14VVpIb3IzbjZuZS1pQQ?oc=5",
+              "source": "news.sbs.co.kr"
+            }
+          ],
+          "description": "프로농구 소노 스카이거너스가 주축 이정현이 빠진 상황에서도 연장 접전 끝에 안영준이 결장한 SK 나이츠를 꺾고 팀 최다 타이 4연승을 달성했다. 에이스 부재 속에서도 오브라이언트가 연장전 활약을 이끌며 승리를 견인했다는 평가다. 오늘 처음 등장한 키워드다.",
+          "headline": "소노, 이정현 없이 SK 꺾고 팀 최다 4연승"
+        },
+        {
+          "rank": 5,
+          "word": "삼성",
+          "count": 2,
+          "articles": [
+            {
+              "title": "\"이러다 부장 못 달라\"…삼성 임직원들 주말에도 몰리는 곳",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55X25yVFJ4UGdLTTVvc3pVN3Babk4yd2dTMnZWR28xVVVQVVVrREFsWEUyTkVBNTVfa0xjX0ZRWFVtNS0yRnJndFgzNnI3TTZmbkxScS1nV290dw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "60주년 맞는 CES…삼성, 개막 이틀 전 AI 신제품 공개",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VRHpSSnQ4X3d0M2wzZVJvdkR6SlZWenlVdlBORExUb1RMTlc3Q01MVlVxZTI5Z01qbmhSMHVzNW16ZXNZN1BDOC0tSWkybnV6YnBQU0lIRENJRmVXVk1KM3BBb0RPd3N6OVE?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "삼성전자, ‘더 퍼스트 룩 2027’ 개최 – 삼성전자 뉴스룸",
+              "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcmc2dmJBYUw4VDgzN2pTdW56SjdVTXEwTlc3dnRqbHpJS3hCT0x1U3BKT0szZlhOQWxLeU12cFRYOG9RZEZGY0ZLd1p1VmZXQ2tzTHlIX00wYWhvamM2eWJrTlBVbXZJMnRrZk8zcWd4X20waTdPd3RfYXVPcS1Ba1V2YVY2c28wMjU2UEpVTVdzVWNtR1VuMFBFSTNxRzJJRjZYRzYyd0c4NkU3aW5jNWR1MjNZbXExUkUwbWNFdDY5TlJJNDVFY1NXdTJ2NzhQeEE?oc=5",
+              "source": "samsung.com"
+            }
+          ],
+          "description": "삼성전자가 60주년을 맞는 CES 개막 이틀 전 'AI 신제품 공개' 행사를 열며 선제적인 마케팅에 나섰다. '더 퍼스트 룩 2025' 행사를 통해 신제품 라인업을 공개한 삼성은 AI 기반 가전·기술로 CES 주도권 확보를 노리고 있다. 한편 사내에서는 임직원들이 주말에도 성과 관리에 분주한 모습이 전해지는 등 내부 긴장감도 감지된다.",
+          "headline": "삼성, CES 개막 이틀 전 AI 신제품 선공개"
+        }
+      ]
+    }
+  }
+}
