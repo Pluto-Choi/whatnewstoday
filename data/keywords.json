@@ -1,19 +1,67 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04 17:27",
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05 05:17",
   "briefing": {
-    "text": "윤석열 전 대통령이 평양 무인기 작전 관련 일반이적죄로 2심에서 징역 23년을 선고받으며 1심보다 7년 감형됐다.\n\n안보 측면에서는 우리 군이 북한 핵추진잠수함의 외형 건조가 마무리 단계에 이른 것으로 추정된다고 처음 공식 확인해 긴장감이 높아지고 있다.\n\n경제면에서는 명암이 엇갈렸다. 11월 수출액이 1216억 달러로 사상 최대를 기록하며 연간 수출 1조 달러 시대가 열렸고, 삼성전자는 연간 수출 2000억 달러 달성으로 역대 최초의 '2000억 달러 탑'을 수상했다. 반면 오픈AI 쇼크와 AI발 보안 공포가 겹치며 코스닥이 장중 5% 가까이 급락해 매도 사이드카가 발동됐고, 비트코인도 하루 만에 14% 폭락했다.\n\n연예·스포츠에서는 BTS 월드투어 '아리랑'의 티켓 누적 매출이 1조 원 돌파를 눈앞에 뒀고, 제자 성폭행 혐의를 받는 배우 남경주의 과거 충격 행적이 잇따라 폭로되며 큰 파문이 일었다. KBO 스토브리그에서는 구자욱이 308억 원 규모의 대형 이적을 단행하며 FA 시장 전체에 나비효과가 번지고 있다.",
-    "period": "저녁",
-    "generated_at": "2026-12-04 17:27"
+    "text": "윤석열 전 대통령이 일반이적죄 2심에서 징역 23년을 선고받은 가운데, 전국 법원장들이 판사 탄핵에 반대하는 성명을 내며 사법 독립 논란이 한층 가열됐다.\n\n윤 전 대통령은 선고 이후에도 계엄을 거듭 정당화하는 발언을 내놓았고, MBC는 그의 재판 현황을 한눈에 보여주는 '재판 지도'를 공개했다. 부안군수 권익현도 허위사실 공표 혐의로 재판에 넘겨지며 고위직 사법 처리 소식이 이어졌다.\n\n경제·기술 분야에서는 미국의 대중국 반도체 수출 통제 강화로 삼성전자와 SK하이닉스가 영향권에 든다는 분석이 나왔고, NSA의 양자내성암호 전환 긴급 권고가 AI·양자컴퓨팅 보안 공포를 키우며 비트코인이 하루 만에 14% 폭락해 5만 달러 선 아래로 추락했다. 같은 날 삼성전자는 4나노 광엔진을 세계 최초로 구현했다고 밝혀 대조를 이뤘다.\n\n연예·스포츠계에서는 러블리즈 출신 진의 깜짝 결혼 발표와 20개월 만에 활동을 재개한 김수현이 화제를 모았고, 뮤지컬 배우 남경주를 둘러싼 탄원 철회 논란도 계속됐다. 프로야구에서는 구자욱이 308억 원에 SSG로 이적하며 팬들의 엇갈린 반응을 낳았고, FIFA가 대한축구협회 개혁안에 제동을 걸면서 K-축구 개혁도 난항을 맞았다.",
+    "period": "아침",
+    "generated_at": "2026-12-05 05:17"
   },
   "categories": {
     "오늘의 이슈": {
-      "summary": "윤석열·김용현 '평양 무인기 작전' 2심서 징역 23년 선고 · 북한 핵추진잠수함 외형 건조 마무리 단계 추정",
+      "summary": "윤석열, '평양 무인기' 항소심서 징역 23년 감형 · AI로 암세포 약점 발견 및 파킨슨병 뇌세포 연구 성과",
       "keywords": [
         {
           "rank": 1,
+          "word": "세포",
+          "count": 3,
+          "articles": [
+            {
+              "title": "구글, AI로 암세포 약점 찾았다…면역세포 공격 유도 성공",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QUFhtRS1hUkVNTmNWSVZ0VEF6YnF6ZEpoZ1gtbWJXVE5RMVdLclY3UE9Pc2dQNlMyVDZ6MU1id2o2MFBORUtJSGV2Umdxdm5PMEIxUDN3?oc=5",
+              "source": "지디넷코리아"
+            },
+            {
+              "title": "파킨슨병 초기 뇌세포, '대체 연료'로 버틴다…DGIST·연세대, 핵심 단백질 규명",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BZVRzN29JLWtkc2lSdkI2UGtib1AtZjdEQ3RfY1hTZklBNzBya2ZrUDI0YXJjajFiamsybzRIRlZNb00yYS0wUlFHcWFLQQ?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "유전성 파킨슨병의 '에너지 위기'… 신경세포는 ‘비상 연료’ 태워 제 기능 지킨다",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWhNWm56cTFqYmZSV1M2Q2NfdjZTOUhLSEU3cGNDeTJ4bFgyOWNpT3FwaFoyMXJHTGg2UHE3YzZvOGN2NlpUbll2OEpHUlNVZGVaYWI1TjhBY3VWZzN2dkxkN1VVaDZtZEotdl9jYndNcGJ6QlZTUTZKTklJeFVPblhyN05mX2ZwZ3A3Y0ZDdm80ZkNIeGFhUF9veW45eWhHWFFGakhiMzMtV3BkdXdLWEVrZG83SjZK?oc=5",
+              "source": "BRIC"
+            }
+          ],
+          "description": "구글이 AI를 활용해 암세포의 약점을 찾아내고 면역세포의 공격을 유도하는 데 성공했다고 밝혔다. 같은 날 DGIST·연세대 공동 연구팀은 파킨슨병 초기 뇌세포가 에너지 위기 상황에서 '비상 연료'를 태워 기능을 유지하는 메커니즘과 핵심 단백질을 규명했다. AI 기반 신약 개발부터 신경세포 생존 원리까지, 세포 단위의 질병 연구 성과가 하루에 집중 보도되며 화제를 모았다. 오늘 처음 등장한 키워드다.",
+          "headline": "구글 AI, 암세포 약점 찾아 면역 공격 유도"
+        },
+        {
+          "rank": 2,
+          "word": "재판",
+          "count": 2,
+          "articles": [
+            {
+              "title": "내란 2년… 윤석열 재판은 몇 개? MBC ‘12·3 재판지도’ 공개",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lZzdVU1kwamh5bGJDQVdtZGNxcjB6Q0ttRE9sQlJMcVZiLTJmTUZpWVN4bW1VcWQ1U3g2MlJVQi1iSE1UTmxDbm91bDFUZ21DWEZGTFZiNWwtZzhqcVlYTmQ5VExUbzBhcU14UHRSako?oc=5",
+              "source": "미디어오늘"
+            },
+            {
+              "title": "전국 법원장들 \"재판 독립 침해하는 부당한 탄핵에 단호히 반대\"",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtM0F6OGJUczc0MlR6Wm5UNGtLSktNamd3UUNQWktoeFlOaEhZSVJHWndYMG1waENIM0dOUlhUb3JlQzlpZ1hDa2QwaTZTNGJNS3ZZcG4wRFdtTXpEZEhCOE0zTTFKdFB0QTRXX0RKYmdhdGNubUpF0gF3QVVfeXFMTk5yOWF1R2l1cHQzczl2Q0hiVlMyOHdmVzBzRkszdkJ4WUxrcmpVU2hwMGpvcjZNMktoOWxYTlBCUnYyR3lWeG9hUDYxd3BmOUdxdFBLZXkyZF8tSUJHdFVKT0RadEg2d2NkaUtSRzhtX2t5Mlp6bjQ?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "권익현 부안군수, 뉴스타파 인터뷰 발언으로 재판행... ‘허위사실 공표’ 혐의",
+              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DaklORmI3bWJVQUctSzduQ2VxRXV4Q0tnU0hyTXB4WFFsbldqTThfRG5qQjdQQTdpYjFfaloyNk5WcUVzaXdnbmJ3?oc=5",
+              "source": "뉴스타파"
+            }
+          ],
+          "description": "전국 법원장들이 재판 독립을 침해하는 부당한 탄핵에 단호히 반대한다는 공개 성명을 냈다. 한편 MBC는 12·3 내란 선고 2주년을 맞아 윤석열 관련 재판이 몇 건인지 한눈에 보여주는 '재판 지도'를 공개했고, 부안군수 권익현은 뉴스타파 인터뷰 발언으로 허위사실 공표 혐의를 받아 재판에 넘겨졌다. 사법부 독립 논란과 고위직 재판이 맞물리며 '재판'이 주요 키워드로 부상했다.",
+          "headline": "법원장들, 판사 탄핵에 단호 반대 성명"
+        },
+        {
+          "rank": 3,
           "word": "윤석열",
-          "count": 4,
+          "count": 2,
           "articles": [
             {
               "title": "'평양 무인기 작전' 윤석열·김용현, 일반이적죄 2심 '징역 23년'",
@@ -21,148 +69,100 @@
               "source": "MBC 뉴스"
             },
             {
-              "title": "옥중 윤석열 \"국민주권의 날, 그거참 잘 만들었다\"…감히?",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jVjdtOHUyU3lQZ2V1OHhrcDZ6YkY3Ulp3bHQ0TkdBMVNIbVV3a1I3bUtsWHpxb0dVc1FfTE1FQXJYRVQ3eWRYalZ1SkJWTG9aOEl3OQ?oc=5",
-              "source": "JTBC"
+              "title": "윤석열, '국민주권의 날' 제정에 \"참 잘 만들었다\"‥또 계엄 정당화",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91WXRLYXU4Q0tHUUFkSC04RDZxUjBPaTJNRFZwOWpvU0ZScnpWT0xHZldEMWwzd3VRRE50VWFCbS1kMGpOQXFTMDVLTVlmQjB2S29UREhBaWlYYXpWWDVPQ09ZVkp5SDkwdmJfRjVqT0JEVDEzS09N0gF3QVVfeXFMTnZBSEtjOXE4R0I0WkgtOVdxMW4xc1ViUHVZdXFGczRjSWJ1U2pqRlVDajhFcDFhVFM0WU1remhpY2s4bFQzMlpkZ2l6YkltMjNjeFYzQ0RaeVdteGVNMXI0bTdXek1jVUw2N05GZ3JJblVyeWo5TE0?oc=5",
+              "source": "MBC 뉴스"
             },
             {
-              "title": "\"가슴 찢으며 회개\"...윤석열·김건희 부부 '옥중 기도문'",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FZGhXOWNIUW02WGFTd05rMnhlQ0FzaXNoVHh3dGtiN1RWaWFMbWJtUXk5S3ZfTFZXRzRFR3h5QUYwWDR3NGg0U28tUnBYWEdPa2RZS05uRm5sZlh2c0sxakRzMmdHaTRJMFM40gFwQVVfeXFMTTdad1BzMDFidjZVcHRPUTBQN21EMmVyUlFsT3hxZnRQSU9HdmhKMzMybW1wa3FCZC1JRVdNM2RkV1EtRUthNkxValBYT2hkVTl1cXdnak41dnI0NUlMb0FWWWl0RTNTd3VpSE9NTGFJSQ?oc=5",
-              "source": "머니투데이"
-            }
-          ],
-          "description": "평양 무인기 작전 관련 일반이적죄로 기소된 윤석열 전 대통령이 2심에서 징역 23년을 선고받았다. 1심 징역 30년에서 7년 줄어든 결과다. 옥중에서는 '국민주권의 날'에 대한 발언과 김건희 여사와의 기도문이 공개되며 추가 주목을 받고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "윤석열, 평양 무인기 작전 2심 징역 23년"
-        },
-        {
-          "rank": 2,
-          "word": "게임",
-          "count": 3,
-          "articles": [
-            {
-              "title": "넥슨ㆍ크래프톤ㆍ스마일게이트ㆍ엔씨ㆍ카카오게임즈ㆍ시프트업ㆍ컴투스ㆍ웹젠ㆍ컴투스홀딩스",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xRGQ2VVc0QTM5UWxZS24zT1JlcTNtcFB6cVNNUm96LVJBSm1fUzRyalVRRWVCT25MT0dLV2NHSWJzdWJCejJOT1Z2Q29NUzF5OGVmR2xtVWlYcDlzaXdsSjIzVFRRcWlaWGNSS0IyOUF1d0k?oc=5",
-              "source": "대한경제"
-            },
-            {
-              "title": "크래프톤, '배틀그라운드'에 5대5 모드 도입",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wMEtYMGZjY1RPZ3NtNjFKcVl5V1A4SUxDeXRuMG0yY3VIWkpSaU5ZN1hYSHNCUEx0LU5zVHdGd1VacDNic251eVZqWnVndC04TXhDZ2lFaU9fRjQ?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "크래프톤, 사후 세계를 모험하는 플랫포머 게임 ‘왈츠앤잼’",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IWTRDSW1nR1RibUFxcW9qSVZiZFVPRWYtak84U3ZmOWcyNmJSdnVJaWQ0VDYyazc5eEFnQVBPMGNyUld0MFlpZUtraFlYVTd4UFFkZUNwdjBFVWRJYWYwWEV2SnU1QmFs?oc=5",
-              "source": "녹색경제신문"
-            }
-          ],
-          "description": "크래프톤이 '배틀그라운드'에 5대5 모드를 새롭게 도입한다고 밝혔다. 아울러 사후 세계를 배경으로 한 플랫포머 신작 '왈츠앤잼'도 공개하며 라인업 확장에 나섰다. 넥슨·엔씨·카카오게임즈·시프트업 등 주요 게임사들도 함께 화제에 오르며 국내 게임 업계 전반이 관심을 끌고 있다.",
-          "headline": "크래프톤, 배그에 5대5 신모드 도입"
-        },
-        {
-          "rank": 3,
-          "word": "마무리",
-          "count": 2,
-          "articles": [
-            {
-              "title": "軍 \"北 핵추진잠수함, 외형은 건조 마무리 단계 추정\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95QUt0c3VEQVJ6Q1R5UnRweVR4azN0a25jaGVsN2xSc1h1UG5sUENLZk5uVTktS20tNWpPQ0o1VEVRUi1xd2tRQ0lsOGFvakMtNl9yLU1WQk5SVWvSAWBBVV95cUxPRTM2WDV1RkwzTk1vYWZKbVlwRl9FYXB6X2N3WW1raDJEdUpuNVVXX01uOGZlcjl4VEV4MGQwa3o1X25Sbll3ZDhTRUdyX2t1dFIwLVN5NW9sNHM3VDFFOE0?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "북 핵잠 외형 건조 ‘마무리’ 평가…“조기 전력화한 듯 기만 가능성” – RFA 자유아시아방송",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTzItOEYtdHpTY1hELWprT3lZQ2FvV0dhNWtqTERCVTJwbmdHbmlyalVSMy1UUVJJTUlfbjVMcmc2RVNqcDdIaEJ0YTNNSlREanVOaFVoYXdJX25zU1YtQkJ0ZjJLYUhUbUdXLUJSZW1wR3B2bk5kdWUzVG45YTBuTmNEVXpPcDct?oc=5",
-              "source": "Radio Free Asia"
-            },
-            {
-              "title": "“북 핵잠, 외형은 건조 마무리 단계 추정”…군, 첫 공식 언급",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Cb2JxaEdrZTVzaVhVZDFqV212V1NkNVp1dkRLY1FwU3BPSWkxa3htTnVrUk50Yl9QUV8xZDlSV2ZqazdlWmVIOUFXbXB1TXR4dFlOU3FnNXFuNFdmRlc0VWVSTllBNElWc0dSejRabkI0b3BT?oc=5",
-              "source": "한겨레"
-            }
-          ],
-          "description": "우리 군이 북한 핵추진잠수함의 외형이 건조 마무리 단계에 이른 것으로 추정된다고 처음 공식 언급했다. 조기 전력화를 통한 기만 가능성도 제기되며 긴장감이 높아지고 있다. 북한의 핵잠수함 개발이 가시적 단계에 접어들었다는 평가가 나오면서 안보 우려가 커지고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "군, 북 핵잠 외형 건조 마무리 단계 첫 공식 확인"
-        },
-        {
-          "rank": 4,
-          "word": "라이카",
-          "count": 2,
-          "articles": [
-            {
-              "title": "라이카, ‘라이카 Q3 43 모노크롬 다니엘 아샴 에디션’ 공개",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OTUkwdEJrdTYzdm9SRmoxeTZXUVNzYnVEMENUR3c4QnFubkZiVHM1eDI1bmRiZjlMYVZqek5kWU9pZE9iM2dLdVVEYk12M2RfREZzUTBMYUJHZXJzZjNjeHlvT053azc3cktad1daaUJKc09kWUJoSlN2MmFYQQ?oc=5",
-              "source": "아이즈매거진 | eyesmag"
-            },
-            {
-              "title": "라이카, 다니엘 아샴 에디션·'라이카 Q3 43 모노크롬' 출시",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vVEI2QWIzXzlKbVhIZ1NhZW9xeXU1U0ZJcHU5TlUtQnVLQ1FKUTc5aTVoTHYyNlRYYVN3czBIVEdyMVhZdzRiOThUYnIzaVBuYTU3el84aDVzQUJR?oc=5",
-              "source": "뉴스핌"
-            },
-            {
-              "title": "라이카 카메라, 999대 한정 다니엘 아샴 에디션·라이카 Q3 43 모노크롬 출시",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kdkItaEw5LUZfM3o0a3pCNk1uTlpPT3Fia0EyN2tSTmNaOXVzelgzYWg2NDhDTm5WMkpaLUlVV3pLNTAtT1pZQ0w0TTNRT1Y5Z3kydnQwWEtFcjdORm9WQmNtVDZpZXR0MHVUOQ?oc=5",
-              "source": "경상일보"
-            }
-          ],
-          "description": "라이카 카메라가 아티스트 다니엘 아샴과 협업한 한정판 에디션과 신모델 '라이카 Q3 43 모노크롬'을 공개했다. 999대 한정 생산으로 희소성을 강조한 이번 컬렉션은 카메라 마니아층과 아트 컬렉터들의 주목을 동시에 받고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "라이카, 다니엘 아샴 에디션 999대 한정 출시"
-        },
-        {
-          "rank": 5,
-          "word": "2심",
-          "count": 1,
-          "articles": [
-            {
-              "title": "'평양무인기 작전' 윤석열 2심 선고…1심 징역 30년",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92bWR6OEszeWJ4MVE0cVZmM0tGby1udTI0RzVmci1rNnNRWDlFdV9tbzhzWUZ2RWZrUUNzS3RBeV9hU1hJaU5TZzFhZ1RfNHlYbnExWV9HTGF1UDjSAWBBVV95cUxNUDh6OU5zd2UzUDMzTUlJMTNpWXEyMXNmVDlfX2pmSmNtYWRoZktWSXU0VW9ra1V4XzRQaUpZU3YxSTVraVBWZEltaDFIc0NmbU92ZDlJNmgzb2NiZXlmSFQ?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "'평양 무인기' 윤석열 잠시 뒤 2심 선고...1심 징역 30년",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nVWpLN3hMN2RqZmgzbXZ0aFk3clRQdHRPTkdwckxSeVJCNzh6enc2MHdrSWhBUTRSXzhKVTZMTmF1ZnRmM2Uxazg4OFNrUzFzclJEVi1aMDdhbzYyQk9Xa05mVW5RWHFTMWtDaERrUQ?oc=5",
-              "source": "YTN"
-            },
-            {
-              "title": "‘평양 무인기 투입’ 윤석열 2심 징역 23년…1심보다 7년 줄어",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubG5wRzBBVW5icTk5SEE4a1JLdDQ0SWR0Ri1TSXZ5amZKcGxXUXZ0YVlRX3pHWmpSMnlOSjkwOUlvVFphN2ZPTjlCVHRlSUJVWjlXMXJRU3ZMd9IBX0FVX3lxTE5uNk95R1h6cmNoRmxVUHRUclluUEphdGxsVWZidUhSeUh6NVpGUE1VcHFENWxhU0ZwcWo4V21FcnMzT1RNNE5Zd1ROMGZIMzhCcFJCX2d0aVBUWGdsb1dF?oc=5",
+              "title": "윤석열 정부 이어 이재명 정부도…‘가석방 없는 무기형’이 흉악범죄 막을 수 있을까",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMaG5FT1FNZ1lld1BEaWNpQm1JNjkteGhUWl9RdzloM3ROeTFZLXpsQjM2OG54NE1KYmdEYzNqcncyVVRTYUI4SWttaTJrSWdtM1I0emdWeVJuQdIBX0FVX3lxTE0xTzNDak1nYkRkMGxrRFVCVG5KUEdSaXZzc1FaMDdyYlE4bXhSQThvQmRSU0FmdWNvREVhOTF6WVBWZjNSUXRIRWt6Z1FoMVlocGZsZFh5NUNzM1o2cjJF?oc=5",
               "source": "경향신문"
             }
           ],
-          "description": "평양 무인기 투입 사건으로 1심에서 징역 30년을 선고받았던 윤석열 전 대통령에 대해 2심 재판부가 징역 23년을 선고했다. 형량이 7년 감경된 배경과 판단 근거에 관심이 집중되고 있다. 이 사건은 김용현 전 국방부 장관도 함께 기소된 사안으로, 2심 결과가 향후 재판 흐름에도 영향을 미칠 것으로 보인다. 오늘 처음 등장한 키워드다.",
-          "headline": "윤석열 평양 무인기 2심, 1심보다 7년 줄어 징역 23년"
+          "description": "'평양 무인기 작전'에 관여한 혐의로 윤석열 전 대통령과 김용현 전 국방장관이 일반이적죄 2심에서 징역 23년을 선고받았다. 재판이 진행되는 가운데 윤 전 대통령은 '국민주권의 날' 제정 소식에 '참 잘 만들었다'며 계엄을 거듭 정당화하는 발언을 내놓아 논란을 더했다. 한편 윤석열 정부에 이어 이재명 정부도 추진 중인 '가석방 없는 무기형' 도입 논의도 함께 주목받고 있다.",
+          "headline": "윤석열, 일반이적죄 2심 징역 23년"
+        },
+        {
+          "rank": 4,
+          "word": "평양",
+          "count": 2,
+          "articles": [
+            {
+              "title": "윤석열 ‘평양 무인기’ 항소심 징역 23년…“북한 도발 유도하려 한 것”",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXZG9GZVFfaWpaT3RlM2wxaFFWZHNLREtxTTdtVEpDVk1JTkhKS0hScDN6b2xNSUF2Q0ZfUkhXX2RhZ1FsaHhGTFV1NjJEbGZXbHhrOTJ0NGtlT1p5cHYxNmw5bXM4OEJBVXAtY1ViT1VGUQ?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "'평양 무인기' 윤석열 항소심 징역 23년으로 감형",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2YkFDcmpmaE85dzNYXy1nNUhXVHpKNGlhNnIxTDRJY0Nabm0wdmpNMG8xS3FLbEx6MlluSHNFc181YkN1dXB3Q1lHOGpqRUpod21BeE0yQk9QdEFleXc?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "아시아탁구선수권 평양 개최 무산…한국도 유치 않기로",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCa1dzaExzOFFJTVlpMk5lck1Qel9lZTllWC1ZcERaeWo5SFgtc2RFYkJhNDVVNm9Md2ZuSGZqWTNRRHFZdmJuX0kyVDdMWEl2Y2JQOEJhTFR5SGdhZXJXbmVnTjV0SGM?oc=5",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "description": "윤석열 전 대통령의 평양 무인기 작전 관련 항소심에서 1심 징역 30년보다 7년 줄어든 징역 23년이 선고됐다. 재판부는 북한 도발을 유도하려 한 의도를 인정했다. 한편 아시아탁구선수권대회의 평양 개최가 무산됐고, 한국도 유치 의사가 없다고 밝혀 대회 운영에도 차질이 생겼다. 오늘 처음 등장한 키워드다.",
+          "headline": "윤석열 '평양 무인기' 2심 징역 23년 감형"
+        },
+        {
+          "rank": 5,
+          "word": "징역",
+          "count": 2,
+          "articles": [
+            {
+              "title": "'평양 무인기' 윤석열 2심 징역 23년...\"계엄 목적 인정\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OX2Z4X0htYmhPMndLUHpYNmI2b3hWSUgwaXYtaGVWX3pxWkJ4b3BkWHhBaWNuQUU5ZmdJWHJuYVpPc3dCTGpDQkNuSE1HbXgtcUljSkFkNjF2eF9XZ0E?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "'北무인기 투입' 윤석열, 2심서 징역 30년→23년 감형",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95Uzh2d2tTSDd0QXQwbDk2b3RMVUJvMEl2MWVmLUVwcndQWXk3OXA0eWRwSjY3WG9ob3czMHpFanJUM1NaYXNvbFdIdm80Z3VWbDFyRU9qcGtmMlNwbGpaWtIBeEFVX3lxTE9ybExkTG84OGxEYzJ1NWpqYjladlB2R1J5ZGJoWXJxV2l0WUFXdXNiUi1hNDF0Y3hNbTBGTmFyZGVEV3I4cjN0S0RaR2tTS2ZiS24xa3EyUVlkNTdwaUQ0cWdVcXJSTmpCZGxib0ZJN2Y1dnhMTlNGUw?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "‘평양 무인기’ 윤석열 7년 감형 받았다…2심 징역 23년",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iNGc5ZHljLWR5Ym1xaWFJUENvZFBYbEhXYmxXTUg2UE9YaFFUNzJHSkROQTh4Zk1PWTl0dTY1TVRyaWR5ajhlOWNsaGh1T3htYTlOWEtScjM0UGF5RDFSODZRLWVaQzJwZUljdjlwSm9qdw?oc=5",
+              "source": "한겨레"
+            }
+          ],
+          "description": "평양 무인기 작전 혐의로 기소된 윤석열 전 대통령이 항소심에서 징역 23년을 선고받았다. 1심의 징역 30년에서 7년 감형된 결과로, 재판부는 계엄 목적은 인정하면서도 일부 양형 요소를 달리 판단했다. 오늘 처음 등장한 키워드다.",
+          "headline": "윤석열 2심 징역 23년, 7년 감형"
         }
       ]
     },
     "경제": {
-      "summary": "한국 수출이 사상 최대 1조달러를 돌파한 가운데, 오픈AI 쇼크로 코스피·코스닥이 5%대 급락하고 비트코인도 보안 우려로 폭락했다.",
+      "summary": "미 양자·AI 보안 위협에 비트코인 급락·코스피 사이드카 발동, 中 수출 통제 강화로 삼성·SK 영향권.",
       "keywords": [
         {
           "rank": 1,
           "word": "수출",
-          "count": 4,
+          "count": 3,
           "articles": [
             {
-              "title": "韓수출 새 효자 전력기기..영업익 1조 시대 눈앞",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMb2dsNFdWWnFKLVRvclpsR2wyaU5TT3ZsMU9OY1lPWTg0Y0Jpb1R4c3l4b05oOVpwRXJLd3NVT3ZHbUdOVnMzQVRJYTRfWnZUY2hLQzJSLVg5X2hzb2FLVXlqaHdVa0gxTVFmSdIBckFVX3lxTE1GMUVuTkEwUlZEZkpPWHRTWTFqRHRObkNjVnJpNVZWUk5zTDl0NlZsaW1nWW9tc0RGeDBOeldzVVlRX21FXzFtSnhMNGZ5RExDTGtpczliWmdFcjlxYzFvZktjQnVuRXlYay03Q254djlMUQ?oc=5",
-              "source": "머니투데이"
+              "title": "젠슨 황 여파로 거세지는 中 수출 통제…삼성·SK도 영향권",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XOXNaYWNGdFZZUXY0ZjFpcGVxdGxBT3VyNVNDR2ViOC1US3g2NERFdEtSNkViNFI4ZE1vQ3lvNmRQVzNwdDJ4bzFTN2lXZVA3aURjQ0R3?oc=5",
+              "source": "지디넷코리아"
             },
             {
-              "title": "11월 수출 1216억달러 '사상 최대'…수출 1조달러 시대 열었다(상보)",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aTURXc21NTzVxRFpzN1B4TWI4QXo4WkxoVVMzTDVZemxfT25mWXM0NG9aeGNuLTAxZGxJeWw5MFhEZ3NBTU5qekVnODlrMXQzQlB5Zw?oc=5",
-              "source": "뉴스1"
+              "title": "앨리스 황 우회수출에 日법인 역할 주목…사무실엔 \"취재 거절\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaM1lDWWNHWnp5RTh0MEJncHRjLU9MSXRZdGU1WjlJOXRpN0habmd6bmt0dmowVHc5SFY5VVhJU3lpSUhfT000QjJsVURJdnV6Y09Va1JxQlNhcm_SAWBBVV95cUxPTER1M2RNeFRLVzk2WHBEblJjOUN1TDg0ZklBaTFSUnYwZVFQRDBULUJLcDY2RHdJRzlySDUtam5uS0Vuazh1QUJjalU5eHdmVnZjWUphd0dKd3ZQUDBBa1c?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "수출의 온기가 국민 삶에 스며들수 있게",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3Q3NkQ0k5bXllOG1kNEN5Zi1SNjZiNHI3aHd4eGplTTJNdWRwTTJFUDZES2J2NTctajBPdW9mcVNCd0VIY1pXRkRFSTZvZ1hnUzBQemNyMGpZRk5VYWE5RUM5cHc?oc=5",
-              "source": "대한민국 정책브리핑"
+              "title": "美 상무장관, 17일 상원서 '엔비디아 대중 우회 수출' 비공개 증언",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1teTNlVF95amo5THZfbVZra1VHWEZVcWpuWmJlYUY2ekNwMTlFLWVhaG5WeWQ3Tm9HejZlV2xqUkdnT0NOTjFBT1ZCenZNeERsWFAyWEVMVmd1R1MzbFYzcFVHc21vNFRqdC1vcklSS1U?oc=5",
+              "source": "연합인포맥스"
             }
           ],
-          "description": "11월 수출액이 1216억달러로 사상 최대를 기록하며 한국이 연간 수출 1조달러 시대를 열었다. 전력기기가 반도체에 이어 새로운 수출 효자 품목으로 부상하며 영업이익 1조원 돌파를 눈앞에 두고 있다. 다만 수출 호조의 온기가 내수와 국민 삶 전반으로 고루 퍼지지 못하고 있다는 지적도 함께 제기되고 있다.",
-          "headline": "韓 수출 1조달러 시대 열었다"
+          "description": "젠슨 황 발언 여파로 미국의 대중국 반도체 수출 통제가 한층 거세지면서 삼성전자와 SK하이닉스도 영향권에 들었다는 분석이 나오고 있다. 미 상무장관은 17일 상원에서 엔비디아의 대중 우회 수출 문제를 비공개 증언할 예정이며, 일본 법인을 통한 우회 수출 경로도 주목받고 있다. 미·중 반도체 갈등이 한국 주요 기업의 수출 전략에 직접적인 변수로 작용하는 양상이다.",
+          "headline": "美, 엔비디아 대중 수출 통제 강화…삼성·SK 영향권"
         },
         {
           "rank": 2,
           "word": "보안",
-          "count": 4,
+          "count": 3,
           "articles": [
             {
               "title": "보안 공포에 비트코인 14% 폭락…17년 잠든 지갑도 움직였다",
@@ -170,247 +170,223 @@
               "source": "연합인포맥스"
             },
             {
-              "title": "AI發 암호 위협에 ‘양자컴·보안株’ 강세",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EaTVSYUFIa0JlVWN6MThLTXJnZlpXWWxlai1oY0NGaFRQYkZCaXFrTWhDQXo2WExzZEZ6LU54TFJoZkx0RDg5NzRUdU9YZmZoRGxfTmt4NGZRRnRadDkwZ3ZpUGNZbXk0TlJ3TkxiUWzSAXRBVV95cUxOWkV5SElLMkFGN3BJN3pfTVVMRkpJN3hLZjk0eXRfTERpY3MyZXlNaTA3RzdibGU3dmdVTnhScEJ3Z0lxUi1NLWVlQXBGQ1VUTGlUUlVXb1duZmw1N2RpQ3dvU0dJbGx4cW43QkN1ajlLVk1QbA?oc=5",
-              "source": "IT조선"
-            },
-            {
-              "title": "보안 공포에 흔들리는 비트코인…\"매도하거나 새 주소로 대피\"",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0QmY2aEUxdHZ4LTM4VUJmLXdzb3hRUFRsZk5YTXVCX2RvM3dPd2R6SFJNamVUeWtINEM1SkNYdi0ydnZJLVp5b3Z1YW50dzFKdnI3MkdQT3BDSXF1Q0s1eXFGT25SRVV5TmhmR3pCMTBzMXc?oc=5",
-              "source": "마켓인"
-            }
-          ],
-          "description": "AI 발(發) 암호 위협을 둘러싼 보안 공포가 확산되며 비트코인이 하루 만에 14% 폭락했다. 17년간 잠들어 있던 비트코인 지갑까지 움직이는 이례적 현상이 나타나고, 전문가들은 보유자들에게 매도하거나 새 주소로 자산을 옮길 것을 권고하고 있다. 양자컴퓨터 관련 기업과 보안주는 오히려 강세를 보였다. 오늘 처음 등장한 키워드다.",
-          "headline": "보안 공포에 비트코인 14% 폭락"
-        },
-        {
-          "rank": 3,
-          "word": "코스닥",
-          "count": 3,
-          "articles": [
-            {
-              "title": "‘오픈AI 쇼크’에 코스피·코스닥 나란히 5%대 하락 마감",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVpTNFVHdFJzSkJnRVVuTnM3TEc1ZVpqX3JaamMtUHp1SlZJUkZRcU1DLTAzUTBla183RmhZaXZIbzNqWUg2NFRBSnV2V01YSXk1WXVYLTI5QlEzNlRBV05veTRyMEc0VUdIWGRVdjdVX3ZJZzdhbFFxd3IxTmVHbg?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "코스닥 장중 5% 가까이 하락…매도 사이드카 발동",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZFVnd1MyVjRfZ00zWUhCeVItQnh5QUJmWUVGSUQ4RWp3bU9wNTN5clBRMzVBNmJQMmp2a25pS2dGQmlDOVl1WUl1Ry1kX1hpcmdiQng0Vmt1TG8ydUJweU42blU1VDYzY2xLaGc4N0Z4S2ZTLXpCZ1h2LVNRaG4wbg?oc=5",
-              "source": "이데일리"
-            },
-            {
-              "title": "코스피, 5.01% 내린 5241.55…코스닥은 711.39",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa25xRkJCdllxOGFmbC1wRTlqd0hiYnRKcUNlR0tGaWVHOXJ1Qy1ISm9uQXFlQ2huSVBxdTVuVWFUbTZmRDlmTGdZVnpPUmFldTJURFVIZG8zWHBaaHAtVEplVXA4SFlwX1F4a1N2V2dhQ19FVGxDemQ5OElTcWx1dw?oc=5",
-              "source": "이데일리"
-            }
-          ],
-          "description": "'오픈AI 쇼크'가 국내 증시를 강타하며 코스닥이 장중 5% 가까이 급락하고 매도 사이드카가 발동됐다. 코스닥 지수는 711.39로 마감했으며, 코스피도 5.01% 내린 5241.55를 기록하며 나란히 5%대 하락으로 거래를 마쳤다. 오늘 처음 등장한 키워드다.",
-          "headline": "코스닥, 5%대 급락·사이드카 발동"
-        },
-        {
-          "rank": 4,
-          "word": "판매",
-          "count": 3,
-          "articles": [
-            {
-              "title": "무신고 소분·판매한 과·채가공품 회수 조치",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rcEtoR1NKU0dVRmZqY3BHcVhrdlQxV0hzTHBWeUdTNW40N05pc19ZdFEzVXlOSGYyRG51Y3ZUYVNwSU9weUJvN1l6SjE5QklyRkRfMEc2NkVfMGdmcWNoN19R?oc=5",
-              "source": "서울Pn"
-            },
-            {
-              "title": "\"안성의 매력을 상품으로\"…관광굿즈 판매업체 모집",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPS1pGcGZXSlVaVncyOGVpMmN3T1RTQ3VXd2RsbnJ4U3RvdXhWUm5tZDViWkIxMWp4bGdwMVEtaHRDT3N1dUNuRU15VnZBVDhKYm80WTQ1em81UlFIakFGONIBeEFVX3lxTE85d3BleUhxZWNIS0pYS1ZJYUVpZFV3M1ZHZDE5VVA3QlhLeTdwR2FXejRhSVlnTDlxTHJmQ21oNFl1cmFRLTZ4Q1J3bWh4TEViYlNBSk5kWHJieEsxZTQ5eW5VV1FIdUUtVDVadV9wM3d2WGNqcGw5Rg?oc=5",
-              "source": "뉴시스"
-            },
-            {
-              "title": "박보검 또 경고 \"항공편·숙소 정보 판매 금지~\" [앵커리포트]",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiR0ZBRUpFZW9kSElYRjdZaEZiRW4tYnp1T1FGaHAtRzhEb0NwSUpQN0pqS2lTRkhNZ0RBNlkzS2U0YUZfR2wyVi0wWlFVd0VMaFdpZlNtVTZtQTNoQXc?oc=5",
-              "source": "YTN"
-            }
-          ],
-          "description": "배우 박보검 측이 팬들에게 항공편·숙소 정보 판매를 금지해달라는 경고를 재차 내놓아 화제다. 한편 무신고 소분·판매된 과·채가공품에 대한 회수 조치가 내려지는 등 불법 판매 관련 소식도 이어졌다. 오늘 처음 등장한 키워드다.",
-          "headline": "박보검, 항공편·숙소 정보 판매 경고"
-        },
-        {
-          "rank": 5,
-          "word": "테슬라",
-          "count": 3,
-          "articles": [
-            {
-              "title": "테슬라, 메모리 대역폭 문제로 'AI4.5' 폐기...자율주행 전략 차질",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kYlM2OHVLeVVZYkFFc1JWY0pGYWU1YnpqTTBkX2dYMWNMVnpJbkc3WDU5TjNuU2Q0bUk3dVRoYWUtMFdObmNXLU1YdnV5M0RPMlhodU03djU0T3dYOThWUktTU2VWczA4UHc?oc=5",
-              "source": "AI타임스"
-            },
-            {
-              "title": "테슬라, 차세대 FSD칩 폐기…대역폭에 발목",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZWNlaXl6S0FLM1ByM1pKMUp3VzFKMEw2QWQwNWxHVnd0RHlBa1RvOVNWbDFPTUgtX2F1MzFQNkFRWGFWYjFJeTFnLWVlcWlpSnlEUU1CS1NtTk3SAWBBVV95cUxNeXpMNkZtWVQybGhrNzhkVFVKQ2RLSEZVZTJDanQ4eVUxbnlfUWVOc3hEUHRqX3dZeENuSVpCSTl0cGN4SHNsT3dINTM5SldSXzlROC1hZWlkQVNWU1NXTDg?oc=5",
+              "title": "비트코인 5만달러선까지 추락…美 양자·AI 보안경고에 시장공포",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HZFBxN19tbWZick9HTWFSdndmTURzNUwzeWdEa0ZwMDZvTnhoX1NiblQ0TkFNTmM4VDN5OWdmcldlVkRvLTFwazFzUHpxVDVhSDEwYmV6UHRfak3SAWBBVV95cUxQeHNEQVJCMmNmbWJNc18zeGtfd05Bd05ZUFdoNkZVNld4ZzdxV1dDY1NpZWV4X2dsbHdnclREd3dZQ3l6OTY2VEFJYzh4QVJfQkRtSmtkZVNtdFpDUlhJVzY?oc=5",
               "source": "연합뉴스"
             },
             {
-              "title": "테슬라, 차량용 AI4.5 개발 중단…AI5·AI6 저전력 검토",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRU2xWVWpMbGJJejVQWlpoMFlkTTBpWkV5WU1BcmI1d0JPVjJwUWtzUnBtVlFGU0NiT1VCb2lyVE5GdG5RakZhN3ZlcGV4VDVYbEJ3MTF1MVVCa1RwbkdMQdIBeEFVX3lxTE9URnZKcDZYdVR3SGo0WUcwaVVBQkJMeTJ0N3A1Q3FUOFZQUDJva2hvYkhJaTBLb1dXYVdMejVZNUc2UGFyYlFZVnpkNWdnOUdQNGdTTXVlSEZ3SnAzN2FPOV9HcHBkT0ZIclA0VXdNUjFnT2JrcHd1Yg?oc=5",
-              "source": "뉴시스"
+              "title": "AI發 암호 위협에 ‘양자컴·보안株’ 강세",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EaTVSYUFIa0JlVWN6MThLTXJnZlpXWWxlai1oY0NGaFRQYkZCaXFrTWhDQXo2WExzZEZ6LU54TFJoZkx0RDg5NzRUdU9YZmZoRGxfTmt4NGZRRnRadDkwZ3ZpUGNZbXk0TlJ3TkxiUWzSAXRBVV95cUxOWkV5SElLMkFGN3BJN3pfTVVMRkpJN3hLZjk0eXRfTERpY3MyZXlNaTA3RzdibGU3dmdVTnhScEJ3Z0lxUi1NLWVlQXBGQ1VUTGlUUlVXb1duZmw1N2RpQ3dvU0dJbGx4cW43QkN1ajlLVk1QbA?oc=5",
+              "source": "IT조선"
             }
           ],
-          "description": "테슬라가 메모리 대역폭 문제를 이유로 차세대 자율주행 칩 'AI4.5' 개발을 전면 중단했다. 자율주행 고도화를 위한 핵심 칩 개발이 좌초되면서 테슬라의 FSD(완전자율주행) 전략에 차질이 불가피해졌다. 테슬라는 AI4.5 대신 저전력 설계를 적용한 AI5·AI6 개발 검토에 나선 것으로 알려졌다. 오늘 처음 등장한 키워드다.",
-          "headline": "테슬라, 차세대 AI4.5 칩 개발 중단"
+          "description": "미국의 AI·양자컴퓨팅 보안 경고가 잇따르면서 비트코인이 하루 만에 14% 폭락하고 5만 달러 선 아래까지 추락했다. AI가 현행 암호체계를 위협할 수 있다는 공포가 코인 시장 전반의 패닉 매도로 이어진 것으로, 17년간 움직이지 않던 오래된 비트코인 지갑까지 활동을 재개한 것으로 전해졌다. 반면 양자컴퓨터·보안 관련 주식은 이번 사태를 계기로 강세를 보였다.",
+          "headline": "AI·양자 보안 경고에 비트코인 14% 폭락"
+        },
+        {
+          "rank": 3,
+          "word": "양자",
+          "count": 2,
+          "articles": [
+            {
+              "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNdzd5d0pjX3h5Z01FcklCXzV2OWJhWmxZbEF5NUUzeExHQTlfRHZQcEdnbWlLcXVOT2V0S1BFbV84ZnpLN09LblNiLVlSekRKcUx2TlNjbERlNWJBLVNyNDczcTgyQzkyU1Nv?oc=5",
+              "source": "보안뉴스"
+            },
+            {
+              "title": "AI·양자컴 공포에...코인시장 패닉",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhZWlEYnFHNXJ4Z0EwVGVGSzZ6WlRORlJfbW9US1hYVWtqQklyU2lEQkh6Vkdnenp4dDVUWDJacElUdFMzcnM3S0N3Z1QyXzRNRkHSAVNBVV95cUxNLTVxdUxPcEl3N3h5RXF6Zl9IS1B3YWMxWmtPQXJ6VnNMbTgyNlI0N1NDNDdsOW5ENXlla2hKSzVERUplVEVqMFVrZmFXUmx2UWpxYw?oc=5",
+              "source": "서울경제"
+            },
+            {
+              "title": "佛 양자컴퓨터 기업 콴델라, 한국서 ‘대량 생산 파트너’ 찾는다",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HTWk4VmZRTE5DODdSeTIxWEpVS25pMDRKeXpTMm5tZmVjQUNZOTZvOGQ5OFJUZXNSM3RIYXdlUXY5YlJibDFBOEFJbDJMbTZtdTFCM1J6WkJ5NFZBM2dRVWFaUE5obnRaSHBlQW80Y9IBZkFVX3lxTE1WTDVOZjl0aklVWGk0SWJhb1ZnQlNRRGZIUGtVMGJiaVczRkdHOHlyLXF4T0pZS280VDM4V3p6bV9uZmNxd21lYkV1dEM2TEVBcERsYmxhS1RFaVgyX2Y4S2FWN2ZHQQ?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "미국 국가안보국(NSA)이 양자컴퓨터의 암호 해독 위협에 대비해 국가안보시스템 운영자와 납품업체에 양자내성암호(기존 양자컴퓨터로도 풀기 어려운 차세대 암호 방식)로의 전환을 서두를 것을 공식 권고했다. 이 발언이 AI·양자컴 공포를 증폭시키며 코인 시장 패닉의 직접적인 도화선이 됐다. 한편 프랑스 양자컴퓨터 기업 콴델라는 한국에서 대량 생산 파트너를 물색 중인 것으로 알려져 관련 산업 동향도 주목받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "미 NSA, 양자내성암호 전환 긴급 권고"
+        },
+        {
+          "rank": 4,
+          "word": "코스피",
+          "count": 2,
+          "articles": [
+            {
+              "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "국고채 금리 하락 전환…코스피 급락속 위험회피(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aRkJvblIyRmpJU1ZiQ0NCbXpVSXJfNXJBdUZGOXU3TnMwaXdoYndsQ25sRUZnR3RFN2gwTHdxOUlqa0JYZnlxOVptbDF2TEd3LWpCYXFUV0dSRVE?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피, 상승세 주춤...5천5백 선에서 보합세",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xQlBKRTFBTG9nUDFVSmJYNC1xT1IxM0FUd01RM1hNV2h2NkY2c1gzSzVmNFdJZURyNDZHd3JvdnJvVEQ3Vmh2N05BSkNLZks3YURUNUF1djk2QlRmc2c?oc=5",
+              "source": "YTN"
+            }
+          ],
+          "description": "오픈AI발 충격이 국내 증시를 강타하면서 코스피와 코스닥이 동시에 매도 사이드카를 발동하는 급락 장세가 연출됐다. 국고채 금리는 위험 회피 심리 확산으로 하락 전환했으며, 이후 코스피는 5,500선 부근에서 보합세를 보이며 낙폭을 일부 회복했다. AI 기업발 불확실성이 국내 증시 변동성을 키우는 주요 변수로 작용하고 있다.",
+          "headline": "오픈AI발 충격에 코스피·코스닥 매도 사이드카"
+        },
+        {
+          "rank": 5,
+          "word": "암호",
+          "count": 2,
+          "articles": [
+            {
+              "title": "AI발 암호 위협에 긴장한 주요국…양자내성암호 전환 촉구",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05Y3FBYm5pYzVpVjZHQ2Jpd3JDV0RWNGVOZFZ3Y2RRUWRQVkV3RktBTERKNEJoV2pVbkRVNXc4OEN2dGZxaFdqcVVzSmR3UQ?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "\"AI, 코인 암호체계 보안 위협\" 우려에…비트코인 '11% 급락'",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RTWVBZkh4MUgzaFkxWVhfSmFjZ2Ftdzdob2g0UlFzczlYWGQyUUltS0VJajJvem5MVmEtUWJhemJfMFlmU2tyUERoZTVjdTZSTG1INjFVZUdzaU1SNFR6WHdXSjFZbkFN0gFuQVVfeXFMT3JiNnp1bmZwUDloS21pNnd1SWpXaEhPbXNBUGM0ejhhZW56S000ZGZOT2lBamJkWVh6VTFWbEt3cDc3RW45dHpRSml5MTUtbV83T1hiTTBjUENsdUdUckN1SVBnRTdkQS1QUmk5Q0E?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "‘디지털 금’이 녹는다… AI發 암호해독 공포",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UdDNhZmZYRjZOaU1VUk84RWllX2FPRDYtQmwxQ3JmNHE5TGJEek9yZ2VpUjVsQng0Nml2NG80a2JBTmJjYjhuWE96MV9QQnJwM21ndzAxWHI1akkxRzh5Y3B2Z1JSQlpPb1pDS0J1Y0paa2FhNFHSAWZBVV95cUxQeHlOZ3lUVmxieWcySWJUNnZlcUxoNEYyYWoydC04cV9Oc2N4NEdKNFBCY0g4bk1ESEY3b09MWnJFZmhWZm1tRHVQQllWY1JZYWYtOG8ta2V0RUpqYmtnMGZBeG1TU3c?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "AI가 비트코인 등 암호화폐의 암호체계를 위협할 수 있다는 우려가 급부상하며 비트코인이 11% 이상 급락했다. 미국·유럽 등 주요국은 AI 발(發) 암호 위협에 긴장하며 양자내성암호로의 전환을 촉구하고 나섰고, '디지털 금'으로 불리던 비트코인의 안전자산 위상도 흔들리는 모습이다. 오늘 처음 등장한 키워드다.",
+          "headline": "AI발 암호해독 공포에 비트코인 11% 급락"
         }
       ]
     },
     "연예": {
-      "summary": "BTS '아리랑' 일본 빌보드 연간 1위·서인영 12월 재혼 화보 공개·남경주 제자 성폭행 충격 행적·유수호 전 KBS 캐스터 별세·빽가 코요태 활동 불만 고백",
+      "summary": "러블리즈 진 결혼 발표·남경주 성폭행 사건 탄원 철회·김수현 20개월만에 공식 복귀·BTS 진 기부·래퍼 양홍원 길거리 몸싸움",
       "keywords": [
         {
           "rank": 1,
-          "word": "아리랑",
+          "word": "러블리즈",
           "count": 2,
           "articles": [
             {
-              "title": "BTS ’아리랑’, 일본도 접수…日빌보드 연간 1위",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81S1dvbTdEOU5WT05rYzU0Mi01cVVPSWJFN2dZSzlOWUFfNGJDa2NQeTdKRUdpeTRNSXJMc25GTU5NSDRaSXkwcVI1cG5OQ2pwTUdmbjFkM0tyUjhtdTU1TTVXRG5KbXc?oc=5",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "BTS 월드투어 '아리랑', 티켓 누적 매출 1조원 눈앞",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GOHdKeElBbFpxMlZMODFyRkttdGkxYW42R3dLX2w3M0c3enV2QWRtYmo2ekp4SXNQbkZpVFdFdW13Y0lxN1djV3JPZGdVQlB4UjJkeXJ4bUJWdHfSAWBBVV95cUxPQ09YMTVQazNXczk0STVKOXdaaTZ5LWdiZzNid1E0QXY4MExNd292a2Fpb0JiUzNTd1pZUW8wRzlCbTlJUFQxWWdUOWVkMTlKRHF1WUxVeTVZdG1jSjBJSUw?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "BTS 월드투어 ‘아리랑’ 티켓 매출 7억5580만달러…방콕 공연 돌입",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56Q2VWT2hFa2xZQUNQU1VCOXBrWEVlb1hZbEtVTThGZ2hJMDlMZDRpRVVKU0FVTE42eGkyX2liTXZEWW41NkdlbUdBeTZqMUs0WEpoSDlhbGhtSkV1RWNpVmFpZll5UQ?oc=5",
-              "source": "제민일보"
-            }
-          ],
-          "description": "BTS 월드투어 '아리랑'이 티켓 누적 매출 7억5580만 달러를 기록하며 1조원 돌파를 눈앞에 뒀다. 현재 방콕 공연이 진행 중이며, 일본에서도 빌보드 연간 1위를 차지하는 등 아시아 전역에서 흥행 돌풍을 이어가고 있다. 오늘 처음 트렌드 키워드로 등장했다.",
-          "headline": "BTS 월드투어 '아리랑', 티켓 매출 1조원 눈앞"
-        },
-        {
-          "rank": 2,
-          "word": "서인영",
-          "count": 2,
-          "articles": [
-            {
-              "title": "서인영, 2000만원 드레스 입다가 터져...\"사고야, 사고\" 비명",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TTVJDSk93c2xEa1R1clVTQzJGenJQSXZ1WEw3U0RtTWZBeVI5R0tfOEdEajhvNmVkR2pjX2ZQT2M3b1dGVEFGVF9qM1BRLU9OUThIRG9Zem9sdjR1SG45ekt5RmFFcGtha2RZdi1UeS02LWc?oc=5",
+              "title": "러블리즈 진, 깜짝 결혼 발표…\"남편은 비연예인\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82R2o5aEpfOFBzbHVIUy1pTFpwTFJ3Z0FJdHZfeDA2MTRmbl9odDNGcGFITjdONENaaVlPR1RuOEU5SjdoNkNoZ2tWTGVjT0tOY19qVzNkbVBwakJpZmVWdVJtTHR1RlZWcGFTd1RfTUNWb03SAXhBVV95cUxOZGRqa1FqS0dlZ0ttSHAyNkV0TU93OEluRVlTXzN2aVc3ZmJjdXJpbjVGT2twLWdfME9FNEx1UGI4ZzZ3dmI0Z3NlM0d1Q3o3ZGxub2R6RVF3Zlcyems4SEJYVnlJc21LcWlRSEFmejNyUTRLejAza0U?oc=5",
               "source": "머니투데이"
             },
             {
-              "title": "‘12월 재혼’ 서인영, 훤칠한 예비 신랑과 웨딩 화보 공개…청순 그 자체",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zZ3A4SDhLS2pMdy1qOXlvWnZ6Qk5DbW9fNlJJRXNob25jREF4T1pDUUNyVU5IYXpMWXBiUEhNTHotSWxUd0treUFHZTVFdW13ek1IRnBURmpuTG56NndRbXBQNnFYSGQ3VTluWUQxNXhVeDhfRHhXQlNPeHR0UdIBZkFVX3lxTFBQZGt4UGhrSnZzb0gzbktEdFFBVmNkNTk3THZuaDh1MXlMTEYzazE4Y2FtNXl0VDdiNWFZZjlWWDBvcnBleWtneDNGZmtLaFhtQUtEcl9YNWhZS0lQbkw4YnYycjdxdw?oc=5",
-              "source": "동아일보"
-            },
-            {
-              "title": "리센느 원이, 걸그룹 선배 효연·서인영도 제쳤다…유튜브 올해 韓 인기 크리에이터 1위",
-              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPME1RdXlKZzU1OTdscnNjSEtQVDNURk50TGFvRVZQSm92LVBFb2JmZkVqeEFTeHdNT1NBTHQtM3Rzd19DbmpKdHJVcGdxQWhQeF96cl8ycndIMFJHeTNHQnh6NjlNSVBjdkg5bHNRaVhtUVY2Y1ZvUUZRN2F0Q212d1dlY0tSMTFvS3VLWGIxM3dYdDDSAacBQVVfeXFMTlFHVGhIMzJjY0NSSmlmMXJiLTd3Ql90c3pRTWVNOWNaN2hfM2NLcmR4bGJsQld3UkpuYS1wWkNnUENJTTNVX202VVJBMEhSQ0RUZXFmbk95bGFfNF9DME84VTJvTDdURldSU1JrWTc5RU9nT3lMRHB1RVVxSzQwNGF0UnNETHFEa2IxTjlWNFJKbmNLSjJZVXFsemktRmlxQlE1QVE3NlE?oc=5",
-              "source": "Chosunbiz"
-            }
-          ],
-          "description": "서인영이 12월 재혼을 앞두고 예비 신랑과 함께한 웨딩 화보를 공개해 화제다. 2000만원짜리 드레스를 입던 중 옷이 터지는 돌발 상황도 웃음을 자아냈다. 한편 같은 날 유튜브가 발표한 올해 한국 인기 크리에이터 순위에서 리센느 원이가 효연·서인영 등 걸그룹 선배들을 제치고 1위에 올랐다는 소식도 함께 전해졌다.",
-          "headline": "서인영, 12월 재혼 앞두고 웨딩 화보 공개"
-        },
-        {
-          "rank": 3,
-          "word": "남경주 파묘",
-          "count": 1,
-          "articles": [
-            {
-              "title": "'제자 성폭행' 남경주, 학창 시절 파묘…\"시한부라 속이고 접근\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rRXV2NFJUMXBzaFo1RXpGcEV4d1lKTTVEQnVTR3Nac3VfNTBaTHNxY3V0NnN2bVNIVVNFajZETlpiN0pKWEhBZHpuaFFYY3RobGdQMnVZakU5R252U1F6RdIBeEFVX3lxTFBQTTZwMWt2ajVLbTVaTnhfVXg1dDYzTHoyTEROSzFITlNuaGkxLXo0b2NnZUJIVkJpZDUybDBxZ3RMM0pZVFgzRUxiOVc0UmZFMHFjTFRKZDlRLTBLcmhfVG9GZDlMb09fX1NiQ29XWlJnWTRsNUFFNg?oc=5",
-              "source": "뉴시스"
-            },
-            {
-              "title": "'제자 성폭행' 남경주, 충격 행적 파묘…\"시한부인 척 여학생들에 접근\"[이슈S]",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02cEc3X19XQ2REVGc0LWhhLWtzMWhtTE1RbnFCUG9xa3NXX2tfRG1yQzlWeG9GR245VkNDeTc5aXdObHQ3a3hUMHFOVDdWSFVNVV9uc08yU0V5ZjE2SUxCVkJKTDFSREJiako1akRQTGo?oc=5",
-              "source": "SPOTV NEWS"
-            },
-            {
-              "title": "남경주, “女팬 차몰고 쫓아가 가로막고 연락처 달라고” 파묘‥주인공은 ‘탄원서 제출한 아내’",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nYWprcDRmVUFvendURUE5aW1SMWRSZFFnSGJHdzBrU2FMNHpqZTQ0emtxeGtCU1Z5QkxnQ185bEVMN1lzZXZWaWpqdTJ5VTdoZ3BBWXFhbVNxZURVXy1jRndtdm00dlU1?oc=5",
-              "source": "뉴스엔"
-            }
-          ],
-          "description": "제자 성폭행 혐의를 받는 배우 남경주의 과거 충격 행적이 잇따라 드러나고 있다. '시한부'라며 여학생들에게 접근했다는 주장과 함께, 여성 팬을 차로 쫓아가 연락처를 요구한 사건의 당사자가 탄원서를 제출한 그의 아내였다는 폭로까지 나왔다. 오늘 처음 트렌드 키워드로 등장하며 큰 주목을 받고 있다.",
-          "headline": "제자 성폭행 남경주, 학창 시절 충격 행적 추가 폭로"
-        },
-        {
-          "rank": 4,
-          "word": "유수호",
-          "count": 1,
-          "articles": [
-            {
-              "title": "하일성과 야구 중계 콤비…유수호 전 KBS 캐스터 별세",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yUG1jUmd6V3IxZFhXMDlTRUJvOGduYVp6NnREUGlUTVN2aS1tUE4tMFp1SVcyeHJqSU4xeU5KSHp5Q2lTMl9hZWdpLUNBY3YtWXRVMElidzdZQdIBX0FVX3lxTE0zejI1bElJSmdFU2dPNmt2VklaMzZ5R2VfdXl4NHpuSkt1RkxMeHMyejY2ZndDY0VmTkRPaHRnU3MzM2pqaWhBUDhLQi11SlJDWlBacUZaZHc2QkhZeDJn?oc=5",
-              "source": "경향신문"
-            },
-            {
-              "title": "‘스포츠 중계 한 획’ 유수호 전 KBS 캐스터 별세…고 하일성·오관영과 호흡 친숙한 목소리 남겨",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNWWtjZU9mRXdnNVBJZks3TWZjOEt5NVlWZk9jUjZGZzkyWC13UUlRWURuSkN6WHVsbFJ1dFU3UlFMRmk5Q0NXRnc3WW1oeGk0Q2pxOFFpNjFQUk1tUlpkcFN5b1RaYmM?oc=5",
-              "source": "강원도민일보"
-            },
-            {
-              "title": "“세컨 오바”..유수호 전 KBS 스포츠캐스터 별세, 뒤늦게 알려진 비보",
-              "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE81TjRGMy1sQTZVY3NQcE9GWjNDYUtZMU9lQVcxazRHMEFwMG5pTGlXaDhKLUdXOFZsb3V1ZkR6bXotUQ?oc=5",
-              "source": "브레이크뉴스"
-            }
-          ],
-          "description": "하일성·오관영과 함께 KBS 스포츠 중계의 한 획을 그은 유수호 전 캐스터가 별세했다는 소식이 뒤늦게 알려졌다. '세컨 오바' 등 특유의 중계 표현으로 많은 스포츠 팬에게 친숙한 목소리를 남긴 인물로, 그의 비보에 추모 물결이 이어지고 있다. 오늘 처음 트렌드 키워드로 등장했다.",
-          "headline": "유수호 전 KBS 캐스터 별세"
-        },
-        {
-          "rank": 5,
-          "word": "코요태",
-          "count": 1,
-          "articles": [
-            {
-              "title": "빽가 \"코요태 29살 때까지 하기 싫었다, 돈 때문에…\" [맛녀석]",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9STUY1bHlHOTdtOURmbHdibGhnYlMyNmRULUxwQmpRdUtCSGNpZW1uMHYxQy1JSWpqYWJtOE9BY25JWEVDUEFscFFTQ1N2Ulc0UEVBSFRheVpzbHlXSlVHcnpFc3dkQQ?oc=5",
+              "title": "러블리즈 진, 유지애와 불화설 일축하더니…깜짝 결혼 발표 \"남편은 비연예인\" [전문]",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzUnUwSEkwMWhPV0E1aklUVmxYN2lmcHB0YV9YUldmWThEek9lRUh0dVlGLVMxRlFib2xBbGF4MjdmMVZKdjRybFlJRklMZzFTTmg2WXI4N0h4cExIanI0Rw?oc=5",
               "source": "마이데일리"
             },
             {
-              "title": "빽가 코요태 탈퇴 작심 발언 “억지로 행사 무대…금융치료♥”",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PQXl1cUpsX0pCeDNrUlFpREZ6Zm9VZ1JheHdZV1pyZEdjT01lWENQWnBSWnA2amtPT3A1ckQzRFFfVWRWSGhiT1BaY0dsRVdicllCdHkxREdiczZQdTNXZ0I4R3Q3MjNGUXQzWnl3?oc=5",
-              "source": "스포츠동아"
-            },
-            {
-              "title": "빽가, 코요태 탈퇴 결심 이유…“하기 싫은데 돈 때문에 참았다”",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HeW1oSDF2NEo2WVN1YXkzR2h0YUlnYVpjMVlYRGRFcXc5cVMzREF2aEc2UWFNTS05eVlTQjllbVk5S0xTODRjMVlIekZ5QUJTQkdDZ2RUZFFFdWdyME8wSDZpeThDbzRRdEHSAW5BVV95cUxQVFZVODRJOXc3YUVBVWZqOHJ3TDlWblBXeHRid1ZYUVBYU2FacnV3VjRmTTNzVm1MdHVaT0U2eEQyWjJLc0tsLUk0MEg4UWRJUEVnQy1YaTY2MjkzSWVmMnh5N1JoVm8wdHZlc1JRQQ?oc=5",
-              "source": "앳스타일"
+              "title": "러블리즈 진, 비연예인과 결혼 발표…\"평생 함께하고픈 사람\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tc0Y1U1FnR0xHN1VUcnN3UHR6Nm5zZHRZUEg1ZUp0STZzNEd5ZlBLVlNyVGJ5VTNpb1U0bDNFcGFaazR6ZlhGN1hVRktzWnZtR0gwTThncjJJYVnSAWBBVV95cUxQeHpPbTNnVDlsY3NseThTNmN4VlAxZXRMR285RGdURXNRRmxhWWZJUG5hUWM0QXlCUFZBejBXY25nOERlQVZ5ZGZnVVVxMWRGZkRNRk9wWE5GeGRTM1Z1TUg?oc=5",
+              "source": "연합뉴스"
             }
           ],
-          "description": "코요태 멤버 빽가가 '29살 때까지 그룹 활동이 하기 싫었고, 돈 때문에 참으며 억지로 행사 무대에 올랐다'고 솔직하게 털어놓아 화제다. '금융치료'를 언급하며 탈퇴 결심 배경을 밝힌 이번 발언은 방송 프로그램에서 나온 것으로, 그룹 활동 당시의 복잡한 심경을 가감 없이 드러냈다. 오늘 처음 트렌드 키워드로 등장했다.",
-          "headline": "빽가, 코요태 탈퇴 결심 이유 작심 발언"
+          "description": "그룹 러블리즈 출신 진이 비연예인과의 결혼을 깜짝 발표해 화제다. 진은 직접 \"평생 함께하고픈 사람\"이라며 남편이 비연예인임을 밝혔다. 최근 멤버 유지애와의 불화설이 돌았으나 이를 일축한 직후 나온 결혼 소식이어서 더욱 주목받고 있다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "러블리즈 진, 비연예인과 깜짝 결혼"
+        },
+        {
+          "rank": 2,
+          "word": "남경주",
+          "count": 1,
+          "articles": [
+            {
+              "title": "송승환·유준상, '제자 성폭행' 남경주 탄원 철회서 제출",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NTnkyRWhlVHRxdTJqNjFLZEhLaVFrcjZsc1o3UEFGaXEyNXBmajg2dl9fc3Q0aVIzYU83QUl2UTFocndsYlpXeWV4MGI5aTM0SGdiTi1DZmR0OThnR29QbGxwZ051LVdjZTYwdHQteG9TNlHSAXhBVV95cUxPak52QWhLTE9WRWJfZWxoeHlPN01yVHhORHdIUkMwWGhkZkduczRtUHZHMGR6bGN1RXRxNHpfZHNDcUZ3R21WbUUzdUQzMVZBTE80RVRjcGNnMVczTWhVZ1RMUG1oVndHR1FEb2loSXdmT0RPcEgxcTk?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "‘남경주 성폭행’ 선처 호소한 친형 남경읍…“콩가루 집안” 악플 폭탄",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkclB4bHZ6N3dyNXlGdWNpLXc4ekU0QTBpVzBYXzBsWDk3dF9Bd1RFSFNWMVJza2lQWlVPbW04cnNQSGRTWTAtVkU1bHJwcDM2Zjk1Y2FR?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "성관계 거부에도...남경주가 떠올린 그날 \"에로틱, 제자가 오해하게 해\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sdFZKMnRvbmcwYlh1RWVJWlZSSU04MUFQTVZwMHBZVWxHd3V1dGlvQkdPNFEwdVk1MTdFRmhneVRQRGZLSnlBNmxxQlA3Sk05SXpadUNJdV9Ba3NqTTFoZTlUeUp1NGUwb1lwTFhhaHROcFXSAXhBVV95cUxNeFVySmdvbHZ6UlBaMVBjTG1IcVBBM0JNa19UOVB4cnNWbm82QUFVRWMwemlvQTNNSzVFY2FOZzE5blk3Yzg1RnNDWUFvRkNkVW1jRGRMVXFwdGdpTjJaTGZxallyaXlUMkFZdDhZSVhSX3BCMFZZMkk?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "제자 성폭행 혐의로 재판을 받고 있는 뮤지컬 배우 남경주를 둘러싼 논란이 계속되고 있다. 송승환·유준상 등 연극계 인사들이 제출했던 탄원서를 철회한 사실이 알려졌으며, 친형 남경읍이 선처를 호소하면서 악플 세례를 받는 등 파장이 이어지고 있다. 남경주 본인은 \"제자가 오해하게 했다\"는 취지의 발언을 한 것으로 전해져 추가 논란을 낳고 있다.",
+          "headline": "남경주 탄원 철회·선처 호소 논란"
+        },
+        {
+          "rank": 3,
+          "word": "김수현",
+          "count": 2,
+          "articles": [
+            {
+              "title": "미소 되찾은 김수현…20개월만에 취재진 앞에서 인사",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tc0YxY3c2b1c0TEdOajhfN3EtTFlLRkR6OC1HUUF5RkRiRl9MNUZGLVRqRDZnS0MwdXBMNThESWVDcjUyYlFoOGtMMkItM0NfVzV3T2hfR3RvZktIRzI3X0duQUtROWZZeDM5dW1tY1FRN05SdGfSAWZBVV95cUxOUElVeWN2SlV3QWphbEFIOFVLYncxMEdRcDctUDVtMWhHYjlEYlJXUHlOWEVzQUQyQ19Od082ZUNtWTd0T3phVWVpbW1jWEZDb0ktMUVMczRKOEtBdm53U2pfSDJXemc?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "'김수현 명예훼손' 김세의 보석…SNS에 사건언급 금지 조건(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jempvRTZNMUF3UDA0YVozeVJUcVNubi1wY1hrQW1wT3luMmYwSkJmc1FoRnBOYjVfLWxUSnhwZnJoa0tmVWFCVnFTbG5XRXQ2WXp5V3dtVVg1ZDDSAWBBVV95cUxQX0ZBV2I0SDFLcVhHeTJxRFdUOURHWmctWTRTaGlvUkFxZUowTnpGXzBZbUJVQWJzQS16ZjJxNk80YXAwZmJMMmRMOVhRZ2cxallTbmRvdTlRMkxVUnhDODA?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "김수현, 'AAA 2026' 출격",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DR0tTazdWRkxSdkpNaEdBX2ZMVVpjLTRUalVFXzFLbDg5Zmd1dG1uTmt0eVZaYzF1d0JQbkJYOXRkTGo0bU43Z1Q5UF9TSjVBLVJiSGdQOG8?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "배우 김수현이 약 20개월 만에 취재진 앞에 모습을 드러내며 활동 재개를 알렸다. 'AAA 2026' 출격 소식도 전해지며 본격적인 복귀 행보가 시작됐다. 한편 김수현 명예훼손 혐의로 기소된 김세의 씨가 보석으로 풀려났으며, SNS에서 해당 사건을 언급하지 않는 조건이 붙었다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "김수현, 20개월 만에 공식 활동 재개"
+        },
+        {
+          "rank": 4,
+          "word": "BTS",
+          "count": 1,
+          "articles": [
+            {
+              "title": "BTS 진, 생일 맞아 고려대 안암병원 등 2곳에 1억원씩 기부",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMVkRBMDFJVWMtcEdsMHBjc0s3RlNEVzE5ZlhYYmhDU3prUkszU293MExGd0UtMHY3MmFsXzdrVWprdzhmbVNpYmVXT05KY1hoeFNHcDduWE9FNU5YWGtHNW1aSnktMkZMb2o4Z21IekFtc1RJR0HSAWZBVV95cUxNaUpUZVAyUTFNelhMWHJqR1dCZEZfNnd3RUhoTnNpQi1yV2tUeWh3LTM0bHF4ZFUybnNHVG9NbnVIZHFFQnl0T25rd3FUVHJ5MmhVMDUwalFxdl85SFgzbTBEc3J4ZkE?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…\"상반기 이어 영광\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVF9QQ0xNSnJyM25PT0tKMXNQSzMyWVIyak5pMFVXaV9QQmxxay15dUM4NDlPWkxNazQ1SUlSSUwzS2g0YTdVQ0pSWDg1NTVuT0RGS1h3bG52OXPSAWBBVV95cUxPbEc2Wm1KWnNMRE5RN3pOaW5HMlg2R0ZicnVob2xGQmgwYldrTG1rRmdNT29rd2N1THBNZVlWdWNvS1FMYUJwVFpKOWM2RzdiNFJjM0NSSk9hZjJrUHFvN2U?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "BTS 월드투어 티켓 매출 1조 원 눈앞",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fUGl5SUF0WDB3cFJNblAtcVE5RC1EVmZDS0NST1dBZ2pPRkxDWXRORGgzTzZTQk83SExmdlNzQWR5d2g5WFBDa1hZN3AtN1U0MEpaRlo5YXM1c2ZvMEFObXp4QU1MWDg?oc=5",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "description": "BTS 월드투어 티켓 매출이 1조 원에 육박한다는 소식이 전해지며 화제를 모으고 있다. 빌보드 재팬 연간차트 '핫 앨범' 부문 정상을 차지하며 상반기에 이어 하반기에도 존재감을 이어가고 있다. 또한 멤버 진은 생일을 맞아 고려대 안암병원을 포함한 2곳에 각 1억 원씩, 총 2억 원을 기부해 훈훈한 소식도 더했다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "BTS 월드투어 티켓 매출 1조 원 눈앞"
+        },
+        {
+          "rank": 5,
+          "word": "양홍원",
+          "count": 1,
+          "articles": [
+            {
+              "title": "래퍼 양홍원, 마포 길거리서 프로듀서와 몸싸움…경찰 출동",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nby14QjhveXd2OXZtNFQ1cjFlNV85VWg4SElfQ2V5REF5ek1RdlZjaXZFYVdxb1A1SU5xRWdZRTFzd0VkdW5Ecl9rbTB6Tm53M1lmbjZiWWxHNlnSAWBBVV95cUxNd2EzQlY4OFN0NGczVmdIVGF5YTc1Q1VCUjlfVlk2dHlHbDNaeHQ5MHM4NXRPSDBxSnljTnI2aWVMNVg1U3JoSjJoTDlSV3lXSWNiYV9pZm5HVWh5NnBtaHE?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "래퍼 양홍원, 상의 벗고 길거리서 난투극…‘제자 성폭행’ 남경주 1심 징역 1년6개월 [주간사건일지]",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBINWR5VDlOVkpxN3VodFd3WlVqVmdmYWhsNVF0Q0p1ZHdJYzhDTnRaVGhGaXVHRnJnb25saURqUjUzb0NpMU1wWVBmaEZTZjRzV1ZURXFORW43eGlxOWRPWE9Ub1NLVGwtZy1YdWRQa3FESkJjdlZLWTBiTQ?oc=5",
+              "source": "서울신문"
+            },
+            {
+              "title": "래퍼 양홍원, 상의 벗은 채 달려들었다…길거리 몸싸움에 경찰 출동",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WMHlXcXp6cjVURDNyQ3o5OXkwTU50VWU5VC1rWFBwaE1TUFFXd2tFWV9tSzZRd2hFQzJpOU15ZFdzck9QWUQzZXRMYXBDRDR2eHZfSU1n?oc=5",
+              "source": "중앙일보"
+            }
+          ],
+          "description": "래퍼 양홍원이 마포 길거리에서 프로듀서와 몸싸움을 벌여 경찰이 출동하는 사건이 발생했다. 상의를 벗은 채 달려들었다는 목격담이 전해지며 논란이 커지고 있다.",
+          "headline": "래퍼 양홍원, 길거리 몸싸움에 경찰 출동"
         }
       ]
     },
     "스포츠": {
-      "summary": "구자욱 308억 이적이 FA 시장 나비효과를 일으키는 가운데, KT는 외인 듀오 잔류를 확정했고, 서울 이랜드는 대구FC와 K리그1 승격 단판 승부를 앞두고 있다.",
+      "summary": "구자욱 SSG 이적·K-축구 개혁에 FIFA 제동·포체티노 맨유 감독 협상 임박",
       "keywords": [
         {
           "rank": 1,
-          "word": "구자욱",
-          "count": 5,
-          "articles": [
-            {
-              "title": "'구자욱 308억' 나비효과 터지나, '플랜B' 홍창기 몸값도 심상치 않다…절박한 영입전 불붙을까",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSHFlSTJMUUJNSE9FdzNtQlZIczZuWDZuaUEzSU9LQ0d2aFdxMTZqX0xEQzlCQW1xOHZlejZpTVNBS1ZZZHdCd2RjOHNWTG1TVVE4N0RVZl95aTlTWDhrUjlCSm12M3U0ZUM1WUZNdjNrcDVWSnFZcU1LeWFKTUlQM1RnTQ?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "'308억' 구자욱 이적에도 우승팀 따로 있다? 'MVP' 韓슈퍼스타 외쳤다 \"KIA 내년 1위까지 올라갈 수 있어, 충분히 가능\"",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbFNrZERJWFpYSTItY0dRSjZjcldwN0FRa1JRVGZmcHNJMlF3aFJFSV9MNVhORG9rSlRWM3JmWEdCTFVNSnNReHA0eEVxbnBYVExMTlg4QVdPaFJFWlBodnVZN1UyZFpvM2d4NDFoNmRkSnN6WWlhLTlKNVBlbU80a05jbw?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "홍준표, 308억 구자욱에 \"더블A 수준에 유리몸…먹튀 소리 안 듣길, 최형우 본받았으면\"",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zeURhZjV2eElRVmNfbGxsdEM3T2JGNzJnb3pyeFNmekNpZ3oxX2lXMHprSGQxOE4yQ215YW5mRkpod3FyNzYtbGFhd29mMHZXcTdRV3l5X0VBeTFHenV0d3Nn?oc=5",
-              "source": "매일신문"
-            }
-          ],
-          "description": "구자욱이 308억 원 규모의 대형 이적을 단행하며 KBO 스토브리그에 파장이 번지고 있다. 구자욱의 이적 소식에 홍창기 등 다른 FA 선수들의 몸값도 덩달아 들썩이며 각 구단의 영입 경쟁이 가열될 조짐이다. 한편 KIA 타이거즈의 MVP가 내년 순위 상승 가능성을 언급하는 등 구자욱 이적이 리그 판도 전망으로도 이어지고 있다. 홍준표 대구시장은 구자욱의 계약 규모에 대해 직격 발언을 내놓으며 화제를 더했다.",
-          "headline": "구자욱 308억 이적, 나비효과 시작"
-        },
-        {
-          "rank": 2,
           "word": "삼성",
           "count": 4,
           "articles": [
@@ -420,90 +396,109 @@
               "source": "뉴스1"
             },
             {
-              "title": "AI 메모리가 끌어올린 수출 1조달러…삼성전자 첫 '2000억불 탑'",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10TXBzOXM4c0pwZ3hiNXVkOVhzcV9yRms0V3ZPeUlrTVNMbkNIREVDdldtSEYtSUowbU9PLU1ERG9GMWdhZWNvYU81dUNmQQ?oc=5",
-              "source": "전자신문"
+              "title": "삼성 '1조 베팅' 美 AI 사업 시동…반도체·배터리·공조 '패키지 공급' 노린다",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxTktNb1ZaY0F6UjY4eXhFWGR0TUdqYXRpUXlUTkNSbG5zNkRVMXZBckF5UThiWTFDelQ5MlFLUmZ4NktyU3I3RWJzUklaTENaNGwwMHBFcGltLXVj?oc=5",
+              "source": "뉴스핌"
             },
             {
-              "title": "무협·산업부, 수출 1조 달러 기념식…삼성전자, 첫 '2000억 달러 탑'",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82d3lvODlYNm1zb2FzbWxDdzRUc1ExV3RIeGhwamI3Xzl0V0dkdkNQaklXNDhMWEFJZHFCcjVfSWROSWhsQzFqWVphVkF2b3djUGxSb2QzMGNzVnFZUk1XX2ZoWlpfN0N0SHBYV9IBckFVX3lxTE9jSk9LbnJ4d24zekNraE9kRFNOVUExNWZjYmZZeU4wem8xQVJJU1JRRVNFT1pYRENoaGVZZUd0TE16cElPRDVaZGktUlNrelNnNlR4aEhsUTM5aEt2eTVmbW9VNFJ0VXppb3V0R3E3YlE5Zw?oc=5",
-              "source": "머니투데이"
+              "title": "삼성SDI, 미국서 LFP 탑재 ESS솔루션 첫 출하...북미 공략 속도",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43SDZXMWtOZ3VkT3hQaFk4MmlqX2ZQMHM1Y1VfWnd4LUNwWmc1cVhNRjdCSzBjZHZ3bVR4bTdWRWw5M2xXTDFKX2RHMTJfb21vY3Z1aVc0elVQQktKV1E4MWphcGpmRkJILU9WWXlPWFlaOXFQYTZvTC16MjZCTjQ?oc=5",
+              "source": "YTN 사이언스"
             }
           ],
-          "description": "삼성전자가 역대 최초로 연간 수출 2000억 달러를 달성하며 '2000억 달러 탑'을 수상했다. 한국 전체 수출이 1조 달러를 돌파한 가운데 AI 메모리 반도체 호조가 삼성전자의 실적을 견인한 것으로 분석된다. 기술 면에서도 삼성전자는 구리 배선 대신 빛으로 신호를 전달하는 4나노 광엔진을 세계 최초로 구현했다고 발표해 주목을 받았다.",
-          "headline": "삼성전자, 수출 2000억 달러 탑 최초 수상"
+          "description": "삼성전자가 구리선 대신 빛으로 데이터를 전송하는 4나노 광엔진을 세계 최초로 구현했다. 기존 구리 배선의 한계를 넘는 광인터커넥트 기술로, 차세대 AI 반도체 성능 경쟁에서 핵심 무기가 될 수 있다는 평가다. 삼성은 미국에서 반도체·배터리·공조를 묶은 패키지 공급 전략으로 1조 원 규모의 AI 사업도 본격화하고 있으며, 삼성SDI는 LFP 탑재 ESS 솔루션을 미국에서 첫 출하하며 북미 시장 공략에 속도를 내고 있다.",
+          "headline": "삼성전자, 4나노 광엔진 세계 첫 구현"
         },
         {
-          "rank": 3,
-          "word": "외인",
+          "rank": 2,
+          "word": "구자욱",
           "count": 3,
           "articles": [
             {
-              "title": "'35억 제대로 질렀다!' 준우승 아픔 지운다, KT도 지갑 열었다…외인 핵심 듀오 잔류 \"내년에도 좋은 활약 기대\" [공식발표]",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHd3YkdueE5qb2dtanNxclAtNjVsNGc4RUZUY3J1QUtlQ1Vic3prZkhGRnVJRU1OLXVLS0lBSGxZeE5XSGgya3NqVEFNTTlaOXo1M091NU1NZFJFajdOQ3MxNW9BRzhQbEVYQVFwT1I5OUVmOUtydUVDR0pCaUJtQU5Faw?oc=5",
+              "title": "'308억'에 '슥자욱'됐다…홍준표, 구자욱에 쓴소리",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByd2pZeHduQW9GRU1GY1FYYVc3YjEtR2M3N21vWjhIdm11WFhpYTFyek9tSzFIbnhxNXFDWG9rSkNaM0xzMDl2N254ZDBlMWozaEpfLUswZjlNQQ?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "엄지원, ‘SSG 이적’ 구자욱과 특별한 인연…“삼성 우승 애프터 파티서 만나”",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91bGh2S2xrV0V2UloxQWROT1pBd0VNRDFaaVd0aGowYk0zb0UzRnBsa29CUlNiRUdRczZGXzFfU2hmanZwa3hZWFdwVUVWSkZGWm16b2xlQTEzeUJVaGfSAWNBVV95cUxPZGVRWmpUdm42MEVqQ245aC1MLUJnSENLekpXWnNxcWFKaFlLVjZLTTdwS0FkMUNtYlVlYVk4ZjBCeEVhYWN0RWx3SkF3WVV6NkV4WVJVbld4cUZwanZ2VjJzZ2M?oc=5",
+              "source": "스포츠경향"
+            },
+            {
+              "title": "구자욱 품은 SSG는 환영, 삼성은 작별 인사…팬들 반응 엇갈렸다",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQanU1aUVqQjM0MmRXSFQ5bG5Ec1pRTHdjbjdPSTJ1b2lHNVdIdUt2MTJvWTRCNFZEUWZYQWxWOXdRZkNxWnN1TVVIaXJ3WnhrWFI5b2lrM3NKUUY3ZjBGLWZ4eUljUUhsQU9RUFFUNFdDYjB5dWVBUnprQ3FmRHprRFppYw?oc=5",
               "source": "조선일보"
-            },
-            {
-              "title": "프로야구 KT, 외인 힐리어드·대니엘과 1년 더 동행",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SS0pEZzQxQ2VpZ2otLXc5eXViVjJTYlBuX2ZvMUNld1VOMk9EenVSWVZ0QkZpYXlmc1p6cG9VME94VF9vZS1FcXFjTkdCZjhmdGlGejUtbmN5WnJoa0g5eG5Jc3NfVUk?oc=5",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "KT, '36억 원' 투자해 외인 힐리어드·대니엘과 재계약",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKdDhROG1mcFJCS09xZ2lpcE9iOVRtUW5MbU80Y2ZvcG8tVEE1WXUwQzBQTE1SQjA4X3JfY21VdU5ub1l6dElTdjFTWkhIbjdORkpoVG4yYw?oc=5",
-              "source": "뉴스1"
             }
           ],
-          "description": "KT 위즈가 36억 원을 투자해 외국인 선수 힐리어드와 대니엘의 재계약을 공식 발표했다. 준우승의 아쉬움을 뒤로하고 핵심 외국인 듀오를 붙잡으며 내년 시즌 우승 도전을 본격화하는 모양새다. 오늘 처음 화제 키워드로 등장했다.",
-          "headline": "KT, 외인 힐리어드·대니엘 재계약 확정"
+          "description": "삼성 라이온즈의 간판 외야수 구자욱이 308억 원에 SSG 랜더스로 이적하며 화제를 모으고 있다. SSG 측은 환영 입장을 밝힌 반면 삼성 팬들은 아쉬움을 감추지 못하는 등 팬들의 반응이 엇갈렸다. 대구시장 홍준표는 거액의 이적료에 쓴소리를 건넸고, 배우 엄지원이 삼성 우승 파티에서 구자욱과 인연이 있다고 밝히는 등 이적 소식을 둘러싼 여러 이야기가 함께 주목받고 있다.",
+          "headline": "구자욱, 308억에 삼성→SSG 이적"
+        },
+        {
+          "rank": 3,
+          "word": "제동",
+          "count": 2,
+          "articles": [
+            {
+              "title": "제동 걸린 ‘K-축구 개혁’…박지성 \"FIFA와 합의점 찾을 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GT2VsU1hFQlp3YUxHOGNLQ2tOeGJEU3FndTF3TWFEbHFiQjA5T1gzUDhSOTRzY3lvUmkzMUxyOVRma3JCOFRNQmdCb3RWRzNMZHhwUQ?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "혁신위 선거안에 제동 건 FIFA…박지성이 FIFA와의 면담 앞두고 강조한 부분",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KTl8ycmR1MUJRZWptaXBoZ3VnSkFhZlkxUUlHcW5wdFp5bDI2aDItd2VuUWpNXzFzaWlJQ1JJN01wOXppSF9taGdneklNMnc3V0hFS2FJb1JfbGFyTWo4VnBwM2ZtRTNDZUHSAWZBVV95cUxPdG5jNHNFTHl2TEtqeDhLckozR29kcG5mMDJOazU0Wmx3ejhWOWQ3TVM2aDk4YV9malVNeWJueGlieUV1LU11WEVFVDNfVmZVRFhEOERZNmRzVERXblJrcXBRanRSN3c?oc=5",
+              "source": "SBS 뉴스"
+            },
+            {
+              "title": "박지성 \"징계는 절대로 안 돼…FIFA·AFC와 합의점 찾을 것\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sb01YWHNrZmd2Z2pOaGR5eGJzMTE2YktEaEQwV2l6Mm1xZ2VpMXRITnBULWc3ZWxfQzlfcGRnMk41Nmg3OEtLbThDc0kybXh2UU53aWhMdl8xSVZNakxDSdIBeEFVX3lxTFBadVBBS0xrT2pNSEJkME02aVI0QV9GZE1rRzNVdjBoY1ZrWHdzSjZzd3ROeEtPbkJicVVmb20wdGRNTTNJVUFqV2N6c25DeW9ycGRyM2Y2UkpDR0VhOGhDclVKSl8ybTJkbDUxR0JNdTFEQWFXOFdPRw?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "FIFA가 대한축구협회 혁신위원회의 선거 개혁안에 제동을 걸면서 'K-축구 개혁'이 난항을 맞고 있다. 박지성은 FIFA·AFC와의 면담을 앞두고 \"징계는 절대 안 된다\"고 강조하며 합의점을 찾겠다는 뜻을 밝혔다. 국제 축구 기구의 개입으로 협회 개혁 일정과 방향에 차질이 생길 수 있어 귀추가 주목된다. 오늘 처음 등장한 키워드다.",
+          "headline": "FIFA, K-축구 개혁안에 제동"
         },
         {
           "rank": 4,
-          "word": "창단",
+          "word": "기도",
           "count": 2,
           "articles": [
             {
-              "title": "서울 이랜드 ‘창단 첫 승격’ 대구FC ‘한시즌 만에 복귀’…단판 승부로 겨룬다",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tRW51ai1yR0V5ZDU1dDZ2NTRxbjJnNWdBX2hjdjlfY2JXOHB4ZzYwNmtGcFhRQkJWLTRheXB5QW5fTnppR05lTDRKM05nN1pUazVMZE5PcmNBUzVhelhGNzg1OTY?oc=5",
-              "source": "한겨레"
+              "title": "\"포체티노, '기도 메타' 써라\" 굴욕 평가 등장...성모상 앞에서 기도했던 17년 전 기적 소환",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Rblc2N0ZaRjJOamZvS3JRM3JHTkxfamVZQ1J4TTA4cWp6Q3BCejZBd2dHRW9nandhRjJxa3kxVC1DU2s2XzdualNCdktkQXZFZUJRaFo3RG9tdndrSkw3dmlRVFVNVjdFa3JxQ1UzONIBb0FVX3lxTE9Rblc2N0ZaRjJOamZvS3JRM3JHTkxfamVZQ1J4TTA4cWp6Q3BCejZBd2dHRW9nandhRjJxa3kxVC1DU2s2XzdualNCdktkQXZFZUJRaFo3RG9tdndrSkw3dmlRVFVNVjdFa3JxQ1UzOA?oc=5",
+              "source": "머니투데이"
             },
             {
-              "title": "서울 이랜드, 창단 12년 만의 첫 승격 눈앞… 대구전 비겨도 K리그1행",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WR3JnSVFHbTFDWUt3UkFkOExkRERkYWZZR19tdy0zZ3lEcjBVTi1VajlzX3FkeTdDX1RFbzA3dEEtRVRLUkp5OW9HMW9rVlZjbE5FMkN6NWhkYzczMk9KdVM2TW9JRmNQ?oc=5",
-              "source": "https://www.asportstv.kr/"
-            },
-            {
-              "title": "'창단 첫 승격 도전' 서울 이랜드, 박재용이 살렸다!...부산 상대 1-1 무→PO행 확정!",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VLVUxMHlaY1ZWSF9iZjJpeWdrdnVYVVplOXJONUlHUXlLcUlGRFNGeEREa1hPY1l1UkExNDNKam1LNk8wMldTSzg0ZkJTbjl1OXNHcjRtVWVnN2xzRk9nQUVUMUdHMmh4QjZjT0NGeEw?oc=5",
-              "source": "SPOTV NEWS"
+              "title": "`손흥민과 함께 토트넘 UCL 결승 진출 업적` 포체티노, 맨유와 협상…`합의 임박했다`",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kZXgzNUpLQTN3TEFQNlhFTzJjdmU2SHMzWWVXdnhiS2FSUDdDTEFGYU1SQXlVRUhydzJvZHo4SHlRYnFnMGpHZklYXzlaUnFlbW5QQ05MSDhySjRfSi1SUw?oc=5",
+              "source": "마이데일리"
             }
           ],
-          "description": "서울 이랜드 FC가 창단 12년 만에 처음으로 K리그1 승격을 눈앞에 두고 있다. 부산 아이파크와의 경기에서 박재용의 동점골로 1-1 무승부를 거두며 플레이오프 진출을 확정했고, 이제 대구 FC와의 단판 승부에서 비기기만 해도 1부 리그에 직행할 수 있다. 대구 FC 역시 한 시즌 만의 1부 복귀를 노리고 있어 승격 플레이오프가 뜨거운 관심을 모으고 있다. 오늘 처음 화제 키워드로 등장했다.",
-          "headline": "서울 이랜드, 창단 12년 만에 첫 승격 눈앞"
+          "description": "마우리시오 포체티노 감독이 맨체스터 유나이티드와 협상 합의에 임박했다는 소식이 전해지면서 그에 대한 관심이 높아지고 있다. 온라인에서는 17년 전 성모상 앞에서 기도한 뒤 기적 같은 결과를 얻었다는 일화가 소환되며 '기도 메타'를 써보라는 반응이 나왔다. 포체티노는 과거 토트넘에서 손흥민과 함께 UCL 결승까지 진출한 이력이 있어 맨유 사령탑으로서의 가능성에도 기대가 모이고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "포체티노 맨유行 임박, '기도 메타' 조명"
         },
         {
           "rank": 5,
-          "word": "단판",
+          "word": "대구",
           "count": 2,
           "articles": [
             {
-              "title": "서울 이랜드FCvs대구FC ‘단판 승부’… K리그1 직행 티켓 주인공은 누구?",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wcFEzcTBIS09oOF9OZmtYOHpEOExGM0ttdl9ERVhDZzlLWFhjVUhwQXo2T1lzMHdDcElqSkhCbG1OeFNXd0ZoUkx6YkRNTTQtUjh5Vnh4a3BVS0IxV1NrQXEybV96anJFRVZLZw?oc=5",
-              "source": "뉴시안"
+              "title": "대구·경북 순환철도·신공항 광역철도 국가철도망 계획 반영",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UTjc3YmJxQS15ZXRKakZJTGROMmp5azgwU3kySWR1cXZCbHMyWFprLU5wQWN3eW45M2FBMG42UzZvRXBsSmFhWmRXWjJRSkdOM3hYQlVNd01uaEHSAWBBVV95cUxQUEduNEcwcUFORjkyREZEcF9YWXViT0RVbl81QXRJdzN1Qmg4cEpqN083WmdGSnNZUFU3MjItbEZiakJqM0t3S3ZHRkp5NVBPTmJ1S3UxZDFJNE1WcnY2YVI?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "서울 이랜드, 대구와 승격 단판…부산전에서 본 ‘동점 이후’",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45ellhTTlGRDlIcEx2RDd2WlZsYWJyZGxmNExRbWVIWTJoUFlYRVR2MkdvVGdibGV3REdpWDQxODFBZUNjVHFpQkljdGJuUFJ4QnNj?oc=5",
-              "source": "유스연합"
+              "title": "대경선 김천 연장·동구미역 국비 반영…이제는 김천~구미~신공항 철도",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CZ2pRQ2I4ZURyWEFQZTdYU0RNWS11RmJoVFV5TzlxWDFDMG92dV9POEQ3WHZPLVBWVTgyNThIMjAwbEdYODc2UlY2cWs3ZXQyVEhzbXcyaE9vSXppWnJEM1Y3R0VXYmVQTlBZ?oc=5",
+              "source": "영남일보"
             },
             {
-              "title": "서울 이랜드·대구, 1부 직행 놓고 단판 승부",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rZkxtODEyUE9tckhHYlNuYndhNndGbGN3WnFOaHRHVVhhdUo5bnZBdy05dm52bWlISWJZOUxqdk1TNnBjeXA2b2hrWVVKZ3Bib3dzb1lzWlNDNGhMSzdhV3RLX3lzQVYzb0HSAWZBVV95cUxQNDdQbHhPb25hSUNuclBadGhFaDBXZHlzQ1dLRWUzclJiQmtJU0lyUjRDcGh0dFZEWENsTl95YlN4OGloWWgxNHNmNFBkV0E5aS1HUlFnTElWOFZrdGdFTFkwNGdLZUE?oc=5",
-              "source": "SBS 뉴스"
+              "title": "신공항·지역 거점 순환형으로 잇는다…대구경북 철도망 계획안 반영",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuZTRNNTRLQTZpVm5lVG95TWZ2QXFJUm5STVdrYnFwdWVBZmJ2cEJlRlYxb20wLUNibV9yYVBPTEpnZ0otUnp1REp5WUp2TGNXTzhBWlJWUzQ3WTZKME1HdE9kZ3lsOG8?oc=5",
+              "source": "연합뉴스TV"
             }
           ],
-          "description": "서울 이랜드 FC와 대구 FC가 K리그1 직행 티켓을 걸고 단판 승부를 펼친다. 이랜드는 비겨도 1부 리그에 오를 수 있는 유리한 조건이지만, 부산전 동점 이후 경기 운영이 변수로 꼽힌다. 창단 첫 승격을 노리는 이랜드와 한 시즌 만에 돌아오려는 대구의 맞대결로 축구팬들의 이목이 집중되고 있다. 오늘 처음 화제 키워드로 등장했다.",
-          "headline": "서울 이랜드 vs 대구, K리그1 직행 단판 승부"
+          "description": "대구·경북 순환철도와 신공항 광역철도가 국가철도망 계획에 반영됐다. 대경선 김천 연장과 동구미역 국비 지원도 계획안에 포함돼 김천~구미~신공항을 잇는 철도망 구축의 발판이 마련됐다. 신공항을 중심으로 지역 거점을 순환형으로 연결하는 광역 철도 네트워크가 본격적으로 추진될 전망이다.",
+          "headline": "대구경북 철도망, 국가계획에 반영"
         }
       ]
     }
