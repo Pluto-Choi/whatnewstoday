@@ -1,238 +1,166 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "2026-12-07 17:27",
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08 05:17",
   "briefing": {
-    "text": "LG에너지솔루션이 사이버 공격으로 국내외 생산을 전면 중단하는 사태가 발생했다. 대기업 역사상 사이버 공격에 의한 첫 생산 중단 사례로 기록된다.\n\n북한이 태권도를 유네스코 무형문화유산에 단독 등재했다고 보도해 파장이 일고 있다. 통일부는 남북 공동 등재를 위해 노력하겠다는 입장을 밝혔다.\n\n경제 분야에서는 한국무역협회가 내년 반도체 수출이 37% 증가하며 총수출 1조 4,000억 달러를 이끌 것으로 전망했고, 금융자산 10억 원 이상인 한국 부자가 54만 명을 넘어 처음으로 전체 인구의 1%를 돌파했다는 소식도 나왔다.\n\n스포츠·연예 쪽에서는 삼성에서 SSG로 이적한 구자욱이 308억 원 계약 이후에도 낯선 호칭을 스스로 너스레로 인정해 화제가 됐고, KIA 포수 김태군은 3년 25억 원에 잔류를 확정했다. 마블 토르 역의 크리스 헴스워스는 한국을 방문해 친딸과의 스크린 호흡 소식을 전했고, 걸그룹 리센느 원이는 안무 실수 논란에 눈물로 솔직하게 반응해 주목받았다.",
-    "period": "저녁",
-    "generated_at": "2026-12-07 17:27"
+    "text": "한준호 조종사 시험 해명이 '1차 필기 통과'에 불과했다는 사실이 드러나며 진실 공방이 가열됐다.\n\n경제 분야에서는 SK하이닉스가 미국 뉴욕주에 추진하던 60조 원 규모의 낸드 공장 건설을 전면 백지화했다. 수출 규제·중국 과잉생산·미국의 이중 압박이 겹친 '3중고'가 배경으로 꼽힌다. 여기에 산업은행 해킹으로 고객 주민번호·계좌번호 등 민감 정보가 유출된 사실까지 확인되며 금융 보안 우려도 커졌다.\n\n국제면에서는 이스라엘 의회가 아이젠코트가 주도하는 연정 구성안에 대한 신임 투표를 앞두고 네타냐후 총리의 실각 위기가 현실화되는 모습이다. 북미에서는 코로나19 변이 '페리조브' 확산 경고가 나온 가운데, 트럼프 대통령이 김정은과의 만남 가능성을 시사해 북미 대화 재개 여부도 주목받고 있다.\n\n연예·스포츠에서는 크리스 헴스워스가 7년 만에 내한해 팬들의 시선을 모았고, 소녀시대 효연은 데뷔 20주년을 파격 패션으로 장식했다. 프로야구에서는 LG 홍창기의 FA 거취가 최대 관심사로 떠오른 가운데, 삼성은 좌완 오러클린을 아시아 쿼터로 재영입하며 전력 보강에 나섰다.",
+    "period": "아침",
+    "generated_at": "2026-12-08 05:17"
   },
   "categories": {
     "오늘의 이슈": {
-      "summary": "북한이 태권도를 유네스코 단독 등재·세종 흉기난동 학교 학생들 등교 재개.",
+      "summary": "한준호 조종사 시험 '필기 합격'으로 해명 논란 · 이스라엘 의회, 네타냐후 퇴진 가시화 · 네이처, 올해의 과학계 10인 선정",
       "keywords": [
         {
           "rank": 1,
-          "word": "구자욱",
-          "count": 3,
+          "word": "합격",
+          "count": 2,
           "articles": [
             {
-              "title": "‘308억 초대박에도’ 삼성 구자욱→SSG 구자욱, 왜 이렇게 어색할까…당사자도 인정→너스레까지 “내가 영어가 약해서”",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8za3JkaHMtTGJRdDh0ZUJmNm5ZVnE0Uk1DdE9jWTY4Y1dJMFFIeEpYaUZST0FTYU9KMTZLcXQ2VHFiR3YyaEVvX212RlZOdGFhVmRCT3Q2ZE5aanJRZEd0WW0tR1ZlNmtpcGfSAW9BVV95cUxNcnRJOUR6WnlTeXpESDMwR2JLREluZXlWaVBjT05zcnFOMHZqU2NJVjhVZll6cHFYTS01dHpqdDRTZWlwV2FDQjcwYzFsRGxac002SFhxMmV0blNNU3FQeXNZZkdJX3ZjeExzak15cnM?oc=5",
-              "source": "머니투데이"
+              "title": "한준호 측 \"조종사 시험, 필기 합격\"...잇단 해명",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TM2JnVnBidzYxWk1zTUQzR3dhR1VIVnd5Q0FQQllzQW4xVTg4SFdubkY4N3Ntd0drclRBazN6Nkl4RE16X2FtNDAwN0VNNFYzSUFoRVV6bTdpaXFMVWg3U0xNSF9XZnBFY20teEN0TDZJWXlBdUE?oc=5",
+              "source": "YTN"
             },
             {
-              "title": "홍준표, '삼성 잔류' 원태인에 \"건실한 청년…구자욱과 대비돼\"",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNjA5RUtVLXRwbmpwS0JsUVZaTzN2M3gtbkphQ01jYUYyZVgxQ2ZGWWtKV1ZKeVFmdFl1UUJxclRudV9OQ3A3Y3N2M2dVZk5NUS1NSGMyeEV2TzZETWNnTW5iSjFkLW5GSXA4Q0JPaEhLYWFmTXBPOFU4SlNzQWNJcw?oc=5",
-              "source": "이데일리"
+              "title": "“조종훈련생 시험 합격했다”던 한준호, 실제로는 ‘1차 필기 통과’",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yXzNKWUlieC0xM0VUajdJMHM4OC1DWHQ0YVBhVldJWFo0bkNnZkQ0VU05UEt4NW55eEJiQUQ0LWllX3F5MWZrX0VMZVdUSFRwcEZVUmpUS3NSUdIBX0FVX3lxTFB3bXVHMmJmdW1VbFlHNzJfal94Q0FnTXRxY1d1aTRYUDlzTkFYVWE1NXlqd3I4NEdPQ0VLWndXYmVNVXpGNVA0dkEzWnU5TG5EWVI4dHpaVWlmdEJDMmw0?oc=5",
+              "source": "경향신문"
             },
             {
-              "title": "홍준표, ‘삼성 잔류’ 원태인에 극찬 “참 건실한 청년…구자욱과 대비돼 더 빛나”",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lOHBsSmo1cDZtSUVuemFsOWpnV3R6QWlYZ01VTXl6SXd2UFF1NTBHRFRFZ2hRRHZ4ckNuVFYzM3ZkcnR1a1hHVTFOQjRNcmxsY0tITGZB?oc=5",
-              "source": "헤럴드경제"
+              "title": "“조종사 합격” “실패” “시험 불참”…그때그때 다른 한준호",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UY0hzR0VISDZURzZvR1hkSTVZLV9INTVCN0hCMVkyM1JULWt5MlljSHFQUmd3dzVMTUxqYjlFTS15U0lYTFV6dk10a3ZMQVdkTEdjNDFR?oc=5",
+              "source": "중앙일보"
             }
           ],
-          "description": "삼성에서 SSG로 이적한 구자욱이 308억 원 계약에도 불구하고 새 팀 적응에 어색함을 드러내 화제다. 본인 스스로 '영어가 약해서'라며 너스레를 떨기도 했다. 한편 대구시장 홍준표는 FA 대신 삼성 잔류를 택한 원태인을 '건실한 청년'이라 극찬하며 구자욱과 대비시켜 주목을 받았다. 오늘 처음 등장한 키워드다.",
-          "headline": "구자욱, SSG로 이적 후 적응 중"
+          "description": "한준호 측이 조종사 시험에 '필기 합격'했다고 해명했지만, 실제로는 1차 필기 통과에 그쳤던 것으로 확인되며 논란이 커지고 있다. 앞서 한준호는 조종훈련생 시험에 합격했다고 밝혔다가, 이후 '실패' '시험 불참' 등 그때그때 다른 입장을 내놓아 신뢰성 문제가 불거졌다. 오늘 처음 오늘의 이슈 키워드로 등장했다.",
+          "headline": "한준호 '조종사 합격' 해명, 사실은 1차 필기 통과"
         },
         {
           "rank": 2,
-          "word": "등재",
+          "word": "의회",
           "count": 2,
           "articles": [
             {
-              "title": "北, '태권도 유네스코 등재' 보도‥통일부 \"공동등재 노력\"",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzRWZpd19qR1piT3Bma1lrcHA4THVDeDd3Y1lndXdJQ1pVTHBQRl81UklyUUZIaVBnelFxZ0xLeC0xcTcyLWVsNDdLR2R3NGt4TDlXV1hRSi04T0hmYkUydGlVekRqNTEwSXR5eVl2T2s5WEQ0NUc5UdIBeEFVX3lxTE9BRHhfbjFqcWNqYUozY1hRZ0xfV1lRbDlYd0hlMERLMjc4TDZRZU9GencxZzF0bmIxX0hadmZpTXVMcWpKd2twMHRnREwzbF9sZDNEbGpzbTU4N1pMY1pHWEFXN2hlNl83Rmw3aFBIajA1Z2ZxT3IyMQ?oc=5",
-              "source": "MBC 뉴스"
+              "title": "이스라엘 의회, 야권 지도자 연립정부 구성안 신임 투표 실시 예정",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tZExxTm1zN05XSHRtZlZFcjVNVFpPWVV2YlVKU2QxaDdNdFpOSjUtS0xPUzFIbXFpaHNxOUE4ellqS1k0ZW5mRk5Tejd5b2JaR2x0cGNJVmFRV3gtdk5BMHFDNXpzZ9IBaEFVX3lxTE5TRWpQcDV1cC1LQTZabEJqYno1enZUZWcwQmhHSnptZXBaN0FiTWV2RXgxOHdvdlUtSVh3cVNTRVliQWp2SGhRUVktZF8ySGd3QkxoTTY4TFFreXA1U1pvWHJNZUt3QU95?oc=5",
+              "source": "VOA 한국어 홈페이지"
             },
             {
-              "title": "“평양택견이 뿌리”···북한 ‘태권도’ 유네스코 문화유산 단독 등재",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1WU1Gd3FkVGF4eHdJTEladkZuaTBrWUk2ZTBMeFJKQlhmTmhHXzYzcXd2NUpJbGo2R0ZkWFZFeXJOVEhsTkoxelQ0OVR2UmdIMU9SY3FFRV90d9IBX0FVX3lxTFAyQmRmSnNfYmowRXliUGZzbE9zVmZhbmtJVngybnhTU2FmUnQtQ3F5SVR5Zm00WmxPMTdzR3RIWWJWTk1pVDFOVGxudVZHdnFNdjBTWEZNdWtKTzlCeFRn?oc=5",
-              "source": "경향신문"
+              "title": "‘가자지구서 아들 전사’ 아이젠코트 연정 구성…네타냐후 퇴진 눈앞",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHRlYxck5zS0lFb3BJRm1zTkk4X3F6bjVvQnNYSzlIc0FRRFMybTZJQmpNdVpNcUc0UU9YZng3cXVDcjdPUWE5c3kxVnlpRjFycklVUThDcVM5a2xwYkZOWEQ4X3RxMHB0Wlp2S2NpWQ?oc=5",
+              "source": "한겨레"
             },
             {
-              "title": "북한 \"태권도 유네스코 등재…평양택견이 뿌리\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJdDR6bkZGeV9FNC1odHFEaTYxTV9WbnFWSGZGZDZuSXE4azhCMkFVbGdEMWJCZnc2bFA1Q2xMcEl1UE5RWjlyakhLR25jcjg4bUJ1NDk0Nm16UERJQ0FkTNIBYEFVX3lxTFBJdDR6bkZGeV9FNC1odHFEaTYxTV9WbnFWSGZGZDZuSXE4azhCMkFVbGdEMWJCZnc2bFA1Q2xMcEl1UE5RWjlyakhLR25jcjg4bUJ1NDk0Nm16UERJQ0FkTA?oc=5",
-              "source": "연합뉴스"
-            }
-          ],
-          "description": "북한이 태권도를 유네스코 무형문화유산에 단독 등재했다고 보도해 파장이 일고 있다. 북한은 '평양택견이 태권도의 뿌리'라는 주장을 함께 내세웠다. 이에 통일부는 남북 공동 등재를 위해 노력하겠다는 입장을 밝혔다. 오늘 처음 등장한 키워드다.",
-          "headline": "북한, 태권도 유네스코 단독 등재"
-        },
-        {
-          "rank": 3,
-          "word": "안녕",
-          "count": 2,
-          "articles": [
-            {
-              "title": "국화 두 송이 사이로 들려온 “반가워요” “안녕”···세종 흉기난동 중학교 첫 등굣길",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pMDV1Q0E2b0wwSFdFMHlVSGI5ZlNDbHZCajhoM1pUQkRXRFJOQlhOUjR0cWpXdVVBTWFuZ1R4b1phQTZZWUJZVnVCUkFZbFhGeUFISVdGdl9LZ9IBX0FVX3lxTE80ajgxR2xuU2c3eHVSQVhQbHZfVm9NbTJ2cjd1WTJ3QVoxV1JPOHYtRWlVR0Z2eTJNRE1HZV85RTl2d2FXbHFGMnR4ZEN2QXVoaVZ0TUpBbkZPcUR0MHd3?oc=5",
-              "source": "경향신문"
-            },
-            {
-              "title": "세종시자원봉사센터 안녕돌봄봉사단, 정성 담은 김장김치 70가구에 전달",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12ek9JelZHS3BWcXF4UlItdVJ6Qnp1TXBKX3M5U3I1YW1UaklVck0yMUVSaldNNVRHakVGRWFRWGY1VlpOYUVWbzB6ZUdnUXQ4NkZsT05Ga0U3VFAtSUsxUUVkRHpwMnM?oc=5",
-              "source": "세종의소리"
-            },
-            {
-              "title": "\"바자회부터 김장까지\"…세종 안녕돌봄봉사단, 사랑의 김장 70가구 전달",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOWVRKOEVhSkszYTEzOXBKNjlQYVZjOTVncVBZelhVTjh3Mk1ITU8xZDljN1l0cjlmcDFJVWwwZVZrMjFaTHh3dUhvb3hXLTUyTUkxc01ZVTRxMTBpSUZaR0l4YWtvTC1fMVE?oc=5",
-              "source": "뉴스피치"
-            }
-          ],
-          "description": "흉기 난동 사건이 발생했던 세종의 한 중학교가 오늘 첫 등굣길을 열었다. 국화 두 송이 사이로 '반가워요', '안녕'이라는 말이 오가며 조심스러운 일상 복귀가 이루어졌다. 한편 세종시자원봉사센터 안녕돌봄봉사단은 김장김치를 70가구에 전달하는 등 지역사회 나눔 활동도 이어졌다. 오늘 처음 등장한 키워드다.",
-          "headline": "세종 흉기난동 중학교, 첫 등굣길"
-        },
-        {
-          "rank": 4,
-          "word": "우주",
-          "count": 2,
-          "articles": [
-            {
-              "title": "머스크·젠슨 황 '우주 야심'에…한국이 내밀 '비장의 카드' [강경주의 테크X]",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PaS05ZnlGRmtwLXZkNll5bjZ2dlpucnY1RzhYbkZPU1lsNERmaEJhWXdrMkN2UkFNeTBBWmp0SHBWYWtyc0VDTnRjVkJQZFJhT2tOdVBtSzJCQQ?oc=5",
-              "source": "한국경제"
-            },
-            {
-              "title": "배우고 만들고 관찰하는 특별한 우주여행",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFZsQkh6Vmt4eVJOTjYxaUFORWIxLVNnUnhORTlQX2JxOFFhSDZBcm9faklSbVZyZFR1QXJjRFhQRzBFbnFfU2poX1VrY0ROMG1EN2VsZXNzSUNTeGRDNFlsbWcyWGVFZ3pXVUlmaUh6WXpnYTdaeTI5UlhhSVFReVRvSHNWdS1rOTR5TWtB?oc=5",
-              "source": "국제신문"
-            },
-            {
-              "title": "1.1조 제2 우주센터 고흥으로 오나…제주와 막판 경쟁",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WZFhkTm1HY2YtNEdsdHJTR0tRa2hUSmVZVmljaEw4Ni1LMzlfVzc1dXc4Y2NXN2xOeE1yVWlFUmhSWWxVNW9UaXR5VjlhWEtaLUZWeElpWlJWSlpWWDlhX3B2NGtHUFhrcEHSAW9BVV95cUxQbVpSVnA5TWlZMXBUNnhVdDFYSy1ZRFJpRTJoTl9JZXRvbDQxMkhxaV81cm5zODNzR2VqQmFjdV9SNmFDM05tcmVfV0NNOVhHNkVZOWE0TEw1UXdJVVp5VV9XTHM5RjlrS180QWEzQkk?oc=5",
+              "title": "아이젠코트, 새 연정 구성 발표…'19년 재임' 네타냐후 실각 위기",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qLVB0QU9SN0xUdWwtNWhQWjdrU0d2VEUybUppYW0tMmhnRV9jWnYyMXRrMlozc0pZdGFaWVRLUmZ4U1hRbTZoY3BCa0FaSF83OWEtZnZPdkVILXR3Q2o2d3FDX2RaNDk40gFuQVVfeXFMTU50cElzcUtKZkpzaEQ1RkdITlBvWU5zdDg4akMtSW91a2lpc1F1ZVpLQzRCVEJ6V3BxTE9fVTZEdE9nQTl5bWY4QU1ENm1vQUdSZ21La2ozN1ZCR0p6MTVQbmcxMGxaUVlRRHJMUFE?oc=5",
               "source": "머니투데이"
             }
           ],
-          "description": "1조 1천억 원 규모의 제2 우주센터 입지를 놓고 고흥과 제주가 막판 경쟁을 벌이고 있다. 일론 머스크·젠슨 황 등 글로벌 빅테크 수장들이 우주 산업에 야심을 드러내는 가운데, 한국이 내밀 경쟁력 카드에도 관심이 쏠린다. 우주 체험·교육 행사 소식도 함께 전해지며 우주에 대한 대중적 관심이 높아지고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "1.1조 제2 우주센터, 고흥·제주 막판 경쟁"
+          "description": "이스라엘 의회가 야권 지도자 아이젠코트가 주도하는 연립정부 구성안에 대한 신임 투표를 실시할 예정이다. 가자지구에서 아들을 잃은 아이젠코트가 새 연정 구성을 발표하면서 19년간 재임해 온 네타냐후 총리의 실각 위기가 현실로 다가왔다. 오늘 처음 오늘의 이슈 키워드로 등장했다.",
+          "headline": "이스라엘 의회, 네타냐후 퇴진 가르는 신임 투표"
         },
         {
-          "rank": 5,
-          "word": "축하",
+          "rank": 3,
+          "word": "북미",
           "count": 2,
           "articles": [
             {
-              "title": "조윤희 MC 발탁에 신동엽 “‘X시어머니’ 이동건母가 축하해줘”",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LeXI5S3I2YUlCUnFOMHNhVjJKX1FtQkU3VE5JcnVwQnQ5YUhPOUgyYzBoSVRJSUs5U2NoLWtFeWREUFZPNTRWZDFGaUFuVE9pMnFGVw?oc=5",
-              "source": "JTBC"
+              "title": "가이드웨이, 시리즈벤처스 시드 투자 유치…K뷰티 북미 수출 확대",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3MFBMbEE4d1pSeUdwSENhb2RTcTBuYmJSMXE4Zk9ZZG1nZG5wZXZNYUNWS3p5VWMyUVZpV1poRHhXV2loZGliaURXbXJYWThqR0NnN0ZvNG13R0xmQ1dhV01MbWk0Mlg1UFHSAW9BVV95cUxOT3JWTTdsdkVtWFVBUXN3aHpuLW02bHlRRTJmRGx4QTdPbWVSeHZDLUpNYTNCaWFMQzkzZ01SUHFIT2dQeV9FbVpXelpUYUttYzU1SVdYZDRETV9iZGlSUDZaSFhCMjFkOFRoMlhmSkE?oc=5",
+              "source": "머니투데이"
             },
             {
-              "title": "'솔로라서2' 신동엽 \"이동건 모친, 조윤희 MC 발탁에 축하\"",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vbURvbTRFZ0dVX05BSnhaU0t5Zk40Qm13em9DcjJyeGFYM1dVWXBiR3BtOW1zSnkyYjFHVHl1b1U4cThLeFA2TWtmTUV1bDR5YWM5THVYNjhDVGpYbEFZZjRHVjAyT01DUGx3TFZZRDlOdWvSAXNBVV95cUxPb21Eb200RWdHVV9OQUp4WlNLeWZONEJtd3pvQ3IycnhhWDNXVVlwYkdwbTltc0p5MmIxR1R5dW9VOHE4S3hQNk1rZk1FdWw0eWFjOUx1WDY4Q1RqWGxBWWY0R1YwMk9NQ1Bsd0xWWUQ5TnVr?oc=5",
-              "source": "한국일보"
+              "title": "“전염성 높다” 북미서 코로나19 변이 바이러스 ‘페리조브’ 확산",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kUEtVTGtrVW5uREdMVkJjWEZOV1Rjc0hnZ2E1NWpycUk2ZVlPV2JrZ3d0Z05acTNBb3FGejQwOFFQd0k2S01UTVZJOVJIR2JjZ1pmd2Z3?oc=5",
+              "source": "중앙일보"
             },
             {
-              "title": "'솔로라서2' 신동엽 \"조윤희 前시어머니도 MC 발탁 축하…'미우새'서 만나\"",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3dlU3MxSmpYbG8yUXMydmJrLW1VU1pDU1NKc0Z5NzdDcHVJamVybzFpOFB5czRsN1lfNEhWRkF2c0ZPVjg2NWhOVWp5MjQ2UGM2X2pqdXlBclA4TW1jSDgwNjc2SktCRF9VclEtX25vbmNWMGQ5c2FwbUZVWFhlN254Mm5lSV9tWm4tX2JBRQ?oc=5",
-              "source": "조선일보"
+              "title": "트럼프 \"김정은 만날 것\"…靑, 북미대화 주시",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Sl9od1ZiaDI2UDVUVDNJX2dEVTJ0M2ZNS2ZEQVg1N2FhWVBpcTFBRnRGTjkwWWQ4SlliWUZGYk9Lek00RnRYYm5kVXdhN1F0bHlJdjJuRndkSDFkbU9zWEo4emh2Vkk?oc=5",
+              "source": "연합뉴스TV"
             }
           ],
-          "description": "예능 '솔로라서2'에서 MC 조윤희의 발탁 소식에 전 시어머니인 이동건 모친이 축하 인사를 전해 눈길을 끌었다. MC 신동엽은 이동건 어머니가 '미우새'에서 조윤희와 인연을 이어가고 있다고 밝혀 훈훈한 반응을 얻었다. 오늘 처음 등장한 키워드다.",
-          "headline": "이동건 모친, 조윤희 MC 발탁 축하"
+          "description": "북미 지역에서 전염성이 높은 코로나19 변이 바이러스 '페리조브'가 확산하고 있다는 경고가 나왔다. 한편 트럼프 대통령이 김정은과 만날 것이라고 밝히면서 북미 대화 재개 가능성도 주목받고 있다. 국내 K뷰티 기업의 북미 수출 확대 소식까지 더해지며 오늘 북미 관련 이슈가 여러 방면에서 화제를 모았다. 오늘 처음 오늘의 이슈 키워드로 등장했다.",
+          "headline": "북미서 코로나 변이 '페리조브' 확산·트럼프 북미대화 시사"
+        },
+        {
+          "rank": 4,
+          "word": "드론",
+          "count": 2,
+          "articles": [
+            {
+              "title": "드론 잡는 ‘로봇 호랑이’, 포복하는 휴머노이드… 中 신무기 대거 공개",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGFEQl8wdVdvaC1rWVFmNzdWdUxqcy1NbXFOdFROSHI1d2VLZ29kQ29tckVmbG0wck53YzkyU0VUZDVsdEFKcW1TVU5KZk5aMEVwYTVaLXhOVU92cnNYMHctZWZwbGFmUElxaDN4Tms0WENOelR1amRCc21ZN0owZ0E2d2dNZnFU?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "美 공군, 휴머노이드로 항공기 점검…\"드론·로봇개에 디지트 더한다\"",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGV1Yyc01oeVM1QVlYVUlwRHNQQ3F1dXhGSjYwd012VnowdV92NVk4R2IxNndMZW5IM3lPbThPT3dzWFMyZURuRkhqNXJsLVlIdWlFWXNEU1dwVTlTbEp3cHczTTZsRDZH?oc=5",
+              "source": "하이테크정보"
+            },
+            {
+              "title": "이젠 전쟁도 로봇이...미·중 군인 휴머노이드 개발 경쟁",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sR1drQ3QzLVFYWjFRMHpDZ3p6NHd2MHdNcU9neERIQ2VXNnc4MGJjMkFrT3dWZEtvQm8tT3JsaWFvLUpXdDJlQVhIRlBMdlhGMWZIQm1lZ1pRZ0tJU01hX0ZvWDE?oc=5",
+              "source": "포쓰저널"
+            }
+          ],
+          "description": "미국과 중국이 드론과 휴머노이드 로봇을 앞세운 군사 기술 경쟁을 본격화하고 있다. 중국은 드론을 잡는 '로봇 호랑이'와 포복하는 휴머노이드 등 신무기를 대거 공개했고, 미국 공군은 휴머노이드 로봇을 항공기 점검에 투입하며 드론·로봇개에 더해 활용 범위를 넓히고 있다. 전쟁 현장의 로봇화가 빠르게 현실이 되어가는 양상이다. 오늘 처음 오늘의 이슈 키워드로 등장했다.",
+          "headline": "미·중, 드론·휴머노이드 군사 로봇 개발 경쟁 가열"
+        },
+        {
+          "rank": 5,
+          "word": "선정",
+          "count": 2,
+          "articles": [
+            {
+              "title": "AI와 난제 경쟁하고 에볼라 현장 달려간 과학자들, '네이처' 올해의 10인",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16ZHhKcGNma2t1UE91UmFaY2FDTXJSenNHUWxjR0JhanlwN180eHUxS21tTklUSnItUlM0ZXRhVzR3UlN1cHdZMnVhUUhNSklGeVpEbA?oc=5",
+              "source": "DongA Science"
+            },
+            {
+              "title": "네이처, 오픈AI에 맞선 수학자 등 '2026년 과학계 10인' 선정",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmaVZGT1pNWkE3UmtUY3ZtMlhzYk9SRnR5MVFydHlNcnJxU2NLdDdRWkpmMUZxNXdFWC1JZ3EwbFJXcDZjYWNseHNMcXhSUVJDaUE?oc=5",
+              "source": "매일경제 마켓"
+            },
+            {
+              "title": "한국전력·에스피네이처, 지역사회공헌·11년째 장학금 기탁",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SeGlFSnFnNk5uSnB1MEl4cmVtMkVQRnVydi0xa3BRb250cXlvcjJTOFgzRGtPNlE4b1hyRklSMUJnQ1VrN3BqaVNZSS1USW02QzVwVEI4MmVYdEpmNE04NmktRGhkY1ZQUzhV?oc=5",
+              "source": "라이센스뉴스"
+            }
+          ],
+          "description": "과학 저널 '네이처'가 오픈AI에 맞선 수학자와 에볼라 현장을 누빈 과학자 등을 '2026년 과학계 10인'으로 선정했다. AI와 난제를 두고 경쟁하거나 최전선 현장으로 뛰어든 과학자들이 이름을 올리며, 올해 과학계의 핵심 흐름을 반영했다는 평가다. 오늘 처음 오늘의 이슈 키워드로 등장했다.",
+          "headline": "네이처, 오픈AI에 맞선 수학자 등 '2026 과학계 10인' 선정"
         }
       ]
     },
     "경제": {
-      "summary": "한국 부자 54만명 돌파 · 반도체 수출 호조 전망 · LG엔솔 사이버공격으로 생산 중단",
+      "summary": "SK하이닉스 美 낸드 공장 철회 · 증시 한파에 자산운용사 순익 94% 급감 · 산업은행 고객 개인정보 해킹 유출",
       "keywords": [
         {
           "rank": 1,
-          "word": "자산",
-          "count": 5,
+          "word": "공장",
+          "count": 3,
           "articles": [
             {
-              "title": "부자아빠, 가상자산 전부 팔았다...\"폭락 때마다 사라더니\" 부글",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YS09kcnpWbHpxb2FpVk5SVFdnNDhyZG5PS00xS3M1ZW1LRXc1dENoLWZUWlhVR200TjlNVm1DVVNLSDNvd0FSVWZqWHd2RjN1WmlKTFRwMGtlWjVBbW9fTHBwR0QwMllK0gFuQVVfeXFMTmFaSWtXZHIyS2ZlSDBiRXh6aTV1UnhQdVNlUTlLbk9yVk53T0JVRi1uamVTNEJ5cWFzaWY4NDZBUU1Lb25JMWhEY2RuTnNQQTllVmdfa1JUTjVUbVhVNHo2QXZUemF0WjlQaTFYanc?oc=5",
+              "title": "SK하이닉스, 美뉴욕주 '60조' 낸드 공장 백지화…트럼프 中 규제에 발목",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04cjU0Nko4YVlqazZFTkxjMHpSbk5fbVBqbnJZbWpwNHhWem9jbzJrYTdqWFdYRmVnNDU5V0tKUThzQjh6a3pZYzJOSFlIZ0ZNb1R1aDRmQnlYS3FJWjFLbVdUSUItYV9t0gFuQVVfeXFMT2tJVnFjMEwzS0xMMVN3dTVPRU1KZWJKQk9qaGo5UDFfQWJ4SXdkZ1psYVM2RTdJdGN5RmZ6Z3o3WjcwT0RkeDYzQ1ItbXJ1c0hqRkZvbS05TDQ1aTRJRkpQUkpEVE52T19MZVNhMkE?oc=5",
               "source": "머니투데이"
             },
             {
-              "title": "금융자산 10억원 이상 ‘한국 부자’ 54만명 넘어서… 처음으로 인구 1% 돌파",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mRllaMV9SQjUwUXRWdWxZdVRkSzhIMnRnWkVHRmVBeHlwNm1LR2padS0xc2JrSFhxZG5BUXRiWnVtVW1razB4cTlrSXJqZjM0VGNnTEFZcGVuQdIBX0FVX3lxTE9VMjVqVVptUWJvQXpnMENlRENLNUVPcEpabEw1UjNHd1VvZXdkYWVWVUZSZE1pcW1kaldleFRndVRnNDdROWZHdlRnd0JZWmdnQnJLZ2NZM3pRVmlpZV9Z?oc=5",
-              "source": "경향신문"
-            },
-            {
-              "title": "디셈버앤컴퍼니, '핀트 자산배분' 10년 누적 수익률 국내 76.7% 해외 1247%",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tR0dtMVBtYTAyOFZzZDRmVko2SGctOGtnZ2MwYTFMd0NuVVVRUFBYRU90RFJnTjlQZzBVZ0tzVlRMaVVsWFBhZ0Z5QlZtVVk3dHhxZTB4MV9oOHFjS0FxbNIBeEFVX3lxTE55WFRwV1h0SmhEM2dRaUNyWXVVMFpTSGVrU3JkMlhjZU5wc3dIZFoxZGNDU19HYzM0UGcxa2JZNVZlWlpUTWhVUlpBemwtakQ0d05obzl0U2JTbmNIRFU0VGF5Y1Z5V2Fwc0xlejBMT3NqUTc3Q3pjZg?oc=5",
-              "source": "뉴시스"
-            }
-          ],
-          "description": "금융자산 10억 원 이상인 '한국 부자'가 54만 명을 넘어 처음으로 전체 인구의 1%를 돌파했다. 한편 '부자아빠' 저자로 유명한 로버트 기요사키가 보유 가상자산을 전량 매도했다는 소식이 전해지며 그간 '폭락 때마다 사라'고 조언해온 행보와 엇갈린다는 반응이 나오고 있다. 디셈버앤컴퍼니의 핀트 자산배분 서비스는 10년 누적 수익률이 국내 76.7%, 해외 1,247%를 기록했다고 밝혔다.",
-          "headline": "한국 부자 54만명, 인구 1% 첫 돌파"
-        },
-        {
-          "rank": 2,
-          "word": "반도체",
-          "count": 4,
-          "articles": [
-            {
-              "title": "삼성전자, SiC·GaN 전력반도체 시장 진출 사실상 접어",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wV1FVRGhMREVUcmlBdC1mdXo0bU1VbmZobmFxS2p1eVdWNjVuNFBPdXA1clFXR1d3bDJmTEdfTFMxTEhoRlowdUJlZUdBT0VpMXNSa3hn?oc=5",
-              "source": "지디넷코리아"
-            },
-            {
-              "title": "반도체 37% 더 늘어… \"내년 수출 1조4000억달러\" 전망",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR1FYN2hBejdCQ09xNmpjNThsRldPZzRvNjZNdUVPcnMzTUJYd3ludy12MmZtaHU3TW8xMGRubnNtYjZFNkEzaG0yaUhKWV8yeS1tRGsyYWFTUVR6UnR0OVQ1LUtBa2NOaWdSV2t2TmVaYl9FVEtpTHhRanRVSVZPbE9SdWx1NW9OcHpUZmZ3?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "무협 “내년 수출 1조4000억달러”…반도체·조선 웃고 정유·석화·철강 울고",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QlNXeENqM0M1Vk9SbFBJUnFtMjNybldPbjhUX3NjekxHTVpzMktaSnpESjdLc19XS3dfOHF4QUVvOHZnal9IYmstck1ZVEpZVy1GeVp4QlNJYVk?oc=5",
-              "source": "에너지경제신문"
-            }
-          ],
-          "description": "한국무역협회가 내년 국내 수출 총액이 1조 4,000억 달러에 달할 것으로 전망하면서 반도체가 37% 증가로 성장을 이끌 주력 품목으로 꼽혔다. 조선도 호조가 예상되는 반면 정유·석화·철강은 부진이 점쳐진다. 한편 삼성전자는 SiC·GaN 전력반도체 시장 진출을 사실상 접은 것으로 전해져 사업 구조 재편에 관심이 쏠린다.",
-          "headline": "내년 반도체 수출 37% 증가 전망"
-        },
-        {
-          "rank": 3,
-          "word": "중단",
-          "count": 3,
-          "articles": [
-            {
-              "title": "LG엔솔 사이버공격 받아... 대기업 사상 첫 생산중단",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2p1Q25NN0l3Z1p0VHUzMXdwbFlzOWJsYXBTbVdwOHNQakFvVGFTUGtQa2VSWEs5SzB2VTdoQ1VsV0dvUkotRnotV3U1dEtKbEtjNTk4U1c3b3FmVzU4TEFRVHZveEt4MkVoNWEtVDY2REI4cmJIazNWeEJ2WFFERXNJX3B6U3ZoMTlmZUFOUQ?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "SK하이닉스, 24GB LPDDR5X 내년 생산 중단",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuV29ReFgxeXNMeXZRMEZERXRGTzVzSENncE1JWktpMWoyUURwbnYwb1JoSkNxZ2hwTWhOYTNad1BtNXYzRHdzVllvRkRUQQ?oc=5",
-              "source": "전자신문"
-            },
-            {
-              "title": "LG에너지솔루션, 사이버 공격에 사상 첫 국내외 생산중단",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlcVlEQ0dENlBnc0hwWUJYM0VXNGp0NWNHOVh4eFlNY2ZVdWg0clBOUjdiWDY1SVJLX0ViMzRsQlF3ZDc0c1dQdXV1RnhrSDBQT0ZLR1dQanBNb1g1RHBualBxWHA3dw?oc=5",
-              "source": "디일렉"
-            }
-          ],
-          "description": "LG에너지솔루션이 사이버 공격을 받아 국내외 생산을 전면 중단하는 사태가 발생했다. 이는 대기업 역사상 사이버 공격으로 인한 첫 생산 중단 사례로 기록된다. SK하이닉스도 24GB LPDDR5X 제품의 내년 생산 중단 계획을 밝혀 반도체·배터리 업계 전반에 걸친 운영 변화가 주목받고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "LG에너지솔루션, 사이버 공격에 생산 중단"
-        },
-        {
-          "rank": 4,
-          "word": "금리",
-          "count": 3,
-          "articles": [
-            {
-              "title": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYVdYRHcybW5PdWpCdVpDdV9DbHpHcmxBc0pEQlBpQzdkaXdNclc0dFFFTkV1ZmY2X1hNWF84Ti1jcm0tcGNPaGxlVDE5a213WXdZdmRn?oc=5",
-              "source": "헤럴드경제"
-            },
-            {
-              "title": "\"미국 금리 올려도 환율 안정…연말 코스피 5,500 전망\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLaThReGc5bHBPWXZiWUVmc0VtSS03ZGhBTVkwTzc1WXl6U3dMYkdXU1lDYkhnNTl1YmpNQ3E3NjRucVZnSGhXNmFYbXVYbHYyQ0dhMHBYa05kaU3SAWBBVV95cUxQZ0dkM0tzZ2g1VW9hMTR6by1Mckk0UGV1NVlXQjNvZkppZUE1cnF6RW0xT29UTVJybTc0eG5vUUliaUljd1VNa2t4UVplYnVtOVhySF8wRzlCTUw1YWpRTzM?oc=5",
+              "title": "\"SK하이닉스, 美뉴욕주 450억달러 낸드 공장 계획 철회\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OTnduZ1RtTlJ4OGdFeS0yRG9haWJqS05wa1NtR0RGNDFRZDdwN0lSNTN0OHZkaC1HOGNieWI0SmZwdkFZQ19LcXdKeWVfY2tELXRKYzFRakpKWUk?oc=5",
               "source": "연합뉴스"
             },
             {
-              "title": "“164엔 뚫리나”…미·일 금리인상 경쟁에 흔들리는 엔화",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01X09nMWNtRW8tVzhDc0tFRWxyamdEQlNQVWlvdW0yQkdXYkdxUTNlTlRWWmdNckpKalVnMkFRQzRUTTJBRWhJeVpCb0RpMzRJY1dLWmlDVWhfVUtyRkpTZm5FSXZNWlZMS2lSeFR1QzFmSFk?oc=5",
-              "source": "마켓인"
+              "title": "미 ‘공장 지으라’, 중국 공장 장비 제한, 호남 ‘과잉생산’ 지적…한국 반도체 3중고",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4za05YWHQ1Vlh1RHdtSmpybmlGTk5fZEpIRGNvNWlPR1pJWUNGelp3YWlxajFFYjBLMTdLTjZhclFtUEh3bGYxRF9LeHZNUXhKVVRzRTQxR3Iyb2JSVDY4SXlzV3pmakZnNVE?oc=5",
+              "source": "한겨레"
             }
           ],
-          "description": "미국과 일본의 금리 인상 경쟁이 가열되면서 엔·달러 환율이 164엔 돌파 여부를 두고 긴장감이 높아지고 있다. 일본이 금리를 올리고 시장에 자금을 공급해도 엔화 약세가 쉽게 꺾이지 않는다는 분석이 나오며, 엔화의 '40년 숙명'이라는 표현까지 등장했다. 반면 일각에서는 미국이 금리를 올려도 환율이 안정되면서 연말 코스피가 5,500까지 오를 수 있다는 전망도 제기됐다.",
-          "headline": "미·일 금리 경쟁에 엔화 환율 흔들"
+          "description": "SK하이닉스가 미국 뉴욕주에 추진하던 약 450억 달러(60조 원) 규모의 낸드 공장 건설 계획을 전면 철회했다. 트럼프 행정부의 대중국 반도체 장비 수출 규제가 발목을 잡은 것으로 전해진다. 미국은 자국 내 공장 건설을 압박하면서도 중국 공장에 필요한 장비 반입은 막는 이중적 상황이 빚어졌고, 여기에 중국의 과잉생산 문제까지 겹쳐 한국 반도체 업계가 3중고에 처했다는 분석이 나온다. 오늘 처음 등장한 키워드다.",
+          "headline": "SK하이닉스, 美 60조 낸드 공장 백지화"
         },
         {
-          "rank": 5,
+          "rank": 2,
           "word": "증시",
           "count": 3,
           "articles": [
@@ -242,23 +170,95 @@
               "source": "연합뉴스"
             },
             {
-              "title": "“하루만에 -11%”…인니 증시 폭락 속 숨겨진 진실 [경제한방]",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tdm5yeEd6SVNaWXIydVhQeHVQdll4NDlFclRZeThSU3lQT0xZd2R1bmxBS1k0bTYwVENIOFhkN29JMFBDdWI1Yk5aUmVtdHhzcHN1S2RJbFdpWDFBRG9QbElWOTZRZw?oc=5",
-              "source": "KBS 뉴스"
+              "title": "증시 얼어붙자 자산운용사 순익 94% 급감",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGOFBCVHZLZmNTS0R4cHlTWHFrY01RbDNJQXhZZzZJaTBhTE5CU29JTDlGR3NvVXBxVEJKSmpIWVY5UGFoX1FEbVhsbWcwWTlHc2c?oc=5",
+              "source": "매일경제 마켓"
             },
             {
-              "title": "美 엔비디아·오픈AI 악재에↓…코스피 반발매수세 유입 주목",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJNUkxM2xPTDJVWlJ1aFdqbjJubGRxR2hZMnEyd1lhRXpvamQzSVBYRXhTODJTSFlQLXhNaTRqTkpKWkRLQXRWNTZpS2VkX0RRTDUta0FsQ3lOVVFDLVNpNtIBeEFVX3lxTE0xeG1CVVJXZWNyd2FIby03SW11RjhYY1pGWFp3M3cxTHlfcEZXU29TTVBTbWxPVU1CMXNRVk1Kam9nWDVoTHJlcDlMZnBncjJhOVdaS0puaDFmX0p6QldrdERsTHNxRVBEU0c4REcycjM0OHlSTXZLTg?oc=5",
-              "source": "뉴시스"
+              "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5",
+              "source": "BBC"
             }
           ],
-          "description": "인도네시아 증시가 하루 만에 11% 급락하는 충격적인 폭락세를 보이며 그 배경에 관심이 쏠렸다. 미국에서는 엔비디아·오픈AI 관련 악재가 겹치며 증시가 하락 압력을 받았고, 코스피는 반발 매수세 유입 가능성이 주목된다. 월가는 미국 증시의 23시간 연장 거래 논의에 대해 일단 회의적인 시각을 내비쳤다.",
-          "headline": "인니 증시 하루 11% 폭락·코스피 반발 주목"
+          "description": "미국 증시가 하루 23시간 거래 체제를 시작하면서, 한국에서도 한낮에 미국 주식 거래가 가능해지게 됐다. 다만 월가에서는 이 같은 초장시간 거래 방식에 일단 회의적인 시각이 우세한 것으로 전해진다. 한편 국내에서는 증시 한파로 자산운용사들의 3분기 순익이 94% 급감한 것으로 나타나, 투자 심리 위축이 업계 전반에 직격탄을 날린 모습이다. 어제 5위에서 오늘 2위로 올라섰다.",
+          "headline": "美증시, 23시간 거래 시대 개막"
+        },
+        {
+          "rank": 3,
+          "word": "번호",
+          "count": 3,
+          "articles": [
+            {
+              "title": "산업은행 해킹으로 고객 주민번호·계좌번호·퇴직연금계약번호 등 털렸다",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JTkVhanViVk9ZVTRXRkw4dEZnQVgzSkVWSF8xWHBNS3UyTnVBazdPRHlvTy1WblRtUTlVRnM0d2ZnVXRwSEVOQ3hqdTBJWnUwSi12T1o3RnRkTkFGdFFMNNIBeEFVX3lxTFB5S0NSeE5UQ29mZTZVdy1CdXZWT2RGbTB2cVg2QTFsOFhZRzgwUFI0cGFQa2ZfRkNLUHpUcF94RzBEQURaSC1iTENkTUUxVmhuVWhtRXlfbnZwTnJ3MXM5Nm1xZDdsbWR1aTE4TENyTGJYZHljWk1OdQ?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "“죄수번호냐” 구자욱 ‘8308’로 부르는 팬들…“선 넘었다” 논란 [이슈픽]",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xbEIxMHBCemdzcTZXOUNlcjdXX1ZiVllDX0ZFSEM3bDZXOUI0b2xOcGxKeEtFRkpQbHRTNXJMRTR5VW9VRGxBNzN0QmdCbHMyS05VSmtjVllWTGtjelFyeWd4bTRSR2o0VWdr?oc=5",
+              "source": "TWIG"
+            },
+            {
+              "title": "로또 1253회 1등 각 16.8억…당첨번호 '6·12·16·20·32·41'",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOG9wdFE1bVhVSF9TT3Z4N1BOVzY2Q2RsVVM2VWljM0RUMktFWGVkcENIUU5kcEJBU3ptM1JDNlkxU0duazEycGk5Z3RVLXFhQ2s5d20zSnhkVUw3dklqaWJVTnRIMGxycXd5NVNPRXFQbTk3MVJpVkZOUEg0V0FMeA?oc=5",
+              "source": "이데일리"
+            }
+          ],
+          "description": "산업은행이 해킹 피해를 입어 고객의 주민번호·계좌번호·퇴직연금계약번호 등 민감한 개인정보가 대거 유출된 것으로 확인됐다. 금융 고객 정보 보안에 대한 우려가 커지는 가운데, 이번 사고는 공공 금융기관 대상 사이버 공격이라는 점에서 파장이 주목된다. 오늘 처음 등장한 키워드다.",
+          "headline": "산업은행 해킹…주민·계좌번호 유출"
+        },
+        {
+          "rank": 4,
+          "word": "부자",
+          "count": 3,
+          "articles": [
+            {
+              "title": "\"10억 부자 됐어요\"…한국인들 돈 불려준 '효자' 정체",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBab3huYW50X2NFRk5MLXdCb3p5T05pVXF3akNJUGtjalF6T2FXc2VvSTJITFJCZU5EOVNSY3pjSExSbENaWEFfeHNZZi1MM3pSOXlVUGY4MjNKUQ?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "“저는 가상화폐 몽땅 팔았어요” 부자아빠 경고",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hOGsxZlJHaFN1Slg2eE94NS1GSjB2SjN3OW1DWmFjOGZlUy1VVDNLV01DS19Wd3NaX19NRGhRSy1QNTVTb3U5eFVoeU9keHZ0?oc=5",
+              "source": "문화일보"
+            },
+            {
+              "title": "‘분상제 국평 33억’에 제도 실효성 의문…“현금부자만 배불려”",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbUhmWURpbmJWSnVRYktrVW8xeVRzeERlbFpYWHc2MUpiV0ZCeF81TnhSWE03NzBEVDRNMzZ5MFVGdjdmUXZNQnYtb0VuTDV5cTZJQkpQNDdiQjBkYm9EVFdQM1dmTnpBOVRwM0NUMXF0TDdSWGx2ZEJYRl9FQlBLXw?oc=5",
+              "source": "이데일리"
+            }
+          ],
+          "description": "10억 원대 자산 형성에 기여한 특정 투자처가 화제를 모으며 '한국인 부자의 비결'로 주목받고 있다. 반면 가상화폐를 전량 매도했다는 한 '부자 아빠'의 경고 발언도 함께 조명받았다. 또한 서울 국민평형 분양가가 33억 원에 달하면서 분양가상한제의 실효성에 의문이 제기되고, 현금 자산가만 혜택을 보는 구조라는 비판도 나온다. 오늘 처음 등장한 키워드다.",
+          "headline": "한국인 10억 부자 만든 '효자' 화제"
+        },
+        {
+          "rank": 5,
+          "word": "자산",
+          "count": 3,
+          "articles": [
+            {
+              "title": "주가 하락에 자산운용사 3분기 순익 93.5% 줄어… 10곳 중 6곳이 적자",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOHBwd2hmS3pYeFVnV0RTaXdBUzJoLWpCSnU1SktUckpPT3RJMkVodDk3YjYzQWg0LUpXUFUtV0YtQVI5LThjRFhPbkNxSW9XMDNpa0tUcHVldmRUTU03Sk5DVGM2YVFIbndmNEh3UUhxbTVtaVNEbk9MWXdsaHZmWjZqbXRrSkhldndv?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "“자산운용사 친구, 동창회 안나옵니다”…순이익 94% 사라졌다는데",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1UGFzX1hFNk5oYzdiMHNTLXg3LTFtVHNaVVNYT2luR1pNR19rV2cwMUFGVE1iQlBUWlEyZ2tqcHE1NVFOSW1DRzhqSTByUnJOUWc?oc=5",
+              "source": "매일경제 마켓"
+            },
+            {
+              "title": "3분기 자산운용회사 당기순이익, 직전 분기 대비 93% 줄어‥\"투자 손익 급감 영향\"",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xRjJNWkNQTThOd1pPM3Q5VVVxaVJxbk5LcEMyVHpRT3VwdlBzSnRoZEhuWlpfYnNiVDJHOXMxS2hXZFBQNXhhRFZSaGhnb1Z1NlEzWkRwT1EyU1BRdmMtVzRXR3RGTHlMRFN5TzV4Mm0yXzQ10gF0QVVfeXFMUFhqQ2Q0WHc5XzZ4NHZxMy1kd1JZSjJpU0RLRGVfenZ0dnFnT0xFclVkWEYyeVlfQ2JIcEp6NDdSZmhacXB6MXZ3bGRmRVJWdWdLRHB6N1lraGNfaWVtMlVSTE1rcFAwcmFfN3pNM09mbjVkbVg?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "주가 하락 여파로 국내 자산운용사들의 3분기 당기순이익이 직전 분기 대비 93~94% 급감한 것으로 나타났다. 전체 운용사 10곳 중 6곳이 적자를 기록할 만큼 업황이 급격히 악화됐으며, 투자 손익 급감이 주된 원인으로 꼽힌다. 증시 침체가 운용업계 전반의 수익성을 직격한 모습으로, 업계의 어려움을 단적으로 보여주는 수치다.",
+          "headline": "자산운용사 순익 94% 급감…10곳 중 6곳 적자"
         }
       ]
     },
     "연예": {
-      "summary": "크리스 헴스워스, 내한 인터뷰 중 괴한 난입 소동 · '솔로라서2' 조윤희·클라라·유이 등 출연 · 신동엽 딸 연애 반응 화제",
+      "summary": "어벤져스 배우 크리스 헴스워스 등이 내한했으며, 리센느와 효연이 각각 활발한 활동을 이어갔다.",
       "keywords": [
         {
           "rank": 1,
@@ -271,237 +271,239 @@
               "source": "연합뉴스"
             },
             {
-              "title": "‘토르’ 크리스 헴스워스 인터뷰 중 괴한 난입…“여기자부터 감쌌다” [현장영상]",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZTE1LTVFxWmFGNGNfV2hfOG5BOHNqWlZtR2ZoN0FNNVp4U25UQlFuLU5jUmh3SHpIM3c2eFpxZElkTkF3bFZDcTI5OFM0aVVVc1VfRE9wV0pZMUhLUDlsS0o4d3d6Zw?oc=5",
-              "source": "KBS 뉴스"
+              "title": "토르·원조 캡틴 내한...'어벤져스' 7년 만의 귀환",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIMDJEazJ3eVVaenA1R1BHNlJrdWtTNW9venFyUThKejFSbmtPMnlFMGdjeVFnSHJqZmxuMzYxTHdnOW9ZX3dkb044MzlZVmtNOG5keWFrTC1CbWpiWENncW4wSk9ZaFpHU3ZWQmFEcw?oc=5",
+              "source": "YTN"
             },
             {
-              "title": "크리스 헴스워스 \"아버지 된 토르, 성숙하고 어른스러워졌죠\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54enN5Y2V0LXVGR0ViVjdlOXh5TndzRndkMV9zMS1OckJFNWVnaHhjWDdsWUx6eWcya0hYcVF3TFpfQ2xPNHdsaDFVd0FQbjJaS1VXaXhuM0xqbnF4V0VHLdIBYEFVX3lxTE54enN5Y2V0LXVGR0ViVjdlOXh5TndzRndkMV9zMS1OckJFNWVnaHhjWDdsWUx6eWcya0hYcVF3TFpfQ2xPNHdsaDFVd0FQbjJaS1VXaXhuM0xqbnF4V0VHLQ?oc=5",
-              "source": "연합뉴스"
+              "title": "“제가 비구름 몰고 온 걸까요”…‘천둥의 신’ 토르가 서울 일기예보를?",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12UTdYZ1I5cUV2MTFTRTFNWVBlVW1aSFdfa1BLQ2x2WXRwc0hXUjBhTWY5SFhnY0NRelA2Tkh1eHdaSTk5UEI4dXdQU18xWWhQTXpfNkNCRDR4c3VjYTAtaEVnSWRxZ3hLTXVvNkFDYzVsQQ?oc=5",
+              "source": "한겨레"
             }
-          ]
+          ],
+          "description": "마블 영화 '토르' 역의 크리스 헴스워스가 원조 캡틴 아메리카 역 배우와 함께 내한해 화제다. 7년 만의 어벤져스 멤버 귀환으로 국내 팬들의 관심이 쏠렸다. 헴스워스는 인터뷰에서 '아버지가 된 토르는 더 성숙하고 어른스러워졌다'고 캐릭터 변화를 설명했으며, 내한 기간 서울에 비가 내리자 '천둥의 신'으로서 농담을 건네는 등 유머러스한 모습도 보였다.",
+          "headline": "크리스 헴스워스, 7년 만에 한국 찾았다"
         },
         {
           "rank": 2,
-          "word": "크리스 헴스워스",
-          "count": 2,
-          "articles": [
-            {
-              "title": "단청으로 꾸민 무기 선물 받은 크리스 헴스워스-크리스 에반스",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1ZfT0Q5TWdyajVuWjJldFdpM1JHc1JNRjFRMi1jSGx3M3FjQ0NDc0FiQ1NrUWpTdGU3SHpITC1BbDhhSjY4YVpwWHc1QXNxejVfeUwzV1RkUE9YaXZSaE1YSmlDa2V5SUV4X2ZRVThzejB5UTlIcjcwRmpnX1M5VV9Sd1N6YnU3UDVqX1RmZE9sT2tjQzFhczJQSdIBrwFBVV95cUxQSE42YThzZGVOQ011LWQ0S3J2WUJmVjRHS1M3V0d1Q3J6WWdzWjdsQk5EYmZFeDRQODFTVXJic2tKUXNnZVRmMFhFZVVvOUFJVkl6azNjdkRGbUFPcV9hd1A1OFdDS3ZiTF9mcVVuYk1SMmRYdUY3VUh4S3lNLXNBazJOaTY0N3Ftc0p4UEs0SlBBUGp3Zl9FOG15a3JqRUxSNG1FazlTNUhsU2tXMkxV?oc=5",
-              "source": "Chosunbiz"
-            },
-            {
-              "title": "'천둥의 신' 크리스 헴스워스, '뉴스9'서 날씨 전한다",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fYTN4VXJwamFobDRiSDNpNmttZk9ac2xDUzRGOEd5RXJBY2hyOEZLeXl6d0hBbEkzU2xIcVJkSlh1ZDZ5NktST1FaQktNTld4RnVVYzI3bEptVU3SAWBBVV95cUxObUxMTXNpSEJRWjJhQjZZcUtleks2aXNyRW1lZmljWkJ4azFKbXRkdnhuN1RlVzNOd3dzNVFob25KRF9fOGtmNVNBYkt5dmVyd3RYUjllRHM4V2VHaXZvR1M?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "’토르’ 크리스 헴스워스, 친딸과 다시 한번 스크린 호흡",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OM3FRNnNnRjVGbmNhbmRFc2VPOXVXZHhCMXlJT0oxRC13UzFLV3l1ZFgtNm1OZktwZWVZRnItVm9YQk14UGR3T2Q4QnhjSXpTQVN4Qk1oT1gzMFlXcFZuTTlEOHB6TGs?oc=5",
-              "source": "연합뉴스TV"
-            }
-          ],
-          "description": "마블 시리즈 토르 역의 크리스 헴스워스가 친딸과 함께 스크린 호흡을 맞춘다는 소식이 전해지며 주목받고 있다. 그는 한국을 방문해 단청 무늬로 꾸민 무기를 선물로 받았으며, 동료 배우 크리스 에반스와 함께한 모습도 공개됐다. 또한 뉴스 프로그램 '뉴스9'에 출연해 직접 날씨를 전하는 이색 행보도 화제를 모았다.",
-          "headline": "크리스 헴스워스, 친딸과 스크린 호흡"
-        },
-        {
-          "rank": 3,
           "word": "리센느",
           "count": 2,
           "articles": [
             {
-              "title": "“내가 틀린 건 틀린 것”…리센느 원이, 안무 실수 논란에 결국 눈물 쏟았다",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HcURuV19RNDIxbkM1R3JKN2RsWVJOU3IzTDNCNE9VOHpRei02M3U4eFFlYk5reHNpMHJPVDl0QllUbmlzenVLM2s2ZkxhbklSdDA4NlYxMTU?oc=5",
-              "source": "매일경제"
+              "title": "리센느 원이, 안무 실수 떠올리며 결국 눈물…\"더 노력하겠다\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43VzZaWV9aRUJ6Q05ZQXhoOFhqdWRnRkV5THRHaDZ3REVPeDNTV19MR09vcm5rZDdpUEdnQnR4NGg2TXM1REJuZGJoWVJkUlpmeVlYUjVzT1NMTEZoUTZLQtIBeEFVX3lxTFBjX2hycExuMlV0SGFyaWtwbWFrZzlMX05uY0J0N3FGWXRqYTFwOGwyRG12b2Rfd0Z5c091aDFSSjRVMnAzTWxYaHRucW85MzJBMlVwTGRiVWpQWWhHLU1aT2QwRTVock1KRzdXa25CaHdYVzRRTXBNNg?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "리센느, 광고도 \"야호\"‥12월 광고모델 브랜드평판 1위",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jME9lMzdMbXktWkJPbVJzRFJEeVdabjd2c1JmV0REMTB5WGJNbC16c1VPLTVfX2E2QndSbkZJdWhLQnJGWXl0YmowYkpPWFNzS2xCalV2cWdjYU1QNnZRYU94bEx5Y3RONmJKMmlIWHBYZUdGVkFUUEtB0gF6QVVfeXFMUHE0d1lDcU1zQlpsbDlBZUFVcHJEQmNibTMxZ2twRWVkZXhDenMyMjZZQzk1RzNrMFdTb3lUa0pNbklXcUxhV1hWWE16ZzFUOFR6dzVkN0pBaWRiNDFQVkxLRGVKY3VrNzVBR0ZRNWpILVRMMmhIaFgxTHc?oc=5",
+              "source": "MBC 뉴스"
             },
             {
               "title": "체크 재킷·튜브톱으로 뽐낸 '여리여리 자태'…리센느 미나미, '18㎏ 감량' 비결은?",
               "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84d3pUZE1kVmk5SzZ1Q3lvd1FRbHJWSE1GLUh6dlg3N0NGYmtHZVExbmowR3VENlU5eG1FQ1FlTHdMc29uU0JwTjZVZ0tvRDQ2SkRtc1JkUnluMnpFRU4zOdIBeEFVX3lxTE1hNnNHa1VRUGVIZnpZd2k0LW5FTTJuVUdlQS16UEppWms5Uk1NandiSFZPRDNjQmloUkdCcFNLRXdBTVZmVVlGSmlETlV2Umhkd1ZTSC1wNE5CNTB1bVVlRExSckFTamY5alBlX3p6Q256bmJWTEFYVA?oc=5",
               "source": "뉴시스"
-            },
-            {
-              "title": "CU \"리센느 원이 도시락 2종, 한 달 만에 100만개 판매\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSYjJGeFJoeC1pSWRKQ0RhUTZCVlg0MEQ0ck96Mjk3SmdaV05wUFk1MWNoODJBWkI5cXhLTzRnYTVkR092RGMwQlkwSHpqSkN0bDNxNTk4LVdXUHPSAWBBVV95cUxQODdXNWw3OTh1dkF5QzNCeHkwVFlTWGxTS3VCR2FhRmh0M2dIV1YzdGhxTmgxbVVJSERCVmxIc2J4aS1ON1o1aERkWFdraUh0RUYxN0REaTVhTkRBX21ZVnQ?oc=5",
-              "source": "연합뉴스"
             }
           ],
-          "description": "걸그룹 리센느의 멤버 원이가 안무 실수 논란에 휩싸인 가운데 \"내가 틀린 건 틀린 것\"이라며 결국 눈물을 쏟았다. 논란을 스스로 인정하는 솔직한 태도가 팬들 사이에서 화제가 되고 있다. 한편 멤버 미나미는 18kg 감량 비결을 공개해 눈길을 끌었고, 원이의 이름을 내건 CU 도시락 2종이 출시 한 달 만에 100만 개 판매를 돌파했다고 CU 측이 밝혔다.",
-          "headline": "리센느 원이, 안무 실수 논란에 눈물"
+          "description": "걸그룹 리센느가 12월 광고모델 브랜드평판에서 1위를 차지하며 존재감을 과시했다. 한편 멤버 원이는 무대에서 안무 실수를 떠올리며 눈물을 보여 팬들의 마음을 울렸고, 멤버 미나미는 18㎏ 감량 비결을 공개해 주목받았다. 광고 성과와 멤버 개인 화제가 맞물리며 그룹 전반의 관심도가 높아지고 있다.",
+          "headline": "리센느, 브랜드평판 광고모델 1위 등극"
         },
         {
-          "rank": 4,
-          "word": "솔로라서2",
-          "count": 1,
+          "rank": 3,
+          "word": "효연",
+          "count": 2,
           "articles": [
             {
-              "title": "이혼 앤 미혼…조윤희·클라라→유이 품은 ‘솔로라서2’ [종합]",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IZDRVVFp3aUFEZmh6cEZuQmU1WDhPeXVaMGl2N0ZGVm12cDA5bHVuZTdBRElGM1VKSzdPek05b3BRdm1URThEaXkxNHhKU3Y0TE5PM0M5czZBQzQ?oc=5",
-              "source": "일간스포츠"
+              "title": "데뷔 20년 차 센터에 선 효연… 멈추지 않는 이에게 생기는 일[2030세상/박찬용]",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95TTF5ZlZJR3d2bzlNcllNcjRYbmJNVU5EOUV0UVQ4a0xLbjd0LWU2dFJHVk9OU3JVNnl0SUhhSU13ZWVacVg4cVdYOUVnQzNRNFBaRWJLb2RBaDhyWHI5UDQ1VlZleHBTZjFqdGllUHk4LVF4ZUHSAWZBVV95cUxON2p1MVQ3SkVJb0hXZi01LUg3aGFITTBoSjdwYWJFREViSE9odVBRR0cxaFJoWUJKOXZnOGMwX0J4dWRtY3VtdlI1NFVmaWx5QjdKR0h5Rk1QM29nTEhEWkhhN0p6MGc?oc=5",
+              "source": "동아일보"
             },
             {
-              "title": "'솔로라서2' 여행사 차린 김지수→'10년만 복귀' 클라라⋯행복한 솔로예찬 [종합]",
-              "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0weC1GWUlIR1ZvVW02OXpDNUwyZG5EQi1KTk1ZTkVQUDhBdTFVVDZESkx0LXpkNzBwRk04aW9uUUVBWWx3UmdkTg?oc=5",
+              "title": "효연, 속옷 그대로 드러낸 파격 시스루 드레스 자태 '깜짝'",
+              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sT0pPTDFoSDZnU2M4SjVJZWw2N3hJWTEyeVU0T1p2NHJ0Y0dHVlR4TzhGaVhEY2cyN1N3S1FFUXJ0VDZJNzhzeDF4NlU0RFE?oc=5",
               "source": "조이뉴스24"
             },
             {
-              "title": "클라라 “‘솔로라서2’로 韓 활동 시작, 일상+속마음 보여줄 것”",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zNGJoUUhhbTFzT3U5SUc5MUpwb3BKd1FDc2JFVEFFMjd6a0RhVDgzdm9UU2l5b2hoSnVXTW8wSlBHUjFBT29nelo3R2k4VVNNWmF2b0FRVUtMOXcwZzFpdXQxa9IBY0FVX3lxTE1zNGJoUUhhbTFzT3U5SUc5MUpwb3BKd1FDc2JFVEFFMjd6a0RhVDgzdm9UU2l5b2hoSnVXTW8wSlBHUjFBT29nelo3R2k4VVNNWmF2b0FRVUtMOXcwZzFpdXQxaw?oc=5",
-              "source": "스포츠경향"
-            }
-          ],
-          "description": "연애 리얼리티 프로그램 '솔로라서2'가 공개되며 출연진 면면이 화제다. 10년 만에 국내 활동을 재개하는 클라라가 합류해 일상과 속마음을 보여주겠다고 밝혔고, 조윤희와 유이 등 이혼·미혼 여성 출연자들이 행복한 솔로 라이프를 예찬하는 콘셉트로 꾸려졌다. 김지수는 여행사를 차린 근황을 공개해 눈길을 끌었다.",
-          "headline": "클라라 10년 만에 복귀, '솔로라서2' 합류"
-        },
-        {
-          "rank": 5,
-          "word": "신동엽",
-          "count": 1,
-          "articles": [
-            {
-              "title": "임원희 \"대학 시절 CC 해봤다\" 고백…동기 신동엽은 '갸우뚱'",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QdWN1cEhXSFhKbi1LQklSNGtoSVA1Tl9JeVdNMVdsa1FOV29zeHROa0xGZldwQmstTnI5S2NJRjQ2WXpxeDdpY2RPYktVLV9vMHREVi1pRllJUThmRktrMNIBeEFVX3lxTFBOaUxJRjFQQkZRbWphQTg1c2xqNS02M0NFcTJsdkRZM0g1ejBYZEpLTUxVMU5GTkVEOTVNeWwtUHhvbjVVbWc5TGl6dWdVbFVhS0FMaGdsZzFBLVo5c1h2d1VSckVjNlFiOFhxSU9zTFJkcUtLTWdXYQ?oc=5",
-              "source": "뉴시스"
-            },
-            {
-              "title": "신동엽, 서울대 딸 연애 간섭 안 한다더니…예비 사위에 \"그 XX는 안 돼\"",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZTFJTzZxQlpIQkgxSmNEZWEybnU5X0ZyendoQzdhY09nQUxKaGw1TEtWa0h4OGEwNlgxLURnRGFrSGxIcE5XdE9wZ2FTQko0Q1dfZGZ5c21NNkpGaklyMEU3NEJVbWN1YXp3Zy1wTU5xMFlWTEdXVXFDcnRucjVfMG9ycW5fTEw5bFZZUXNxVElBNXpX?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "'솔로라서2' 신동엽 \"조윤희 합류, 전 시어머니가 축하해 주더라\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LazgyaU5DWkNWWXVZeF9NSDFlYUNTdGt1VEh1T0dEeFdsY1laTWNFaEJNdFFjSmw1OHdSVDVrQ0wtUy1qMlE4T1Z6eG56b2oyT05aTXZJMkxMYXJCa2h3Zg?oc=5",
+              "title": "소녀시대 효연, 아찔한 시스루 패션…반전의 섹시미 [N샷]",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12Y284djRWYm0xei1MNFdBUnBCckJWY2x2MHc1NVVaaXV2ekllZVh0cW1FbHdSVzJ5OHF1a2ZSYktvZFl1dlRORTEtT2dWVzR5WGpSLWh6ajg5amRjRk9nLVVMT0k?oc=5",
               "source": "뉴스1"
             }
           ],
-          "description": "방송인 신동엽이 서울대에 재학 중인 딸의 연애에 간섭하지 않겠다고 했다가 예비 사위를 향해 \"그 XX는 안 돼\"라고 말한 사실이 공개되며 웃음을 자아냈다. 또한 '솔로라서2' 현장에서는 조윤희의 합류 소식을 전 시어머니가 축하해줬다는 뒷이야기를 꺼내 화제를 모았다. 대학 동기 임원희가 CC 경험을 고백하는 자리에서 갸우뚱한 반응을 보인 모습도 함께 눈길을 끌었다.",
-          "headline": "신동엽, 예비 사위에 \"그 XX는 안 돼\" 폭로"
+          "description": "소녀시대 효연이 데뷔 20주년을 맞아 센터에 선 모습과 함께 파격적인 시스루 드레스 패션으로 동시에 화제를 모으고 있다. 속옷이 그대로 드러나는 과감한 의상으로 반전 매력을 보여줬다는 반응이 쏟아졌고, 20년을 멈추지 않고 활동해 온 이력을 조명한 칼럼도 함께 주목받았다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "효연, 데뷔 20년 차 파격 시스루 패션 화제"
+        },
+        {
+          "rank": 4,
+          "word": "전도",
+          "count": 1,
+          "articles": [
+            {
+              "title": "부평IC 전도 크레인, 12일만 극적 수습··· 철거 완료",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xeTFINDdGTHV4dkMzZHpHSTl2NEdYVnNIOWJTVllZT0NFR0ltSHhzN0RIXzhXNzdJU3pOcW1vdzh4b1VHV0JRWHFWV1hTZWR4bGJYWW9LcDgtZ3lzdFpTYzVheWZfYi1QRm9nV1RMWjE?oc=5",
+              "source": "인천투데이"
+            },
+            {
+              "title": "‘제4회 황소컵 사랑·나눔 전도 축구 한마당’ 성황리 열려",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EUDc5cHhZUzNZZ1VKWGxKLV96SFZKTTlxX3I2VEZBbXVyNnBwNkR3NU1tckVZRDQ3amdsbnd0cUFka2Z1b3lBem9jSlVsWERZN3NFaWE2Z0l2UGRma3YwUXRjZzBDWmZQVW10TA?oc=5",
+              "source": "제주일보"
+            },
+            {
+              "title": "인천 부평나들목 인근 전도된 대형 크레인 12일만에 수습",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54cUlwQTlJWW81R3NMbU9IX0VPd202aE5fN3RUZVZuc2lYQTlxMElDSnl2NnRWbTVxY3BWcEcwTzlaM1lFMWFBYjZCTWV4allrbFhtQUtVbVJZcW_SAWBBVV95cUxNbWRDUFpHN2lsU0hlWjdFNGVoaHJRd3lMa0x0YXhrcEtZeVcxdkFOTGNZQXRLYkRsUG5PVHRPcG4tYlNndmF5Zm1oX19aTDB3ZGhjcm1GOHBZOEk3OUlwRlQ?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "인천 부평나들목 인근에서 전도된 대형 크레인이 사고 발생 12일 만에 극적으로 수습되며 철거가 완료됐다. 장기간 도로 주변에 방치돼 있던 사안이 마무리된 것이다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "부평IC 전도 크레인, 12일 만에 철거 완료"
+        },
+        {
+          "rank": 5,
+          "word": "한 사랑",
+          "count": 1,
+          "articles": [
+            {
+              "title": "“구질구질하기도, 찐득하기도 한 그 나이대의 사랑”…윤단비 감독의 ‘첫세계’",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xSEwxUmFXS3llUl9PTjIwdXBSaVBJYUF1RFdHSTZ5b0c0c3lkeGFCeEhLVnRnLVl3Z1F2UGxIenphaDdHaXByODZtQ2dIRlpuTkhLbTdEdjAyRWVOc0JSYkp2U2tZSUxtUThzcEpoSlhzdw?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "버디 하나에 사랑 한 스푼…칠곡 지천골프회, 249만원 기탁",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50cjdyRGVLWDlNLV9qczNSWnhudm9JVUFSUm9xb0JBZEVRQWttM1dMTHFZbDdud0pPWC1pLTBPZFV3R2hXaklCS2lva3R6SDlFeGZYY3cxaUdwOTVXRmJ5TXg2c0JZNllmdHc?oc=5",
+              "source": "경북도민일보"
+            },
+            {
+              "title": "남양면생활개선회, 직접 재배한 무로 이웃사랑 실천",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1URngtMjEwd3otYVREZ2xZRUlHTEdWLVRzUWNYd05VckdCQ3dKaFNBU0VLcnZLQlBGdUpaM3pWSy1EQTlSSTAwLUJSRU0zbUlZbGpMTi1VcjRIS2RMNGFPN2xPTkU1REF0R2tv?oc=5",
+              "source": "충청메시지"
+            }
+          ],
+          "description": "윤단비 감독이 신작 '첫세계'를 통해 '구질구질하기도, 찐득하기도 한 그 나이대의 사랑'을 담아냈다고 밝혀 주목을 받았다. 감독 특유의 섬세한 시선으로 풀어낸 사랑 이야기가 어떤 작품으로 완성됐을지 관심이 쏠리고 있다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "윤단비 감독 '첫세계', 그 나이대 사랑 담았다"
         }
       ]
     },
     "스포츠": {
-      "summary": "프로야구 FA 구자욱이 SSG로 이적(308억)·김태군은 KIA 잔류(25억)·K리그2 이정효·세징야 활약 주목.",
+      "summary": "대구FC 홈구장 스탠딩석 확대 추진 · 안세영 코리아오픈 우승으로 세계 1위 등극",
       "keywords": [
         {
           "rank": 1,
-          "word": "구자욱",
-          "count": 4,
+          "word": "스탠딩",
+          "count": 2,
           "articles": [
             {
-              "title": "‘308억 초대박에도’ 삼성 구자욱→SSG 구자욱, 왜 이렇게 어색할까…당사자도 인정→너스레까지 “내가 영어가 약해서”",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8za3JkaHMtTGJRdDh0ZUJmNm5ZVnE0Uk1DdE9jWTY4Y1dJMFFIeEpYaUZST0FTYU9KMTZLcXQ2VHFiR3YyaEVvX212RlZOdGFhVmRCT3Q2ZE5aanJRZEd0WW0tR1ZlNmtpcGfSAW9BVV95cUxNcnRJOUR6WnlTeXpESDMwR2JLREluZXlWaVBjT05zcnFOMHZqU2NJVjhVZll6cHFYTS01dHpqdDRTZWlwV2FDQjcwYzFsRGxac002SFhxMmV0blNNU3FQeXNZZkdJX3ZjeExzak15cnM?oc=5",
-              "source": "머니투데이"
+              "title": "대구FC 홈구장 스탠딩석 500명 더 받는다…대구시, 시설 개선 추진",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XdWNHQVJ0MlRVbjZHQWNFajNDMEtvQ05TdGdTa3ZrQ01BZFVNQmpGUDV5TmNHYUxPWDh4QUxKM0QxTkdzUE4tTzdWdk1Ydzg0Mi05Mll6M2RjUQ?oc=5",
+              "source": "경북매일"
             },
             {
-              "title": "홍준표, '삼성 잔류' 원태인에 \"건실한 청년…구자욱과 대비돼\"",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNjA5RUtVLXRwbmpwS0JsUVZaTzN2M3gtbkphQ01jYUYyZVgxQ2ZGWWtKV1ZKeVFmdFl1UUJxclRudV9OQ3A3Y3N2M2dVZk5NUS1NSGMyeEV2TzZETWNnTW5iSjFkLW5GSXA4Q0JPaEhLYWFmTXBPOFU4SlNzQWNJcw?oc=5",
-              "source": "이데일리"
+              "title": "대구FC K리그1 승격 맞아 홈구장 개선…S석 스탠딩 확대·잔디 교체",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LRS1wZnltSU14TVVJRmhBb2prTEg0eEE5dmlTaTZZZmVRd3h0T3BRTVZiN2MyTEwwUlpPcDBLVkNQY1JUcnNJRUs5SVNJUEdKdGFwUEkwR3dCTXUzRnFkT1Z6dU50aC1TQ2c?oc=5",
+              "source": "경북도민일보"
             },
             {
-              "title": "홍준표, ‘삼성 잔류’ 원태인에 극찬 “참 건실한 청년…구자욱과 대비돼 더 빛나”",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lOHBsSmo1cDZtSUVuemFsOWpnV3R6QWlYZ01VTXl6SXd2UFF1NTBHRFRFZ2hRRHZ4ckNuVFYzM3ZkcnR1a1hHVTFOQjRNcmxsY0tITGZB?oc=5",
-              "source": "헤럴드경제"
+              "title": "대구FC 홈구장 스탠딩 구역 확장 추진…500여 명 추가 수용",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80bmk4R2xyUWtHaTBlT2wyUGVwY2Rva3Q1VS1La2FTU2xXcXo3QWhLcXpQMzhEQm4xZVJUQlhkdlJIa2FZczZqNDhLdEkyZjg5eklxR0dWUUM4VDFWTTRyLU90M2NzcnpBUExGdldtUQ?oc=5",
+              "source": "경북일보"
             }
           ],
-          "description": "삼성에서 SSG로 이적한 구자욱이 308억 원 계약 이후에도 'SSG 구자욱'이라는 호칭이 여전히 낯설다며 직접 너스레를 떨어 화제다. 당사자는 '내가 영어가 약해서'라는 농담으로 어색함을 인정했다. 한편 홍준표 대구시장은 삼성에 잔류한 원태인을 '건실한 청년'이라고 극찬하며 구자욱과 대비시켜 주목을 받았다.",
-          "headline": "구자욱, SSG 이적 후 어색함 너스레로 인정"
+          "description": "대구FC가 K리그1 승격에 맞춰 홈구장 스탠딩 구역을 넓혀 500여 명을 추가 수용하는 시설 개선을 추진한다. 대구시가 이를 뒷받침하며 잔디 교체 등 전반적인 홈구장 환경 개선도 함께 진행될 예정이다. 1부 리그 복귀를 앞두고 팬 수용 인프라를 선제적으로 확충하는 움직임이다. 오늘 처음 화제에 오른 키워드다.",
+          "headline": "대구FC 홈구장 스탠딩석 500명 확대"
         },
         {
           "rank": 2,
-          "word": "삼성",
-          "count": 3,
+          "word": "최악",
+          "count": 2,
           "articles": [
             {
-              "title": "\"삼성전자, 美냉각업체 모덱서스 인수 막바지\"…역대 최대 규모 M&A",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zYTd5b2JqRmhDOUVDcktHN3lJaUtPT2VrR2tFMzNpQ3NwbVJTVTdORkdCeVc4TWo5aG5tWGtxcDlhZ3R3LTREdGNXdU1aMTBPMDItXzNB?oc=5",
-              "source": "지디넷코리아"
+              "title": "최악의 시즌에도 웃는 홍창기, FA 시장서 가치 상승",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtdHlLM2diZmNJeTdXSU9BeWpuLWNzb2tWa3MtQWh2Y05IVWdGUFRoc2ZEeEp6cUdOUFFabUtGbktFbVFJYy1DMEJoeWtzdmtObnJYemx3aw?oc=5",
+              "source": "뉴스1"
             },
             {
-              "title": "삼성전자, 美 데이터센터 냉각업체 인수 막바지",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rLUZCSzRHSnZFajRGY1BNYmFBVHdSNzF3V2ZibEZTWkVxLUJ4Zk00MGVPSWd6bDNTc3pnMldCdmhUUWt0TDdYQkpWWnVHbE9WelE?oc=5",
-              "source": "매일경제"
+              "title": "\"내가 빠져도 우리 팀은 이겼으면 좋겠어\" 'FA 다음주자' 홍창기 떠날 땐 떠나더라도, 'LG 사랑'만큼은 진짜였다",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FaHQwaUZ2U2xSandZbnBCNlZvdmo0SEJuc2dFeThNcWwwQXYtTkE1MUxBR1FsM3A4Nm9kMmkzRlZzQ3BLQ3M1dGZnWlBIdTZqLU1CN212bGJEZmdveE9kWUxaQnE4M1g5Y0pjRjBmdEVaaWpRUTR6ZV94OGpTdw?oc=5",
+              "source": "스포츠조선"
             },
             {
-              "title": "삼성전자, 美 데이터센터 냉각업체 인수설에 “확정된 사항 없어”",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Hd1lfZVNmNWhuRXV3V0NxUlIyOEMwZG0yaG9XX0RVZ1hCOWJIVHBTeExrZC1kMzVlbW5EWGdadFA2M3huMHVrWUp5aldOOU1mRlFuNExNNXhTdm5pM1RRUEhDaW1WblpaajQyT0pVdDBzTVU?oc=5",
-              "source": "마켓인"
+              "title": "이러면 KIA·두산, 홍창기 올인? → LG가 제안한 장기계약 금액까지 터치하나. 완벽한 떡상 시나리오",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzBBejhVZUhFRkV6WWFseHoyV1pvNkdQS1ZwRlRfXzAwQU5yS0RIQTVKWndxcTZGQlZLX0gwVlktdXhkcUFsSm1sWHNJRmROQ1BqdEI4dFJqaG1TSXA2VGNMQ21oV2s2MEQ0ekQ5U0N0UFNHNFVXdlloeWk1aEJ3eFRNbw?oc=5",
+              "source": "조선일보"
             }
           ],
-          "description": "삼성전자가 미국 데이터센터 냉각 전문 업체 모덱서스 인수를 막바지 단계에서 추진 중이라는 보도가 나왔다. 성사될 경우 삼성전자 역대 최대 규모의 M&A가 될 것으로 전해졌다. 다만 삼성전자 측은 '확정된 사항은 없다'며 공식 확인을 유보했다.",
-          "headline": "삼성전자, 美 냉각업체 인수 막바지"
+          "description": "개인 커리어 최악의 시즌을 보낸 LG 트윈스 홍창기가 오히려 FA 시장에서 몸값이 오를 것이라는 전망이 나오고 있다. KIA·두산 등 다수 구단의 관심이 거론되는 가운데, 홍창기 본인은 LG 사랑을 내비치면서도 이적 가능성을 열어둔 발언을 해 주목받고 있다. LG가 장기계약을 제안했다는 보도까지 더해지며 그의 거취가 이번 FA 시장 최대 관심사 중 하나로 떠올랐다. 오늘 처음 화제에 오른 키워드다.",
+          "headline": "홍창기, 최악 시즌에도 FA 가치 상승"
         },
         {
           "rank": 3,
-          "word": "총액",
+          "word": "좌완",
           "count": 2,
           "articles": [
             {
-              "title": "프로야구 FA 포수 김태군, 3년 총액 25억원에 KIA 잔류",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wenZ5QlhBV3BONXpVZ2wtQmk5WlNnX0p0M29qLXFvc0F4YlVqQ2VCSWFUOVMxSUtMR210c2RIZ1ZwYjJ0T1NyTnFuYVBqTDZ3WkQ2TnR2ZHBOaDDSAWBBVV95cUxQWjVGb2hmUkZDRW5HeS00MXRzLVlPVktrMnVvU3JscFNDbVFtdWdYQ3pYVWNnbDloTTF2VUNEajhhSlMxLUxnQ1kxelc3Q180d1FheWdxcDZBeXl6YU05RFo?oc=5",
+              "title": "삼성, 좌완 오러클린 아시아 쿼터로 재영입",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkYjI4VFZOZVB3Mks0NDBPSjFCaUtKQnh0TWctNGJ4SWt0ZFN0eHBYZUN3anVFd2x2bDJQMW9WTDVGbU91SFZLNnFtSi1DSFVENHNaNmtwajFIMUFMOWRBSVc1cWxRdzNZOVE?oc=5",
+              "source": "천지일보"
+            },
+            {
+              "title": "프로야구 삼성, 좌완 오러클린 ’아시아쿼터’로 재영입",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsMW9EYzJOMG5sUm55SUJiV2x6dHR2VWxWZE9HX25JbWRUalFrdC14V1dmZ0hVa1U3SUNEVWpLLUJzMFQyVmFtTmktaFR2WGhlSjQtODZKeXJOSUduZG4wWVM3Z05tcmc?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "프로야구 삼성, 좌완 오러클린 아시아 쿼터로 재영입",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wbWdoWjZPLUg2NHN0OTFja01LSHF0VmhIcU9JdWtqZENKdUcwdnBQcGhXZ2ZSLXY2d3Vmbm1wblZvcld1YmJ0VVdFRGhma1Y2VFhveHdrTTZPT2vSAWBBVV95cUxNZmt3ZzlDTVQ3NHA5Z284MFp4cnJGQ19zYjBwb01EdHloMUVVUU9hN2ViaEZ2UlJCZ2dMdlVncTBJbUN2RGhCSjlDaWpSZ2FYaXJNUHoxVnJNWG5WaFBJTms?oc=5",
               "source": "연합뉴스"
-            },
-            {
-              "title": "KIA, 우승 포수 김태군 붙잡았다… 3년 총액 25억원",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRVl4SWF4VzZDalphYUEtc0pCbGVEdlJ6X19NaDc4RlF0ZmVBbU5aN0QyNDgyZzZyejlZdE5SeDg3VlhMZGZ6QjFZQWFqRGVfZkV0RlZhaEZRODJZeWE2ZVBRU2pUZzdENnpJakF2YVNQallIYlZZZnBSU1JOdWhyU2F0RQ?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "포수 김태군, 원소속팀 KIA와 3년 총액 25억 원 FA 계약",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ISTg3OGRTTGdXUUhmYk9QcVBQNGE5eEppUG9WTkJ0MzFYd1V0YWdHNmtiRC16cHNQNEpQM2RZZGU2UWNjVU1FdjN6Nmw5OXktTVdUbGMtQ0VqUHhjTDJpMTlhTkdVaHlBeWoxTDFTNkJMWjQ4REHSAXZBVV95cUxOUFpMWEZyd3ByVElWY1JzeUkwY05QMWIzWFJlRjAwUjNMc0ppUGFlZjFYeUs3R3FLN0ZTQ2RwYmhrRlNfYU16U3hlWVEzVloxbDFQa2lRTE9wcE9ZdDM3RkZLVWhwRmQyNVB2Wm56Q0ptVUtqTGx3?oc=5",
-              "source": "MBC 뉴스"
             }
           ],
-          "description": "KIA 타이거즈의 우승 멤버 포수 김태군이 3년 총액 25억 원에 원소속팀 KIA와 FA 계약을 맺고 잔류를 확정했다. 김태군은 올 시즌 KIA의 한국시리즈 우승을 함께한 주전 포수로, 팀이 핵심 전력을 붙잡는 데 성공한 모양새다. 오늘 처음 등장한 키워드다.",
-          "headline": "김태군, KIA와 3년 25억 FA 잔류 확정"
+          "description": "프로야구 삼성 라이온즈가 좌완 투수 오러클린을 아시아 쿼터 자격으로 재영입했다. 오러클린은 삼성에서 뛴 경험이 있는 선수로, 이번 재영입으로 팀 선발 및 불펜 보강에 힘을 싣게 됐다. 오늘 처음 화제에 오른 키워드다.",
+          "headline": "삼성, 좌완 오러클린 아시아쿼터 재영입"
         },
         {
           "rank": 4,
-          "word": "이정효",
+          "word": "노력",
           "count": 2,
           "articles": [
             {
-              "title": "김기동 감독 '이정효와 라이벌전 스타트'",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOeVh6VjZreDZCaUxCSGFpNDdoOV8xaGpGNGRyTVhSNnN3ZU0wMHhEblg0aXFuZEhhLWlTLVVFX1VCb3QzUzYwaFdqWENzM1VLM3JEb0hVTGgyN3g1V3BwcmlacHR1S2paTUHSAW9BVV95cUxPRTJhOVhra0ZtMkJvbTZnWkZvVHVRWTZnZnRRODYxUlVvX3cyV2VZWEJITC1VeURyMzVFQ2VrV3NoS3dkUU1jcElpOEltZ2ROTnNzR0VVNXdxR0hDaTRUaW4tdk1LRnJ5NFlTRFRmUFE?oc=5",
+              "title": "北, '태권도 유네스코 등재' 보도‥통일부 \"공동등재 노력\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzRWZpd19qR1piT3Bma1lrcHA4THVDeDd3Y1lndXdJQ1pVTHBQRl81UklyUUZIaVBnelFxZ0xLeC0xcTcyLWVsNDdLR2R3NGt4TDlXV1hRSi04T0hmYkUydGlVekRqNTEwSXR5eVl2T2s5WEQ0NUc5UdIBeEFVX3lxTE9BRHhfbjFqcWNqYUozY1hRZ0xfV1lRbDlYd0hlMERLMjc4TDZRZU9GencxZzF0bmIxX0hadmZpTXVMcWpKd2twMHRnREwzbF9sZDNEbGpzbTU4N1pMY1pHWEFXN2hlNl83Rmw3aFBIajA1Z2ZxT3IyMQ?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "청도경찰서 지역을 위한 노력 ‘청도 10미(美)’로 정리",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhZ1VJWElOSVRqVU0zX25rMVdzeGNtMDk0SHFvTnFLcVNaNzk0X0lPS0dTSVdkSnVzNXYxQ1BLU3pqd1RtMDUxb1NtaEJoSE9JV1dpTXpzNVlHZw?oc=5",
+              "source": "경북매일"
+            },
+            {
+              "title": "공공기관 시험에 금속탐지기 도입…'AI 커닝' 방지 노력 경평에 반영",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oczhSMFlhNkY2SGxSLXkzQ0l3Q3JNQVhuSW51OEFSTk9HSjVJaW1HSDhpaGRaSUdhejhINnlUek5jNXFGLThDdzhoT19URklHSWtmNHRJenlvbG1oUklfSFliVWhSYW84elRr0gFwQVVfeXFMUFhuQ2hHcHNzUHRfTjdVNFN0NFpTRi1DV3VxQXlfWE1CREFBZWdqU25qeUVTUExvVGZ0bWZ6Q0dYYWN3ejRIQjBEZWxna0dmNFZFRE5fTmhRakR5QVg4aFB6SzlLb1FlMlZoTllCVlNQSA?oc=5",
               "source": "머니투데이"
-            },
-            {
-              "title": "'수원 승격 지휘' 이정효, K리그2 감독상…개인 통산 두 번째",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXMGx0dlNmZk5XTUcxN204blJxSkFCRi1DWkZ3UEhyNVVNdzdzQzZQemw2MERiTmtiSXpFZjBPWjJKNlpGdjM1OWQ1aGJSZXdhbEN6b3BLelJuUW9tRlJrMdIBeEFVX3lxTE96UVZqaHRJOW9EdXp4Mjc1Nk5rRWczMTY0VTNpUVVXWUxXTEZCTndTZ0lKeWh3el9NMWgzNmpHYzlQbUl3bFZoclo3MHpSZUJqaXdjR1hMRDF2QVk0MERZOVNFc3lwaUpxZmI0T1pWWGQ2aFNvRzVnNA?oc=5",
-              "source": "뉴시스"
-            },
-            {
-              "title": "이정효의 수원 삼성, 베스트11 4명 배출…10년 만에 K리그1 우승한 FC서울 ‘베스트11 7명’",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zUThSV2lJUXcwUWVVRE93UEd1Y1RtVXVYZVowMDExbEh1cXhHR3Z3eG1jUmZiMGFfUUctZ0Z5dkdETTU2aFNNQnJzaC0wenFSODFrYWVaQ2NRaWtBTlJHaFpIS2xOZXBDX3V2WklZYWE?oc=5",
-              "source": "SPOTV NEWS"
             }
           ],
-          "description": "수원 삼성을 K리그1 승격으로 이끈 이정효 감독이 K리그2 감독상을 수상했다. 개인 통산 두 번째 감독상으로, 수원 삼성은 이번 시즌 베스트11에 4명을 배출하는 성과도 거뒀다. 오늘 K리그1 우승팀 FC서울(베스트11 7명)과의 개막 라이벌전을 앞두고 김기동 감독과의 맞대결도 주목받고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "이정효 감독, K리그2 감독상 수상"
+          "description": "북한이 태권도의 유네스코 등재를 보도한 가운데, 통일부가 남북 공동등재를 위한 노력을 계속하겠다고 밝혔다. 태권도는 남북 모두의 무형문화유산으로서 상징성이 큰 만큼, 공동등재 실현 여부에 관심이 쏠리고 있다. 오늘 처음 화제에 오른 키워드다.",
+          "headline": "태권도 공동등재, 통일부 '노력' 시사"
         },
         {
           "rank": 5,
-          "word": "승격",
+          "word": "등극",
           "count": 2,
           "articles": [
             {
-              "title": "대구 승격 이끈 세징야 “K리그1 우승 도전”",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MM29jSkI1RE5La2ExdXFudzJmeWEyLW51ZU41VnRKRHVFVG8xNGs4ank0ZEtvanBSRmo2SDFLLTJCVTg1V1o5ejQ1OUIwU0JFWXVON2I0U3QwZ9IBX0FVX3lxTFBCWUV4NFZKbldHV0VFaGo0Yzg2NnBJRE1COV9CS1lKdmhCaE12S1pPTGQ0bUJzWkFtekVYb2hUMV9BSHYwZXZjWkNPUXFzZHpHUmRmVS1xbHhSeFF6MnFV?oc=5",
-              "source": "경향신문"
+              "title": "중국 배드민턴, 안세영 한 명을 못 넘었다…\"韓 9승 중 8승 홀로 책임\"→中 제치고 세계 1위 등극, '절대 1황' 위력 대단하구나",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LeEhjOEpfWndHYU5sem1ZODRCLWNiMDc1dVJPNzZqWnhRdDFtWGtNMllzemE0N09nSmlPRW5hODJkdnVURzFZZDRxQmhEQzdIWmItbW9IMS1qTTRRRWc2RVA5ZHlMYnpGWGxqY0FRSHc?oc=5",
+              "source": "SPOTV NEWS"
             },
             {
-              "title": "'승격 약속' 지켜내고 대구 구한 '킹' 세징야, \"다음 목표는 K리그1 우승!\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CS2lDcVdrV0xxVDV3MnhCVGlsM1hKTGp3bm00NFNJa1gyVVZ2LXZFTmw3blh0cnhDU19BN0FnMUsxQ0pJYzlLWkpsNE9QZnNkTTZES1pjektpanVyZllsdWMxcmZtb0xjT2fSAW9BVV95cUxNUWVGMVU0aDdIeGlsRXhPQnhTcTRNTkFWN1ZDT0NqTVJHLUZaN1RsNW9EMUdUMzVidmlSOXc1M1VHbThxWGJXelAxdHZ5XzhDMy1Jejk2Qzk1aWJGRDdoWmtpN3N0THFfajRXeWYyWFE?oc=5",
-              "source": "머니투데이"
+              "title": "'배드민턴 여제' 안세영, 코리아오픈 정상 등극‥시즌 11번째 우승컵",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZWxLUGduQld0dWRndVV6eS1VWncxcDZBall0ZDBLMTNZYWR0LVJWRmxHOGlONl9xaDBOTDVFX0l2RFYtS2xLci1SaDlySTBfMW1oeVJVLVBSVF9hZkFsLWRYa0xfeGtnaXdGcGdGTlp4U095MHfSAXZBVV95cUxOelBkVGxwS3NhUjY4eThOX1Zod1ZPNElldVgtdXotRzlDUXNPanljZUFnTTB3RG9MU1Z3UUcxUGg1Q2FPQmtHRkFyRFIyX1FnX3lPaVlSRXExSmszUGdfQWlzTHdtZW1VOGZxZEtRTUJGNWMySVVR?oc=5",
+              "source": "MBC 뉴스"
             },
             {
-              "title": "“세징야 2부 리그서 은퇴하도록 둘 순 없어” 대구의 다짐, 현실로",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lRmdBRGw2b1lBRnpFR08tbUM4RmQzemVEWVJUdDAyaXpzT0Z4LTl4VHJ2MllranBXVm5qT21GRC1kNE42dXJxNG9VOFRzbkxsLXlnbmFNY3BJU2lMa014bGdlYmJnQ1RzdFlSOGV2bU5fOU1M0gFmQVVfeXFMTmFNcTUyeTJITHItSTBlaVV2M1UzWEs2Z0VoVDNISDcxV0h6aWsyekx1VmRsNXIwckNGQ1FTeGRWTlJiYUdMWHVCUUs0cmNScVJ3bU1saWpPQnRINnd5ZU5sUHU5ZWFR?oc=5",
-              "source": "동아일보"
+              "title": "정상에 47번 올랐다 ... 안세영, 여자 배드민턴 역사상 최다 우승자 등극",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTUtBRG4yR3owTWhXMXJHbXdCRUhxU0Q4NTB1RlB3cGJYcWJfOXZDVkxCWXFyaE9VVlFpdV9meE9kaE42QWIzek1mN3VlZ1lUbElhSmJZTjFLSTUyY09wdmJXeWxqblhFR2NTbmVRWkRDNTBBWkRkVFhYVThFXzB4WnBhc1VZOWVUR3I0?oc=5",
+              "source": "조선일보"
             }
           ],
-          "description": "대구FC의 세징야가 팀의 K리그1 승격을 이끈 뒤 '다음 목표는 K리그1 우승'이라고 선언해 화제다. 대구 구단은 세징야를 2부 리그에 묶어두지 않겠다는 다짐을 현실로 만들었다며 의지를 밝혔고, 세징야 역시 최상위 리그 우승 도전을 직접 천명하며 기대감을 높이고 있다.",
-          "headline": "세징야, 대구 K리그1 승격 이끌고 우승 선언"
+          "description": "안세영이 코리아오픈 정상에 오르며 시즌 11번째 우승컵을 들어 올리고, 여자 배드민턴 세계 랭킹 1위에도 등극했다. 한국이 거둔 9승 중 8승을 혼자 책임지며 중국을 꺾고 세계 정상을 차지했으며, 통산 47번째 우승으로 여자 배드민턴 역대 최다 우승자 타이틀까지 거머쥐었다. 단일 선수로 중국 배드민턴 전체를 압도하는 '절대 1황'의 위력을 다시 한번 입증한 하루였다.",
+          "headline": "안세영, 세계 1위·역대 최다 우승자 등극"
         }
       ]
     }
