@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09 05:16",
+  "briefing": {
+    "text": "NHN페이코 고객 최대 606만 명의 개인정보가 해킹으로 유출됐고, 현대카드 가맹점주 80만 명의 정보도 같은 날 피해가 확인되며 금융권 보안 위기가 한꺼번에 터졌다.\n\n조희대 대법원장 탄핵안이 이번 주 본회의 직상정 방식으로 처리될 수 있다는 여당의 예고가 나왔고, 유엔 특별보고관이 사법부 독립을 위협한다고 공개 경고하면서 국내 정치 갈등이 국제 무대로까지 번졌다.\n\n삼성전자가 4분기 D램 가격을 20% 추가 인상하며 반도체 강세를 이어가는 가운데, 번스타인의 '내년 가격 정점론'과 엔비디아의 대중국 비밀 합의 의혹까지 겹치며 반도체 업계를 둘러싼 불확실성도 함께 커지고 있다.\n\n배두나가 자택 강도 피해를 직접 고백해 충격을 준 가운데, '나는 솔로' 31기 상철의 결혼식에 동기들이 잇따라 불참하고 고소전까지 벌어지며 출연자 간 갈등이 재점화됐다. 스포츠에서는 KBL 정관장이 4연승으로 선두와 1경기 차까지 좁혔고, KIA는 시라카와와 조기 재계약을 마치며 내년 시즌 채비에 나섰다.",
+    "period": "아침",
+    "generated_at": "2026-12-09 05:16"
+  },
+  "categories": {
+    "오늘의 이슈": {
+      "summary": "NHN페이코 600만 명 정보 유출·조희대 대법원장 탄핵안 금주 처리·서울 대중교통 급행 개선으로 직장인 출퇴근 단축",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "해킹",
+          "count": 3,
+          "articles": [
+            {
+              "title": "NHN페이코서 고객 570만 명 정보 유출‥금감원 현장조사 착수",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yb1AxTWF5clNOZ1NONTJFSG5pVFZUVW9KMUpMUGZ6bGRGZFN6Nk1GMF9ZTTJ2dEU3ZTFvZXMzUG4ydEU2VGF5RlUyN2xFSVhQeE5fVFdoOWhOSUxtSHJxWjZ1NEwzTEpTNHRNSVBseERzelcy0gF0QVVfeXFMTkdVRlBkY2pNNVhCMlFvczh0ck5ZVFJUQm9Cd2JoZXpMZnhkMllPZTZVVFk4ZGhLSWtfYURTT3RyQmFZUENDdFFIa1BXOTA2MVFJQks4ZkVsMXRIOXRmZmNNNVJmRXlIV250VERfaEpudThfSHg?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "NHN페이코 606만명 정보 유출…주소·계좌번호·연락처 포함",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XRjJyR21qRmtkRkVoM1B0ZllFRXNNWnB4ZC1vR2NSWGxuSXZXc18zNWJUSFRxUXllMEhweWhBX2QxTXdQb0ZXSEl0STEwMkVwbm5EMXFjNUlObUl3YlpXcDdWTFFsMXM?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "페이코 해킹에 AI 도구 '아르텍스' 사용 정황…IP서 관측",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMd19GbG9CdTFRVzRrWG9kcUNjTllSWlRWb04zbDFIcHBPOTVsa1J5WnhrRmtNTVBhV0NYeHhnR2JZaGEtVmRSYlBCZTFBeTh1T0VRMFU1QmtYcWfSAWBBVV95cUxQa0xyVHlLeUJaZDNwRnloeXpZUEZJS3lzQmp6cnlfVHZrYjdDa0NlMEVPeHJ3ek9sQVEtbnJ5bWNkTDFMdjR1RFcyWndQcTlfOEpFU3Z2V0xXYjFCZDl2OEw?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "NHN페이코에서 고객 최대 606만 명의 개인정보가 유출되는 해킹 사고가 발생했다. 유출된 정보에는 주소·계좌번호·연락처 등 민감한 금융 정보가 포함되어 있으며, 금융감독원은 현장조사에 즉시 착수했다. 해킹에는 AI 도구 '아르텍스'가 사용된 정황도 IP 분석을 통해 포착됐다. 오늘 처음 주목받기 시작한 키워드다.",
+          "headline": "페이코 606만 명 정보 유출"
+        },
+        {
+          "rank": 2,
+          "word": "삼성",
+          "count": 3,
+          "articles": [
+            {
+              "title": "삼성전자, 4분기에도 D램 가격 20% 올렸다… AI 인프라 투자 수요 견조",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wVHdFOWQtdVdJSDMxX3owVW1ITlJHZXo1cFBhQy12aFJwOUh3QkJRcEVxRVZkWGRkaV96amlWSUs0WkNTME81UVBqbmdMZw?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "삼성전자, SiC·GaN 전력반도체 시장 진출 '전략 수정'",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wV1FVRGhMREVUcmlBdC1mdXo0bU1VbmZobmFxS2p1eVdWNjVuNFBPdXA1clFXR1d3bDJmTEdfTFMxTEhoRlowdUJlZUdBT0VpMXNSa3hn?oc=5",
+              "source": "지디넷코리아"
+            },
+            {
+              "title": "삼성전자 ’전삼노’, 반도체 성과급 전면 부정…“법적 대응 나설 것“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wQ3ZpTHF2aUQzeEVNTGVUYXl5ZHYtbk04d0FDOFA5VXhOdEhSY1I4OFB3Zm93OWJoc2I1dzRIS0JzTVd6WW5iVDdDcW1yZHNmbHFBalVsX1IwaC02UUktbHdLaU1RTzQ?oc=5",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "description": "삼성전자가 4분기에도 D램 가격을 20% 올리며 AI 인프라 수요에 힘입은 반도체 강세를 이어가고 있다. 아울러 SiC·GaN 전력반도체 시장 진출을 위한 전략 수정 소식도 전해졌다. 한편 반도체 사업부 노조인 '전삼노'는 성과급 산정 방식에 반발하며 법적 대응을 예고하는 등 내부 갈등도 부각되고 있다. 어제 4위에서 오늘 2위로 올라섰다.",
+          "headline": "삼성전자, D램 가격 4분기도 20% 인상"
+        },
+        {
+          "rank": 3,
+          "word": "탄핵",
+          "count": 2,
+          "articles": [
+            {
+              "title": "與 \"조희대 대법원장 탄핵안, 금주 처리...법사위 회부 않는다\"",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLTNCVjNkNWRmQVFkc2czcmg5TUNodGc4d2N1TGdmWjh3WTBFdU5BWFFKUDRkSWFBdDVac2VTbm9JZzd0ZV9EMVFGSEZfeG0xRGh2V01FSmU4YlpaZHFPUWdtOHlubFNyX0tlUFp3MlgwMEJMVFprQnEtWi1NZEcyVE51emJLSzM1em5VNWxtdDE?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립·법치주의 위협”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zN2NFcUk5ZmhjVDRYNllCMFVpbmxiTGdwQWptaC1QZGVqb1JyUFU3YjdQaVpvTzY2ZUtEWkt5VUJ1VjRmc2JKMzgxa3Jwa3NWMW9GNTJR?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립 위협”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SQWdRTlczZHZrWjZWU2FDSWdqb24wSXBpbWJ0c1piZTRDaVFxdmk5bVkwTWNFcWFrYU1vcTB1WjRIb3g3MzZENUwtTWp3cmFaNG9SdnF1SnFoRDg?oc=5",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "description": "여당이 조희대 대법원장 탄핵안을 이번 주 안에 처리하겠다고 밝히며 정치적 파장이 커지고 있다. 법사위 회부 없이 본회의에 직접 상정하는 방식도 거론되고 있다. 유엔 특별보고관은 이번 탄핵 추진이 사법부 독립과 법치주의를 위협한다고 공개 경고해 국제사회의 우려까지 더해진 상황이다.",
+          "headline": "조희대 대법원장 탄핵, 이번 주 처리 예고"
+        },
+        {
+          "rank": 4,
+          "word": "직장인",
+          "count": 2,
+          "articles": [
+            {
+              "title": "\"매일 길에서 1시간 넘게 버렸는데…\" 수도권 직장인 '들썩'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3aEs1X1o1bS1wMnNUNUR6bjA0LXJleEN0bEVySHVMYnhQVlc5MFVhNFM3eFVwLVZJZFVlM2pkX0wxRTg0emwtRURKY2l1TmROb3Qzd05GdkhqUQ?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "서울시 대중교통 급행 효과 ‘톡톡’…수도권 직장인 출퇴근길도 숨통",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKVjFjWm8tSUM2akp6SnY3MzF0eUJrZmY4NmFaTlRLWm1KTUNpMk13dW9aZEJ5LTdmVzFWM3F0Z290djl5aWtsN2tnUklUd0gxc2FTZVFfQW5iSW5vUXdiTmNkaHXSAWhBVV95cUxPUmJOU0h4VFhBNmZZMF9DVmtfb1otZnlGYmRIajV6dmNrR0JuZ3dPcUFMMmZiVHBFOTBra1IxMmstZHYwdUh3R0t1MDVoeHJaYVM2T2hRMkhQaEktekIwejNZNGNHd3BQaQ?oc=5",
+              "source": "경인방송 뉴스"
+            },
+            {
+              "title": "수도권 직장인 출퇴근에 평균 82분…‘직주근접’ 이사 늘었다",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wT2k5Y1dZazZ0dEhDUGEzQlNGWDRwWkxMNHBCTkRVRlYtWDJPSXl1bnhtZm1FVEI5MjdLR296WG9HaXI4QUwzZWZBYm5hMVg1eGlFQ1FlZi1pWk0wUUhGT1NraVowcTJBM3BXR05EZmVJWjJDc3Z6Q3h1ZVM?oc=5",
+              "source": "한국금융신문"
+            }
+          ],
+          "description": "수도권 직장인의 평균 출퇴근 시간이 82분에 달하는 것으로 나타나며 직주근접 이사 수요가 늘고 있다는 분석이 나왔다. 서울시가 추진한 대중교통 급행 노선이 출퇴근길 혼잡 완화에 효과를 내고 있다는 평가도 함께 나오고 있다. 오늘 처음 주목받기 시작한 키워드다.",
+          "headline": "수도권 직장인 출퇴근 평균 82분"
+        },
+        {
+          "rank": 5,
+          "word": "여고",
+          "count": 2,
+          "articles": [],
+          "description": "오늘 '여고'가 처음으로 화제 키워드에 등장했습니다. 관련 기사 제목이 제공되지 않아 구체적인 사건이나 배경은 확인되지 않습니다.",
+          "headline": "여고, 오늘 첫 화제 등장"
+        }
+      ]
+    },
+    "경제": {
+      "summary": "현대카드 해킹으로 가맹점주 80만명 개인정보 유출 · 반도체 수출 호조로 경상수지 흑자 역대 2위 기록",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "해킹",
+          "count": 5,
+          "articles": [
+            {
+              "title": "현대카드, 해킹으로 가맹점주 80만명 개인정보 유출",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdVYzdkUwMFFiaURJOXh6TTc1Zy1yd3BhSWU1MlhidmF0eG53SHFELVQ3SlVXZlNLQzA4U21ta0tMcmZlOE42ZW1kdDlWRGkxUkdyZzd1cVNQM0pMOXp0NnZBZk5nWEp4a2hnaDBFSzZwaFd2OFduTTd0alRfWlpSTFQ5bS1RZ1NhZmhZ?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJY1ZmNFRmTEREaXVGWEoxcmp6cEpFLVRQVzljVlZXWFdCdWh4dW9lTEJrVTNGbkdYU3g5U3g2dm1KVXdzaE1WTlV1N1dTWnY0WnN0c0RsX0RjNFU?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "현대카드, 해킹으로 가맹점주 80만명 정보 유출",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxVEVXWm52MDgxOHJIbUY2U0liX0xfblRWaExQbmRIRkluNlZ2SWZ3OWVTT3FzdV9vRWlCSXZoX3hyU3hTVGlOalFjblZkbmZIVWw5aC10bG9MZkJRWDhQblhmalJUUTJBTUdNMW44Q2F6Szll0gF0QVVfeXFMTnF4SWUwR1hjTElsSVNpb01OUkxxUnJUVmxIclpwMmZoY1hKNXNSdi1EUHpPVmtNVEZnZnBqVElldEM4cWwxLTVUeFpJTUp3ZXdJU3pOaDhpazFpT3RTR1JNVGgwc3A5NHBGbmZtekhqeGEtSmw?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "현대카드가 해킹 공격을 받아 가맹점주 80만 명의 개인정보가 유출된 사실이 확인됐다. 카드사까지 뚫리면서 금융권 전반에 비상이 걸렸고, 보안 체계 전반을 재점검해야 한다는 목소리가 높아지고 있다. 이번 사건은 금융 소비자 신뢰에 직접적인 타격을 줄 수 있어 파장이 주목된다. 해킹 키워드는 어제 3위에서 오늘 1위로 급등했다.",
+          "headline": "현대카드 해킹, 가맹점주 80만명 정보 유출"
+        },
+        {
+          "rank": 2,
+          "word": "반도체",
+          "count": 5,
+          "articles": [
+            {
+              "title": "삼성전자, SiC·GaN 전력반도체 시장 진출 '전략 수정'",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wV1FVRGhMREVUcmlBdC1mdXo0bU1VbmZobmFxS2p1eVdWNjVuNFBPdXA1clFXR1d3bDJmTEdfTFMxTEhoRlowdUJlZUdBT0VpMXNSa3hn?oc=5",
+              "source": "지디넷코리아"
+            },
+            {
+              "title": "시장에 짙어지는 반도체 정점론…번스타인, \"내년 반도체 가격 정점\"",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUXNoZmt5NzVtRHJFQzc0N2F1NUVSLXlpV1hvTmxPbDFBM0Q0U1FnZ0twYWZrSjMwVy12d2F5VDdvOGxzcXM2RnVmWXVNelg5NTdqZ21nbjBwcTNqaEgwOU9kTm1HUklMYll5NGhrYS1yNWNrSnVlQ3NFbUlDdzVfX0dOaw?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "반도체 산단 토지거래허가제 완화 건의…시장 영향은?",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LSlJhZzdFSEpRMDdMUXJCbHpNNExpeUxFSEVhaVQ0YlJUQWlWb2VValQtbWNEc243WFNQY2NxNWJobERXbkllM2o3N05GOVMxRjRCZGhMZVJyUkU2VUpBZjdKVTNjQQ?oc=5",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "description": "번스타인이 내년 반도체 가격이 정점을 찍을 것이라는 전망을 내놓으면서 시장에 반도체 정점론이 짙어지고 있다. 삼성전자는 SiC·GaN 전력반도체 시장 진출을 위한 전략 수정에 나섰고, 반도체 산업단지의 토지거래허가제 완화 건의도 제기되는 등 업계 안팎에서 대응 움직임이 분주하다.",
+          "headline": "반도체 정점론 확산, 삼성·산단 대응 주목"
+        },
+        {
+          "rank": 3,
+          "word": "엔비디아",
+          "count": 3,
+          "articles": [
+            {
+              "title": "\"엔비디아, 2020년 中과 비밀 합의…핵심 기술 미국 이전 금지\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ySThIazVKSVA2TS1qaklFbTJRTEo5Zi1EQ3VkckxJNGdWcGhNOGM3Z3lEbzBjenlKVjdVd1U3Tm1jZ19WRVczRWNnbVBDc09GbDRRVWxLWENud1Y4MkJuY2VyQVppR2FDYXVrbTI1ZWQ?oc=5",
+              "source": "연합인포맥스"
+            },
+            {
+              "title": "김선욱 엔비디아코리아 상무 \"AI 데이터센터 구축, 시간이 돈\"…韓 기업에도 기회",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4aDd2SDM3d2p0TWhnVWZ4WFJBTm9zZkxDX0ZEaXphd3VOWGMyVktfMHFLNnoweTh5Rk9raXZuTjVhTlZUaGtZM3poTmItNjMyZ3pFYlBPVzVRcWJYTmxyZ2diRHRtQnPSAWxBVV95cUxPSUJ1WjhUYUx5NVdDZjhObkpHUG84OU9INWpwUGNDUm9xX0VKNEVQOFBuOTZJUzFNVDRQMERFSXdIbnY1Q1BZcl9nZFB4dHJVZlFxOGpEM0lYbjVhTVhZYTZpUXZhOHZrS0ZtUEo?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "美, SMCI 공동 창업자 등 3명 기소…엔비디아 칩 中 밀반출 혐의",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XeGZIcThwYlVMaGo0NG1KbWNpUDBKaTJfMkI4S1N3MTRhMmltU3NYc2hVWm9PYXlCTzNPT0xZaFpQVnhhMDhxa1NISDBTYkYtVll0dUs1SkpEdw?oc=5",
+              "source": "파이낸셜뉴스"
+            }
+          ],
+          "description": "엔비디아가 2020년 중국과 비밀 합의를 맺어 핵심 기술의 미국 이전을 금지했다는 보도가 나와 파장이 일고 있다. 여기에 미국 당국이 슈퍼마이크로(SMCI) 공동 창업자 등 3명을 엔비디아 칩 중국 밀반출 혐의로 기소하면서 대중국 기술 통제 이슈가 다시 부각됐다. 한편 엔비디아코리아는 AI 데이터센터 구축 가속화를 강조하며 한국 기업과의 협력 기회를 모색하고 있다.",
+          "headline": "엔비디아, 2020년 中 비밀 합의 의혹 불거져"
+        },
+        {
+          "rank": 4,
+          "word": "수출",
+          "count": 3,
+          "articles": [
+            {
+              "title": "경상수지 흑자 503.6억달러 ‘역대 2위’…반도체 수출 호조 영향",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Da1pDMjFJY0tsbWhZcjg5YmxsZ2NrNDFJQWhISVhMbkpPZHdib09uVnVDa0FpUTlYN2FFNGVtd1JmZkJWbVlNQmhzVThlY0gteUlfWE1sUWx6dTdpM3pXTzhaQ2hfR25EVlQ4cWxVS296Zw?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "한국 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3bENueDRfRjZJVjVkMzdXMmxYcnRvN21EUk4xUk1lZ1l4STdmcml1QlFqRUsycTFYak0tRWRRNWdDTkt4VHJHSUl6TVZLUm83YU82S3JlMDhEdWs?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "\"수출 1조 달러 넘어 다변화로\"…코트라, AI·현지화·K-소비재 주목",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTekxvX29CRC1LaTkyZEJrMjY5VmxTbXVTTTZmTDRYV1R1TDQzT2tGVjNVNUlvN2t1dnI5cEFXMWVVWlp4Wl94T3pOakdqZk5YSnlVemJ1alF3RzJTNFFpUlQxdk5rRmcw?oc=5",
+              "source": "매일경제TV"
+            }
+          ],
+          "description": "반도체 수출 호조에 힘입어 올해 경상수지 흑자가 503.6억 달러로 역대 2위를 기록했다. 한국 반도체 수출의 14%가 베트남으로 향하는 등 아세안이 핵심 공급망 거점으로 부상하고 있다. 코트라는 수출 1조 달러 돌파를 목표로 AI·현지화·K-소비재를 활용한 다변화 전략을 제시했다.",
+          "headline": "경상수지 흑자 503억달러, 역대 2위 기록"
+        },
+        {
+          "rank": 5,
+          "word": "금리",
+          "count": 3,
+          "articles": [
+            {
+              "title": "AI가 끌고 금리가 흔든다…2027년 내 돈 어디에 둘까[2027 대전망]",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIM0tUTTBqVzRTVmRUME9sTzYzN0RxLTNKRWxfWG5aV0xkOFROa1RCNDBHNUQtV2dzeThlMHVUaHdRa2JIOWpXNTBBaTVGWlB6QWF4VENvU1pKb1A2UjhCSGRZYUdxY0J1M19nSA?oc=5",
+              "source": "한경매거진"
+            },
+            {
+              "title": "국고채 금리 일제히 하락…3년물 장중 연 3.659%",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWdHFnUldSd1lfdFB1bGcwdTEwTHBvWGxHYTZEMUVRaGJfZ1RPTzRQcmVKOFl0RlZYQldrRk9TVUhiTWQyZjNmcjB0X3ZqalhyMkE?oc=5",
+              "source": "매일경제 마켓"
+            },
+            {
+              "title": "윤여삼 \"국고3년 적정금리 3.7%…연말·연초 기회 포착\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CZ2xzNVZhaFh4d05uRmtUR0w3cktsdUpLMVV4SVBIM2kydGlrUlh5ZFNhdTRHdTBYNjJLYUhmNUxXZmRHUm4tTm5xTUhyc1hRT0FfMjJxbGlyYnd1YWUtYm13WE40ZWcwMmRpMXdhLWU?oc=5",
+              "source": "연합인포맥스"
+            }
+          ],
+          "description": "국고채 금리가 일제히 하락하며 3년물이 장중 연 3.659%를 기록했다. 시장에서는 연말·연초 금리 변동을 투자 기회로 삼아야 한다는 분석이 나오는 한편, AI 성장세와 금리 흐름이 2027년 자산 배분 전략을 가를 핵심 변수로 주목받고 있다.",
+          "headline": "국고채 금리 일제히 하락, 3년물 연 3.659%"
+        }
+      ]
+    },
+    "연예": {
+      "summary": "배두나가 자택 강도 피해를 고백했으며, 나솔 31기 상철이 배슬기 남편 리섭을 고소 · 마블 어벤져스 군단이 한국을 방문했다.",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "배두나",
+          "count": 2,
+          "articles": [
+            {
+              "title": "배두나, 자택 강도 피해 고백 \"우리 집 알고 찾아와\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KRURURlhuQ3gwTUZmR1kzX3FmSmp6TGlwVTI2TTRXQV9xRFZBbzNfTzFoUWdRTXo2RjRTemFVX2ROU2J5X2htNW5ZcHBHb05kcWxLUFdMcGt6TWRVeGV0SdIBeEFVX3lxTE8wSWJrN0k2RENCc1FjQjNodWdNZWliTmV1eWh0bzlxbHRkZDZ1WWRSZ1Vnbzg1Vl9xdWRrWnNpZmx4V3hjakVpaDQyX2JFR0dVOHdzVURoTEMzN3dPT24yT2UzUm1uTDJzZlRjVEhld3g1eFpkeXhnXw?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "'가족계획' 시즌2, 배두나 가족과 박호산 가족 팽팽한 대립 예고",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrdHMyM0tYTFljX1ljdWZ0eHhfU0lGZ0J0VWNtSUY3ZkJEX1QxNlVmbElBZ0pCWXQyOFBaZG8tWnd3RDNZZjZtdzBLWUJXbjhITkM0ekRoVDVlOU0t0gFXQVVfeXFMTzlBdDFPQjMwTDZDcG54TUo5OURVYm5vSXMwelNHTWhGQmowR0N6ZjJXNkdVbkppdWVxLW90RDdpdl9LMHFqWGlIZDMxTDVueTA4a21vRUJj?oc=5",
+              "source": "더팩트"
+            },
+            {
+              "title": "47세 배두나 '급속 노화' 논란에...\"난 맨얼굴이 예뻐\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xekFSNFNrb2xvVlhaSkEzSjdTOHljWEIxV3ZYTzB1Q3RfYkVydWpZMGpCTVB5dHNEUmQ3bzRCUExaN3ZxckRCN0hxV1Z1OEZTRFpLMm5sTy0wYVBxbjh2STFwTDh2SktpRzROWExqcXc1WlnSAXhBVV95cUxNaUo0X0JhdHN2TGtYNDMyUTNUV1E5c29fVG5kRy1tZ0hpZ3ZDaGxQVDd0b19ETEZfanp1cmNnVC1JNHkxWlYtWHNNT25jaFZLUXBPR2lQWlNaYklVazZlQ2s0VTloRFVpVXVWMlhEa2JheWZReFduTEc?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "배두나가 자택 강도 피해 사실을 직접 고백해 화제다. '우리 집을 알고 찾아왔다'고 밝혀 충격을 더했다. 한편 출연 중인 '가족계획' 시즌2에서는 박호산 가족과의 팽팽한 대립이 예고돼 드라마에 대한 기대감도 높아지고 있다. '급속 노화' 논란에는 '맨얼굴이 예쁘다'며 여유롭게 응수한 모습도 눈길을 끌었다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "배두나, 자택 강도 피해 고백"
+        },
+        {
+          "rank": 2,
+          "word": "나솔",
+          "count": 2,
+          "articles": [
+            {
+              "title": "'나솔 31기' 변호사 상철, 배슬기 남편 고소…이유 보니",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45YTJreGxaRWlFY3hKZmFsRVhtNFhIbGpaeEQ0UXhVSnhXOGtnR0Z5Mkp6d1VvbkQ5ZmZGUU85aGszR2xaS0RDNGpuQmJia1hyZmw1QlJKbU9oUG5XVTJfTTFGYUNkejJBUjVXV1BoTnRNaGvSAXhBVV95cUxNb0IySjZJeUJQZ1JOYnI4S1JCZW16QlY1UExSbTg4LTFBMy1pZkhSOWZNWExmbVJDSDY2NVdlTEhRYzFoUVRUREFpYUtmd2JtcloyLTJZallVeUFvVmczc1MwaV9QQTVjQTJjcThRQmJzbl9OTDZFdUU?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "변호사 ‘나솔 31기’ 상철, 배슬기 남편 고소했다 왜?",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3cTlxR2owN2Nhc3ZxU0thNWF0dGhIdDNLZkhacG9VMHNTS1NXWHdjQWkyamVETFVocnpET1lSamhnNWpNVks3c21YX0lzR1U2b2JkcmlaVzM1YTlYZ1RXM05pcXB3Zw?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "‘나솔 31기’ 변호사 상철, 배슬기 남편 고소…무슨 일?",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDUm1mLS1hQkZaRmxsTzgxTl8yaExGeG83S3BrcnZ6Zkx0M2NRUkRTcWlkcWtSQzRtRUIxTVF0Vi1VYjFSLUxhN1ljZW80aU1JRlI1eGdR?oc=5",
+              "source": "헤럴드경제"
+            }
+          ],
+          "description": "나는 솔로 31기 출연자이자 변호사인 상철이 배슬기의 남편 리섭을 고소한 사실이 알려지며 화제다. 구체적인 고소 경위가 여러 매체를 통해 보도되면서 31기 출연자들 사이의 갈등이 다시 수면 위로 떠올랐다. 오늘 처음 트렌드에 등장했다.",
+          "headline": "'나솔 31기' 상철, 배슬기 남편 고소"
+        },
+        {
+          "rank": 3,
+          "word": "상철",
+          "count": 2,
+          "articles": [
+            {
+              "title": "31기 상철 결혼식…현커 순자·경수 불참",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FaXhyaGl0TVZXSHV3X1NjQ0JiX2FabVZyS0JvYjBtSU1lcU1YOW1uYkE5OWF1VVVHMlpPSS1uSEVvRWdwNXIzbnRVc3FxOTUzZFFfd2R0M19IbFRGNDc0bThaRkk?oc=5",
+              "source": "bnt뉴스"
+            },
+            {
+              "title": "'배슬기♥' 리섭, 31기 상철에 고소당하고도 태연…반박·법률사무소 홍보 제안까지",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGREV1ROa3lRNFduei1nNTh4bFE2ZUhNY0F2eGRaV3JUWVVPamFWSGNOUW1Ba1ZITUxJZC1hYWtfd3MzSmhCYy1tRGc5S193SWFCWUNuMjZqVlYteU8teTBSdUNSbFNTUWVDSmkzNEx2Q3pzdDg1eEN2VXNXemZaeXJnU3ZtRDI3bzdqeXFMaVM3YU5P?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "‘따돌림 논란’ 31기, 상철 결혼식서도 엇갈렸다…옥순은 일본行·순자♥경수는 데이트",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HWHBaTkc4ODgzSzgwamUzNXNfSFBjdWx2MjlZdW5pRXpTZjJMeVZZQ0xxTmt4alMyb3hDWmdsTlpIYmJGamlyV0FuZjFvY2trUlZrWVJuZTlzWHlwLVHSAWNBVV95cUxQN2pXUE51S2dBOG9hbU41WW1YeDJyTk8waWdNSGZ5dzJDSGptNTY0a2xvbTJ0R3lMTEtfSGQwVlRPSDVOcVBJcFB3Q2VleHY5dHFCc3dvMUV4cFZqZk9GM0NsWm8?oc=5",
+              "source": "스포츠경향"
+            }
+          ],
+          "description": "나는 솔로 31기 상철이 결혼식을 올린 가운데, 현커 커플인 순자·경수가 불참하고 옥순은 일본행을 택하는 등 동기들이 엇갈린 행보를 보여 '따돌림 논란'이 재점화됐다. 여기에 고소를 당한 배슬기의 남편 리섭이 태연한 모습으로 반박하며 법률사무소 홍보 제안까지 했다는 소식이 전해져 논란이 증폭되고 있다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "31기 상철 결혼식, 동기들 엇갈린 불참"
+        },
+        {
+          "rank": 4,
+          "word": "크리스 에반스",
+          "count": 1,
+          "articles": [
+            {
+              "title": "크리스 에반스, 캡틴 아메리카의 따뜻한 미소",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XMzByM1FlTlRVdGcyWDIzQ3gxbk5iT0E1akczbXg3NS1LcHlaWDY2UmU5RGV2eWF3RGpVQjJVeHEyYzA0RWRQNkFpNA?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "연예가 현장 포토|[사진]케빈 파이기-크리스 에반스-크리스 헴스워스 ,'한국 팬들 고마워'",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9abHlOdjlJcUJlQldYc1djYXlxRTc0bTdCTHhCQjU5TDI3M3kzSTRVczhtd2pKSlYtc0d0TTctUnpCaFEtX1FpNHlFcTZRNEpCYzFxQXo2dDR3MXFCR3VCWjFSTEtGcWtXZXgxZFlHM3dPcTZjTllCR3RGWWs?oc=5",
+              "source": "ZUM 뉴스"
+            },
+            {
+              "title": "크리스 에반스, 변함없는 캡틴 아메리카의 한국 사랑",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93MktBY0h0a1VkRGZNbDRHaDl4WmV0OVJkZlVYRmo3MmN4T2lKdm9RN0U3eFNyNmp5aXV3MGdpUGt4b3lyYTVhZHJZLTYtb1FQWUQ0WA?oc=5",
+              "source": "JTBC"
+            }
+          ],
+          "description": "마블 캡틴 아메리카 역의 배우 크리스 에반스가 한국을 직접 방문해 팬들에게 감사 인사를 전하며 화제를 모으고 있다. 케빈 파이기, 크리스 헴스워스와 함께한 현장 사진이 공개되며 한국 팬들의 뜨거운 반응을 얻었다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "크리스 에반스, 한국 찾아 팬심 과시"
+        },
+        {
+          "rank": 5,
+          "word": "케빈 파이기",
+          "count": 1,
+          "articles": [
+            {
+              "title": "케빈 파이기-크리스 에반스-크리스 헴스워스 ,'어벤져스' 또 만나요",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUJfdUNxOXpjR0RlWkpaTDF2V0FHZHdVQ3dNU3VnUXZWMGVHNDVFSFp3TGdfSE5jYlowWUxieUx2SkIxa01VODB5ejhjUHFEYkQtSHVkTzQyNlBVTjBrZi1zUG42eXBqdkRZOFVqbGNLR1Njc0FVel80cjZJRUgwM3RheXBrcUM1UzFVYWZnblNEWFEyeDBn?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "크리스 에반스부터 헴스워스·케빈 파이기까지… 장충체육관 흔든 ‘어벤져스’ 군단",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FdV9oNS12cDM0ME90T0lyTl9lb2xIVFhwakNJaFVSNUdsMzdKUzlwdGRvUFd6SjQ2WFotVWVlTXNGUTU1dzVOY09tek1zRE1PWDlETg?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "케빈 파이기-크리스 에반스-크리스 헴스워스 ,'한국 팬들 고마워'",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdHhXTnpOYWE1VHNDbGgxaXZBQy02UnViVVNmMW1SSW1MWGdGWDYyZm1NUk9KZWpuSDNWcGJ1MU9TdEs2dm9WNUkycDdzN0lTT1pLZUQ3VFZrS3dXM1p2WE9NM3laVml4bGYxNktPalJVVV81bjZyWWlTaU1BalhYYVlGdVlHSUVwdG5qLTdlQmY2TnNnRmNR?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "마블 스튜디오 대표 케빈 파이기가 크리스 에반스, 크리스 헴스워스와 함께 한국을 찾아 장충체육관을 뜨겁게 달궜다. 어벤져스 핵심 인물들이 한자리에 모여 한국 팬들에게 감사 메시지를 전해 큰 화제를 낳고 있다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "케빈 파이기·어벤져스 군단, 한국 방문"
+        }
+      ]
+    },
+    "스포츠": {
+      "summary": "정관장이 선두 삼성을 꺾고 4연승으로 추격 · KIA, 시라카와와 아시아쿼터 재계약 · 상무축구단, 내년부터 K리그2 고정·승격 불가",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "삼성",
+          "count": 4,
+          "articles": [
+            {
+              "title": "삼성전자, 4분기에도 D램 가격 20% 올렸다… AI 인프라 투자 수요 견조",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wVHdFOWQtdVdJSDMxX3owVW1ITlJHZXo1cFBhQy12aFJwOUh3QkJRcEVxRVZkWGRkaV96amlWSUs0WkNTME81UVBqbmdMZw?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "삼성전자, SiC·GaN 전력반도체 시장 진출 '전략 수정'",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wV1FVRGhMREVUcmlBdC1mdXo0bU1VbmZobmFxS2p1eVdWNjVuNFBPdXA1clFXR1d3bDJmTEdfTFMxTEhoRlowdUJlZUdBT0VpMXNSa3hn?oc=5",
+              "source": "지디넷코리아"
+            },
+            {
+              "title": "삼성전자 ’전삼노’, 반도체 성과급 전면 부정…“법적 대응 나설 것“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wQ3ZpTHF2aUQzeEVNTGVUYXl5ZHYtbk04d0FDOFA5VXhOdEhSY1I4OFB3Zm93OWJoc2I1dzRIS0JzTVd6WW5iVDdDcW1yZHNmbHFBalVsX1IwaC02UUktbHdLaU1RTzQ?oc=5",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "description": "삼성전자가 4분기에도 D램 가격을 20% 올리며 AI 인프라 투자 수요에 힘입어 견조한 실적 흐름을 이어가고 있다. 동시에 SiC·GaN 전력반도체 시장 진출을 위한 전략 수정에 나섰다는 소식도 전해졌다. 한편 반도체 사업부 노조인 '전삼노'는 성과급 산정 방식에 반발하며 법적 대응을 예고해, 내부 갈등도 수면 위로 떠올랐다.",
+          "headline": "삼성전자, D램 가격 4분기도 20% 인상"
+        },
+        {
+          "rank": 2,
+          "word": "가드",
+          "count": 2,
+          "articles": [
+            {
+              "title": "'이번엔 박지훈-변준형' 가드 위력의 정관장, 선두 삼성 꺾었다...4연승, 선두 1경기차 추격",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44ME9NZXpwdklFbHV1OHhKZDduSUVFU2lhVDIteUREZ0wxUTR5bWRjaVkyTE5hSlZ3WDFteVVLdXQwZDRibHRRVHZtOWpPUU5LblZwWDFJbnA2dTJmUV9TZWRrUGZ0RmMySjJXRDBuZjU?oc=5",
+              "source": "점프볼"
+            },
+            {
+              "title": "'박지훈 22점' 정관장, 1위 삼성 제압하고 4연승",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wWUtGd2lac3o4VXp4UkstY0tVRWRvZGJpWU9qZTZuRWpJa0VaeW5EQ2J6MC1Ea0tRcG9sb2h4Yl95VWRkQnNSRGJNQlZtb1lScWNNWUs2T041bWM?oc=5",
+              "source": "일간스포츠"
+            },
+            {
+              "title": "'3가드 공존 문제?' 박지훈의 간단한 해결책 \"컨디션 좋은 사람이 더 적극적으로 하면 된다\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTdTJneEtmUWNfZk0yYXFmYTBzYmNtclhuNmNnN0tyNGJTdFlsMlNoZXZYN3VvMFp0QU9IWE12Y2RPQVVNVlViV2hENmZFcnBwdWdTTW5nR2F6U3ZINDZYVm9GeV9UM2ZyOEo1blhtcW8?oc=5",
+              "source": "점프볼"
+            }
+          ],
+          "description": "KBL 정관장이 박지훈·변준형 등 가드진의 활약을 앞세워 리그 선두 삼성을 꺾고 4연승을 달렸다. 박지훈은 이날 22점을 올리며 승리를 주도했고, '3가드 공존' 문제에 대해서는 \"컨디션 좋은 사람이 더 적극적으로 하면 된다\"며 여유로운 해법을 제시했다. 이로써 정관장은 선두와 단 1경기 차로 좁혀지며 순위 경쟁이 한층 달아오르고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "정관장, 가드진 앞세워 선두 삼성 격파·4연승"
+        },
+        {
+          "rank": 3,
+          "word": "쿼터",
+          "count": 2,
+          "articles": [
+            {
+              "title": "KIA, ‘가을야구 호투’ 아시아 쿼터 시라카와와 재계약",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TUHJvZVI3SVNIOHZ4VDdLWkdiQ3FHTmZVaUhrRmtNQ0pVYklGeTl1RHVlWjRzNEpTcVZnNDFSVW9Wa0VtQ1lNNk9tTkU0UEVUYW9IaG84TVNwS2hFMnFwaE5nSHNYQQ?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "KIA, '준PO 3차전 MVP' 시라카와와 아시아쿼터 재계약...총액 20만 달러",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MeW5xWWlXbDY0NklBUXRiYlFJeGppc3RxRGdCTnVWcmdFQlptbUZfLXVsUzQ0RS02bVBJNWloMngyLW9PaGlQajFyb1VXM3R6am50ZFlBQTNGTWhJNEc5OA?oc=5",
+              "source": "KBC광주방송"
+            },
+            {
+              "title": "KIA, 외국인선수 중 아시아쿼터 시라카와와 가장 먼저 재계약",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVZU1jR1A2X19zNDM3Rm16Y1JBc2lDRzhsOWRBS19mNml4MWJsRFRlU21qMXVqZkpWdDF2dzJ2YkNEOHJoWDJEUWNCOXFRYVQ1cjQ4WHljeFU1NkNaRWZNUlF5dDdOVkphdFo3ci1NTlRaenkwNlZLRQ?oc=5",
+              "source": "서울신문"
+            }
+          ],
+          "description": "KIA 타이거즈가 외국인 선수 중 가장 먼저 아시아쿼터 투수 시라카와와 재계약을 마쳤다. 계약 총액은 20만 달러로, 시라카와는 지난 가을야구 준플레이오프 3차전에서 MVP에 선정될 만큼 인상적인 활약을 펼친 바 있다. KIA가 가을야구 핵심 전력을 조기에 붙잡으며 내년 시즌 준비에 속도를 내는 모습이다. 오늘 처음 등장한 키워드다.",
+          "headline": "KIA, 아시아쿼터 시라카와와 재계약"
+        },
+        {
+          "rank": 4,
+          "word": "폭풍",
+          "count": 2,
+          "articles": [
+            {
+              "title": "벤치전력서 ‘젊은 빅맨’으로… KB 송윤하, 폭풍 성장",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lcFZnSUhoUldkWjdpMzcwZ19SVlRhTWdPdEplcXZnd3VHTVZpUjlnOGdNTjdlRURpOXNDa0E4ZWRFMHY1ajNySjRUUWFQVHVK0gFUQVVfeXFMTWVobjR4eHdJcXpNWkNYYWNDcXNGaFVHRjE0X0laby1nNVZTX3ZhcEZiWnFZMklzTG5SOFl5UEg0YmpaSEg1emtTeUdxLTE1VXBKcnli?oc=5",
+              "source": "세계일보"
+            },
+            {
+              "title": "밖에서 펑! 펑! 펑! 사상 첫 메달 장식… ‘외곽포 8방’ 꽂은 여자 3x3 대표팀",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtS1ZFMEpLVnE5eUlUWVBhMC05X203anhEV2NSWllwcHc5ejRCZlppYTRQUG03UkNLaFNabkdaanE4R05BbWhwanBqbTRaUVpIbVZxUkZkOEJMTUF6MEExSjR0VDNORm83VS1EQkxPUjY?oc=5",
+              "source": "점프볼"
+            },
+            {
+              "title": "‘작은 거인’ 허예은의 폭풍 성장기 “어떻게 농구를 사랑하지 않을 수 있겠어요”",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pZWZyeEtBSHBZbFAtU041SVBlalBNQ1kzOVJGN2JkMllRY3Y5RUpXVU9YNjloRXVSbmc4cHRLSlFLa0ViUnI0RmNYN1dGcWJJdjh5NnFTMFRsTGlPeUdRWG0yd1J1OGU4MFFkVGJSY3g4R3Y5dExv?oc=5",
+              "source": "점프볼"
+            }
+          ],
+          "description": "KB스타즈 송윤하와 여자 농구 허예은이 나란히 '폭풍 성장'의 아이콘으로 주목받고 있다. 송윤하는 벤치 전력에서 팀의 핵심 빅맨으로 자리잡았고, 허예은은 '작은 거인'으로 불리며 꾸준한 성장세를 보이고 있다. 한편 여자 3x3 농구 대표팀은 외곽포 8방을 꽂으며 사상 첫 메달을 획득해 또 다른 쾌거를 알렸다. 오늘 처음 등장한 키워드다.",
+          "headline": "농구 선수들의 폭풍 성장 화제"
+        },
+        {
+          "rank": 5,
+          "word": "승격",
+          "count": 2,
+          "articles": [
+            {
+              "title": "상무축구단, 프로연맹이 직접 운영…K리그2 고정·승격 불가",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TRVpBVjZyNWZtZ0sxU0JrOER3YzVVS0tkRF9ZTm5mbDZwMXA3Y0FYeVE2Wjlwc3lvMWhvTmVKaTZyZTVWY3NIdG5QMUZzSHBIOVRLa1BDb2hSS2_SAWBBVV95cUxPY1g3NzgwaTMwd2psTHpMOTRIS1hjNWp6VUdfcWFLX2gxU0hOclRfVWVuT1FRcGxsMVl3T1poZXJJYkRtUVZIWEs1bVUtcm9rQ0ROYVZPZ0pDb0NwOXFvWUs?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "상무축구단, 내년부터 K리그2 고정·승격 불가",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45WTJ0QzdfV3hlLTZyelBPWkNIRnNHSmhVdnRlTkFaTEJ4bGNVajFhQ1RHN0JUc2lLSFNzeTF1Sk13bXVKYjJYazVUbEpnTm05LXhBbURMenRuZklBdUZpWE5n?oc=5",
+              "source": "매일신문"
+            },
+            {
+              "title": "상무축구단, 프로연맹이 직접 운영...K리그2 고정·승격 불가",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54aDl3NnJCb0dJWmEteDdiaXVyQi13OTU5c29aWGdINmtib0NMZ0hQSDBXUjNibHRhVFVuYU5hQ3V3TlVYUHplRnJtVnhWRE5mLTlZSUtaZ1RBaS0xR1d1VlluTnluZDJDcXZwU3VwNzZpUGhad2c?oc=5",
+              "source": "YTN"
+            }
+          ],
+          "description": "상무축구단이 내년부터 프로연맹 직할 운영 체제로 전환되면서 K리그2에 고정 배치되고, 1부 리그 승격이 영구적으로 불가능해진다. 군 복무 중인 선수들로 구성된 상무의 특수성을 고려한 조치로, 리그 경쟁 질서를 바로잡기 위한 연맹 차원의 구조 개편이다. 이번 결정으로 상무는 사실상 리그 내 별도 지위를 갖게 되며, 승강제 운영 방식에도 변화가 불가피해졌다.",
+          "headline": "상무축구단, K리그2 고정·승격 영구 불가"
+        }
+      ]
+    }
+  }
+}
