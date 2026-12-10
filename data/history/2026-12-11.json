@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11 05:16",
+  "briefing": {
+    "text": "치매 환자를 보호해야 할 보험 제도의 허점이 드러나면서, '신탁 수익자=환자 본인' 방안과 돌봄 공백 대책이 동시에 주목받고 있다.\n\n트럼프 대통령이 연준이 경제를 망치고 있다며 금리 인하를 재차 압박했고, 연준은 기준금리를 0.25%p 올리며 내년 추가 인상 가능성까지 시사해 한미 금리 차가 1%p로 벌어졌다. 사이버 보안 전선에서는 SOOP 개인정보 유출, 미 사이버사령부 침입, MS 패치 공개 36시간 만에 서버 1,579대 해킹 등 연이은 피해가 보고됐고, 이에 맞서 한국 정부는 국가 보안 AI 모델 개발과 예산 확대를 선언했다.\n\n스포츠에서는 FA 시장이 뜨겁다. 홍창기가 LG를 떠나 KIA와 4년 최대 100억원에 계약했고, 삼성을 떠나 SSG와 308억원 계약을 맺은 구자욱은 팬들 앞에서 눈물로 작별을 고했다. 배드민턴 세계랭킹 1위 안세영은 57연승의 부담을 고백하며 왕중왕전 2차전을 1-1로 마쳤다.\n\n연예계에서는 박진영이 독립유공자 후손에 5100만원을 기부해 훈훈한 반응을 얻었고, '나솔사계' 34기를 둘러싼 출연자·제작진 간 설전이 이어지며 프로그램 안팎의 잡음이 계속됐다.",
+    "period": "아침",
+    "generated_at": "2026-12-11 05:16"
+  },
+  "categories": {
+    "오늘의 이슈": {
+      "summary": "트럼프가 연준 금리 인하를 재촉구하고 시진핑과 통화한 가운데, 박상용 검사 징계 결론·홍창기 KIA 100억 계약 등 이슈 속출.",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "치매",
+          "count": 3,
+          "articles": [
+            {
+              "title": "\"아빠 치매라 몰라\" 보험금 꿀꺽?...'신탁 수익자=환자 본인' 검토",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rZHJIM21iYTdnUk83UnRER0VNelBlY1pBcjBKcm1mNjRnaGp5ZExxM2MxMF9ndmJnWldHa0tRQktYb2tQYVdPdVhqVGU3ZEhwVzlzY1FObm42Y2NHb1o0LV9Kbm9tQ1hkb3ow0gFwQVVfeXFMT3NJeTVDbDZxMXY4YWFPOXJuRnhRS0VmaDhtMlBpYTVmWDNCcEJ4VnZfOWhNOHdOUzl3dzhZWVNPTGNId2ZkeUUxSFFfTWdnMzRaYU1lSE05OGdRMWRjM0RrUVhWMWtkSEdFTWlkdFNuZg?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "“인류 ‘집단 치매’ 걸린다”…AI구독료 월 50만원 되면 생길 일",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yS3VrSkduUkNYOWN5b1RYSFhrVlBwMTdjMHFIWEZGV29NSzFjV0tPYnFhaWFLYWktN1hyUnM3X2RSWHgwZzJoVzVFTThKNTJXN2ZpbHpB?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "\"보호자 입원 등 치매노인 돌봄공백 시 지원\" 제주서 조례 추진",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93OTJrSHlVNFJRdVRUdjdqcndQS0xtT192TlZWSnRlUEQ4LXp2UU9yLTJNbTVONWVFUVlTOEJGbEc3V3l4SERtWE1xUnlBeVVteUNRbDRFRkhaNnfSAWBBVV95cUxQamphbl9kMVJINld2eEs4eVpLQkFYRFU5ZXRuR2gyRmJyQWxfUnBXSjh3d3pUdElSWTlLdV9PNDU5c09oaGNNb2x0bnlPVG11UWtzU2JPbWFRWTFXbDhMT0s?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "치매 환자 보호자가 보험금을 가로챌 수 있다는 허점을 막기 위해 '신탁 수익자=환자 본인' 방안이 검토되고 있다. 제주에서는 보호자 입원 등으로 돌봄 공백이 생긴 치매 노인을 지원하는 조례 추진 소식도 전해졌다. AI 과의존으로 인간이 '집단 치매'에 걸릴 수 있다는 경고도 함께 주목받고 있다. 어제 5위에서 오늘 1위로 급상승했다.",
+          "headline": "치매 보험금·돌봄 공백 대책 화제"
+        },
+        {
+          "rank": 2,
+          "word": "트럼프",
+          "count": 2,
+          "articles": [
+            {
+              "title": "\"경제 무너뜨리고 있다\" 트럼프, 연준 '금리인상' 비판…인하 재촉구",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qRmlFNjZJb0FpYVd2T1NpR3RoVU1ldlNlc0d1Z1JKY3gtRjExTzVLUS1aWGlvTDBieWhfLWVUR3oxakU2MTYxczlMbFkzWnlKbUsyWVMyRFFFS2lfWnpsQkJfV0NiSWs20gFuQVVfeXFMTXZrcTN3Ykg3Qm93em5aMmV0aUk1ZUFQUVdUMnpia2NOTXVBOWpzUm83Q0FCR2pRVWJ4emlscGhobGMtY3RkT2gwaUNkUmJ3bjhFTEgxSmVjbTJ4UWlWYXN4ZGxwZnhmRHhjOHBrOEE?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "트럼프 “시진핑과 ’중국계 이민자 피살’ 통화…유족 美입국“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QZjJNNHBVY0ltSTl4SHJzcmhuTmgzRVcxMWNWbGM3QWRGVEZXZG52MDNaZEg4Wkdkd19BYmhHWWZhbVVCRW92MTlHZnFHa0dwVER1Y3N6NzRYak9jVWxnQ1hnVnN0bkU?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "트럼프 \"중국계 이민자 피살 관련 시진핑과 통화…유족 美 입국\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhUk44dHI5cHkzYndmZWhFQU5ZaldSbi0tX3pIOVlzV2kydU5iXzRFODN0d294Y243dHRRSFNNTWtjU3dIN2k1RnVWSEt5bE1KdlJzbjEwbUVyT1FyX0NrbdIBeEFVX3lxTFBTSVpIblZlZTZpTjNhRHJBemdtN2NLQjRBVU1UYXBtcWpBTGFZTkxmNl9JYjdVZmdZdTJNY2JMVHhOMXdEQ1dmQmNnZ080a3JRa2pkQUN5cE5vNWo4ZEtOLVcyRk1zUTgyVklLRF9rYk4tc2xoUGhPYg?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "도널드 트럼프 미국 대통령이 연준이 경제를 무너뜨리고 있다며 금리 인하를 재차 촉구했다. 연준의 독립성을 압박하는 발언이 이어지며 시장의 이목이 집중되고 있다. 한편 트럼프는 중국계 이민자 피살 사건과 관련해 시진핑과 통화했다고 밝혔으며, 유족의 미국 입국이 이뤄졌다고 전했다.",
+          "headline": "트럼프, 연준에 금리인하 재촉구"
+        },
+        {
+          "rank": 3,
+          "word": "북미",
+          "count": 2,
+          "articles": [
+            {
+              "title": "임웅순 “북핵 문제, 북미 대화로 물꼬 트는 게 유일한 대안”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFSF9lSkJnakZkNFFfZDF1UWVjZ0FDVnQ2NUlwTFg1eUxwZS1QNTAzQmpHMGRuWjF5TFU3WHNKZklSRXo2TXA3VEZOblJ5bk0wdnlpRkZzcVBUbmdQeldnOG96cTBtODFnOU5WcEhUZG1Ec3Fm?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "임웅순 \"북핵, 북미대화로 물꼬 트는 게 유일한 대안\"(종합2보)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WalQzVkR4U24tRGViVldMSjlxTlV6QmgzdEtkUUx4ZjUxbEliU1pSUHBUc3BKMndGRjBob0o4U1A1bDlRTzZGb2RqVnB5dUE3VXo0aDRFWExzUmlGNnltUNIBeEFVX3lxTE1CUDVJelB1M3lvN0xTbGI4NTJoajFzNlBab3NoUEpnNW5Ob1Zib29Pd25fU1RpdWF6TGk0WnZUMUVXLWNfX3FmbW5rZU5Zd0lJdHNLVE1RdERkQjlzRHhmZEQwYmlVUkpHSllXUFJoNXotN3hoWFhIQw?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "‘어벤져스: 둠스데이’, 국내 예매 80만 장·북미 첫 주말 5000억 원 전망…흥행 예고",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EUEotUDRNTkFNMUxBd3dXWGhYZjdubFhac1F2V1psX3pFZjF5WklIRFlQeE56Ny1OZGZqSmo0ZDJZc0hhdFp3Q0toZ3dqLXFTeElFZHhTM19hNXhYaUE?oc=5",
+              "source": "YTN"
+            }
+          ],
+          "description": "임웅순 전 대사가 북핵 문제를 풀 유일한 대안으로 북미 직접 대화를 꼽으며 주목받고 있다. 북핵 교착 상태가 길어지는 가운데 대화 재개 필요성을 강조한 발언이 화제를 모았다. 한편 영화 '어벤져스: 둠스데이'가 국내 예매 80만 장, 북미 첫 주말 5000억 원 흥행을 전망하며 북미 박스오피스에 대한 관심도 함께 높아졌다. 오늘 처음 등장한 키워드다.",
+          "headline": "북핵 해법 '북미 대화'론 재부상"
+        },
+        {
+          "rank": 4,
+          "word": "검사",
+          "count": 2,
+          "articles": [
+            {
+              "title": "박상용 검사 ‘쌍방울 사건’ 징계…직무정지 8개월 만에 결론",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VX3pQcE1JaTFHWjg3c2xZNExsWXloX0ZaYldwbW5OcWlnNUhUWXIzS3dDeFdoZVFjSUIxNXZ6R3dEZ1RsY0JKSnlLUWtOTTUzUW5Cc3JB?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "'진술회유 의혹' 박상용 검사 징계위…\"충분히 소명했다\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ia0NMSFdIYkR3RGpXQmpSRzlnMVVxeFhiWlg3R3VYcm5ibEtNRElHV09yOFhzdlZtSVN0b2lUNkF1QWlYbXRGbHQzY3FQMEE2SDAzc2tJMUxFWGPSAWBBVV95cUxPZFo2MmFIWkxMNGgxY2dramhPOE8yX28tc3pFSWxDUGRJMzVrMGFGc09uMVpkbE9tLTZkc05IaHp4eXZHdmtQdFJxZFFZSjkyaWJENk9IVUV4ZmQ0LUZpNHM?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "박상용 검사, 직무정지 8개월 만에 징계위 출석‥\"정직 이상 시 소송\"",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4za1pUVjh6emNhYjhSdzNhLTBSQUZndzRJeWRCTnJaZl9YTk5OOXlFNFY2dk0zdGNjMEx5NDYxcXhiRUdOVHJfNm5FM2ZfU202NjdWMHdIRWx1cEtnck1BbW5UTXkxS2Y5OFQzTjU0M2NaX2pDMjJZ0gF3QVVfeXFMT0xkeDJEb1VLekZHVlRGMm5RQThHRnZKc3pmR2JJUFlpNS1uZFBJai1MTFRaV2hDbEFjZ3kxYlp4MVBvMVd0NFlldlI1WXhMSTZVY2hyYnk1MmFpLV9HdzRKTnhlUUhjZWV2a1QtNHVJV1hSMm5jblk?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "쌍방울 사건에서 진술 회유 의혹을 받아온 박상용 검사에 대한 징계가 직무정지 8개월 만에 결론을 맞았다. 박 검사는 징계위에서 충분히 소명했다는 입장을 밝혔으며, 정직 이상의 징계가 내려질 경우 소송을 제기하겠다고 예고했다. 오늘 처음 등장한 키워드다.",
+          "headline": "박상용 검사, 8개월 만에 징계 결론"
+        },
+        {
+          "rank": 5,
+          "word": "계약",
+          "count": 2,
+          "articles": [
+            {
+              "title": "FA 외야수 홍창기, LG 떠나 KIA행…4년 총액 100억원 계약",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZdHl5Ykl2aF9abVMtTU1zMXdUYTRNMjdnSWd1Z280eWlIaEJ0cEZJaGcxMmJubDdKSUxfcFF2LVV5NFFzYnM0X0h5cWhqazgxOUVpUzc0aXdmc2NOQmVBLdIBeEFVX3lxTE04SG5DRnZLR0kwOWJUWkl2bDVDSnQ5Ul9DM2h3YVh3QWY3OW4zZklWTHRyUnBKSG5ScTAwZHkxRWp4U2hTQ3Q1eGpDeUNlOWQwTkxZNGdlMnBwR19IZVhNeXhlUVlWV016Y0M4VEJaR2NXbG5TZXRDRQ?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "'커리어 로우' 찍었는데 홍창기 100억 계약이라니…구자욱-SSG가 쏘아올린 공? 천정부지로 치솟는 '몸값'",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YdUhwMlJxazdfejIzZmZ2bUtYMDJlaUNmYnJxZFpETmFYbjU3MERsT3NEZVBYZHp2d2dzVHhTT3pTS1ZzNTBlb1FWV0dEWGJjSDBUX2tvVFBzU1dDa3NMb09tVU5KR0RwbEtsMGVMMFI?oc=5",
+              "source": "SPOTV NEWS"
+            },
+            {
+              "title": "프로야구 김도영이 원했던 ‘출루왕’ 홍창기, 4년 100억원에 KIA행",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZlVIeFFfbXFaeDNWU0liZEh1OVZ3M1J5LTVMOXEwalhUSHhQSXNQVGdXelh4endBRVo1NDd5LUdHTTRQaVdyWkJKMV9JanNUeXYxVlR3aW1qVlFhMHdUaFl0YVhnZ2gwdWY0OXFuQWNLLVltclV3QVlfbExmTmFHTXY0dw?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "FA 외야수 홍창기가 LG를 떠나 KIA와 4년 총액 100억 원에 계약을 체결했다. 올 시즌 커리어 로우를 기록했음에도 100억 원대 계약을 이끌어내며 치솟는 FA 몸값에 대한 논란이 불거졌다. 구자욱·SSG 계약 이후 이어진 대형 FA 행진 속에 프로야구 선수 몸값 상승세가 주목받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "홍창기, KIA와 4년 100억 계약"
+        }
+      ]
+    },
+    "경제": {
+      "summary": "AI 보안 예산 확대 및 사이버안보 지침 수립 추진 · SOOP 등 해킹 피해 잇따라 · 미 연준 금리 인상 · 반도체 업황 둔화 우려 · 중기 수출지원 예산 확대",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "보안",
+          "count": 5,
+          "articles": [
+            {
+              "title": "배경훈 부총리 “AI 보안 예산 늘릴 것”... 2026 정보보호 산업인의 밤",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFS1JLWEhHUHJudTV0Uk5jcWN1dzU1OEo0cDBaR1U0N3Y2NGVzc0FQTjlEX0FWVk9RMFZSTXl0VUNtVUpkWm9kdzhGV3I5UTgtYVlUWDNJODlGZnppbG1BZUJtd0xTR05DSDJr?oc=5",
+              "source": "보안뉴스"
+            },
+            {
+              "title": "靑, 사이버안보 최상위지침 수립…국가차원 보안AI 모델 개발",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zd2NsRGZtZ3BnbFphb2hRTXQ2anYzWFdMclE0cjlZNDVQT2t3eG9lazllblhWTDlpT1F2NVFZTmhaTGJaR0hDX0hUazRNdWpPRnc?oc=5",
+              "source": "매일경제 마켓"
+            },
+            {
+              "title": "이 대통령 “철통 방어막 구축을”…국가사이버보안 AI모델 개발도",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtNm1oZG96RFJzM2RiX3BFRy1OU3lDa2dJcnJPTWZ4clcwTXFmaEt2SzVKN3ZfazNiSlNPX1NFbVVZa2llOWFHUndjUmdiTHdQUlhnQkh3R1NGbU5CSVNGOGE0S01jSHRiOHZqYXRTUUI4Qld3?oc=5",
+              "source": "한겨레"
+            }
+          ],
+          "description": "이 대통령이 '철통 방어막 구축'을 주문하고 청와대가 사이버안보 최상위지침 수립과 국가 차원의 보안 AI 모델 개발 계획을 밝히면서 국가 사이버보안 체계 강화가 화제다. 배경훈 부총리도 '2026 정보보호 산업인의 밤' 행사에서 AI 보안 예산을 늘리겠다고 공언했다. 해킹·AI 위협이 동시에 고조되는 가운데 정부가 예산·제도·기술 세 축을 모두 손보겠다는 의지를 드러낸 것으로 풀이된다.",
+          "headline": "정부, AI 보안 예산 확대·국가 사이버보안 AI 모델 개발 선언"
+        },
+        {
+          "rank": 2,
+          "word": "해킹",
+          "count": 4,
+          "articles": [
+            {
+              "title": "SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DLXRXazZ2RVVhQmVQWEhvWlZJOFB2N2ZSejZBS2pxNGxDbzZMUzNZUHlUYWpyVndsOXl0VXg4Qk9GVVRUTE1tZk9rYk1EQU91a1RnVEEyWVprVmdBUmxkdzA1Z2ZRQTVyMTlj?oc=5",
+              "source": "보안뉴스"
+            },
+            {
+              "title": "MS 보안 패치 공개 36시간 만에 서버 1579대 해킹",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hWU8tWW5wV0ZTdG1yaFVzdDVDR0xDUEJvc0doSzlrWG9wd0FwNXNKTVJ0S3RsMWFlX19tNUktNWROelZGOG96bHJLcWFCaHB4MXJfUFUwenRFUV9Ud2JNREtHckxOdw?oc=5",
+              "source": "디일렉"
+            },
+            {
+              "title": "미국 사이버전 심장부 사이버사령부 해킹…외국 적대세력 침입",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XM1AzWUVBV19UM3g5RVJzUmhlQlB3WVZEUlZvS1dTWk1Xdk9jUXlnMHpFRXpQN3lMcTd2WjJseHo0NXFfS1FkeGpGQnVKcUVxeDZvOHFQT0hJN0YwMTlpMXhBQ2g0NTg?oc=5",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "description": "스트리밍 플랫폼 SOOP이 SQL인젝션 공격으로 이용자 개인정보가 유출된 사실이 드러났고, 미국 사이버전 핵심 조직인 사이버사령부도 외국 적대세력의 침입을 받은 것으로 알려졌다. 여기에 MS가 보안 패치를 공개한 지 36시간 만에 서버 1,579대가 해킹되는 사례까지 겹치면서 사이버 위협의 심각성이 부각되고 있다. 플랫폼·기업·국가 기관을 가리지 않는 연이은 피해 사례가 보안 경각심을 높이고 있다.",
+          "headline": "SOOP 개인정보 유출·美 사이버사령부까지 해킹 피해"
+        },
+        {
+          "rank": 3,
+          "word": "금리",
+          "count": 3,
+          "articles": [
+            {
+              "title": "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "ELB 담합 조사에… 증권사 자금조달 비상",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3cndnT2lVRUJ0MWVxSmhYRHZLNVRzeGFKbFpiTE9mV2EyNGxLNFVYUVBKQTBad3RDd3BBTUM3UFVYaFZ6RUlobFhmTmRyN0hmLVlMaDliNEJPS19EVEdZcVViUTVFYjJC0gFuQVVfeXFMTUM1MDRXdUFlMkItaC13UEZWUGR5U0x0Q2Z1ZGd0UlRmTmRfQl9XVG5BaEE0Qnp6N1o3em1SVmp6OTdEMF9HZWxXVWJadkg3WGgtU1VFQlI5MTlxTmwzNFg1djA0bkxaVmVPSTlTYmc?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zVTQ0VHo4Q3BWMlZFVEFmV21tSE5iSDVkSExKdVVEang1SW5qVFMxM1VwSGZUNG9OcXNqMzNDV0tUUk5nQVAyWVIyWEdBMHNmcHc?oc=5",
+              "source": "매일경제 마켓"
+            }
+          ],
+          "description": "미국 연방준비제도가 기준금리를 0.25%p 올리고 내년 두 차례 추가 인상 가능성까지 시사했다. 이로써 한미 금리 차가 1%p로 벌어지면서 한국은행의 추가 인상 여부에도 관심이 쏠리고 있다. 한편 ELB(원금보장형 주가연계증권) 담합 조사가 겹치면서 증권사의 자금조달에도 비상이 걸린 상황이다.",
+          "headline": "美 연준 금리 0.25%p 인상, 내년 추가 인상도 시사"
+        },
+        {
+          "rank": 4,
+          "word": "반도체",
+          "count": 3,
+          "articles": [
+            {
+              "title": "반도체로 번 추정 이익 360조, 두 기업 곳간에 잠겨있다",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aSm5PRncwd1FSUlJjSDViWllsR0xjYUU5cnFvZEsxbE1yS2FrWFdsWUI2SlY2LVFtTGozcE80bGFnMUpDQktTdlF5Mmc3Qkt1UlZCU3BONVpVQ0tQdGJXVjRpRmg0RTZ3RXZqd01mZnl6Zw?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "반도체 겨울 오나…\"2029년 SK하이닉스 이익 91% 급감할 수도\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KWmF2UXozalJFQ211T0FkanNrMHZ3N0lHbGl6RWJ5TFJoZ0ltbmpOc21IYkpHZWctQzJxMDlCOHU0V0I0a2l6N1pGTjRrZ3NGclZuOXJkanVGSW1x?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "'국방반도체법' 시행…K-방산 핵심부품 '국산화' 속도 낸다",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjRVJpcjVVeHhNODRKT2xlcU5XNFlVV3FJQ0phUlNDYWlTZnBNME03OFIyd3BvVEV4dnJCRGhsOXpCWnpOUW9iY3VSdXp4T0t4VHVlVFd4OU5QMl8ta19ZTTQwNHhva19K?oc=5",
+              "source": "녹색경제신문"
+            }
+          ],
+          "description": "2029년 SK하이닉스의 이익이 최대 91% 급감할 수 있다는 분석이 나오며 '반도체 겨울' 도래 우려가 커지고 있다. 반면 국내외 두 반도체 기업이 추정 이익 360조 원을 쌓아두고 있다는 보도도 함께 나와 업황 양극화 논란도 제기된다. 이런 가운데 '국방반도체법'이 시행되며 K-방산 핵심 부품의 국산화 속도를 높이는 움직임도 본격화됐다.",
+          "headline": "반도체 겨울 경고…SK하이닉스 이익 91% 급감 전망도"
+        },
+        {
+          "rank": 5,
+          "word": "수출",
+          "count": 3,
+          "articles": [
+            {
+              "title": "내년 중소기업 수출지원사업 8053억 원…전년비 1114억 원↑",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pazJxQ0pfMklNOHdXXzdaT3RWQUVBbEtfTEhKaFdoSkd6QnQ2V1Npazg5aGFTQldfMHlnemlONUFLcWY5cUVPdXN3cVZlUUpIVFQ3cnBOeGZBVGtfczFQUzRBSW1tTV9Gbk4wUg?oc=5",
+              "source": "정책브리핑"
+            },
+            {
+              "title": "중기부, 내년 수출지원에 8053억원…수출바우처 예산 2배로",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMWs1NGJGNEFHd29nNzNfMGFSUVJhck1nbDNQVFFVc2JxOTlISVR6MGlraGwxMWZObjhUX2U1US0wUUdZT01xei1vSGpkZ3B5QVBiZFktVTBEbmQtOVRiSHNHXzh6UlFiaHJvOVZCZFVNaFlaZ2dkLU5lWklDa05kRFNCQmszTFlyQW10cURTc2PSAaQBQVVfeXFMTlRfSFRuRXNfUlA4RVR3UzZfc0tqSDdzbFZMT3BUaFZZWW4zOEpycTNTY0hid05ydWxMYnVWWDdBSE9FT25Hb2RzWW02VHV5QW11RGpwNUFvTzdfMS1LdW1BYWZobUhnS2xQdkNFM2lJVjVnWnZCMllULTVzT3BfaklEYWxIS3pjVUFaSzVJQmRncjd6ME1icUZGQ0VwdWxIT3luUGM?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "중소기업·소상공인 내년 ‘복합위기’ 직면… AI·수출 양극화에 비용 부담까지",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lMkVRYUZtbEVRbjRsU1J5clYxZUp6SnVZcGdFdjJudVNIYS0xWFZ5SHRCODN2Ti1xOGstUkxObXhURUJtNHZjTkxJZnJkeXV2N0dSbTJQMktaQQ?oc=5",
+              "source": "브릿지경제"
+            }
+          ],
+          "description": "중소벤처기업부가 내년 중소기업 수출지원 사업에 8,053억 원을 편성했다고 밝혔다. 전년 대비 1,114억 원 늘어난 규모로, 수출 바우처 예산은 2배로 확대된다. 다만 AI·수출 양극화와 비용 부담이 동시에 가중되면서 중소기업과 소상공인이 내년 '복합위기'에 직면할 수 있다는 우려도 함께 제기되고 있어, 지원 확대 효과가 얼마나 현장에 미칠지 주목된다.",
+          "headline": "내년 중소기업 수출지원 예산 8053억…전년比 1114억↑"
+        }
+      ]
+    },
+    "연예": {
+      "summary": "박진영이 독립유공자 후손에 5100만원 기부·조세호가 조폭 친분 논란 후 극심한 불안감을 고백했다.",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "박진영",
+          "count": 2,
+          "articles": [
+            {
+              "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ubzlZdlZ3NGZnRUdPeEN2aXBmQUFwVU1xcGNYanJzX2d5d085MThoaExRR2kxeWJuQkplYjhFbE9Od1ZBN0ZUN1BOem5kTnNBMVUwa2Ywc1dVSGvSAWBBVV95cUxOM2JzdmloVUtkWWFWVFJ2Zzl2cS10cThBdnF4NXJCb2R5bTlfSzhpTjZXUTJBakNMX0stRTZ4VUxYOVhncUVTQzRlUlZBR0F0eXlxMnZjNUZFaExDczkzR20?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "박진영, 지금 그가 사랑받는 이유",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoc2tLT3VHXzdiWk55Z1llZG5iRHA3VXV6Q0lLRzE0ZENQVlRYM3hUYWtxMktSSTBRTi1WWHV2WDRYRlY0QnlTT29PV0thTEttdTNBODVhM01xOXdFbFFFUzJXd2dVX05Hc3FtRTdR0gFwQVVfeXFMTkRXaVdHUXFscjd0S3ZyUU9UQkRZMko1VUFEZFJWWkIwZnFwRGRfajVmSVU2b1R1NmpBZmxKQ3pSdFpqS0NhcDJKRE1tNzdGcklxZWs0T0U4aXZxbFBkdjBxMDVLUzZkejJXZmU3cWJXcQ?oc=5",
+              "source": "톱클래스"
+            },
+            {
+              "title": "아우디코리아, 배우 박진영 브랜드 홍보대사 선정",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94ZlZVa3Q3X0wtSkl4aTJUWGo2N2pnX2RPMWJDbEc5aXBSb3dHc0l4dlFTbmRqeEZaNFJMT0dwMDZVR2lKNy1OMGZ1eHB3UjRSdnhmZjNCZ2ZHTUZG?oc=5",
+              "source": "뉴스핌"
+            }
+          ],
+          "description": "박진영이 독립유공자 후손들을 위해 5100만원을 기부해 훈훈한 화제를 모으고 있다. 선행 소식과 함께 아우디코리아가 배우 박진영을 브랜드 홍보대사로 선정했다는 소식도 전해지며 활발한 활동이 주목받고 있다. 또한 종영을 앞둔 독립운동 드라마와 관련해 공동 출연자들로부터 긍정적인 평가도 이어지며 그에 대한 관심이 집중됐다.",
+          "headline": "박진영, 독립유공자 후손에 5100만원 기부"
+        },
+        {
+          "rank": 2,
+          "word": "김광규",
+          "count": 2,
+          "articles": [
+            {
+              "title": "김광규, 30년 된 연희동 집 싹 고쳤다...\"모델하우스 같아\" 만족",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xYUxkdTkyeFFIQUdTOHBCcEpsX2M2emtHdUNJaFZUaDU0bnpUcjIwVFI2cjFReVM1cmlRczRjbmlPZ05GYjJvYS1LTmNabm1nQ0JQRTlMVUtjNEVGYV9LQWRTZlJ6VnlpY2UyLU05YlQ1OWPSAXhBVV95cUxQUmo3emNOaU1pX3NOazY0c1RBVVQ3a2M0eDdoWVp0SUtaNTNpdHUxemtvd3VzTTN4ZGZpT05kaGtfYkk3M3FfWXE5X1RFVlRzWGo5QzlXc21PX1Bnc0hvRjRGYktZNzMxamQ1eDdUUVpFY2NVZzJqc2k?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "김광규, 돈도 벌 만큼 벌었는데…모발이식 안 하는 이유",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDRiV0dNaXh4MDN2a3FjRVVsY19NMkxhazNzcFRiUkpPQS1oNDR1T2tSVE94OWZNcVlQZzV1bURjakVmOFNwandkRmgwVFM4U2VfVmhRTzNwcGxnSkdtQ0tTbmthblFYcWx1cGFNanhndlFJanA5Y3IyWUlOSUxvQ0g4ZnQ?oc=5",
+              "source": "TWIG"
+            },
+            {
+              "title": "“심고 싶어도 못 심는다”…김광규, ‘모발이식 포기’ 이유 밝혔다",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BN3JPWk56YVJmV1U5QnFrOHAyQXI1US1Yd2thU0t5Y3Y4Nl94Z1FIcTJWTF9mTjNFR1lGOXRBVzVtSWlnN0VpZVF4aE1FUS1Kc1VtNXpiQ0pWNXYtWnhzTVUzdTVJVDlOdHBDd2Y5ZHg4dXR1amfSAWZBVV95cUxPSEdNT2dwY1dNNmR3ZkZuZkx2SE1ULTFldXZIcWF2cGpoTC1ITXB0M1dBa3h0OGwtRW9OWUhNN2JQNmRYdHoyT1plOXlFSjFiU2NnMHN0SkdrMkVoZ2xlWEtKcGFyY2c?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "개그맨 김광규가 30년 된 연희동 자택을 대대적으로 리모델링한 결과를 공개해 '모델하우스 같다'는 반응을 얻고 있다. 여기에 오랫동안 대머리 캐릭터로 친숙한 그가 모발이식을 하지 않는 이유를 직접 밝혀 눈길을 끌었다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "김광규, 30년 된 집 리모델링·모발이식 포기 이유 공개"
+        },
+        {
+          "rank": 3,
+          "word": "나솔",
+          "count": 2,
+          "articles": [
+            {
+              "title": "'나솔' 34기 영자, 영철 발언에 母 비난받자 해명⋯\"카톡 한 적 없다\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yb2d5azNNUmNtWld0Q3liYzNhdUNzLVNGMlJncGRINm16T0t2ZER0OWlyQXlTenVKSGUxU09LUkpIR0g5V2pRbkEwNTNwRkQ0TTBiVg?oc=5",
+              "source": "이투데이"
+            },
+            {
+              "title": "'나솔사계' 7기 영식, 14기 광수·백합 핑크빛에 자리 피했다…분위기 급랭",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1reXlWLXRSVTdJR1pXckhiTEVHR0tUTVlIQ1cxMFpfcE5Nc00wQnA2dlNqNnhFeG14TEQwRFRpQWhOZEk4LVZIYzNRdWhVZ29fWFBlcG9zVG9sWTVrOGNGNw?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "“술집 나가지 않았을까” 결정사 대표 차희연, ‘나솔’ 34기 영숙 향한 무례 발언 논란",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR29EdkpLZ1VsVUFVVkRsZi04b2hEdWw1MXFKa2Z1eUhHSjlmYlJLNUJsd1V0MGJNNldERWRFcGs4QXh0MTdmenNGeGttX2lidW1wQmZZbi1PTERYYzlTbmR6UU5ZMzR4T2dtQ0JSRzlvdHlkQmxpLWJ3ZkpiTDltTWlQTDVJQkh3dlFyQVBMSUtxd19B?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "'나솔사계' 34기에서 영자와 영철의 발언을 둘러싼 갈등이 불거진 가운데, 영자 어머니에 대한 비난이 쏟아지자 영자가 직접 해명에 나섰다. 또한 결정사 대표 차희연이 34기 영숙을 향해 무례한 발언을 했다는 논란도 일며 프로그램 안팎에서 잡음이 이어지고 있다. 아울러 7기 영식이 14기 광수·백합의 핑크빛 분위기에 자리를 피하는 장면도 화제가 됐다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "나솔 34기 영자·영숙, 논란으로 화제"
+        },
+        {
+          "rank": 4,
+          "word": "김유정",
+          "count": 2,
+          "articles": [
+            {
+              "title": "독립운동 드라마 종영 후 일본여행…김유정 행보에 '갑론을박'",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15N1NMZEFDS0Rfcmc5OG4wN1VXMUN1akprdW9MdUlQb25ZZUVTU0t0RWxkNlA4RzJmeU1uSGJQa09pQWJXSXVZQVc1NWNlaVI4SzE3SWR3MGNyeTU0VjVNaXY0Y2o0My14U2NobE9wdHFNZkXSAXhBVV95cUxOTzFTTWJsdElyLVVwVTVVTDhRRjk5cXV4a3RTSzJmUmVPRWJVbGRGbFMyQ0ZGbTJqLVdnRW1VY3Q1NE5HOVBGNWtCNW0zQWo0T2RrM3UtZnZVR1F6VExfQ09FZzd6c3YtTmtoWnlYNUpJNTFob0FfdWY?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "박진영 “김유정 ‘대한독립만세’ 외칠 때 전율”…마지막 촬영 회상",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83aUpqU2tpU25oZ0prNzd2TXN5MTFnZ3VwZzNpNFJSVy0yWmtzalhZbkRReWIyTF9Jdlo3a241LVh6S2lPc3lfcEJQWlhsVEZQOE9NQjBtLThZWmlUUlpyeHRkZ1ZVVElEeTFRLVVQdFN6bkhPU2fSAWZBVV95cUxQUzVMZlFCUVlJUDBxZ1hUN0Fob2dqb2stdmpYcWdjblZWc24zdzRQRGtsZzRQYUM0dWVrcHBqSWwzVzVSQ3pId3ZvWm5uRXE0dk4tcE1IRzY5ODJJTzdYUzd4ZzJQd2c?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "김유정 맞아? 날개뼈 밑 큼지막한 타투..러블리·청순 아역 출신의 '반전' [Oh!쎈 이슈]",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbEJrUnNoci1KWjExTUloajVPT1AxRnZLOFpoUXhWbjhtcm0wbWVkMzBTdEhEYlpSSzl2NGhGOHVXM3JFQmNVT0czQVRab3lEWGhrb0czZmpBMzFSalJ0Sk1yT3EzSW14enZick5fRmt4MHFaenY0Z0l5OHVfSVNtNnF3Mjg2MjBHY3Bpc3lDbw?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "배우 김유정이 독립운동을 소재로 한 드라마 종영 직후 일본 여행을 떠난 행보가 알려지며 온라인에서 갑론을박이 벌어지고 있다. 드라마에서 함께한 박진영이 '김유정이 대한독립만세를 외칠 때 전율을 느꼈다'고 회상한 것과 맞물려 더욱 주목을 받는 상황이다. 아울러 날개뼈 아래 큼지막한 타투가 포착돼 아역 시절 청순한 이미지와 대조적이라는 반응도 나오며 화제를 더했다.",
+          "headline": "김유정, 독립운동 드라마 종영 후 일본 여행 갑론을박"
+        },
+        {
+          "rank": 5,
+          "word": "조세호",
+          "count": 1,
+          "articles": [
+            {
+              "title": "조세호, 조폭 친분 논란 후 심경 고백…\"아내도 걱정할 정도\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aRlFaeVpyODBFLWU1OUJKWFh0emFBaVlkTTEtcExXNlcxX0pLOE1udmxoYVA3Tkhrc2pmbmt6OWxBb01mS2ItRklwdnZmZE5GYXBZTE5UbkFidi1JVzF3RkNwV1o0bkotS3hYWWZsdnlHSW_SAXhBVV95cUxNV3BkUzJOSnlfaGROWnJ2QlVkSHJ2Qmluc1VCWEh6LUY4TlZCX3BsOUpteUY5TDcwdV9ad3JmR1ZCc0NYX0RNVEtGMVkzOXNObHNTMi1RV2NIYWQyWmVvYjU1ejVPVUEtUHFBZGNuUmg0OUNkUURBX3o?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "조세호, ‘조폭 친분 논란’ 후 극심한 불안감…“아내도 조심하라고”",
+              "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1zbXFhR3daLWxzRDIxQ0txclZaOTNVNVVKTE15TXphajIzcVI4T0VQX2lIODBvdXVzU0kwQW5JSmhsN0k3aGc?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "'조폭 친분설' 조세호, 일 뚝 끊기더니...\"돈 많아요?\" 질문에 진땀",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2LTJjVmdaSlIwaHBNV21OcGVQYTZvMDNtSmJqY0Z0UVV5aTJFWlhnNlhoRWVWRmF4OXdiZWplVmdhb1NZbFp2OU03cElnVG1vWElSdFJTdlB2aWFJQ3dGZ0RoYTVTaUJIb0l3ckloYW9LUmvSAXhBVV95cUxNME1VejRJYlZUMkF4OUt2X3B4Z3RFRUdTMmxDMGwzNjBja3c2cHdiSTJ0b0J5czVBZWpfd0hkeC1wcEZsQ3B3Sm5mcHlLRGhTMDg2djhfVm84YUZWc2p4alp3cTdsRjhpcXhYMkF6OGFvS0xjMDljTHU?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "방송인 조세호가 조폭 친분 논란 이후 극심한 불안감에 시달렸다고 직접 고백해 관심이 쏠리고 있다. 아내가 걱정할 정도로 심리적 타격이 컸으며, 논란 이후 일이 급격히 줄었다고도 털어놓았다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "조세호, 조폭 친분 논란 후 불안감 고백"
+        }
+      ]
+    },
+    "스포츠": {
+      "summary": "홍창기 LG→KIA 4년 100억 FA 이적 · 벤투 전 국가대표 감독, 전북 사령탑 부임",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "홍창기",
+          "count": 1,
+          "articles": [
+            {
+              "title": "FA 외야수 홍창기, LG 떠나 KIA행…4년 총액 100억원 계약",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZdHl5Ykl2aF9abVMtTU1zMXdUYTRNMjdnSWd1Z280eWlIaEJ0cEZJaGcxMmJubDdKSUxfcFF2LVV5NFFzYnM0X0h5cWhqazgxOUVpUzc0aXdmc2NOQmVBLdIBeEFVX3lxTE04SG5DRnZLR0kwOWJUWkl2bDVDSnQ5Ul9DM2h3YVh3QWY3OW4zZklWTHRyUnBKSG5ScTAwZHkxRWp4U2hTQ3Q1eGpDeUNlOWQwTkxZNGdlMnBwR19IZVhNeXhlUVlWV016Y0M4VEJaR2NXbG5TZXRDRQ?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "'최지훈 67억→구자욱 308억→홍창기 100억' FA 광풍 속 GG급 외야수 겨우 48억, 90승 팀 선견지명 실화다",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1acjNxM2VlODlkX25fNmNkdDBweUVudUNRR1NwQkF1eXlUazd3Zzd2azliZDZvV2RyTUF6ZTdmNVF2dlVuRklYZ2kzTVhyaW9adlpCRU5pVE1xbC1SZ0VETTlPUU9xZw?oc=5",
+              "source": "마이데일리"
+            },
+            {
+              "title": "‘출루왕’ 홍창기, LG 떠나 KIA로…4년 최대 100억원",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSVHpHODJLd1ZDSmdwRXF1Z041R3dTeENyY2FCUVRYSERYNzI0ZXhhYWhRbHV1S0xzWmVxU0dJNW1LaS13VEVLa1hFNl9lYWlUcW80X215a3ZXaXN2NU9kenFVMjI4QXc?oc=5",
+              "source": "한겨레"
+            }
+          ],
+          "description": "FA 외야수 홍창기가 LG를 떠나 KIA 타이거즈와 4년 총액 최대 100억원에 계약을 맺었다. '출루왕'으로 불리며 꾸준한 활약을 펼쳐온 홍창기는 이번 FA 시장에서 최지훈(67억), 구자욱(308억) 등과 함께 외야수 FA 광풍의 중심에 섰다. 다만 일부에서는 GG급 외야수임에도 보장액이 상대적으로 낮다는 평가도 나오고 있어 계약 조건을 둘러싼 다양한 시각이 엇갈리고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "홍창기, LG 떠나 KIA 4년 100억 계약"
+        },
+        {
+          "rank": 2,
+          "word": "구자욱",
+          "count": 2,
+          "articles": [
+            {
+              "title": "SSG 구자욱, 삼성과 맞대결에 “많은 감정 들겠지만 최선 다할 것”",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmtIRS1ocEZzVmhMX215TDZEUUtTdElOMFNJU2c2cFIwbTlsOXJUdElSTmdGbi12RllFNk9GRENjOVpDQU1hTHhYdDlzdnJPTU1XTGVyRzRXcG44WkNraXd1cmdTMWZzaEE?oc=5",
+              "source": "천지일보"
+            },
+            {
+              "title": "최정, 구자욱 위해 \"죄송합니다\" 고개 숙였다 왜?…계약 발표 전 걸려 온 전화, 통화 내용은",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xa1JQejIzTHp5ckx1NnB5UWp0cEdWZENiLUlIQmlTbTZmSkNiRVlzbGItS3pFZDFNU3g4TVBSc09BY2dkZWExbGV6N09SZV93dEFBMklJS1gxaTg2cGtuS0pvSldMRVVKbkJ6WGkxX0Q?oc=5",
+              "source": "SPOTV NEWS"
+            },
+            {
+              "title": "'308억' 구자욱, 손편지 읽다가 눈물 터졌다...\"삼성팬에 죄송\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBacE5wM01kSmFtMzhsQ3l2UlVKSllSWXVKekQ1VUotTXJ5bzhWbk05MDNJQ1N0Q1JUUENVdC13dUs3MGV3OUVwYkUtbE9GNjI3WjhkemU5VkFraHlyRk1YODBqaHlqbFQ0M1HSAW9BVV95cUxQaXJDc1oyd1JNSl84XzBOR0Y0LVJhd20yNXFxRGV3bDM2YjRLVUJWOHdUNThwbk9ibjZBN3VlT2NqYmVsc2lWQ01FSTR2WXp5cE1fMjRtRnVkb1NtdDhNTUhRWWxRdkpIcGVJVmNFV1E?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "삼성을 떠나 SSG와 308억원 초대형 FA 계약을 맺은 구자욱이 손편지를 읽다 눈물을 터뜨리며 삼성 팬들에게 사죄의 뜻을 전했다. 팀 동료였던 최정도 계약 발표 전 구자욱에게 직접 전화해 고개를 숙인 것으로 알려져 화제를 모았다. 구자욱은 새 팀 SSG와 친정 삼성의 맞대결을 앞두고 '많은 감정이 들겠지만 최선을 다하겠다'고 밝혔다.",
+          "headline": "구자욱, 삼성팬에 눈물로 작별 인사"
+        },
+        {
+          "rank": 3,
+          "word": "안세영",
+          "count": 1,
+          "articles": [
+            {
+              "title": "'57연승' 안세영 깜짝 고백, 대기록 부담 컸다…\"몸이 잘 안 움직여졌다, 기록 생각 떨쳐내기 어려워\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1id1RYY0NqMjVNanpEd2tNVTgxd3dpR2N4dXUyUUxaM29JeGR6ckd1cXljOVNaRGJybUVSYXhaZGJmd2RHT0dDbHZ3M25lcEVRd09qXw?oc=5",
+              "source": "엑스포츠뉴스"
+            },
+            {
+              "title": "안세영, 왕중왕전 2차전 미야자키와 1-1",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3ejlKZ2dmYnVzM2ZER0g2WFRVelpabkdhS1NnRjhPcTNRdFlxejBrYnZuVTA0bnRTSzk2ZkQ0clIxclEyckhMb2R4d0xiYXAyMFJWUFNlcEp1cW9QeFZ6MXNweGM4WVpxRWtGWtIBcEFVX3lxTE5JbllyX2tBM3VOajg0QlpOVk53a1BaREM2NHY5YmRodUtkQTFNTG5RZnBwV09JUEZQSWRvejdTeTRWLU1FQ19rZTQ5elI2MlVrZndENzI4bmxIUUpRWG84VVhaWGlqWm40dmNqenN1OXI?oc=5",
+              "source": "남도일보"
+            },
+            {
+              "title": "배드민턴: 안세영, 2연승 거두고 왕즈이 상대 – 월드투어 파이널스 2026 조별 리그 2차전 결과 및 3차전 일정",
+              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWWdHZl9NYVltakstRWF6emZYRWtWRFZsWlpfUUxwMG5xdWRia2c5bzVGc3VaeDE4c2JyX1Y1eHYtNElWY1gzd09VdkJrQnV6bV9uZlBpRWxEcDRkbjUxYS1GeHRTdmhIWVZlWkUzWVY0YjZGVnNsSjhNSVdZNUlkdXNLVlpPSFd3SjBONHlsVWp3QTY3T0hnNHRQWTBXVlIzQWFxZmduQ3FWSXFmTUdUcXB4U3NHYzEwZk1jaFBn?oc=5",
+              "source": "Olympic Channel"
+            }
+          ],
+          "description": "세계랭킹 1위 안세영이 57연승이라는 대기록에 상당한 부담을 느꼈다고 직접 고백했다. 안세영은 '몸이 잘 안 움직여졌고 기록을 떨쳐내기 어려웠다'며 솔직한 심경을 밝혔다. 현재 월드투어 파이널스(왕중왕전) 조별리그에 출전 중인 안세영은 2차전에서 미야자키와 1-1로 나눈 뒤 다음 상대로 왕즈이를 맞이할 예정이다.",
+          "headline": "안세영, 57연승 부담 고백…왕중왕전 1-1"
+        },
+        {
+          "rank": 4,
+          "word": "벤투",
+          "count": 1,
+          "articles": [
+            {
+              "title": "대표팀 이끈 벤투 감독, 4년 만에 한국 복귀… K리그1 전북행",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYVUxOWF2OV8wcnNmMWcyZVBZMjZ0dE9TNXFjRVVVbVJ1bVNRQUJsSXZVc0N2bzdFOVIzSEtxMXRIY3ZQeTd1WHAweU1DeEU2TlYzT0Zsd3UwMGRNOGNoQU9SSXpaeU1yeFo3d0dta2ZMMlExMldsUmVKdlVzTUlfeEJWSQ?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "'한국 축구 대표팀 전 사령탑' 벤투, K리그1 전북 감독 부임",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwR3prWDNlS0dmRGxYOTZOSEhBaDNpYWxOUmcteVZDZU9wejFDT1ZLLVZrcHotMmoyVlJDUmNlWW95OGR4VE5RRDRyZVE0Yi04Q1gzR290WnRPbEhtY1ptcNIBeEFVX3lxTE1YNV8zNktDSHV2TzlldUd3ZDRJeXc3ODNlc0VQdmZTRURJMURXcE1yaURLSFNuakQ3bjJfcmpNc1k1VkFnQmI5clBtNzVKbDlmMFJOS0NoMW9DMXhQVHp3U0l1MmpGSHNpZjJ3TDVBRVJvWHhoYVRuVA?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "전북현대, 제11대 사령탑 파울루 벤투 감독 선임 | 뉴스 | 현대자동차그룹",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN3hlZ1g0bzdOMjc5c2IyaWNKeTd2YlVYekxPQ1ZDOEpEeVpvTFE1OFZFOXNMNzFQSDhXS21nRzFCaF9iVjF6NHJNelhhT3JqQ2loVGNCQmNpSWdlT3Y5NDNxSlFJeDcwUGhGRHVzekxCUTNUOGZlTHkwNm5SMGJuX25JWUd2eFd6VGJkZFln?oc=5",
+              "source": "Hyundai Motor Group"
+            }
+          ],
+          "description": "한국 축구 국가대표팀을 이끌었던 파울루 벤투 감독이 4년 만에 한국에 돌아와 K리그1 전북현대의 제11대 사령탑으로 부임했다. 벤투는 2018년부터 2022년 카타르 월드컵까지 대표팀을 이끈 인물로, 클럽 감독으로서 K리그에 첫발을 내딛게 됐다. 오늘 처음 등장한 키워드다.",
+          "headline": "벤투 감독, 4년 만에 한국 복귀…전북 사령탑"
+        }
+      ]
+    }
+  }
+}
