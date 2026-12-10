@@ -1,267 +1,315 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10 05:16",
+  "updated_at": "2026-12-10 17:28",
   "briefing": {
-    "text": "정부가 2034년 완공을 목표로 1조 원 규모의 제2우주센터 건립지를 전남 고흥으로 최종 확정했다.\n\n미국 연준이 기준금리를 0.25%포인트 올려 4.00~4.25%로 결정하고, 내년 중 두 차례 추가 인상 가능성까지 시사하면서 고금리 장기화 우려가 커졌다. 국내에서는 3분기 명목 GDP가 전년 대비 29.7% 급등해 47년 만에 최고치를 기록했는데, 반도체 호황이 사실상 성장을 견인한 것으로 분석됐다.\n\n한준호 임명에 대한 여론 찬성이 24.5%에 그치는 가운데 과외 제자 사무실 제공 의혹과 정부 지원금 3억 원 문제가 추가로 제기되며 논란이 이어지고 있다.\n\n스포츠에서는 안세영이 BWF 월드투어 파이널스 조별리그 첫 경기에서 세계 5위 인타논을 2대0으로 꺾으며 연승을 56으로 늘렸고, 이번 대회 우승 시 시즌 12관왕이라는 전무후무한 기록에 도달하게 된다. 연예계에서는 에스파 카리나의 5주 열애 파경설과 배우 김유정의 독립운동 드라마 종영 직후 일본 여행 논란이 각각 온·오프라인에서 화제를 모았다.",
-    "period": "아침",
-    "generated_at": "2026-12-10 05:16"
+    "text": "조희대 대법원장 탄핵소추안이 국회 본회의 표결에 부쳐지며, 국민의힘 의장실 점거와 국회 앞 분신 사건까지 겹쳐 헌정 사상 초유의 긴장이 고조됐다.\n\n더불어민주당 한준호 의원은 청문회에 출석해 김병기 의원 아들 특혜 채용 보도 무마 청탁 의혹을 일부 인정하면서도 후속 요청은 없었다고 해명했고, 경력 허위 기재 논란에 대해서는 사과했다.\n\n스트리밍 플랫폼 SOOP이 SQL 인젝션 공격으로 개인정보를 유출당했고, 산업은행을 겨냥한 해킹에 17개국 IP가 동원된 사실이 드러나 당국이 합동조사에 나섰다. 미국 연준은 금리를 올리며 내년 두 차례 추가 인상 가능성을 시사해 금융시장의 긴장감도 높아지고 있다.\n\n스포츠계에서는 전 한국 축구대표팀 감독 파울루 벤투가 전북 현대의 새 사령탑으로 선임됐고, SSG는 구자욱 입단식에서 손편지를 읽다 눈물을 보인 그와 최정의 8회 투런 홈런이 겹치며 훈훈한 하루를 보냈다. 연예계에서는 뉴진스가 내년 상반기 혜인·해린 2인조로 복귀를 추진한다는 소식이 전해지며 팬덤과 업계의 이목이 집중되고 있다.",
+    "period": "저녁",
+    "generated_at": "2026-12-10 17:28"
   },
   "categories": {
     "오늘의 이슈": {
-      "summary": "제2우주센터 건립지가 전남 고흥으로 확정됐고, 미 연준이 기준금리를 0.25%p 인상했으며, 한준호 임명에 싸늘한 여론이 이어졌다.",
+      "summary": "한준호 의원 비리 보도 청탁 논란·조희대 탄핵소추안 국회 표결·미 연준 금리 0.25%p 인상",
       "keywords": [
         {
           "rank": 1,
-          "word": "우주",
+          "word": "한준호",
           "count": 3,
           "articles": [
             {
-              "title": "제2우주센터 건립지 전남 고흥 확정…2034년 완공 목표",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50TmRCNm1Na1UxY3gtZkZsdVFlTmptTzA0NUw3MW1ydnRSbFA1Y1gtcW5tTm5iZ0ZZT0lYNzNfc3drM2tfS2RhRmhndlgyY1RnUEN1bzF2T0ZFMVU?oc=5",
-              "source": "KBS 뉴스"
+              "title": "‘김병기 비리 보도 무마’ 전화... 한준호 “후속 요청은 안했다”",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcjNxc0pFMGJ4c3FkcUpNbkZmdWNfYkhmTS1fS3NhNTdHZDUxc0NHSHZjaUVweWZYekdJQ1hENmhTWDlQWjExLWd6R0QySTQtbHZjNTlkWjJyUV9OR0Jab0VSdklYSmZyQnJyaWtBOHlzVmE4Qk9zT2JpZUtJUjBReTdoQ3Jydw?oc=5",
+              "source": "조선일보"
             },
             {
-              "title": "재사용 발사체 뜨고 내린다···제2우주센터 '고흥' 확정",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aNFQ4UERuTU9iNG5FcEY0dEJUUXJMVXF4N3RRemYyQ3dWR05rNVp5Yk1kZlJoWFhWVEVFUXpwdm02MENsMHhudW80TXBtRmsyWDJMc3NWRUtZdFkzTGFyVWRZVTd5MGl5Y1E?oc=5",
-              "source": "헬로디디"
+              "title": "한준호, '김병기 비리 보도 무마' 청탁",
+              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrMUYxeFEwZnNEYk1famVpTEt0XzcxMkl5cmszdkN3dDFIX0lTNEdYOHRjMk5zOUswbWtkekRsOWJ4RFk5V1gyckJn?oc=5",
+              "source": "뉴스타파"
             },
             {
-              "title": "순천서 만들고 고흥서 쏜다…제2우주센터 이후 과제는 ‘정착’",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHTWVrclBmU1V5RGYwUlpnSEVNM1puc3BSSEo2eEd4SWdIWjR2TjhFOE14dThCREFPMDM4UTZpRXFfWU54TzllVFlDTVBNVFVlX1JWcXJHUTA5eHhIVERVSE5iR3pYWDF5eXprZDJ4VQ?oc=5",
-              "source": "전남일보|진일보"
+              "title": "한준호, 김병기 아들 ‘특혜 채용’ 보도 무마 청탁?…한준호 \"요청에 한 차례 연락\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jTjRqOVpQUXNld0ZJYTB4WGFhTGZtdFBpUHZXVzY0bHpMS0Q0akJOM3FhNFVSWEdsVWlZWlVWODVXUUJxc3cyNHZXQjJEcEh1QWVEbA?oc=5",
+              "source": "JTBC"
             }
           ],
-          "description": "정부가 제2우주센터 건립지를 전남 고흥으로 최종 확정했다. 국가우주위원회에서 결정된 이번 계획은 2034년 완공을 목표로 하며, 총 1조 원 규모의 사업이다. 재사용 발사체 운용에 특화된 시설로 설계되며, 연간 20회 발사에 발사 비용은 현재의 10분의 1 수준으로 낮추는 것이 목표다. 한국판 팰컨9의 발사 거점으로 삼겠다는 구상도 제시됐으며, 완공 이후 지역 정착과 운영 체계 구축이 과제로 꼽힌다.",
-          "headline": "제2우주센터, 전남 고흥 확정"
+          "description": "더불어민주당 한준호 의원이 김병기 의원 아들의 특혜 채용 관련 보도를 무마해달라고 청탁했다는 의혹이 제기됐다. 한준호 의원은 청문회에 출석해 '요청에 한 차례 연락한 것은 맞지만 후속 요청은 하지 않았다'고 해명했다. 아울러 학력·경력 허위 기재 논란에 대해서도 사과하면서, 방송 활동 시절 사용한 표현이었다고 밝혔다.",
+          "headline": "한준호, 김병기 비리 보도 무마 청탁 의혹"
         },
         {
           "rank": 2,
-          "word": "인상",
-          "count": 3,
+          "word": "탄핵",
+          "count": 2,
           "articles": [
             {
-              "title": "美 연준 12월 금리 인상 전망 우세…국내 증시·한은 통화정책 영향은",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxVGxlZFB3eWZZNmRhUG55eFp2MFdMcHhoMDBXaUhfUGJLZ1BMTk41dFRLMTg3XzloQzNNTHlEM3BnSWVjbDVMUTJzamxqUmY4UVFIS3hSYVpidWRiSlk0a1hwb09yT3JWYzNkanNVYUtCdw?oc=5",
-              "source": "한양경제"
+              "title": "민주당원 출신 尹지지자 국회 앞 분신…조희대 탄핵 반대 주장(종합2보)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FdEZDVk40NHVPV0JIanB3cWZjREp0a3YxTEFWR1lERmVnV1ZLN2JybFktbUp6Zk95ejN1cWx3LVZ0SjF0NTVxVDJBYV94REJCdm9rRTlMRTl2REXSAWBBVV95cUxONTFDNF9uRlpfcVFKR1UtcUh3anA3ZldlQUM1MzhDLUpCSUx0NlZtV3NIUEhzRl9NMHFqYzhKOWJWbXJpWl9GbXY0VGpSaXY5V3l6TzZtc2xvTUlCbVNfdmY?oc=5",
+              "source": "연합뉴스"
             },
+            {
+              "title": "국회 오후 4시 본회의 개최…‘조희대 탄핵소추안’ 표결",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4ZHd6alRuVlJpYjg0TE0tSFlyWFVTRnA5dE44RU1sS2N1NUEyUGdwZWdiSXJHSEV5TU9Cb3ZjYXl0QVI0amVqM0c1WjhmVzZqbXRfdw?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "조희대 탄핵 표결 앞두고…의장실 점거 실력 저지 나선 국민의힘",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mN05xVXE3N0RJTGY1cG9rYUpPLWVyQV8tMUlNS2NVVXBDM2hrTURkNXF5YnpiTE50RXZ3cDR5LTBOdDRMdHdBdzZBSGZWSWpNcWk0WVJpck1Jb3VHTnRPaWc1NHpxZDhtcno1cdIBckFVX3lxTE00X1dCc0plMXBGLS1JVkxIRXhXbWlLZ0poWlpWQ1ZYQU01dThOV3BVSHhuT1pYV1FpRlQ1bHNhaVVJRi13MEhYbWJnY1E4ek9TejlnQUdhWE9WQzlKMjBaXzFTRjNZSl9aZ3Y5ZVRFOEdUQQ?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "국회가 오후 4시 본회의를 열고 조희대 대법원장에 대한 탄핵소추안을 표결에 부쳤다. 표결을 앞두고 국민의힘은 의장실을 점거하며 실력 저지에 나섰고, 국회 앞에서는 조희대 탄핵에 반대하던 민주당원 출신 윤석열 지지자가 분신하는 사건도 발생했다. 탄핵 정국이 대법원장에게까지 번지며 정치적 긴장이 고조되고 있다.",
+          "headline": "조희대 탄핵소추안, 국회 본회의 표결"
+        },
+        {
+          "rank": 3,
+          "word": "활동",
+          "count": 2,
+          "articles": [
+            {
+              "title": "청문회 선 한준호, 사과하면서도 \"과거 방송활동 시절 사용한 표현\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EU0lLM1R3RkJlUTV2UXJxVFQ0OUUtMUFhbzhWTnUzV2VYR2V3UXNHSGhzXzFxRTZuSG1acTItWEpCeXZ2WGpWVjc0ZUVFR09DQ2M4Ug?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "오케스트라 활동했다더니…한준호 “첼로 학원서 학원생끼리 연주”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiWVgzanBScFpLZ2U3cnBYNGQwRnVVLVNOaEFzNGlIYUJPVlFHNm9DaVpCMkJjM3JhLThCR2R1U3k5SWxFOUtGbk9pdnJKXzhWWWRQWlJn?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "한준호 “학력·경력 사과…방송활동 시절, 스스로 드러내려”",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QcFlLRTNqQnBiY0ZpZEMtemZ5bVVGS3V4UENObms5clRFaENpbkE4NS1QYm5tdDJHeWFGZXhRMzFybEdsemtnelNtUEFQUE5oZ1RKNC1jQ0lOdTNyM2ZualRneE9KRmVRX0U0ZFVOWVA?oc=5",
+              "source": "미디어오늘"
+            }
+          ],
+          "description": "한준호 의원이 청문회에 출석해 학력·경력 허위 기재 논란에 사과하면서도, 오케스트라 활동 경력으로 기재한 것은 첼로 학원에서 학원생끼리 한 연주였다고 해명했다. 방송 활동 시절 사용한 표현에 대해서도 '스스로 드러내려 했던 표현'이라고 설명했다. 오늘 처음 화제에 오른 키워드다.",
+          "headline": "한준호, 청문회서 경력·방송활동 허위 논란 해명"
+        },
+        {
+          "rank": 4,
+          "word": "금리",
+          "count": 2,
+          "articles": [
             {
               "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5",
               "source": "연합뉴스"
             },
             {
-              "title": "미국 연준, 기준금리 0.25%p 인상…4.00~4.25%",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbGVoZmpSQUNNcXNCSjBTbkJvdU4ydXF2NFRTcFZrcUxaMFNCbWEtQXBqX29JMEYzZC1QOC16M21zdVdHOEJibVJMbTlpTXRWUFJ4dDdLUS1nR3FSbGdHc2RMSlQ5X1E?oc=5",
-              "source": "연합뉴스TV"
-            }
-          ],
-          "description": "미국 연방준비제도(연준)가 기준금리를 0.25%포인트 인상해 4.00~4.25% 수준으로 결정했다. 연준은 내년에도 2차례 추가 인상을 시사해 긴축 기조가 이어질 전망이다. 이번 결정은 국내 증시와 한국은행 통화정책에도 영향을 줄 것으로 분석되며, 12월 추가 인상 가능성도 거론된다. 오늘 처음 등장한 키워드다.",
-          "headline": "美 연준, 기준금리 0.25%p 인상"
-        },
-        {
-          "rank": 3,
-          "word": "한준호",
-          "count": 2,
-          "articles": [
-            {
-              "title": "한준호 임명 찬성 24.5%뿐…강행 기류에 ‘싸늘한 여론’",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lOE9xeDlIRlNENVpBUTZBTV9IVEdhSWptNHNBbTR1dFFqZnIxbzB2eS1oTjdPdUh2XzVfZlJNTi1VbzlOZWlNZGlVcFM1MEtoQUdqLTNwWFN1UQ?oc=5",
-              "source": "경향신문"
-            },
-            {
-              "title": "'왕좌의 게임'에 '한준호 놀이'까지...쏟아지는 '밈'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1haGhqN0c3Nm4wdXhndkkwTjRkTHI2WFVfdFpVZDc4Wmxic1M5aU1JOWJPeVV3N1N2QzJXWVAyQ2MxMDVpZFVaWWtCNzJrcmhCblpLN2NRWWlobWRQRHc?oc=5",
-              "source": "YTN"
-            },
-            {
-              "title": "한준호에 사무실 내준 과외 제자…수상한 정부 지원금 3억",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xdHRIdTROM2o3a05GOEZsd0oyTGxhNTg1MzkzcGNQRy1LQkM3QlgxYVVhdktQNGFsdjU3SWd6STVxZ2U3TFYzUVhzUTJ5LUUzaTRmQzhn?oc=5",
+              "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5",
               "source": "중앙일보"
-            }
-          ],
-          "description": "한준호 임명에 대한 여론 찬성이 24.5%에 불과한 것으로 나타났다. 싸늘한 여론에도 불구하고 임명 강행 기류가 형성되면서 논란이 커지고 있다. 한편 과외 제자에게 사무실을 내준 의혹과 수상한 정부 지원금 3억 원 문제도 제기됐다. '왕좌의 게임'에 빗댄 '한준호 놀이' 등 각종 밈이 쏟아지며 온라인에서도 화제가 이어지고 있다.",
-          "headline": "한준호 임명, 여론 찬성 24.5%에 그쳐"
-        },
-        {
-          "rank": 4,
-          "word": "센터",
-          "count": 2,
-          "articles": [
-            {
-              "title": "제2우주센터 고흥에…국가우주위원회서 최종 확정",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4bXBhSTB3X0xVek9lOFpNWURid21wRDM4bkJuY0ZDT3hkRE5rNC1xeUo1SDBCWmFMQnNzUXpXb1VZSnlaZTBXQVU2YnhEX0FLcXBzNnJ2TEpOWHk4MXRSdHNONXFvUWs?oc=5",
-              "source": "연합뉴스TV"
             },
             {
-              "title": "송형곤 전남광주시의장 \"제2우주센터 고흥 건립 환영\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45VXRQOVVtdHJpTUFaSXFBaEhRLVFGeDZtbE5HRkhFWXRiWG1wejJGTkpsZEdyZlRkQjJWZFNqVXNhemk3UXVsVC1qMmxaNnVWV0NydHlZYVVEUml1M3JTONIBeEFVX3lxTE5JZEdRdVZuaDBJdE5uUm8wa1ZlV1hvcHktQ0ZvdTc0cFJPcElHUFJkMHg5a1VENmNWMnVFc0xnM1BFLXpNaFBmeTAzRnFrWDF1UEp5NGxpaTBHYXBGRktEcDljeEZ1ZnpLa3h4ZFVJUmhyRXhXM093dQ?oc=5",
-              "source": "뉴시스"
-            },
-            {
-              "title": "1조원 규모 제2우주센터 고흥에 들어선다… 2034년 완공 목표",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFMmFFRDc4OERHdzFON2Q2VjNpZnFwSFlBcGZrWHhXM1VrdHJfSi1YQXdCME9uSk1lQzllQmpDV2ZrN1ZFZmZFZ2g1UU83U1JsLXVpNGNrMnlMcXYtMVZDRE0xQTBxeXhuX2c?oc=5",
-              "source": "천지일보"
+              "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iZmVvbUFSSXVCaFo0a1d3WVZYQ0JGYzlHRk90bS16WXRsaS1SZTh1bVkzb1diRklobDMzMlZoSTR3YlVleE1QN0hKZWRHOUNmd3VMcnR5WFBieElrT3p6OENWMDhxZTZKMVF4d1g5TQ?oc=5",
+              "source": "YTN"
             }
           ],
-          "description": "국가우주위원회가 제2우주센터 건립지를 전남 고흥으로 최종 확정했다. 총 1조 원 규모의 사업으로 2034년 완공을 목표로 한다. 고흥 지역 의회는 환영 입장을 밝혔으며, 기존 나로우주센터와 함께 국내 우주 발사 인프라의 핵심 거점이 될 전망이다. 오늘 처음 등장한 키워드다.",
-          "headline": "제2우주센터, 고흥에 1조 원 규모로 건립"
+          "description": "미국 연방준비제도(연준)가 기준금리를 0.25%포인트 인상하고 내년 두 차례 추가 인상을 시사했다. 트럼프 대통령은 이번 결정이 '미국 경제를 죽이려는 것'이라며 강하게 반발했으나, 연준 의장은 트럼프와의 소통이 즐겁다고 밝혔다. 연준의 긴축 기조 지속 여부에 시장의 이목이 집중되고 있다. 오늘 처음 화제에 오른 키워드다.",
+          "headline": "美연준, 기준금리 0.25%p 인상·추가 인상 시사"
         },
         {
           "rank": 5,
-          "word": "발사",
+          "word": "치매",
           "count": 2,
           "articles": [
             {
-              "title": "제2우주센터 고흥 확정…\"연 20회 발사·발사비 10분의 1로\"",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aaXp3UVpQNzNLV1l2a1ZMQjN0NWFIZ01TVnd4dDFWbWROS1JhUGFKTlI2NzdWMFhsTzZHbTB6R3hmRmtHVWVmUE1mUnczY1NnSldWcWgyWUw2YjlEdDRRazI2Yzk?oc=5",
-              "source": "디지털데일리"
+              "title": "치매보험금, 환자 본인만 받는다…당국 '신탁 수익자 한정' 검토",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yTG5zZEFVUDlwUE5ORVM0N19fTlRWTTIzdVRFTXFpRGlmajlETG8wT1o3UEVvN0RRNVliZTkxNWVxcmFNUzVSLWJicmw5TGVmaF9HMjA1RzRvblc1VTY5Sk9NSV96d1Qw0gFuQVVfeXFMUHhxczljSzJJVlNjMEFWY3FBckoxZXd0cGtLdUw0WXZOcGlhNUJ0NVo5SExFYm9KMUhzQ09YSWtVak5lUHctcEg4UzhkQ2tMNXNWbFJXM0ZFb2hGaUptLU1JZkdBQktneVJ6TXhwb2c?oc=5",
+              "source": "머니투데이"
             },
             {
-              "title": "제2우주센터 전남광주 고흥에 건립…2034년 완공 목표",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rN2pWZDU3bXFHenFqcUpmNlNILWp1YXNqQ3FrdWIxYTR3ZXRVRmJsWW5jc3hhTnJHOEgxS1VWWVduMlpjYTZQZnBXeHZUR29QUk91Vw?oc=5",
-              "source": "DongA Science"
+              "title": "\"보호자 입원 등 치매노인 돌봄공백 시 지원\" 제주서 조례 추진",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93OTJrSHlVNFJRdVRUdjdqcndQS0xtT192TlZWSnRlUEQ4LXp2UU9yLTJNbTVONWVFUVlTOEJGbEc3V3l4SERtWE1xUnlBeVVteUNRbDRFRkhaNnfSAWBBVV95cUxQamphbl9kMVJINld2eEs4eVpLQkFYRFU5ZXRuR2gyRmJyQWxfUnBXSjh3d3pUdElSWTlLdV9PNDU5c09oaGNNb2x0bnlPVG11UWtzU2JPbWFRWTFXbDhMT0s?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "韓 제2우주센터도 고흥에 짓는다…'한국판 팰컨9' 발사 거점으로(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kTWFBMG05SC1HdWhnd25XWVBwZHE0Z2JZc2lYUmlPX2I5TjJXSjBIQ3pZaWZ2emp6RWtsckYzVEZ0enVSSlIyUFEyTlVEOU4yUnV3ekVXdUNpelJ1ODRWWdIBeEFVX3lxTE1aQ01mMm1lWGRDVjVRc2ZQMy1xSUR1bS1kRV9lRWVQQmZ3ZWdGVW1xOGlMSW1TZkpmZnNhWHdKWXVaRUF3NXJNQTBCaE04VzFPRGxGNXhuMHNrLVZibXZ3ZHE1SDJQbElrRS1GVTBQZ29WMUtLbmZuTA?oc=5",
+              "title": "평택시, 치매 조기검진 2048명…우울 고위험 가족 78명 발굴",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85WWdOVWRBTFZSajRBNEE1Yl9ObE01eTk4UHUySGZVeER0NkJQS05zQ2JSOWFiT0R6SmIteFJWcEtjc0xPcktmT1pOaElNbXJkYUo5NDhNM1BrYm1EVXkxcNIBeEFVX3lxTE9vRG9ZS1lNUnZGSEJCMHUzWmQ3VHliUHR5WklDeUxnZXF5OEM2QVZtTmpOMWR2Q2dMWGgwMmxIOUZ2WHJ5cTNod0pjNWdlMUcyRnpvQjd1M0FVMG9MUV94eDRvQzd1cjFrQm5OV3hUaDFvMHc3ZWtuTQ?oc=5",
               "source": "뉴시스"
             }
           ],
-          "description": "전남 고흥에 들어서는 제2우주센터는 연간 20회 발사, 발사 비용 10분의 1 절감을 핵심 목표로 내세웠다. 재사용 발사체 운용에 최적화된 시설로 설계되며, '한국판 팰컨9'의 주요 발사 거점으로 활용될 계획이다. 2034년 완공 이후 본격적인 상업 발사 서비스로의 전환이 기대된다. 오늘 처음 등장한 키워드다.",
-          "headline": "제2우주센터, 연 20회 발사 목표"
+          "description": "금융당국이 치매보험금을 환자 본인만 받을 수 있도록 신탁 수익자를 한정하는 방안을 검토 중이다. 보호자의 보험금 유용 등 부작용을 막기 위한 조치로 풀이된다. 지자체 차원에서도 제주는 보호자 입원 등으로 돌봄 공백이 생긴 치매 노인을 지원하는 조례를 추진 중이며, 평택시는 조기검진을 통해 우울 고위험 가족을 발굴하는 등 치매 관련 정책 움직임이 활발하다. 오늘 처음 화제에 오른 키워드다.",
+          "headline": "치매보험금, 환자 본인만 수령 추진"
         }
       ]
     },
     "경제": {
-      "summary": "미 연준이 금리를 0.25%p 인상하고 추가 인상을 시사한 가운데, 현대카드 해킹으로 가맹점주 80만명 정보가 유출됐다.",
+      "summary": "SOOP 해킹·MS 취약점 등 보안 위협 고조 · 연준 금리 인하 속도 조절 시사 · 뉴진스 2인조로 재편 · 한국 인구 2075년 3700만명 전망 · 대한항공·아시아나 시스템 먹통 대란",
       "keywords": [
         {
           "rank": 1,
-          "word": "반도체",
-          "count": 6,
-          "articles": [
-            {
-              "title": "정부 부정 기류에… 삼성 평택 반도체 ‘전력난’ 우려",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0NyVHFNaDkyVHRFS2lhN1p0MHQwWFl6XzUybUJpZl9ieTZkaUhpejIwVS0yMzJuVWtCblBJU1dKLUVoZjRDeHBnRXl3aW9HYVBSQXdjRlZGLURVS3JoZDFkN0E2ODJuR3QzQTF6cTV6OVpndEJuQUpXSHRqOWs3aFE0ZkxXdk1tYVl0REE0bw?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "\"국민소득 4.5만 달러 시대\"...반도체 걷어내니 '냉랭'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1adFhZOEJoR3kwRE5iXzMtRTRuVHV6ZkFRV01wNmRoOEZMVjQ3ZjhFbkNMRjBXZUg1ODlBUnRJMXBxTnBDbGc4NW9mbzl3OTZ3U3JqLVR4NVlyUy1LdEE?oc=5",
-              "source": "YTN"
-            },
-            {
-              "title": "3분기 명목 GDP 29.7%↑…반도체 호황에 47년 만에 최고",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nMUszekJIU0UydHcyT3RPOXdGSThzR1pUZS1MZmtXQTZ3MlBEMVViS2VIaFhTUjdQVjJ0ZTZUT1dTTHZieGhsaXI4ZVp4X3NJT2d4czJjcVFLMzDSAWBBVV95cUxPc2pCd0x5cm15U2dPUlFuOHpqNXVVYkNLMWdOdzgxZmw1N18zRVdTSUpXT0dYMGFLTUpXMVRoclhreTRUdldvbGhUdk9NM21Uc1dlVmRkb0JCeW5GZWpnS3Q?oc=5",
-              "source": "연합뉴스"
-            }
-          ],
-          "description": "3분기 명목 GDP가 전년 대비 29.7% 급등하며 반도체 호황 덕분에 47년 만에 최고치를 기록했다. 반도체를 제외하면 국민소득 증가세가 냉랭하다는 분석이 나올 만큼, 한국 경제의 반도체 의존도가 재확인됐다. 한편 삼성 평택 공장은 정부의 부정적 기류 속에 전력 수급 문제가 새로운 변수로 떠올랐다. 반도체는 3일 연속 1위를 기록 중이다.",
-          "headline": "반도체 호황, GDP 47년 만에 최고"
-        },
-        {
-          "rank": 2,
-          "word": "금리",
-          "count": 4,
-          "articles": [
-            {
-              "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "美연준, 내년말 금리 중간값 4.1→4.6%…두차례 추가 인상 시사",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SMTk2OTg4Mm84dERqRE5xcTY5bHB2OV9RbW9HM2g1U1ozWmFRZW1JYnhTVEF3VjJVZWdON3VVMmw4Tkt6eTJSZzBIaEp3NWowZF9qLUYteU1DMEXSAWBBVV95cUxPMkpRa2p4X1lldmhvWHhOOFQ2dExTY1I0M3F2NHZnaWNsVVZLanlWUWdEQlREd2RaV0t2ZUFLd2wzUEotSXpyOVNIWW9tVks2LU15ZXhseEdDTERzTkxoUUM?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "美 연준, 금리 0.25%p 인상",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10SUtYb1hBRTctOVg4OHFwbm1ZTjNGZV9sbXNpRFczc3QtNE8xR01IMkZ2NHhHTi1xS1E3QzNVUzlyQVFxMGN3NThIYUlMT2JQeTUySTRkbENxcmlrZGZ3NNIBeEFVX3lxTFBWb1hqVlRDazNlNEZhazg5RzktMkd0bWtPdnhQSC1KX2ZmRUljVUVQbExBaXNNTHE5dS1oYUh3VjhtU3BqdHdhVlRtR1BHQjh0M3I3Z0ZOSy1rZmVvdWNKWnFnVGRMUWtrTldKa1JpZlZmMjB6aGh4NQ?oc=5",
-              "source": "뉴시스"
-            }
-          ],
-          "description": "미국 연방준비제도가 기준금리를 0.25%포인트 추가 인상했다. 연준은 내년 말 금리 중간값을 기존 4.1%에서 4.6%로 상향 조정하며 내년 중 두 차례 추가 인상 가능성을 시사해 긴축 기조가 예상보다 길어질 수 있다는 우려를 키웠다. 고금리 장기화 전망이 글로벌 금융시장과 국내 대출 시장 전반에 영향을 미칠 것으로 보인다.",
-          "headline": "美 연준, 금리 0.25%p 인상·추가 인상 시사"
-        },
-        {
-          "rank": 3,
-          "word": "삼성",
-          "count": 4,
-          "articles": [
-            {
-              "title": "결제액 100조 넘긴 삼성 월렛, '갤럭시 재구매'까지 겨냥",
-              "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ic0NZemU4RlZXb2k2MTJ5U0dRbEdsb0lybnhkNGNONnJWa1kyQ2wyVy16Uno1OHdCUjBKLS0tS20zRENtdXc?oc=5",
-              "source": "Daum"
-            },
-            {
-              "title": "삼성 폴더블폰, 내년 주력도 '와이드 폴드' 갤Z폴드9",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rZmlYTzhZWVdoMk9LNkM3OEF0YW1jTW1zWjBlUmlTQkJ2TG5FNmtnYWNVTzdZUUg2OGpkTWhSdUE1SHY1Rm55X3VwV2NUd1V4VUl3ZHlR?oc=5",
-              "source": "지디넷코리아"
-            },
-            {
-              "title": "'최원준호' 삼성 MX, 내년 스마트폰 2.3억대 목표...10월 계획보다 2600만대↓",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iTUg1WFBXNE5YYmtTYTRRWWlvRV95S1BQbUtYZ1l4ek5HWXh3cVN4d1VuWHNub1FjQzRWM3c5R21xUEhfaUJNdURLQmZCd0lKUFU5ZndR?oc=5",
-              "source": "지디넷코리아"
-            }
-          ],
-          "description": "삼성 월렛의 누적 결제액이 100조 원을 넘어서며 갤럭시 기기 재구매 유도 전략의 핵심 플랫폼으로 주목받고 있다. 스마트폰 사업 부문에서는 내년 출하 목표를 당초 계획보다 2,600만 대 낮춘 2억 3,000만 대로 조정하면서 보수적인 시장 전망도 반영했다. 폴더블폰 라인업은 내년에도 갤럭시 Z 폴드9를 주력으로 가져간다는 방침이다. 삼성은 오늘 처음 등장한 키워드다.",
-          "headline": "삼성 월렛 결제액 100조 돌파"
-        },
-        {
-          "rank": 4,
           "word": "해킹",
           "count": 4,
           "articles": [
             {
-              "title": "현대카드, 해킹으로 가맹점주 80만명 정보 유출",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1raVZFSnFrWFJubXhPeE05OGlYNmV1Zi1vcEswTXJLTVJzZm93SHlKUE03QS03UFI5cjVrT0NmRE5GRE04eDRYZE92NTAyUQ?oc=5",
-              "source": "전자신문"
+              "title": "SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DLXRXazZ2RVVhQmVQWEhvWlZJOFB2N2ZSejZBS2pxNGxDbzZMUzNZUHlUYWpyVndsOXl0VXg4Qk9GVVRUTE1tZk9rYk1EQU91a1RnVEEyWVprVmdBUmxkdzA1Z2ZRQTVyMTlj?oc=5",
+              "source": "보안뉴스"
             },
             {
-              "title": "현대카드, 해킹으로 가맹점주 80만명 정보 유출",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxVEVXWm52MDgxOHJIbUY2U0liX0xfblRWaExQbmRIRkluNlZ2SWZ3OWVTT3FzdV9vRWlCSXZoX3hyU3hTVGlOalFjblZkbmZIVWw5aC10bG9MZkJRWDhQblhmalJUUTJBTUdNMW44Q2F6Szll0gF0QVVfeXFMTnF4SWUwR1hjTElsSVNpb01OUkxxUnJUVmxIclpwMmZoY1hKNXNSdi1EUHpPVmtNVEZnZnBqVElldEM4cWwxLTVUeFpJTUp3ZXdJU3pOaDhpazFpT3RTR1JNVGgwc3A5NHBGbmZtekhqeGEtSmw?oc=5",
-              "source": "MBC 뉴스"
+              "title": "인증 없이 웹서버 해킹 가능한 MS 닷넷 취약점…위험도 9.8",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43WS1nVkhtVEloSFZpa2x0NXhEWGdaZUpseHlTcklXMTNjX1NHY1JjeGp5SC1QTFRiRzBqd1FsdjhTeWo0eE5JNlRxcTdfam5Ba0JvT2dfWWdoT1h0bDlhSW5QWG9md3lXWm5WQw?oc=5",
+              "source": "데일리시큐"
             },
             {
-              "title": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJY1ZmNFRmTEREaXVGWEoxcmp6cEpFLVRQVzljVlZXWFdCdWh4dW9lTEJrVTNGbkdYU3g5U3g2dm1KVXdzaE1WTlV1N1dTWnY0WnN0c0RsX0RjNFXSAWBBVV95cUxOcHJrRWRER1FrSTJlaTVNS0JQS1o5NDNiY2hSZmNmNlAtclQxTnZ1VmVfMllWSkxDNHhxa0VNT2w3NVZ0QjFZOEZiSGhIeHUtb2owaDFKcDBCM0tGb2tFOXk?oc=5",
+              "title": "산업은행 해킹에 17개국 IP 동원…전날 당국 합동조사 종료",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JdFNDS0xXRzdwUDJIYTNkZnNIY1h3dFc1bmVoQWg4b3Ztbmo0VVBYa2pmWnNKM2ZCWldQd2xXN3dOSzcyVjRid3hrdzBCUUtueG5uM19wVUd2LUXSAWBBVV95cUxOQnliRXdiWkFTdXNaRXpWbWdoLWh3YWtocnpUTE1jbElWZHZwTHVBbndpSGNPYnFISjFRaEZxV2hIZE50UW5wUzlrZURVcU5hcXdKQlY0N09aYWxQd0RUcW8?oc=5",
               "source": "연합뉴스"
             }
           ],
-          "description": "현대카드가 해킹 공격을 받아 가맹점주 80만 명의 개인정보가 유출된 것으로 확인됐다. 카드사까지 뚫리면서 금융권 전반에 걸친 사이버 보안 위협이 현실로 드러났고, 당국은 비상 대응 체계를 가동했다. 잇따른 금융사 해킹 사고로 고객 정보 보호와 보안 체계 강화에 대한 사회적 요구가 높아지고 있다.",
-          "headline": "현대카드 해킹, 가맹점주 80만명 정보 유출"
+          "description": "스트리밍 플랫폼 SOOP이 SQL 인젝션 공격에 당해 개인정보가 유출된 사실이 확인됐다. 같은 날 MS 닷넷에서 인증 없이 웹서버를 뚫을 수 있는 위험도 9.8의 취약점이 공개됐고, 산업은행을 겨냥한 해킹에는 17개국 IP가 동원된 것으로 드러나 당국이 합동조사에 나선 상황이다. 사이버 공격이 기업·금융·인프라를 가리지 않고 동시다발로 이어지면서 보안 위협에 대한 경각심이 높아지고 있다.",
+          "headline": "SOOP 해킹으로 개인정보 유출"
         },
         {
-          "rank": 5,
-          "word": "데이터센터",
+          "rank": 2,
+          "word": "금리",
           "count": 3,
           "articles": [
             {
-              "title": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FNTItcUJMdGtKSnhTR0M3NXpzTjFpWVdla29PdmJpOGY2VDM2TWUxa1dEMzF2SVhBaWxBZVVTSENXcmJIajl3RGFkN3M2LWlOZXc?oc=5",
-              "source": "매일경제"
+              "title": "연준, 금리 올려 '물가전쟁' 고삐…내년 2차례 더 시사(종합2보)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CSGJnTTM5STlacUdncXRRNTh1bjIxZmlSWjlDMDZCMTRPSEtacTBNQ1hsQi1LVnZiTllyOVEyZXBqX3lXVHlfVDJVeTI5UDZtT3RBR2hMM0loV3PSAWBBVV95cUxNTWpzUVE1SlhzZXU0aXRQOXNtU3hZTlN6WHRYaGtnaHFJcV9XSFJoN3liZXdUd1p0bGlMWjdLcThvc1BfaGZIb2VmWGJiMW1zVmw1U1g1VkVDUGRFOV9Ta0k?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "삼성전자, ‘데이터센터 냉각’ 미국 업체 19조 원에 인수",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ucU01NUdBTW1iLWk2SVpTSTlpU203cUxoYzNkckx1TGtJLUpwMkVXY3pWblBFZ0JsTUtpWE1xWVBobllTcEVBVUJaVVBhajdyckdESUhELVBzNy1ZQU5iSWdqRVN4QQ?oc=5",
-              "source": "KBS 뉴스"
+              "title": "금리 협의도 담합?…금융투자업계 \"규제 실적주의 과열\" 주장",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jaHhCUUFkR2RNeG8tNTBqYXBqUlQ0aWpndFY1ZFU1RmRvNThXS25oenRSRkU2dXhBenppMlNvV19PUXI3RUFWNnhteVE1anFXd2ZsWGlrcmtmZGItNGdpZFB6VTRXX2510gFuQVVfeXFMTm4tYzNYOWVNc0xfZTA3b2ROTnFfQ1A2WmFpdlNWVlJlMXNvdUgzbTNyZGREV2xpT0dHMURRVDVKTUMwXzBsMVFRaktocXlGUEYxYVhpYnp2cDBMR2dabnhPTHdqN19CQTA3VHREY0E?oc=5",
+              "source": "머니투데이"
             },
             {
-              "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보 - 삼성전자 뉴스룸",
-              "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUUU3V0VIamJ5ZEVmUmUycklmbk5UN19aOFZmYlpzVFFkaWU1MFctd0lrY2ZDaWNyRzUzTzFqd1hrbkVYbzlzUmV4V2p4cHd1M3RYeEpWd3VFcFBlSlJ2MFRlT3luMGxvY1RQMWVUMjlBT2lBNDdMNTlYeTE4Z0ozTkxWcmVHSnJRcjdVdUR3U3QwTzJ6N3R0VjFRM0c0dWNzbWpTZktYa3ZjOTRLUmhkTTNjYjVtTmE3NnBYc1VoZjRsMkRFdGh6WEJxZGxTWU9mWHhUTkhUbHBITVQ0SE55bk5lOVh5UVNXOFBuX25RTDBPbmNQbFZiVXNaT09lWUxqUmItYVRKZHp3WE5ocG80c2xoZnZmMmotekpSQkkyOWJhWnRmeFNBNUxBSjBxY2RHdG5QZXpDUHRUOVFsMkRpa1p5TnpJT3lD?oc=5",
-              "source": "samsung.com"
+              "title": "적금 우대금리에 케이크 할인, 경품 응모권까지…은행권 ‘크리스마스 이벤트’",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12T0dZVENfZ1VJQkx5QjJYOGlaMkpjN2VkODRrQkRTMFZEd3Y5dl9XSzcwUXUxdkc0YlBDOC1WWTRRc1R2R1JCVnFVZ1gtUjVoMFJIVGJWZ1dTSllUVHRoZGt1TElkek1LeUVsR2d2bUpRQzhjSXfSAWZBVV95cUxOdHl3VUd1V0xEcWNyN0MxcW1ZcC1QcHdDeXZ4dDlMUElBby04WFBVbkFJeTdLZ3NTVk5UUjVsaVlsSWRYcDd0NjllWGJ4VE9wbDA3Mk1MX2hwNkFHUmRNWFZINWtZcFE?oc=5",
+              "source": "동아일보"
             }
           ],
-          "description": "삼성전자가 AI 데이터센터 냉각 분야 선도 기업인 미국 모덱서스를 약 19조 원에 인수한다고 밝혔다. AI 인프라 확장으로 데이터센터 전력 소비와 발열 문제가 급부상하는 가운데, 냉각 기술이 핵심 경쟁력으로 떠오른 시장을 선점하려는 전략으로 풀이된다. AI 데이터센터 붐이 가속화되면서 관련 기술 인력 수요도 급증하고 있다는 분석도 함께 나왔다.",
-          "headline": "삼성전자, AI 냉각 기업 모덱서스 19조에 인수"
+          "description": "미국 연방준비제도(연준)가 금리를 올리며 물가 억제 기조를 유지하고, 내년 두 차례 추가 인상 가능성을 시사했다. 국내에서는 금융투자업계가 금리 협의를 담합으로 볼 수 있느냐는 규제 과열 문제를 제기하며 논쟁이 일고 있다. 한편 은행권은 크리스마스 시즌을 맞아 적금 우대금리와 경품 이벤트 등 고객 유치 경쟁을 펼치고 있다.",
+          "headline": "연준, 내년 금리 추가 인상 시사"
+        },
+        {
+          "rank": 3,
+          "word": "복귀",
+          "count": 3,
+          "articles": [
+            {
+              "title": "뉴진스, 결국 2인조로 복귀…해린·혜인만 남아 정체성 ‘흔들’",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bkxFX3VfWXpjaENqaGUtZXRSMVpaNl9OcDdGcVJZbjdDM0c0T0Y5cmFrR0sxUFZ6UVJ1d3ZXVVZjeFRBRTI3UWFPNjJUUy05QW14eHZKYTdOOTJHSjRVenFHRzA?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인만 팀 복귀",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LWThpUF9pUjFsdU1ERmJLNldnRGRIMlBzR1hxQVg3TlZWS1dfR3pwclhjXzRkSzFUY1RIa005bnhERmpJeFhkbVJ4RTJiWlpxS2Vza3BYNk1JQzN4dEE?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "뉴진스 복귀, 가닥 잡혔다⋯\"민지 배우ㆍ하니 솔로 활동\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZZDRIcHZtbzVtMmdjSVNFbzFnNENHNVRpTENQczlfckNBNVVtZVFZaWJnVUR6RkZGc2lWZFJPaG5MUjFLQ213Y3hUbGxtM2xNZm82VA?oc=5",
+              "source": "이투데이"
+            }
+          ],
+          "description": "뉴진스가 내년 상반기 혜인·해린 두 명으로만 팀 복귀를 추진하는 것으로 가닥이 잡혔다. 민지는 배우, 하니는 솔로 활동으로 각자의 길을 걷는다는 보도가 나오면서 5인조로 출발한 뉴진스의 정체성이 크게 흔들리게 됐다. 오늘 처음 등장한 키워드로, 멤버 분산 소식이 전해지자 팬덤과 업계의 반응이 집중되고 있다.",
+          "headline": "뉴진스, 혜인·해린 2인조로 복귀"
+        },
+        {
+          "rank": 4,
+          "word": "인구",
+          "count": 3,
+          "articles": [
+            {
+              "title": "2075년 한국 인구 3,700만명…생산인구·고령인구 비슷해진다",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfMDdwTHZtb0dkX1g2bnJnM2lkcmlPS2hXZEdvSmdyM2RLb3J4cUFXcFRwQ2dvZGdoRERWQ21RUW9XWHd3aGN3ZmtSM3l1bFlrNXpaR1pSX1NSVHJjNVhnYlhGX1dBeTg?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "'인구 늘고 경제도 숨통'…청송군, 농어촌 기본소득 '효과'",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wck82Q0pDekhVZkpZN0Y0YWs2R0tTUGJqNVdrUzJVY2Y3QVg1VVlvVGN1VXp3eURHR2Joc3k0S01sZ2NNNjNrX1l4TFpHXzJCc1ZTTVB5NTBIdEXSAWBBVV95cUxPQm01eVpDTGlnQV9IbTJFcjNxckVrclpQd1NiTEVCNHZOdEJ0dTEzRzR5V3I5VkMxb2xPdm1wbDdkOWN2VWJObEtHWVRmSUtXbEwwck5QU09FZmlsMzJUUm0?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "청송군 인구 6.1% 늘었다…\"월 20만원 농어촌 기본소득 효과\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtNzhVdUs0bHJSeTdpTi1SWTBWOTlTSWFtbXVCVVc2STktMWtvNWlCZC1FYjhRM2pacHR5bXAwXzVxaW9rUXlHT0VJZWEtQm5NMW14WjR0eDgxVU9lNGZ5b9IBeEFVX3lxTE5lc2ktMHc4Sm85VFp5enZUbEJmbmhXblFwNFB5cFdaSlZZVDBDQUZVOTRzUFNuZXEtVXBvUXJpUHdlY0FiWVR2N19aRURSNkZka1RWOV9hWk5ZSnRobW1yTkhTNWpHZnVqaG40YW8xbnI3WmhxRGl0Uw?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "통계 전망에 따르면 2075년 한국 인구는 3,700만 명으로 줄고, 생산연령인구와 고령인구 비중이 비슷해지는 역전 현상이 나타날 것으로 예측됐다. 반면 경북 청송군은 월 20만 원 농어촌 기본소득 도입 이후 인구가 6.1% 증가하는 성과를 거둬, 지역 맞춤형 정책이 인구 감소 흐름을 실제로 돌릴 수 있다는 사례로 주목받고 있다. 오늘 처음 등장한 키워드로, 장기 인구 충격 전망과 지역 대응 성공 사례가 맞물려 화제를 모으고 있다.",
+          "headline": "2075년 한국 인구 3,700만명 전망"
+        },
+        {
+          "rank": 5,
+          "word": "대란",
+          "count": 3,
+          "articles": [
+            {
+              "title": "대한항공·아시아나, ‘기내식 대란’ 이어 예약·발권·탑승수속 ‘먹통’",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2M0JQVHlWM1dENHQyLXEyTUNfcWhJRk80c0VEV2UxQkVhWG9lU2ZtbmFYY2Z3Vl9Dc3JCZ2tUcjNQRmdUTlpPQ2hpRFJtdFYxMElSSGhkbXRONm9oRE1CNkQtdG5uYWI2d3c?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "호주도 AI 해킹 대란...대형 유통업체·우체국 뚫려",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mNjNtX2RLWEppVEJhU0VoekRwQTk2d19hbmxoOUhmeUxZd3hfaUo3eHN5WlM3Rk5nbC1zTXhPd21BelkyZ3M2R0lXTXQxTFBCRXZJTVVfeFo0QnFGc3c?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "AI해킹 대란에 '사이버차르' 조기가동",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56Z281ZE83eUlodGJYNnlkM3VqNy1jMUZEN0pTWlc3Z3kzWWZHN3A5djJucXAzdjNaU2dSN1JVOGV0WWszTGNGRjh5UktnUQ?oc=5",
+              "source": "매일경제"
+            }
+          ],
+          "description": "대한항공과 아시아나항공에서 기내식 대란에 이어 예약·발권·탑승수속 시스템까지 동시에 먹통이 되는 사태가 발생했다. 해외에서도 호주 대형 유통업체와 우체국이 AI 해킹 공격에 뚫리는 등 AI를 활용한 사이버 공격 피해가 잇따르자, 국내에서는 '사이버차르' 조직의 조기 가동 논의도 불거졌다. 오늘 처음 등장한 키워드로, 항공 서비스 혼란과 AI 해킹 위협이 한꺼번에 주목받으며 '대란'이라는 표현이 여러 분야에서 동시에 쓰이고 있다.",
+          "headline": "대한항공·아시아나 예약·탑승수속 먹통"
         }
       ]
     },
     "연예": {
-      "summary": "소년범 논란 조진웅 출연 '시그널2' 편집 없이 방영 강행 · 카리나 열애·불륜설 화제 · 김유정 독립운동 드라마 후 일본여행 논란",
+      "summary": "카리나 산타 의상 밈 확산, 김유정 일본 여행 논란 · 장신영 아들 중앙대·동국대 동시 합격 화제",
       "keywords": [
         {
           "rank": 1,
+          "word": "박진영",
+          "count": 2,
+          "articles": [
+            {
+              "title": "아우디코리아, 배우 박진영 브랜드 홍보대사 선정",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94ZlZVa3Q3X0wtSkl4aTJUWGo2N2pnX2RPMWJDbEc5aXBSb3dHc0l4dlFTbmRqeEZaNFJMT0dwMDZVR2lKNy1OMGZ1eHB3UjRSdnhmZjNCZ2ZHTUZG?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ubzlZdlZ3NGZnRUdPeEN2aXBmQUFwVU1xcGNYanJzX2d5d085MThoaExRR2kxeWJuQkplYjhFbE9Od1ZBN0ZUN1BOem5kTnNBMVUwa2Ywc1dVSGvSAWBBVV95cUxOM2JzdmloVUtkWWFWVFJ2Zzl2cS10cThBdnF4NXJCb2R5bTlfSzhpTjZXUTJBakNMX0stRTZ4VUxYOVhncUVTQzRlUlZBR0F0eXlxMnZjNUZFaExDczkzR20?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "박진영, 지금 그가 사랑받는 이유",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoc2tLT3VHXzdiWk55Z1llZG5iRHA3VXV6Q0lLRzE0ZENQVlRYM3hUYWtxMktSSTBRTi1WWHV2WDRYRlY0QnlTT29PV0thTEttdTNBODVhM01xOXdFbFFFUzJXd2dVX05Hc3FtRTdR0gFwQVVfeXFMTkRXaVdHUXFscjd0S3ZyUU9UQkRZMko1VUFEZFJWWkIwZnFwRGRfajVmSVU2b1R1NmpBZmxKQ3pSdFpqS0NhcDJKRE1tNzdGcklxZWs0T0U4aXZxbFBkdjBxMDVLUzZkejJXZmU3cWJXcQ?oc=5",
+              "source": "톱클래스"
+            }
+          ],
+          "description": "배우 박진영이 아우디코리아 브랜드 홍보대사로 선정되며 주목받고 있다. 동시에 독립유공자 후손들을 위해 5천100만원을 기부해 훈훈한 반응을 얻고 있다. 드라마 '만세'에서 열연한 그가 김유정의 '대한독립만세' 장면에서 전율을 느꼈다고 회상하는 등 작품 안팎에서 긍정적인 이미지를 쌓아가고 있다.",
+          "headline": "박진영, 아우디 홍보대사 선정·5천만원 기부"
+        },
+        {
+          "rank": 2,
+          "word": "김유정",
+          "count": 2,
+          "articles": [
+            {
+              "title": "27세 김유정은 타투도 안되고 일본 여행도 가면 안되나요 [Oh!쎈 이슈]",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDZTNFVUd1YtX1lncUtuV2poSmRjMWt0OTBoM2N3SmhLcmVYa1dmV1h3SGRGaFpNSktGN1hDT0p2UDlLU2lPSXA3SjNfQjhsb010U1Z5WGgyd2IySnRNbFNEVFNGMUlaNWpKa2JHUjVmbXNPZDdScUZVXzg2YWtjNXVnVWlKaVE4aE42V1FfTQ?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "'만세' 외친 김유정, 日 근황 사진에 시끌…'과몰입' 반론 [이러쿵저러쿵]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90OHRLeUtJNWRsbXVJbGM3aGdlNk51WFJDS0FVQTlvUExoemNhSHJzZDNLeERvbjhkc1ZRRmpEemZWWWdwM0Zmd3FIblJZeERNVWR0ZFFCT1U2Zw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "박진영 “김유정 ‘대한독립만세’ 외칠 때 전율”…마지막 촬영 회상",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83aUpqU2tpU25oZ0prNzd2TXN5MTFnZ3VwZzNpNFJSVy0yWmtzalhZbkRReWIyTF9Jdlo3a241LVh6S2lPc3lfcEJQWlhsVEZQOE9NQjBtLThZWmlUUlpyeHRkZ1ZVVElEeTFRLVVQdFN6bkhPU2fSAWZBVV95cUxQUzVMZlFCUVlJUDBxZ1hUN0Fob2dqb2stdmpYcWdjblZWc24zdzRQRGtsZzRQYUM0dWVrcHBqSWwzVzVSQ3pId3ZvWm5uRXE0dk4tcE1IRzY5ODJJTzdYUzd4ZzJQd2c?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "배우 김유정이 일본 여행 근황 사진을 올린 것을 두고 온라인에서 갑론을박이 벌어지고 있다. 드라마 '만세'에서 '대한독립만세'를 외치는 역할을 맡은 직후 올라온 사진인 만큼, 일부에서는 이미지와 어울리지 않는다는 지적이 나왔다. 반면 27세 성인 배우의 사적 여행과 역할을 동일시하는 것은 과몰입이라는 반론도 만만치 않아 논란이 이어지고 있다.",
+          "headline": "김유정 일본 여행 사진, 과몰입 논란"
+        },
+        {
+          "rank": 3,
           "word": "카리나",
           "count": 2,
           "articles": [
@@ -271,239 +319,190 @@
               "source": "뉴스1"
             },
             {
-              "title": "조회수 950만 ‘카리나 산타복’ 17만원 판매 결정",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1peldNdGhOMWV2eVZwUkxxd1YxV0NrbTNpUU45UUQ0NFFpOU4talplZXQ3d3J2U29FZDFjcERZMHIyaE5pRmhXVWNLdTItNkMz?oc=5",
-              "source": "문화일보"
-            },
-            {
-              "title": "러블리즈 진, 결혼 발표 나흘 만에 사과…카리나 언급 때문?",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HQ3N5ZUg2dmtiX1dnNF9GSWRSM2IyZ3lzUFZpdFA1bnNvRy13bDdHQmptNnkwNXFvT1VuUk1aZG51US1VZUdBeWo0X2FrR0t4TU0xWTBoWjkwM1NYMmc1RVpiZC04N1psdXFuTTZwY0xldEnSAXhBVV95cUxQSHRXVFB2NGtvdjJEOVk3QzZRNmFTaU95ZlNyTU9XYjljamtlTnBEMGdTRkY2NFlvMVI0WmpIMEk5dDlCT0JRZ2VSaWg0SXFsUC1RWXExY3R1R3UwLWJTeXhfZjdCekVXTGp2Ym9RdXAwb1J2N3pFUHA?oc=5",
-              "source": "머니투데이"
-            }
-          ],
-          "description": "에스파 카리나가 약 5주간의 열애 끝에 파경을 맞았다는 보도가 나오면서 화제가 되고 있다. 상대방인 래퍼 양홍원이 불륜설에 휘말린 가운데, 카리나의 공개 연애 방식을 두고 다양한 반응이 쏟아졌다. 한편 조회수 950만 회를 기록한 카리나의 산타복 의상이 17만 원에 판매 결정되는 등 그의 패션 영향력도 주목받고 있으며, 러블리즈 진의 결혼 발표 사과 과정에서도 카리나가 언급되어 이름이 여러 맥락에서 오르내리고 있다.",
-          "headline": "카리나, 5주 열애 후 파경설 화제"
-        },
-        {
-          "rank": 2,
-          "word": "김유정",
-          "count": 2,
-          "articles": [
-            {
-              "title": "독립운동 드라마 종영 후 일본여행…김유정 행보에 '갑론을박'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15N1NMZEFDS0Rfcmc5OG4wN1VXMUN1akprdW9MdUlQb25ZZUVTU0t0RWxkNlA4RzJmeU1uSGJQa09pQWJXSXVZQVc1NWNlaVI4SzE3SWR3MGNyeTU0VjVNaXY0Y2o0My14U2NobE9wdHFNZkXSAXhBVV95cUxOTzFTTWJsdElyLVVwVTVVTDhRRjk5cXV4a3RTSzJmUmVPRWJVbGRGbFMyQ0ZGbTJqLVdnRW1VY3Q1NE5HOVBGNWtCNW0zQWo0T2RrM3UtZnZVR1F6VExfQ09FZzd6c3YtTmtoWnlYNUpJNTFob0FfdWY?oc=5",
-              "source": "머니투데이"
-            },
-            {
-              "title": "김유정, 레드카펫 팔 장식 내리니 확 달라졌네…한층 과감해진 드레스 자태",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2lJVDR3NkN6YW55cEUxUlJtY1dJNDhWbTVaWGZaaE83VWg2SDByR3VWRUVEUDJzalFTUXdBc2FQYXRwX2JuSTlNMldaTnlrNEpkcHNjUEFuQnp4NUw5enlXQ0xJaWhuQnFZRWFDZU9vTmJ1bVJHQzJSM2hULXVaRWE4dzFTN0F0Z0RNeFUzRG5lZmY4?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "박진영 \"김유정, 너무 대단한 배우…난 그냥 조용히 있어야\"",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93TnM4ZjcwNnBMTEZ4a3dqRWhuc05LN0tLUnE0dWkxY05YV3N5dUxwQ3E2WGRjdVllb2d6RDFWbGJBbXpvbXNNbFdqNUtBYWY1SE1GRzJzYXUxQ19vdkhvUg?oc=5",
-              "source": "뉴스1"
-            }
-          ],
-          "description": "배우 김유정이 독립운동을 소재로 한 드라마 종영 직후 일본 여행을 떠난 행보를 두고 갑론을박이 벌어지고 있다. 일부에서는 작품의 역사적 맥락과 어울리지 않는다는 지적이 나오는 반면, 사생활을 존중해야 한다는 반론도 만만치 않다. 한편 레드카펫에서의 과감한 드레스 자태와 박진영이 '너무 대단한 배우'라고 극찬한 발언도 함께 화제를 모으며 김유정에 대한 관심이 높아진 하루다.",
-          "headline": "김유정, 독립운동 드라마 후 일본여행 논란"
-        },
-        {
-          "rank": 3,
-          "word": "염혜란",
-          "count": 1,
-          "articles": [
-            {
-              "title": "문소리-염혜란, '이 순간을 오래 오래'",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10bWtDSUtpWEx3ZTBHNnZkRjhUWDRTMGZCNXJlRVpSdjdiNHNlVmFMQ3U1WXB4UHNpTV9va2NPOXd1RGdfcllTbWNjTnV0dw?oc=5",
-              "source": "전자신문"
-            },
-            {
-              "title": "미소짓는 염혜란",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSTNTSmtfMV95YjlkeXdrcHBNdEpIbVUtNy0tcGtsbUEyVmZmN3ZiVW1iQkFZckU5cnZsa0JNMkdQZGNzelQ5cDBoSFdZd0c3MTg0WS1vaHV4bGIzOWxPa3Jfa3NjaG1IY3lNaGk5eDRNOTZSbGxfQ3N6ajB1T0xTQWF1Rks0OUUyVkJocVRYQjdzYjhYWk9UVGg0c9IBrwFBVV95cUxPUTVmYmtMcFpfX2xrUTdSZ0VGanpTM0p3aXAxZmw2ckFYUWN0ZjBQYkJtYVhkcndfTVRwSDI3WnExZTZMaE1xMWt3dXNhSWd1dXMzTkFSNk5CRWxEX255MFBHenRYVkFfV0l1eTFoVkR2OThaa0FLY1JsMEs2X0c5Q0doeWZQRVc1V1g5Rko4U2F6cEw2UEFXYVJMeFRMS09vSkliWEgxdmMxUWFPWmk0?oc=5",
-              "source": "Chosunbiz"
-            },
-            {
-              "title": "미소짓는 염혜란",
-              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSlZKMmtsLXVBdkpXS0VUeWlJamNLcklBX1JPaVFsT01OckFUanFMSkwwOENCLXFiTnd2eGRJc1czU3Azdk1JbG1RdFAwX1ZyZG44U0JKdFJsVzBzdGZ5eWNKWWRtU0NzOGpJcUNGVVhpVTlxNUpBVXRVemNQR0tUUnFsd1RRT0J6aXBxQ2ZWc3llX2s1dVVB?oc=5",
-              "source": "조선일보"
-            }
-          ],
-          "description": "배우 염혜란이 문소리와 함께한 모습이 공개되며 오늘 처음으로 트렌드에 등장했다. '이 순간을 오래 오래'라는 문구와 함께 두 배우가 나란히 미소 짓는 사진이 여러 매체를 통해 전해졌다. 오늘 처음 등장한 키워드다.",
-          "headline": "염혜란, 문소리와 함께 포착"
-        },
-        {
-          "rank": 4,
-          "word": "시그널2",
-          "count": 1,
-          "articles": [
-            {
-              "title": "'소년범 논란' 조진웅, 통편집 없었다…'시그널2' 정의로운 형사 등장에 시끌",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93RllaVS1jZlVzVWk0TXd0bWNVWl9GVV82bHZ6NVlON0d3RGUzS0lUc3FPSGRNNUlxYnVrcTcwMkFvNjNvZG14ZTJ2Z3dra1RxZnEtWk5GemwxZ29hYVNuR3IxLXEyZTU4cUZ1TF9oMlhYWUHSAXhBVV95cUxPUkV6LUpZeVR4cUdteWpTZ2tPRjBrWkx6RGlERHhjQXQ0V3hzZU8zX1VzTnVlVld3VzVnOTJKMTlkNUZMS3RyMzhvN0FvcnFKUk9ZVmp3QU5aMWgxcHRvNTBCTmtCQWtTdFBfem5fT2dKeTNxckVCZUE?oc=5",
-              "source": "머니투데이"
-            },
-            {
-              "title": "‘시그널2’ 방영 강행, “특정 한 사람의 작품 아냐”",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11TXVZN1BIcVhuNGRwRzRoMk5FdjZSQWF2UkpESm41S0YySjU4ZkUwbGpBY0Z6dHdIWjdvWnBPTV9QNUJQU0hibUZ6YUYyenM2WTQ1bF9VeVNDZTQ1MXJOaUhabVl4QXJ4VlEtVEdrWXg?oc=5",
-              "source": "미디어오늘"
-            },
-            {
-              "title": "'소년범 논란' 조진웅, 정의로운 형사로 등장...'시그널2' 첫 방송",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UV9XeG8zS3dHWEZqbGIzWXZGU21nV1hveXRCclVsTnVpNDhxWnRScENvc0ExUTA5UGhROGtPYTB1NklfNUNNRGNBYUFDV3hvSVBNVkpxX2hNMHRJVlpzYjQwSHNlTXpwb0I00gFwQVVfeXFMT2dLbFBpeHpXVFBvS3ZQejVCTlpQd1lvV2taRUlxNXduSGQ0NjdQMVctWUllcnZianUzQjBYWEwwcEhjNUdPcEl6bUNpLWJOcGFpMEVHN1dlbEpmbWxOQTVHWC16Q01TY2lpTzdpZ3BrUg?oc=5",
-              "source": "머니투데이"
-            }
-          ],
-          "description": "'시그널2'(두번째 시그널)가 첫 방송을 강행하며 오늘 처음 트렌드에 등장했다. 소년범 논란으로 은퇴를 선언했던 조진웅이 통편집 없이 정의로운 형사 역할로 화면에 나타나면서 방영 강행의 적절성을 두고 시청자 반응이 엇갈리고 있다. 제작진은 '특정 한 사람의 작품이 아니다'라는 입장을 밝히며 방영 결정을 고수했다. 오늘 처음 등장한 키워드다.",
-          "headline": "'시그널2' 첫 방송, 조진웅 통편집 없이 등장"
-        },
-        {
-          "rank": 5,
-          "word": "조진웅",
-          "count": 1,
-          "articles": [
-            {
-              "title": "'소년범 논란 은퇴' 조진웅, '두번째 시그널' 통편집 없이 등장",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1MmVkcDloaGJEMm9uU0RDekpJRUx4TDZIRERvUDVsdFJ5bTFrWTdJeVdvMHgzTkpPT25UMmViTW0xYnlfZkVLekNxR0JwYW90YUpqVWpMLTN5a1BTV0lyVNIBeEFVX3lxTE5GZ2R6T25VUU9ZcE94TTZGb1RJVG5VeEgxekEyMWFrVVdleXlldzRBenE5cUhnQm80bkxDcTAxQkFieDJERTlwNzNZQXNILUdaNjhuMVpWcTRUNWw2OEVWQk5lWmVJOU5BVXY3VzlpVDl3OGV5UGJMWQ?oc=5",
-              "source": "뉴시스"
-            },
-            {
-              "title": "“나를 죽여주세요” 조진웅, 오열하며 등장… ‘소년범 은퇴’에도 편집無 ‘두번째 시그널’ 첫 방송 시청률은",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kSFRxSmRMRmhiU3BILVRCM1JGbmJ0ZEYxVEg4MWdpVm1iSkVRRHhQVWhzOG9CTlp5em0zbWd5Tkl5cEVqbFFQRUFOd2Jjc2g4X2VPOWhIZzByT3pBWkkyNUppOTQ2T2pnZDNKajljZWhXb0Z1WV9CeQ?oc=5",
+              "title": "“여보, 산타 카리나 봤어?” “그게 누군데?” 밈 난리 나더니…‘조회수 950만’ 그 의상, 결국 풀렸다 [이슈픽]",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmZSXzU4aVBTYjdDeFdxQ2FkWEx5cV8wQXp3MHNYMTI2ZjBEVTFzZGhLbEo3Wk1vWHYxZEFoZDBuY05Cd1ZVbTNBWjRWSXBxMnF5cmRNMVVXVGVjY1VaMXE3T2UzbHR3dkpkSGRZcGI1UktlR01TUS1OVHVoTWpUelFLRDhXUQ?oc=5",
               "source": "서울신문"
             },
             {
-              "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02STRHU0RKSjBDa284Y0dkTnBneHN5UnFTQWJDTFVaUmtkNHlxZFVuUHRRdk0tblN6czZCcndYZlBWUnMtMHBUTnBYbktGSmZLeXVtbUNOaUxTRE5FRXBibHY2eWMxc3RMREV0eDlsRFJVdw?oc=5",
-              "source": "한겨레"
+              "title": "950만 뷰 '산타 카리나' 2탄…이번엔 '핑크 리본' 드레스에 캐롤",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlUTdQNnJJczFqMDBsR1FDVVBnZnA2cUFfaFAxczRJSzZMWkd0eFRHdFZwTHVTbkljYjI1LWp5SnFHSzdZaDJ3Z0x1OXdTYW5fVkdBLUJoZ2hQeHBONVFwdWlyNVdrbkFxUS1WTkN5UjluUGfSAXhBVV95cUxNazd0QWJvTG9TSHlrT251YXMwVmpUbTN1eWR5ZllwT3RmXzMxamE5cTkzWV9uRTN2SHJrdjZRbHdzTFhHekNIeVg4WXQ1UU1aR1p3bm1WN3JaT2R6djRpZlg4alhicGVXS0Q1bktyQmNBSTRMWEZzYWs?oc=5",
+              "source": "머니투데이"
             }
           ],
-          "description": "소년범 논란 이후 은퇴를 선언했던 배우 조진웅이 '두번째 시그널' 첫 방송에서 통편집 없이 등장하며 큰 화제를 모으고 있다. 극 중 오열하며 '나를 죽여주세요'라고 절규하는 장면이 공개됐고, 첫 방송 시청률과 함께 편집 여부를 두고 시청자의 엇갈린 반응이 이어지고 있다. 조진웅을 처음 본 순간에 대한 출연진의 증언도 전해지는 등 작품 안팎으로 뜨거운 관심이 집중됐다.",
-          "headline": "조진웅, '시그널2' 편집 없이 첫 방송 등장"
+          "description": "에스파 카리나의 산타 의상 영상이 조회수 950만 뷰를 돌파하며 밈으로 번졌고, 해당 의상이 결국 공개되어 다시 화제를 모았다. 이어 핑크 리본 드레스 버전 2탄도 공개되며 연말 콘텐츠로 인기를 이어가고 있다. 한편 5주 만에 파경을 맞은 양홍원과의 열애가 재조명되며 연애 공개를 둘러싼 갑론을박도 함께 떠오르고 있다.",
+          "headline": "카리나 '산타 의상' 조회수 950만 돌파"
+        },
+        {
+          "rank": 4,
+          "word": "강경준",
+          "count": 1,
+          "articles": [
+            {
+              "title": "장신영 첫째 아들, 강경준 아닌 친부 성 따랐다…중앙대·동국대 동시 합격",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jYlVzeFVZcTNNNkh1V3lRMWJaY09yWlFiaTVfb0hVazZ0eXA5SHFqWTAwOFE5RnZpNTFUV2tuRVF0Wk9PZ1dFUFRpOW5tUmxuZWpRU3htQ2Nxa2xVdFh6dNIBeEFVX3lxTE9EbElfT3JvVWpEYVVoaGZIUFp3MG5nWlNucTJuSWlqRDRrZzBlMEJPcWNWaS0wYkg2TXNuaFJlaV9pcDl3a3pYeGtvVGlkOUJNY2t4VTNSUUNhbVQ0b2ZCWTZyYUp4WW45OWZZS0NPZFlrOUZVa3pTXw?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "강경준 성 안 따랐다...장신영 아들, 중앙대·동국대 합격증 '화제'",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JUW1JS0ZKazg0OENSZjNXSERTMldMLUQ4RUhTREhmSzVnWW9oOVJ0UW9OWXNQMmZhTU5BcU4yV1dfUDVyZzZabEN3bUZlazM2UV9GSU9iLTJnaDNBTk5nWEdJd0xDN1Q2enRqbkNwSGllT2PSAXhBVV95cUxPbVJEb0hHVXBjV3dVWGFNSUQyUDNjLXJxNEdXUDlWaDFCc0xPQjdpdEF2cEp1eC1XLUE2dFFoWk1IQ1BGTGxVQ2RCRzRnZ2FId194N2NYX2JlQ2RtQnd1Mi1HNEdCZ2FFUFdZQ3JVeVgwcUlMWU02Slo?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "장신영, 강경준 없이 친구들과 일본 여행…환한 미소 가득",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TLUlzUDRYZkQ5NDlmOWtWMFhnc1MwY29PMWp5UXdYX25weVdySlBoXzZla2ZTdzBuRzZjS1J2ekhjcXVNdUlBTFBrTHgwZExSMVg5aFJwNlkzdk9fMUo5S9IBeEFVX3lxTE1weEtNRkxiOXNYTVhoVmpmVXY0UEZ3aUhOQ2E2eV80WEdYNW9BUFNzSmZiUi03RTBDendvYWpSbFVIY0Jva2tKTXZlYko3MVNFYU5xb1JrZmdwZElYTHBNSGRobHhpRGg5dG52U0tuVkV1WHgwX0tNRA?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "장신영의 첫째 아들이 중앙대와 동국대에 동시 합격해 화제인 가운데, 새아버지 강경준이 아닌 친부의 성씨를 따른 것이 주목받고 있다. 아들은 배우인 어머니의 뒤를 이어 중앙대 연기 전공과 동국대 연극학부에 모두 합격한 것으로 알려졌다. 외도 논란으로 한차례 홍역을 치른 강경준이 가정 내에서 어떤 위치를 차지하는지 가늠케 하는 대목으로 누리꾼들의 관심이 쏠렸다. 오늘 처음 등장한 키워드다.",
+          "headline": "장신영 아들, 강경준 성 아닌 친부 성 따라 대학 합격"
+        },
+        {
+          "rank": 5,
+          "word": "장신영",
+          "count": 1,
+          "articles": [
+            {
+              "title": "\"자랑스럽다\"…장신영 첫째 아들, 중앙·동국대 동시 합격",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vSXlZMDZVbjdLQU5LUEpPT19RYmd5aGx4QzFIWXl4cU00Z0s0a19lVWtmUV9JYjhPTzdaa3JLeFA3ejVwYkFYNE1keWZHX2ZZMDNYSEdGMnd4dw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "장신영 아들, 엄마 따라 배우 꿈…중앙대 연기 전공·동국대 연극학부 합격",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YdGFzbUFtYk1mYmJiSnp0b3o1VnhMYWxaWDF3VkR1c2JyUmZ1RmZjOS1yNVNrSGtZcjA2RjJnNkNzMmEzY3UwRVU3dThBVjhzSjBzNU5ZV2hfZHRNSEtaaDdSbUJEMGxwR1V2VjczUXZJRjgxRHc?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "장신영 아들, ‘새아빠’ 강경준 아닌 친부 성씨 따랐다",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94TnVjbDB0Z0JGQkt3a2VKel82VmRjZ3dyZ1Q2VlVpTmZ1TFRlc1d0Z0IteWlyZzliWjhXcTRfUFU1V0hrLTJNMG12Y1FJanlvdU91RUhWaw?oc=5",
+              "source": "서울신문"
+            }
+          ],
+          "description": "배우 장신영의 첫째 아들이 중앙대 연기 전공과 동국대 연극학부에 동시 합격하며 화제를 모으고 있다. 어머니의 뒤를 이어 배우를 꿈꾸는 아들의 합격 소식에 장신영은 자랑스럽다는 반응을 전했다. 한편 아들이 새아버지 강경준이 아닌 친부의 성씨를 따른 사실도 함께 주목받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "장신영 아들, 중앙대·동국대 연기 전공 동시 합격"
         }
       ]
     },
     "스포츠": {
-      "summary": "안세영 56연승으로 월드투어 파이널스 첫 경기 승리 · 이현중 NBA G리그서 시즌 세 번째 더블더블 기록",
+      "summary": "전북 현대가 파울루 벤투 감독을 새 사령탑으로 선임했고, SSG 구자욱 입단식이 동료들의 축하 속에 훈훈하게 열렸다.",
       "keywords": [
         {
           "rank": 1,
-          "word": "삼성",
-          "count": 5,
+          "word": "선임",
+          "count": 3,
           "articles": [
             {
-              "title": "결제액 100조 넘긴 삼성 월렛, '갤럭시 재구매'까지 겨냥",
-              "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ic0NZemU4RlZXb2k2MTJ5U0dRbEdsb0lybnhkNGNONnJWa1kyQ2wyVy16Uno1OHdCUjBKLS0tS20zRENtdXc?oc=5",
-              "source": "Daum"
+              "title": "전북현대, 제11대 사령탑 파울루 벤투 감독 선임 | 뉴스 | 현대자동차그룹",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN3hlZ1g0bzdOMjc5c2IyaWNKeTd2YlVYekxPQ1ZDOEpEeVpvTFE1OFZFOXNMNzFQSDhXS21nRzFCaF9iVjF6NHJNelhhT3JqQ2loVGNCQmNpSWdlT3Y5NDNxSlFJeDcwUGhGRHVzekxCUTNUOGZlTHkwNm5SMGJuX25JWUd2eFd6VGJkZFln?oc=5",
+              "source": "Hyundai Motor Group"
             },
             {
-              "title": "삼성 폴더블폰, 내년 주력도 '와이드 폴드' 갤Z폴드9",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rZmlYTzhZWVdoMk9LNkM3OEF0YW1jTW1zWjBlUmlTQkJ2TG5FNmtnYWNVTzdZUUg2OGpkTWhSdUE1SHY1Rm55X3VwV2NUd1V4VUl3ZHlR?oc=5",
-              "source": "지디넷코리아"
+              "title": "K리그1 전북, 새 사령탑으로 파울루 벤투 선임",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Mai1PRjJSc3RleDRnM19PemlCdkF3VHB1d0lxejNHTGlsSTA5d3NXQmY0alNhelhESTF3NGQ5SHlIWmY1YzYwMkc4bzdJcU5kc0NEckE3azJBS2NXbERpZENVT0tUM1EzUEtBUW01cWlPS00zaUHSAXZBVV95cUxQRjVJbFBEQnRrRVVJemZPOHF0RVVwNmVlQmdZbTFKN3kyNEhTcmNjenBoRmNlRGZNdzZBUGN4clkyTWhmLTBacE0wdEV6d0J5WDQyZXBXSlVFc2hLMFA4Nlg3cnU3OGtWanFDbXJzcXV4NHNuNWx3?oc=5",
+              "source": "MBC 뉴스"
             },
             {
-              "title": "'최원준호' 삼성 MX, 내년 스마트폰 2.3억대 목표...10월 계획보다 2600만대↓",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iTUg1WFBXNE5YYmtTYTRRWWlvRV95S1BQbUtYZ1l4ek5HWXh3cVN4d1VuWHNub1FjQzRWM3c5R21xUEhfaUJNdURLQmZCd0lKUFU5ZndR?oc=5",
-              "source": "지디넷코리아"
+              "title": "파울루 벤투 전 축구대표팀 감독, 전북 현대 새 사령탑 선임",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KVW5zcjFKSFRYODROdFFLbmxxMDduVGd1SWNyckVLMjNDbE9yQkc0TkJpQ29NSGlOaF92X3BvRHdBR0VkNVh1aTJXNFNQWGU1V0xCY0NjZUtXWHNMd0tMamVZZ3JPSDA?oc=5",
+              "source": "연합뉴스TV"
             }
           ],
-          "description": "삼성 월렛의 누적 결제액이 100조 원을 넘어서며 갤럭시 재구매 유도 전략까지 겨냥한 플랫폼으로 주목받고 있다. 하드웨어 측면에서는 내년 폴더블폰 주력 모델로 갤럭시Z폴드9이 거론되며 '와이드 폴드' 방향성이 확인됐다. 한편 삼성 MX 사업부는 내년 스마트폰 판매 목표를 2억 3000만 대로 설정했는데, 이는 10월 계획 대비 2600만 대 하향 조정된 수치다.",
-          "headline": "삼성 월렛 결제액 100조 돌파"
+          "description": "전 한국 축구대표팀 감독 파울루 벤투가 전북 현대의 제11대 사령탑으로 선임됐다. 벤투 감독은 2018년부터 2022년까지 대표팀을 이끌며 카타르 월드컵 16강 진출을 이끈 인물로, K리그1 명문 클럽 전북의 지휘봉을 잡게 됐다. 오늘 처음 등장한 키워드로, 선임 소식이 전해지며 단번에 화제를 모았다.",
+          "headline": "파울루 벤투, 전북 현대 새 사령탑으로 선임"
         },
         {
           "rank": 2,
-          "word": "안세영",
+          "word": "웃음",
           "count": 2,
           "articles": [
             {
-              "title": "‘56연승’ 안세영, 월드투어 파이널스 첫 경기서 세계 5위 인타논 2대0 제압",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZlFsblNTWEVSSlFISnNHSjltWUF3Z053eVRLQ0ZSV3ZDUElBNlk2R0JaejQ0NjNoV2xNRTJCRHYyNTNqYlM2YUdqVlRYTHQ0VlZ3a0Q0OWVWUXNCTUIzRE5jVE5tOTNtdkIyMWxBdXBPRmg3RWhHeklCaHUxVklCdk1saDF3aTR5aUhxSEFFMGNNZG9YcGtpWFdMbi1UUQ?oc=5",
-              "source": "조선일보"
+              "title": "출국 앞둔 최정도 달려왔다…웃음 가득했던 SSG 구자욱 입단식",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JQTdWTlJaSVQ0cHJwdF9Kd1FnbGV5YW1ydTNkSDNNLW5iaDZaajlDRURha3VfTUFKR3FpZlk5cGtESHJwa2pac1BYOXMxYURWdnc1MVppaV81ME3SAWBBVV95cUxPaTVYQ3d3XzRkZ2g4Qlh0NkMxYmpOUWYyNjBWdnhoaUN4MFhIbTZ5c2l6S014THRUU19TWGpnS3BNUVRYN2NQX21qTU9ibU9nTzM3U3BlS0MxYnhsVkdGY2I?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "미쳤다, 안세영! 이젠 무려 56연승이다! 세계 5위 인타논도 2-0 완파...배드민턴 역사에 없었던 시즌 12관왕 향해 거침없는 질주",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMU1uc3ZmdUR0aFJnSkhCd2ZGcFNyUDhfMHZCanFLWU9NRlpCQ0xUdER1MVcwZF83clIzcmVCSzdpM2ZENFpEYTNkR3NacVh6RTRnNm93dDY2a0dRekpfR05ES1lfRWI2M2YyYzlnczNyQUlkdkE5Snk0ZHVXdUx3eFhYRDV1dGpWRWE0?oc=5",
-              "source": "조선일보"
+              "title": "출국 앞둔 최정도 달려왔다…웃음 가득했던 SSG 구자욱 입단식",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jQ2tuYlZoLXU0TEhqMzRKRXVCNGY4Y1Q4Tk9GRUVEX2x2MXdzM3oyYUtpUHVQOENEcDRNQUx2RWt4dktDOWFoakx1YUt4NzB4ZEpwbnRMZGJlUG8?oc=5",
+              "source": "KBS 뉴스"
             },
             {
-              "title": "배드민턴: 안세영, 인타논 꺾고 미야자키 상대 – 월드투어 파이널스 2026 조별 리그 1차전 결과 및 2차전 일정",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNnlyS2h4WnQ0bktsZU9NU1BLSFV2R1NGaHktU2l2THpJbXdUSV9lZmJkN3JyWC1DelZ0ZFpvQ092Vjh3WTdaZ0F3bjRuemVZcERjOGhBVTNZSEdzd3FDUjBKN2xGMlAtUWxnZThPUThVakYwd1ZkSGJxMjQ5Z2dQc2ZjZTBRY1Z6ODlMM2k2aEZWNDVEMEtpZnRod2ZNNWRKRExvcVR1Y2JNeDdKbms5U0NiNDNXQ1ZoU2d2V21B?oc=5",
-              "source": "Olympic Channel"
+              "title": "최정 8회 투런포에 함박웃음 짓는 SSG 더그아웃",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zdTA1bW13aVFjUnFrRUdab0NxZUlTTjJZeUdabW1HcnE1UXhqT0NhRzhjWE1aMTdqRTd3aVFKOUhXajNJMVh0SGVnNTFnQ0dDZE14R2luUWstNWgzY3ZJZHlaNDFpYUVNd2fSAW9BVV95cUxQdVhwcDBGNXRpWFJIaDU2OVhHa0tpQXVSc0xweWtlNnMyNjBVWXIzUXExd21VLXdMVTV5QkdPSGM0RTdwWHVrTl9FclIxOHN2UmVYSmROMmZ2bURkdXV3OXVBaUZhVDhKblNyQXNweUU?oc=5",
+              "source": "머니투데이"
             }
           ],
-          "description": "안세영이 BWF 월드투어 파이널스 조별리그 1차전에서 세계 5위 인타논을 2대0으로 완파하며 연승 기록을 56으로 늘렸다. 이는 배드민턴 역사에서 유례를 찾기 어려운 행진으로, 안세영은 이번 대회 우승 시 시즌 12관왕이라는 전무후무한 기록에 도달하게 된다. 다음 상대로는 미야자키와의 2차전이 예정돼 있다.",
-          "headline": "안세영 56연승·월드투어 파이널스 완승"
+          "description": "SSG가 구자욱 입단식과 경기 성과로 함박웃음을 지은 하루였다. 출국을 앞둔 최정이 달려와 함께한 구자욱의 입단식은 훈훈한 분위기로 화제를 모았고, 최정은 8회 투런 홈런까지 터뜨리며 더그아웃에 웃음을 선사했다. 오늘 처음 등장한 키워드다.",
+          "headline": "구자욱 입단식·최정 투런포에 SSG 웃음꽃"
         },
         {
           "rank": 3,
-          "word": "왕중왕전",
+          "word": "구자욱",
           "count": 2,
           "articles": [
             {
-              "title": "또 압도…무적의 안세영! 왕중왕전서 ‘시즌 12연승’ 도전",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSVFYzSXpVM2hQd2l6RzdtcF83ZlptcWVYbjNfZ0hNZkNkX0Z5RDZ6U3hwRG5Xanl4cm1OSkgyVE5sNFZ6aTYzLUZWVkUtSHJpZlVQNQ?oc=5",
-              "source": "JTBC"
+              "title": "구자욱 입단식에 달려온 SSG 동료들…“함께 할 생각에 설레”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuSWRNaHVtcWNHa2tFOFhzdW83S0ZFU0theC0tMmlDT2pSVEVReEtHLXlXcmdNTEpBVk5icHVpN1ktc1E0WFl2TUdZVnh0VC12N254OTM3WWFVX3c2Wko4Wjd5NEEtX2Fmc1ZnZy1jTTM0UTRp0gFmQVVfeXFMUGFaMklDcTM1ZW5rU1hGaGJIb3o4UWdTc3RFQlJFY01jRlUwd1NJWmFwd0dSSDVTekhyVEVNR2hIWDdQMDEtTDdoYjAwLXdJTzFmQ0JzalpkYVBZb28yeGJRbENyUi1R?oc=5",
+              "source": "동아일보"
             },
             {
-              "title": "백하나-이소희, 1번 시드 꺾고 배드민턴 왕중왕전 3연패 시동",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53QU9CLThRX3lSeGs5OXR3Q2FkUDVzUkozaF9tUDQ2U1pBc1VkYUtxTUJoZ2lfZWJfWGpjZTZXMy1idG8yZktMa3FLWmVYd2hYNUFvdVh6cjZYYlhB?oc=5",
-              "source": "뉴스핌"
+              "title": "이게 되네… 구자욱 떠나보낸 삼성, 놀랍게도 ‘이 선수’ 재영입 성공했다",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaeTJGRlE1di16eUZkek42dGhhdk1xZF9fWDZqTG00OGNfb2xJajIyNEkybkdXb05OYWpubTJ5WXJYSTZXSFhGbVcyc3R3dl92SVEzcEpR?oc=5",
+              "source": "위키트리"
             },
             {
-              "title": "전무후무 '12승' 정조준 안세영, 배드민턴 왕중왕전 첫판 완승",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BQmFzc0oxakVWTzZGQmdhZ1ZvaF9wR25hQjFJU1ZWVVVZNnJseWFCZkdyNFQ3ZnRZMXR3ZURzM1pJME00eTJHbG0yN1QwWlNNdTdqUG5lai1QbGfSAWBBVV95cUxObkpOQloxWWFXbFNXSVJwS04zQVppYXlncm91dkRsaFhWMC1iVzJuU1QyTTdKNUo4ek9KeExKZkEwdzZHWGd4d1Z3R054Q3MzamxSd1dPb3pnNnZqQktMWEY?oc=5",
-              "source": "연합뉴스"
+              "title": "'308억' 구자욱, 손편지 읽다가 눈물 터졌다...\"삼성팬에 죄송\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBacE5wM01kSmFtMzhsQ3l2UlVKSllSWXVKekQ1VUotTXJ5bzhWbk05MDNJQ1N0Q1JUUENVdC13dUs3MGV3OUVwYkUtbE9GNjI3WjhkemU5VkFraHlyRk1YODBqaHlqbFQ0M1HSAW9BVV95cUxQaXJDc1oyd1JNSl84XzBOR0Y0LVJhd20yNXFxRGV3bDM2YjRLVUJWOHdUNThwbk9ibjZBN3VlT2NqYmVsc2lWQ01FSTR2WXp5cE1fMjRtRnVkb1NtdDhNTUhRWWxRdkpIcGVJVmNFV1E?oc=5",
+              "source": "머니투데이"
             }
           ],
-          "description": "배드민턴 왕중왕전(BWF 월드투어 파이널스)에서 안세영이 첫 경기를 완승으로 장식하며 시즌 12번째 타이틀을 향한 질주를 시작했다. 여자복식에서는 백하나·이소희 조가 1번 시드를 꺾으며 3연패에 도전하는 기세를 보였다. 오늘 처음 등장한 키워드다.",
-          "headline": "안세영, 왕중왕전서 12연승 도전 시동"
+          "headline": "구자욱, SSG 입단식서 손편지 읽다 눈물"
         },
         {
           "rank": 4,
-          "word": "이현중",
+          "word": "선택",
           "count": 2,
           "articles": [
             {
-              "title": "이현중, NBA G리그서 10점·10리바운드…시즌 세 번째 더블더블",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fVFFCRE9kd1RNSnNsc1hrZmN5b2ZUUDdvUl9qbm5iblRvdzRFaHlSUVJFVmh4Z1QtT29nWXMtRnN0elU1aktkcVFtcVd4QUpJV1FGa2VUODhCbjjSAWBBVV95cUxOaUNQdmREbVdOQVE4czlFSGVTcldQa0l2bXlRWTRmSlVOTC0zTTJIUUVlLWM2NVZJN3F6ZWpqUF95VWZpV1RzU1BhX0dQdjNfRWlodnJiRWNYOUNzVF9RZGY?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "‘나가사키에서도 등번호 2번’ 최준용, 데뷔전부터 9점 폭발…이현중 이어 일본 평정 나섰다",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wMll4WkR4VFR2Ti1CcVpVb1J6ekEzbVFEM2J4RjMyOGpfZlV5TTZ4ZHQ2ckFJS2dFZVdvV1FOWWI1eXk1bUI2ME1FQ3B3RlZsTFBBRGlTSjJ6aDcyZW05LWptek5sQ2wyTlHSAW9BVV95cUxPOC1LdmdxZzR3VHZSaDJCNVRlcG5kczBjZHE1ZVUyUjZmRWVJRmltSElMY05ybHplVF8xZ2ZtTzVxRWFEeFpZLTVVTUE1RVlaX2FaWU12SVA0VlkwQkQzUUxHcVJSdGt2TkpBOWNqWTg?oc=5",
+              "title": "“기다려줘서 너무 고맙다” 이종열 단장의 한마디, 원태인 마음을 움직였다 “마지막 미팅 참석한게 내 최고의 선택”",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mNkxPQmtQNXhndGNvQUlsTVdlZmUyOEp6TEpUZkxnREJrd1YwdmNQLUZyQVZUY1BaWjItQ2NVRWp5YUd1NTVvR2YyY0tZWFNlQXdWZ0tCMUh5MUhNbFUxcXRWZlNGSlNyYmfSAW9BVV95cUxOLWl2ZFdYeGl1RnliUFpubzdyajc3UUJha01BSlZNTGNBWUFncExuVmpWUVhVUVhELWh0T0tKNGJuLW01N2g1ZnpJd2E1NFJfUUdBOGVzZHFFTk5EeHJIUDg1Ql9ieFNaX3lUcVMyTGc?oc=5",
               "source": "머니투데이"
             },
             {
-              "title": "NBA 단장·감독이 지켜보는 앞에서…이현중, 1쿼터에만 10점 폭발→시즌 3번째 더블더블 완성",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iWmNQV0hjcXRGcmM1QU9UaTVXU2RqZGZxdnJBbkN1c21VWDcyYUE1eEpJcnJsWFdhMlFsdjBUMnNJX2ZoVm83aC1HbjZaUnhVNzV5dnJqTk5LSWFBbXhycVFraXlWOFN3dS1wTm5pVDE?oc=5",
-              "source": "점프볼"
+              "title": "“구자욱 보내고 김재환을 데려온다고?” 삼성 이종열 단장, 이 선택만큼은 피해야 합니다",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2empwM1hLRlJjRVBuMHU1QjRhV3dIOEVrRUNMVmpjOFIzcEV2TzR0RVV5amllWTlaZHQ5ZVRIOXFlN2ZFSUYtaXVodw?oc=5",
+              "source": "Daum"
+            },
+            {
+              "title": "'195억' 삼성 원태인 \"이종열 단장님과 마지막 만남서 재계약 확신\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16VlhaQk4tdFRGakNtVFRGZHFPRExfSndVaC1ndkJORk44a1dURjlRWTZqVDlxUDZ3NXk3NGh4aE9UV1llTmhRYkVGT2YzLXpmbzhINVI2TzZFcDlMajZncFBUaTNVUlJ4ZDJJ?oc=5",
+              "source": "한스경제"
             }
           ],
-          "description": "이현중이 NBA G리그에서 10점·10리바운드를 기록하며 시즌 세 번째 더블더블을 완성했다. 특히 NBA 단장과 감독이 지켜보는 가운데 1쿼터에만 10점을 폭발시키며 강렬한 인상을 남겼다. 한편 최준용은 일본 나가사키에서 데뷔전부터 9점을 올리며 이현중에 이어 한국 선수의 해외 활약 소식을 이어갔다. 오늘 처음 등장한 키워드다.",
-          "headline": "이현중, 시즌 세 번째 더블더블 달성"
+          "description": "삼성 원태인이 '195억' 재계약을 확정하며 마지막 미팅 참석이 최고의 선택이었다고 밝혀 화제다. 이종열 단장의 진심 어린 한마디가 원태인의 마음을 움직인 것으로 전해지며, 협상 비화가 주목받고 있다. 한편 삼성이 구자욱을 보낸 뒤 외부 영입 방향을 두고도 관심이 쏠리며, 이종열 단장의 선택이 연이어 화제의 중심에 서고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "원태인 '이종열 단장과 마지막 미팅이 최고의 선택'"
         },
         {
           "rank": 5,
-          "word": "대구",
+          "word": "동행",
           "count": 2,
           "articles": [
             {
-              "title": "닷새째 이어지는 '겨울 장마'…대구·경북 7곳 강수기록 새로 써",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrMk9paERteVlfVFhQV3FhMmpKTjdLa0NFNVk0ZDBXNm5DMlR0S3Y2WGFvdngwNUJyTzh1UDlWVzR3ckFleXJ1T1dpcjc3U05tMDBVUnJSdGNCX3fSAWBBVV95cUxNeW9rYkxKYVdMYzcxVEUxVEs0VmZKM3g1OGo4NDVLbnlINFBxWmZPN0FWXzRPZFczNjhNb2ltZzJTa2kxblR4TVFXd21mOXdlb1FrcmJoQlJUc1BzcWxWemc?oc=5",
-              "source": "연합뉴스"
+              "title": "'1년 만의 K리그1 복귀' 대구FC, 최성용 감독 연장 옵션→세징야 필두 外人 긍정 신호…FA 황재원 등 '지키기' 문제",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0bnRxZnN1VkRxcU1Hak9zVWhNVFpxdEdtanQ2N0k5Sk1FdnVmT24wMmtodXFGcjNLaXowTjZ3bUdWUnA3T0dTRkxaWUdlMVdZbzB4Wi1ZZzVZbHJHSHozc2o0aEhnRTF6WnhTWEJhUDFPUTdKSFFCai01ZGNrdw?oc=5",
+              "source": "스포츠조선"
             },
             {
-              "title": "대구·경북 흐리고 가끔 비·눈…아침 2도·한낮 11도",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xZ0k3X2JlMlJBeENoeU9XVWIzTG1kcTF1dkJwaXVZMzh4WlkwaE01cGlvUnBfSGRQZ2M0SDNvWUVVV0NGMHV6eHpZb2N5UnU3QmZhWDFpQnBNOWxOSkItRNIBeEFVX3lxTFBJMV9SRmUyWG5fWFRvQnBFTGRIY0FjaWVKaFR1SzFrZVdIcGh2M3pvUzFQR2RubUVPOGktRTdhNFhpbXEyRmZYOXpMSG14UkprWE1scjVDai1hd1NDTktRWFNVQTJUcUp3QUN2NG5SbHdJS2t2WXJHXw?oc=5",
-              "source": "뉴시스"
+              "title": "'K리그1 승격' 대구FC, 최성용 감독과 동행 이어간다",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hWnBZa2FfZmRGMnkxcDRGbVFrQmdBNG9xSFl2b0ZMWkJhdWpNZF96TjZ1aGE1U1lBNDJKQWJUek54Y0ltWmpUekI0Ri1sSHNhOHNoVkpn?oc=5",
+              "source": "네이트"
             },
             {
-              "title": "대구·경북 민주당 예산 확보 성과 발표…\"내년도 국비 역대 최대 확보\"",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wMkhmcXZCU1RaTFNTRUI3WDRjX19qVkdJTmFhWGdrWWJfdlVXQWg0U18zZEwyMGpSUlpic2dCWWNRQXhjcUtxY0tQS0hHQm91N0E?oc=5",
-              "source": "노컷뉴스"
+              "title": "‘첫 준PO’ 돌풍 이끈 차두리, 화성FC와 동행 이어간다",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Qb1VmTWNxODlROElSQ3JkVUM5SnJOY2h4c2E5UEx4aWM3bjM5bFZMUEdHTU5ja3hOY09VTFdUMzluc09OcVNjRUpOZE9zOHpsb2tEbw?oc=5",
+              "source": "JTBC"
             }
           ],
-          "description": "대구·경북 지역에 닷새째 비가 이어지며 7개 지점에서 강수 기록이 새로 쓰였다. 오늘도 흐리고 가끔 비와 눈이 내리는 날씨 속에 아침 기온 2도, 한낮 11도가 예보됐다. 날씨 외에도 지역 민주당이 내년도 국비를 역대 최대 규모로 확보했다는 예산 성과 발표가 나오며 대구가 여러 이슈로 주목받고 있다.",
-          "headline": "대구·경북, 닷새째 겨울 장마 지속"
+          "description": "K리그1 승격에 성공한 대구FC가 최성용 감독과 동행을 이어가기로 했고, 차두리 감독도 화성FC와 계속 함께하게 됐다. 대구FC는 감독 연장과 함께 세징야 등 외국인 선수 잔류 협상도 긍정적으로 진행 중이며, FA 황재원 등 주요 선수 지키기도 과제로 남아 있다. 차두리 감독은 화성FC를 창단 첫 준플레이오프로 이끈 돌풍의 주역으로, 내년 시즌에도 팀을 지휘하게 됐다. 오늘 처음 등장한 키워드다.",
+          "headline": "대구FC·화성FC, 사령탑과 동행 이어간다"
         }
       ]
     }
