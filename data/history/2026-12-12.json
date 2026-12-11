@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12 05:16",
+  "briefing": {
+    "text": "이재명 대통령 지지율이 취임 후 최저치인 35%로 떨어진 가운데, 한준호 대법원장 후보자에 대한 부적합 여론이 적합의 세 배에 달하며 사법 인사 논란이 정국의 최대 뇌관으로 떠올랐다.\n\n헌법재판소가 조희대 대법원장 탄핵심판 절차를 공식 개시한 데 이어, 더불어민주당 강유정 의원은 교통위반 26회 전력과 1억 원 후원금 의혹이 겹치며 국회 안팎에서 거센 비판에 직면했다.\n\n경제·보안 분야에서는 삼성 협력사를 통한 클라우드 해킹 정황이 포착됐고, 중소 금융사들이 석 달간 47건 해킹으로 60억 원을 잃은 사실도 드러났다. AI 데이터센터 스타트업 엔스케일은 자금난으로 미국 공사를 중단하고 부지 매각을 검토 중이며, 엔비디아 젠슨 황은 불륜·밀반입 논란 속에서도 'AI 칩 임대' 전략을 새로 꺼내들었다.\n\n스포츠·연예에서는 배드민턴 안세영이 왕중왕전에서 중국 왕즈이에게 0-2로 패해 57연승이 마감됐고, V리그에서는 흥국생명이 도로공사를 풀세트 끝에 제압하는 사이 현대캐피탈이 리그 선두를 지켰다. KBS 드라마 '엄마가 미쳤어요'는 시청률 10%를 조기 돌파하며 배지완·정민아의 로맨스 전개가 화제를 모으고 있다.",
+    "period": "아침",
+    "generated_at": "2026-12-12 05:16"
+  },
+  "categories": {
+    "오늘의 이슈": {
+      "summary": "이재명 지지율 최저·강유정 교통위반 논란·조희대 탄핵심판 개시·푸틴 휴전 제안 후 우크라 대공습·약수역 차량 돌진 2명 사망",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "한준호",
+          "count": 1,
+          "articles": [
+            {
+              "title": "李지지율 35% 취임 후 최저…한준호 ‘부적합’, ‘적합’의 3배 [갤럽]",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xU0hVNC1meEdub3d5Z0t4bW1FVkl2a1dmMTl6bU1NNl9DTTVYX1hvVjhoeWY1S1JYVkRzZzc0bkFfWDUzcGRNenlyWG5OLUFFalkxZi1R?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "이 대통령 지지율 최저치...한준호에 대법원장 사태까지 부담 '가중'",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05R3RLTUYxeHNjRzVBaHlPZlBkdUl4S2ZXeF9ORTg0UFM1NW02cVNtSmZTNWlNbEFpdTVzRjdiSGwtbTJTNGl1QjVSZVFjZTBkMGF2RkttQUx0aUJZUXc?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "한준호 적합 17%…이 대통령 지지율, 5%p 하락해 35%로 최저치",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14b01heUFId2dKOWVWdnREVmdpbWN5NTdqSmlLWXRaNVZsOEIwV1o0OWtidmcwOW1fb0hwcmN0SjdhNlFvQ2t6azZ2YVN3LU51d1dQSw?oc=5",
+              "source": "JTBC"
+            }
+          ],
+          "description": "갤럽 여론조사에서 한준호 대법원장 후보자에 대한 적합 의견이 17%에 그쳐 부적합(약 51%)의 3분의 1 수준에 머문 것으로 나타났다. 이재명 대통령의 지지율도 5%p 하락해 취임 후 최저치인 35%를 기록했으며, 한준호 논란과 대법원장 사태가 지지율 하락의 주요 부담 요인으로 꼽히고 있다.",
+          "headline": "한준호 대법원장 적합 17%, 부적합 3배"
+        },
+        {
+          "rank": 2,
+          "word": "강유정",
+          "count": 1,
+          "articles": [
+            {
+              "title": "\"상습 무법 운전\" 질타…강유정 \"다 내가 한 건 아니지만 송구\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoSFF2MjlNRTB3ZEdaU1dReFhydEU4Sk40LVdtQnEwd1lrSmthaGRrMDRqbmRYLUFLTjdFYWhjd21VdlA0RWk4ODhNOXpXN2NqTDBHNg?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "강유정, 교통위반 26회 …“남편이 거의 운전했다”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CV0hXZ1pLczgtdGZiYldMdE1weWdIaXdodHdla1p6VExlZVcyWDNKaFIxbktNVWNFUUJKM0FtckdXeUFCM1VaMUNTM1o3VEFwMThuaDB3?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "“강유정 ‘김어준 뉴스공장’으로 후원 1억” 지적에 “십시일반”",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IUHR1SldoSFREU2EyRXZpWjV2c3F5MGk5azF0VEJoX19aZWFDczRWVFlTdGhSWXRTSk5EY2F0VGgzekFYc01ibnVtNmY0REtHbkN5bHd0aFk2aXdrUFUwc2RSTlNtSWhCR3hDT1J3Yms?oc=5",
+              "source": "미디어오늘"
+            }
+          ],
+          "description": "더불어민주당 강유정 의원이 교통위반 26회 전력으로 국회에서 '상습 무법 운전'이라는 질타를 받았다. 강 의원은 \"대부분 남편이 운전했다\"며 송구하다고 밝혔으나, 추가로 '김어준 뉴스공장'을 통해 1억 원의 후원금을 모았다는 의혹까지 제기되며 논란이 겹쳤다.",
+          "headline": "강유정, 교통위반 26회·후원금 의혹 도마 위"
+        },
+        {
+          "rank": 3,
+          "word": "조희대",
+          "count": 1,
+          "articles": [
+            {
+              "title": "헌재, ‘2026헌나1’ 조희대 탄핵심판 개시",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1eWtaa2NEVE94MEFPazNrazhQbk5FMVFhSF95MUJ6NFluekZLMVlHVjd4Z3c1MWROMFRNRU9LQUxKa3hUcG9aTU9ZcGYwUmw1T0kyVWkwdVBramxXdXNVNWlqZlFFbTBiMXo4eWYxdmt1QQ?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "“이재명 동문을 기억한다”…李모교서도 ‘조희대 탄핵’ 시국선언",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54WHVNbzIzSndiSjF1dDlEbjFrcWNjWmY1TkZ6ZEZJUWJpQlZHOE56NWtJWjdVWlpNa0J6RnNQVFltZTRGUDFTWEczRF9ieGVxR0oySll3?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "민주 “조희대 탄핵안 역사적 사명으로 의결”…역풍 우려 기류도",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aeE9FbDZDNXVtbDY2SDR2dVdzQlhqVXJhLVAtVFdCU1Bvam1OakdQN2dpSW5rbllkcVJXZkMwS1R2X2U2SHhsckdkVVJ2S2FHMnhKVTRhdFl1RVNFX1NwMGJkR2tmT3N5M09lWXd0eWlzQUZH?oc=5",
+              "source": "한겨레"
+            }
+          ],
+          "description": "헌법재판소가 조희대 대법원장에 대한 탄핵심판(2026헌나1) 절차를 공식 개시했다. 더불어민주당은 탄핵안 의결을 '역사적 사명'이라 밝혔으나 당내에서도 역풍을 우려하는 기류가 감지되며, 이재명 대통령 모교에서도 시국선언이 나오는 등 파장이 확산되고 있다. 어제 5위에서 오늘 3위로 올랐다.",
+          "headline": "헌재, 조희대 대법원장 탄핵심판 개시"
+        },
+        {
+          "rank": 4,
+          "word": "푸틴",
+          "count": 3,
+          "articles": [
+            {
+              "title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TLU90MUNIMXVxRENaYlUxS1Y5WGNBeEREVlVxRVkxb25naVlPUFdOUmtsd3VrWGFvVDFKa01CQ2xYQl9CNVlMR3kzWTFrT3JIM210YVBTWnQ1VUHSAWBBVV95cUxOUlVBZU5OSk8xcnpjTkozX3BuUHpQRnhWUUtsOTMwUkIzMGllaHBhajlpaWd5NTlnY2s1VFdUUEppeUhXUndWR2tTUDh1SG9MSnVod1FZbnpyRjh4R0JVV2w?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "러, 푸틴 회견 직후 우크라 대공습‥버스 피격 25명 사망",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44Ukw5d1MwcTlnbThZOTl6Qlk5VlBEOG9BQ1JmeEFOX2FFeDBCSzFzWU8xNEdhTWtnRW9acUdhbkFSdzc0cXo1aC16WWx1aEJqYmlJaE94dHk3ZGpMTkp5MGRtVnZCZEFsZHBKWVRwUFZkdmVXNVHSAXZBVV95cUxNNHAzcHhaakdCN0x0MnR4VFREQkxyZWZYSEV0dG51UmtQLXhPczVEY2VVdGw4MkhMbUl5eFBScGs0dnU4UnBUOElLMWNuTVNKMmNqeGlvWlBOb0FmU2ZuODk0ODE2Q3YyVS1TQ2RWODB4di1XTHZn?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "러, 푸틴 회견 직후 대규모 공습…우크라 전역서 사상자 속출",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5ZEF6N21zLXdIcFZFcV9fcHhRUndkR3AzMHVGWDlFX3NLUE0zRG1RQTNQYkxoelk3OHpqZmQ0ZldQZl9SbGRrck94cEZLVXJ5ZDhKR2pSU3gyX2fSAWBBVV95cUxNdGtDaWJsSnVoOXJXTkpDbUh5ekJyazRNR29yc1ZLdTMtdC1rdkdhc1licHAybDhaMVk0TEFRcEpfWXNpejVvVXoxNGNxUndyeVNkZjNlcEYyZFQ2a1dBM1I?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "트럼프 미국 대통령은 푸틴 러시아 대통령이 연말연초 두 차례 휴전에 동의했다고 밝혔으며, 크렘린궁은 이를 푸틴의 제안이라고 설명했다. 그러나 푸틴의 연례 기자회견 직후 러시아는 우크라이나 전역에 대규모 공습을 감행해 버스 피격을 포함한 다수의 사상자가 발생했다. 오늘 처음 등장한 키워드다.",
+          "headline": "푸틴 휴전 동의 발표 직후 우크라 대규모 공습"
+        },
+        {
+          "rank": 5,
+          "word": "약수역",
+          "count": 1,
+          "articles": [
+            {
+              "title": "서울 약수역 사거리 승용차 돌진…50대 남성 사망",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyQTdLaFlYOXR0M3dSbk1CZmtValg5dzNfTGV2UklSdXJuT1o3Ni1lZnE0d1c1VDhLcHFvN3hnYmhkSVFCUmVEa1ZSSXFMRFdHMnNaNlZZUnZ1anRXemhrR0RxZ3NoNHM?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "약수역 사거리서 60대 몰던 차량 돌진…2명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qVWhvTmxqelg3MVVRYlR0bGN4YWdKTlF2c1lYM1c5OWpTODI0R3VWd3lxdVgwbnU3NnV1bnZqVVNDc21jQXY0emFxQ2ZhbWh0THF3YTdqTjg3N0nSAWBBVV95cUxNWTg1UFVDU2dvemJMS2ZIX3doOVBxOUFBVHRnRWJWNjA1YkRoNlFoeGtJY0plOWhNSDVJODdZcEk2NVlUMVZzTXNvclJ5SnJobENLU0pfQVpiRllJZzJPRUo?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "서울 약수역 사거리에서 60대 운전자가 몰던 승용차가 돌진해 50대 남성 등 2명이 사망하는 사고가 발생했다. 사고 경위와 원인은 현재 경찰이 조사 중이다. 오늘 처음 등장한 키워드다.",
+          "headline": "약수역 사거리 차량 돌진, 2명 사망"
+        }
+      ]
+    },
+    "경제": {
+      "summary": "삼성·금융사 해킹 피해 잇따르고, 코스피 5% 급락 · 젠슨 황 불륜 파문 속 AI칩 임대 전략 발표",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "해킹",
+          "count": 5,
+          "articles": [
+            {
+              "title": "삼성도 뚫렸나… 협력사 통해 클라우드 해킹 정황 포착",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcnVSTUszYXpwYU82eUtZeDJzYjdVZHd1bnRPZnNqUmZhODVDZ2o1MGpqUHEzbjZmVjZHanFJUUxQa0VhaW5fbE45V1lKSEpuQzFBYUtLanJVWDd2N2hta2hwSVVBbGlBQ0l3TjlnOHHSAXRBVV95cUxQcTJ5YmlqcEdSWjg5SmJpSU1mR0NmV21PRnZUdTRhRTVFWGZGRERoeEg3QjRMME5ELWNGSXhRRnM1QTdDTjYwMERRWG5CZDlVbUszMXpFaERPMUg1T1JvOHVVOU9hZnVsS2JvNUFJX0h6c0w0Vg?oc=5",
+              "source": "IT조선"
+            },
+            {
+              "title": "중소 금융사 60억 털렸다…석 달 간 ‘약한 고리’ 해킹 47건",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajM1S0h3MU5NMEd4NXM5cE9yZndMTmdjQl9Qblg4MWk3OUFwWlU1QmpxQUpscWRyQVVaY0s1dUNRbktPbDdwa0lWYUg4N0pLdmJkZThFc1FzMjVrSlBXMkxBbkZQVldkMFE0SkhMWExLT2o4NjNoZkZtX0RHQXl6ckw0ZUk5TjloeE9SQWN3?oc=5",
+              "source": "국제신문"
+            },
+            {
+              "title": "상시평가 해킹 이어 오발송까지... 금융보안원 내부 통제 도마",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yejdLZE5DNWIzaFh4dldhcmN2R2F1NC1MZmlyX3JLMXdBdG5zM0RaYTVUWjYyS0FiMklkRjkwNXBJU3lFZDF2NnNGd3BadW80NnRiaHY1NkZJN01yby1IOG1aTXp4aU9rSEJF?oc=5",
+              "source": "보안뉴스"
+            }
+          ],
+          "description": "삼성 협력사를 통한 클라우드 해킹 정황이 포착된 가운데, 중소 금융사들이 석 달간 47건의 해킹으로 60억 원을 털린 사실이 드러났다. 금융보안원마저 상시평가 해킹에 이어 내부 오발송 사고까지 겹치며 금융권 보안 통제 체계 전반이 도마에 올랐다. 대기업 협력망과 중소 금융사 등 '약한 고리'를 집중 공략하는 수법이 반복되면서 보안 인프라 강화 필요성이 커지고 있다.",
+          "headline": "삼성 협력사·금융사 잇단 해킹 피해"
+        },
+        {
+          "rank": 2,
+          "word": "데이터센터",
+          "count": 4,
+          "articles": [
+            {
+              "title": "\"자금조달 난항 엔스케일, 데이터센터 부지 매각도 검토\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55WmZtaFQ5OUpjVUo4TGFMTUdkWTR3SGdxc2ZWcXQxTWtTRWZIdGh5TDJReHNXVTNKaWtOTWdLa21CRWhKQVJCcHdVR2dzNFg1Qko3YjRJVUQ4WkXSAWBBVV95cUxOWVB1UkhuVGljSHRXcE1mdXNmZDdhMnVDeFdNNTlaUF80b2JmR0tJWG85MGUyMlhUNVFYM21uRUQ0VGtJOFR5TkZyMC14MUkwYk5fUC1YWWlOMnB2SGJsbEE?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "자금난 시달리는 엔스케일, 美데이터센터 공사 '스톱'",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85aHNXSzFIZ3N2YUpUVmFGTjhycGk1U09XYzNUWnV5bldrRXVHOGd5WUhSTmJ6YUpVeHZjVkhzdW5Nd0VEMTRsSXZSb093VmlEN3V3X053Wk95R00zU0VLdkVmeGhXeGtI0gFuQVVfeXFMT0tPbmVVc185T2I1eGl2NnlHUGlLSk1fcjBBTENCRlQ3Vi0zbTJVODRnYWdEUmg0ZEZHN19BeEhGMnk4bU91V3BvVmxXamI1REpHaUVVaExZRUhyV29mMHp3RjRERFZDZHBTT0ZKdkE?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "데이터센터 지을수록 빚더미 … AI생태계 '약한 고리' 끊어질 우려",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGZVQzNW16V1NyR1o3Wm90dzJkUHVFRUlkSlhZZk4wT0t0T1pfVklIaVVzLXZzeERuQVBraTdpZ2RTa0ZXRWZfV3gwekNHZw?oc=5",
+              "source": "매일경제"
+            }
+          ],
+          "description": "AI 데이터센터 스타트업 엔스케일이 자금 조달에 난항을 겪으며 미국 데이터센터 공사를 중단하고 부지 매각까지 검토 중인 것으로 알려졌다. AI 인프라 투자 붐 속에서도 실제 수익화까지 막대한 자본이 필요한 데이터센터 사업의 구조적 취약성이 드러난 것이다. 짓는 족족 빚이 쌓이는 구조로 인해 AI 생태계의 '약한 고리'가 끊어질 수 있다는 우려도 제기된다.",
+          "headline": "엔스케일, 자금난에 데이터센터 공사 중단"
+        },
+        {
+          "rank": 3,
+          "word": "젠슨 황",
+          "count": 4,
+          "articles": [
+            {
+              "title": "불륜 파문 젠슨 황 ‘연봉 1달러’",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94MEY4SWFueDg5bHg2Z0hzcDNNX0Z0RGhsU2ZkRFF1d0VHUlQ5Ulpva3NmbjJwelpMR1Z1S2szUEtRcXpUazFOWVR3VXpZMmtWWUEybklNV0LSAVRBVV95cUxPVTM3Z2liNlY1bmhScXJ5MmE2T3FLcGI1QlFGNDhfXzNYRFBNWTk0ZC1iMWxzSTlZd3BFM3ZhN3V4eUg1cTBIUkMwLVh5RzVNT096YTk?oc=5",
+              "source": "세계일보"
+            },
+            {
+              "title": "‘불륜·중국 밀반입’ 코너 몰린 젠슨 황 승부수… “AI 칩 안 팔고 빌려준다”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IeUw5SURrclNqMWp1V2VYYzhMdDIwemI3dlVydU1GRnlVeHhJcjBmTW96UVhTV1pFbXZFSUFZR19EbHhvb3FXck11Y01RQ3h2UWdJem93?oc=5",
+              "source": "헤럴드경제"
+            },
+            {
+              "title": "빌 게이츠 \"AI 해킹 매주 터질 것…백악관의 젠슨 황 개입 이례적\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41UldCamNqTVhiVDNWNHk5c3VKRnJlUWwtRWdZWllfczM2RnpYRDF5MlRHTWctS1VibWpqTllmVVAxSWhpUEpPSU8ybkIyRXN5NmJJNVJ2cnlvbnpuaWhCN2oyMzR4ZzJmX0NENkpWalo?oc=5",
+              "source": "연합인포맥스"
+            }
+          ],
+          "description": "불륜 논란과 중국 반도체 밀반입 의혹으로 궁지에 몰린 엔비디아 젠슨 황 CEO가 'AI 칩을 팔지 않고 빌려준다'는 새 전략을 꺼내들었다. 연봉을 1달러로 낮춘 사실도 함께 알려지며 주목을 받고 있다. 한편 빌 게이츠는 AI 해킹이 매주 터질 것이라고 경고하면서 백악관의 젠슨 황 개입이 이례적이라고 언급해 그의 행보에 대한 관심이 더욱 커지고 있다.",
+          "headline": "불륜 파문 젠슨 황, AI 칩 임대 전략 승부수"
+        },
+        {
+          "rank": 4,
+          "word": "반도체",
+          "count": 4,
+          "articles": [
+            {
+              "title": "삼성 3900억 반도체 기술유출…年5100억 노린 로펌 대표 구속기소",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOTFzTkp3THhpSERrQmwzeXhkYjJsNkRfNUJ2RDd1cXBtVWcyenh6b1lBVDVPT0l5TkRsV2wtYnkyZjJBZG9QaHNqeEhuNGEwemk5OWJfNV9VYWdDSHU5cmhoRFRYSHhicGJfYmFDWjJmWk1WN2F0VWFWTFFkcVZRbg?oc=5",
+              "source": "이데일리"
+            },
+            {
+              "title": "하나증권 \"브로드컴, 내년 AI 반도체 매출 전망 상향⋯전년 대비 116%↑\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ISVlWd2Npb0FhVjdIY2FHQlBuRktIajBKZ1ZBYTdaM2pldU0tWDh2d0hoODhJeTlsNDZ1RGUxZDQ1WFl5cFFrczlkci1mNEJZVHRMSA?oc=5",
+              "source": "이투데이"
+            },
+            {
+              "title": "움츠렸던 반도체株에 다시 훈풍…브로드컴·마이크론이 견인",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lWTlkNnFBaWRhSWljWkVKcHlEb0FoT3RWQTRqZlpuR0tsQWVnazRmSlNSMGlaRFNpWkRNR1VXcVlZMEkxY29nU1d5SUVJd0tIVGFwS0VDMlhyUnZqemtrYXc0dENZb2VKT3J5Vk1UaGNETC1qbHfSAWZBVV95cUxNLTFGNzVqR0liR0RyNGhsTEtEckkwcUwyTndrUjU2YzMwSm12LW8wWE1JNzlkOFRRZldOWmJ2U01BZ2E2UG5nSllxb0UyNVpaMzVIOHZqVFpSM1VySTQ1b19kQk9YbWc?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "삼성전자의 3900억 원대 반도체 기술을 빼돌린 혐의로 로펌 대표가 구속기소됐다. 연간 5100억 원의 수익을 노린 대규모 산업스파이 사건으로 반도체 기술 유출의 심각성이 다시 부각됐다. 반면 브로드컴의 내년 AI 반도체 매출 전망이 전년 대비 116% 상향되면서 반도체 주가에는 다시 훈풍이 불기 시작했고, 마이크론과 함께 업종 반등을 견인하고 있다.",
+          "headline": "삼성 기술유출 구속기소·브로드컴 훈풍 겹쳐"
+        },
+        {
+          "rank": 5,
+          "word": "코스피",
+          "count": 3,
+          "articles": [
+            {
+              "title": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVFZ6akN3OGpiSFZNRjMxLTRPeU5oNnI4MGF0RVkxV2NUdWJadnVwTXZSYUpLZldmdTV4LV9Bd2RmTk9ZWUJQY3dXdUZtYm85cEZVTGtFS2dJdlNzYzVGUExEZFAxUmh30gFuQVVfeXFMTUQwUkJJUGRuckM2aTZtaUZ5SEUtU0o3UFNudWVzNDdMQXFZWDRPaDVGZHZka1RFMUkwdVp1VFVJUzBnMTlSSVZrN3dLWVhkbXV5T2hPbHhwckR0eXQtdkNHZjNJeGo4U0dIaGx5eEE?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "李대통령 “코스피 5000, 임기 말에나 갈줄 알았어…이제 조정 국면”",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3QjJfQUhRN2w0Y1BEOTBGTHBSVm1XaENzRW5fZWZFU1VYcDFfQ1FyUHd5UGd0MEdLTnlfeU9DWllGb0Y5a0RSUFJ5Z18yQ1ZZ?oc=5",
+              "source": "문화일보"
+            },
+            {
+              "title": "이재명 대통령 “코스피 5000, 임기 말에나 가능할 줄…이제 조정 국면”",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15M2J0eEhDdVJ0Tjhtd19ncUVGOUdFc0F1UkdwRHI0NVB0Vm5wQzJQbmhJcG1PQTVEOGxqdTV1X2xaV0JSb2p5Y1NEbHFFMkVqY2Zlaw?oc=5",
+              "source": "JTBC"
+            }
+          ],
+          "description": "코스피가 5% 급락하며 시장에 충격을 줬고, 다음 주가 중요한 고비가 될 것이라는 전망이 나왔다. 이재명 대통령은 코스피 5000은 임기 말에나 가능할 줄 알았다며 현재 조정 국면임을 인정했다. 오늘 처음 화제 키워드로 등장한 만큼 급락 충격에 투자자들의 관심이 집중됐다.",
+          "headline": "코스피 5% 급락, 연말까지 조정 국면 예고"
+        }
+      ]
+    },
+    "연예": {
+      "summary": "KBS 드라마 '엄마가 미쳤어요' 관련 소식 · 김유정 기부 선행 · '가능한 사랑' 미국 영화상 수상",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "배지완",
+          "count": 1,
+          "articles": [
+            {
+              "title": "1905년의 거짓말과 멕시코 한인들의 독립운동",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LZzRnMU41MWpRZk1uNXg3YnFEemptUU9kcm54ZGk0MTdteEJsYnVXYkpVU3M2UDRZNTctTXRKbkFXQmJwaklUb3FVbUtEcV9fYU9rVnlHbWR1VmdfYl9KTDRWeEhWTlVrQUhV?oc=5",
+              "source": "프레시안"
+            },
+            {
+              "title": "'엄마가 미쳤어요' 배지완, 동하 현실 조언에도 정민아 향한 직진",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nVFpaXy1PTU9HVS1GblJwYllXSTlfb1JIN2J0dzMwZ2ZQakVBLTAwb0NfcERNZ1dtU2E5LWJ1RmtHeEZuOHp4WmZDQUxWWnc5MnRRWEV3dkhoTTBZak9WLXpiMEtHQUJHekpxVFV3?oc=5",
+              "source": "국제뉴스"
+            },
+            {
+              "title": "＂가능한 한 많이! 세세할수록 더 좋아＂ 정민아의 취향을 알아 오라고 시키는 배지완 [엄마가 미쳤어요] | KBS 261211 방송",
+              "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNMjBodDZJaHBpd1kyd3c3cWhPcFF2LXZGTjBZVjRGc0lXVThhRjk4eVE5cXZoNDhWeUM4MFAwSjdER0tzajRISVNNY1Y1eWxVRTZ2RHhLcVQ0ZkVvcmhvZHNEQXByUkNRam9zNHVkaUxEeGJUQzNMcGYtRk5nRXBoeFdTWUs1OUFKVkswNXBvRUtrQ25vVEpfazlaSWkta1NLT191MU90dDJPQzFaU3lDMkFqcVR3TGJ4UTJXVHNVWHNyRFoxOXhHTlRPeThHTUZseEVOUE1qVTcyY05TcHpRdGY0YjVBRVJQSjlieVQ3eDJRUnM1c20yZjZDcFpRMlNrRGdwd3dyR2FFeWVZZVlFMXEzN3JGQkpza1NZX3pWMW9NbDg2RUpsa0lfQ05QZ01MZGlua2NBZDZIWEM2dkhEYw?oc=5",
+              "source": "대한민국 대표 공영미디어 KBS"
+            }
+          ],
+          "description": "KBS 드라마 '엄마가 미쳤어요'에서 배지완이 동하의 현실 조언에도 아랑곳없이 정민아를 향해 직진하는 모습이 시청자들의 눈길을 끌고 있다. 그는 정민아의 취향을 세세하게 파악해 오라고 지시하는 등 적극적인 구애 행보를 이어가고 있다. '엄마가 미쳤어요'는 오늘 처음 등장한 키워드로, 배지완의 로맨스 전개가 화제의 중심에 섰다.",
+          "headline": "배지완, 정민아 향한 직진 행보 화제"
+        },
+        {
+          "rank": 2,
+          "word": "동하",
+          "count": 1,
+          "articles": [
+            {
+              "title": "공공운수노조 제5기 임원 ‘윤정일-배경미-송동하’ 당선",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVdzhNcFRuM3BNMW1YZ3UwRnpkNFh6RElUTElMNlVZNFhqWTlscmIzV0lWYkZ0X0QtWmg2VWkyZzlUdXpObUl4a1BINHVKRUlmOWtBZ25UbUF2Q0dTeW5WTHJzYlZEZVd4bVdnZUhR?oc=5",
+              "source": "참여와혁신"
+            },
+            {
+              "title": "＂우리 딸 점수 높더라?＂ 동하의 이야기에 귀가 솔깃해진 정민아 [엄마가 미쳤어요] | KBS 261211 방송",
+              "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOcWJTUXVRRlgtSkFVNUV6OWNOdUxrQXBxTm1Va3BCT1hqbUdCdk8tTE90OHhVS3lFOHhFblMxNnpmcmpYemdtZ3ptZE9ybE05T24wNGs1QWJSbHFqcWNZaHJ4TmZDXzdRakl6RUNHZk13Tm9KcFd5WUliQ1A3ZnIzYVoyamYzSWhLcGtLemJtS3hYX3JSSFZkSVFmamhyRTN2TV9sblRha1ZfWENQNXlSSjNnZHkyTHR3NzhGVmdodVB3ZHRNYUpveGcyemlxSVBTRWFWRURrdmVnYUk2M2xCSmxpWXliRjFXN1U4dmxZZHJiV1JMUVRFeWRwTW9ENEhabHp6TmlKQzVLV241bl8tdExYY0NoR2FmZEd2S3BnSnU0TWF6VGNucUlHTC12aHVIbnA1b3V3WXJjWW5uWUxzSg?oc=5",
+              "source": "대한민국 대표 공영미디어 KBS"
+            },
+            {
+              "title": "동하, 김희정 삼계탕 가게 찾아가...\"우리 딸 잘 부탁드려요\" [엄마가 미쳤어요]",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MRFUtaTEzVUV6NDhyRUhsMDllV3hCZWF1bnFtY2d4R29qV1Y2cXdtZjE1ZTBUdkN6V01QUnNGUlVyRkdBQ3h4dGtKQ3dsaWZwUVBVcVdabFZoRzYtbjZQaDRmb1RUQQ?oc=5",
+              "source": "싱글리스트"
+            }
+          ],
+          "description": "KBS '엄마가 미쳤어요'에서 동하가 배지완에게 현실 조언을 건네는 한편, 정민아의 엄마 김희정의 삼계탕 가게를 직접 찾아가 '딸을 잘 부탁드린다'고 말하는 장면이 화제다. 정민아가 동하의 이야기에 솔깃해하는 모습도 함께 주목받고 있다. 오늘 처음 등장한 키워드로, 드라마 속 동하의 활약이 시청자들의 관심을 모으고 있다.",
+          "headline": "동하, '엄마가 미쳤어요'서 현실 조언자로 활약"
+        },
+        {
+          "rank": 3,
+          "word": "정민아",
+          "count": 1,
+          "articles": [
+            {
+              "title": "정민아, KBS 새 일일극 '엄마가 미쳤어요' 주연 라인업 합류…9월 방송",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HZUVOQWpMS0lfMGlaNk5mOWZBQTgzbE54NzVnX2FFUmNObmw4cGhpX29QQ0RTXzZWRnJhbXk4N2pFcVNyRTg4Q0RMV1o5NGxOVktRbkIzM1JkUFBVNnc?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "‘엄마가 미쳤어요’ 배지완, 정민아 거절에도 직진…동하 황당",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuTzNuNnhBMmZDRmZodHBmTFZsX3R2dU84aUNQMENJcUttcmFaZFVCZG92SEZhd0lsRXpYVjlxRmdqWXo5T2I0aTZEVHVIOU1hbzNLazdsTmZFYzd4MlNUS2hFejR5QQ?oc=5",
+              "source": "싱글리스트"
+            },
+            {
+              "title": "벌써 시청률 10%... ‘엄마가 미쳤어요’ 정민아, 소녀시대 윤아 생각나는 사슴상 여주 [줌人]",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YX2ZQbF9FOWo2MmIyY28tYk9MUnJyQmFpX2x1R0M5MEdObE8zd1lXX1dqdmlzRWUzS1F0Rm04S0JQSkRyd09mbG9HNWc2QjRTT3RMYVF0YWxxS0k?oc=5",
+              "source": "일간스포츠"
+            }
+          ],
+          "description": "'엄마가 미쳤어요'의 여주인공 정민아가 시청률 10%를 조기에 돌파하며 드라마를 흥행 궤도에 올려놓고 있다. '소녀시대 윤아를 떠올리게 하는 사슴상 여주'라는 평가와 함께 외모와 연기력 모두 호평받는 중이다. 배지완의 거듭된 직진 구애를 거절하면서도 미묘한 감정선을 보여주는 정민아의 캐릭터가 시청자들을 사로잡고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "정민아 주연 '엄마가 미쳤어요' 시청률 10% 돌파"
+        },
+        {
+          "rank": 4,
+          "word": "김유정",
+          "count": 1,
+          "articles": [
+            {
+              "title": "27세 김유정은 타투도 안되고 일본 여행도 가면 안되나요 [Oh!쎈 이슈]",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDZTNFVUd1YtX1lncUtuV2poSmRjMWt0OTBoM2N3SmhLcmVYa1dmV1h3SGRGaFpNSktGN1hDT0p2UDlLU2lPSXA3SjNfQjhsb010U1Z5WGgyd2IySnRNbFNEVFNGMUlaNWpKa2JHUjVmbXNPZDdScUZVXzg2YWtjNXVnVWlKaVE4aE42V1FfTQ?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "김유정 '내 기부를 알리지 마라'…독립운동 후손에 조용히 1억 선행, 왜?",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IaGJFZnZwTEtfVmxSbDloMzU5V2VYc1NQaGRrOUg3RkozcXdkLVIwMlV0UWxRMmlCQmFKaFBlbnV6YWZpWF91RmVJc0F6UFNkdkRHS2FPRnBhSnpRbmNJQ0lXb29XMkJxQzFjZ3hUeEp2MXfSAXhBVV95cUxNNXZaVFhZLW85M3duWk8zRElRcEFYc013UndZdGxaQXliNzVMQ2p1akZIUXdDTVg4NzMwOFEwallQOFBCV1FoTnNHbC1Pd2JpNWp6cHM1c2JieTQ5dlZUVUxVZXdaV2pzTjczakx2MGJwMWZMMXdzcC0?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "'100일의 거짓말' 김유정, 일본 여행 근황 공개… 드라마 종영 후 근황 눈길",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rTUN6OUtHMVZQNDNYNTJEWi1mTk5tNzRxZXBoTW9JV1NTUmxGZ3pfMHlrT2I4T0U4WHo2OGtpellaT2UwTUd0TGE0U3hNVUhUYmdHcGU3VnFKRWl5aTdvc2wtWnNEMU0x?oc=5",
+              "source": "금강일보"
+            }
+          ],
+          "description": "배우 김유정이 독립운동 후손에게 1억 원을 조용히 기부한 선행이 뒤늦게 알려지며 화제를 모으고 있다. 드라마 '100일의 거짓말' 종영 후 일본 여행 근황을 공개하기도 한 그는, 타투 금지·일부 행선지 제한 등 27세 배우로서 감내해야 하는 상황들도 함께 조명되고 있다. 선행과 근황이 동시에 주목받으며 김유정에 대한 관심이 높아지고 있다.",
+          "headline": "김유정, 독립운동 후손에 1억 조용한 선행"
+        },
+        {
+          "rank": 5,
+          "word": "가능한 사랑",
+          "count": 1,
+          "articles": [
+            {
+              "title": "'가능한 사랑', 美시카고영화비평가협회 외국어 작품상 수상",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pQlFLb2dzQWtmOERIWHZDLWVaaWdEd3BUdXBNZXIxVmFPR0JqaW5nRHNkUjgwQ3FSUG9wcmxOOGJjMWRSaFlWaC1YTXRvQW1QUGJqZDBkd3BpTTTSAWBBVV95cUxPbXJKel9iTXcycWlxMExkdHprb3dWOERkRnhWVmpQUnZMcGhuWXJxWmVVRmVwdE1xMXVQcDg0Wk1DTDFTYTcyLUVXbU5mb1lMVThUT1JvZTdUTjd1MmtUOVI?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "이창동 골든글로브, 전도연 한국 최초 여우주연상 후보&송강호·이민호, 영화 캐스팅 확정& 사전 예매 80만장 돌파",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RQlJfTXZrTFdmMlhkMHc1anJoV29oUzRRQXVFSXRmRzg4WDdmaVhlRUNTWjNnZTdpcl96cjd2OHRqbkRyNmxYWWdNSVNMTkRCQVgzczNn?oc=5",
+              "source": "씨네21"
+            },
+            {
+              "title": "’가능한 사랑’ 극장에 먼저 푼 넷플릭스…달라진 OTT 생존 전략",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1saTRFM1R6TlFaTlMxTEdJTGE0VGZaZm1aT2xyX1pYX2tydmI3Y1pBQVBuM2FnY2JnY0RQeDUzN1VrenZkRTlNSUdKY3BFWUx6dGp3QzBZNUc3Y1dKdW5qZ1FPOWhtR28?oc=5",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "description": "한국 영화 '가능한 사랑'이 미국 시카고영화비평가협회 외국어 작품상을 수상하며 국제 무대에서 존재감을 드러냈다. 전도연이 골든글로브 여우주연상 후보에 한국 배우 최초로 이름을 올린 데 이어, 사전 예매 80만 장 돌파와 송강호·이민호 캐스팅 확정 소식도 잇따라 전해졌다. 넷플릭스가 이례적으로 극장 상영을 먼저 택한 배급 전략도 주목받으며, OTT 업계의 변화된 생존 전략으로 해석되고 있다.",
+          "headline": "'가능한 사랑', 美시카고영화비평가협회 외국어 작품상 수상"
+        }
+      ]
+    },
+    "스포츠": {
+      "summary": "안세영이 왕중왕전에서 왕즈이에 패해 연승이 마감됐고, 배구에서는 현대캐피탈·흥국생명이 승리했다.",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "왕중왕전",
+          "count": 2,
+          "articles": [
+            {
+              "title": "안세영, '왕중왕전'서 왕즈이에 0-2 충격패…57연승 마감(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMRU5uU2hJOTE1eFoxSjFOelFSOEFFd0ItOVZxeVpTVlRrMEZXNGlSaXJEZmJDbEpKeEthU000S0JOcWVobmtnS2ZSSVBEQ1pqTXlfWXRiYlFja0HSAWBBVV95cUxQcmVEV0ctSTVsSktqVTVSN0c1T1M5eUd3R2lqNkpXTk5wODVrT1c1MFdOUl84Ukh4ZmtqWWVSNk1jS0JSV1FTVGZpOFplX0lSTmRDdVlxZWI5Q2hrQjNERUw?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "이소희-백하나, 인도네시아 조에 역전패에도 배드민턴 여자복식 왕중왕전 4강 진출",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzaXl4clR3NDJZUDVLTi04bjVPNEt2cTBDekFKM0dHVE5aeWhYeUIyUVhZRkNlTEpNRFRmVTM3bndYMUY2S0JJQmdZaHkxcld6N2FVUkZoYjRWZnFI?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "배드민턴 안세영, 왕중왕전 조별리그 탈락 '충격'…최다승 신기록 무산",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KN1JZQTNkcXNpeHBsWmQ0dUhXVHZfS0dvejd5dks0MmJQUEFhOFJ2QjQ1c0RobnZVanZYWU92Ui1JOEtCS0RSV3c5VW55WEI5MUFSeGpxTXQzOS1kamRmTdIBeEFVX3lxTE84dFRwMktFemR2U0JoSWR5NWdDWGsyb0xCdkU1YmNWblhMdVpTWTdvckJWNnQ5OWtkTzBpSHltVTBhYkZVOV9ycElUWFo0RXQyVTlHdWdEZk1yR21ZVTdXMWN3Sk5yb0lPV0V4YUl2TnphYkRUVHZRdw?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "배드민턴 안세영이 왕중왕전(BWF 월드투어 파이널스) 조별리그에서 중국의 왕즈이에게 0-2로 패하며 57연승이 마감됐다. 시즌 12번째 우승 도전도 무산됐고, 최다승 신기록 경신 역시 불발에 그쳤다. 한편 여자복식의 이소희·백하나 조는 인도네시아에 역전패를 당하고도 4강 진출에 성공했다. 왕중왕전은 오늘 처음 화제 키워드로 등장했다.",
+          "headline": "안세영, 왕중왕전서 57연승 끊겼다"
+        },
+        {
+          "rank": 2,
+          "word": "흥국생명",
+          "count": 2,
+          "articles": [
+            {
+              "title": "현대캐피탈, KB손보 꺾고 선두 유지…흥국생명은 진땀승",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zbHc2eUxNYkZ6ay1zemJrWWgtdE5OZ3lwTVZJQzlMc3BXYjhERml4ckhSRVltU0lyMnVFcEZQb3ZNdGt1UWd1LVZhTGZvNHNUekJqYVZ1bFc0TEHSAWBBVV95cUxPOEtobVJWd2VlbDlkVWNwdF95aHVuV2FyWG9EU3NJU3VtQlVSMGxiVWZwUTlnNVhSU21TZEJaZFBCQ3FmbEh3YkpXakF3c2J3ZHNPclhWU3ZGYVVUWUVmaDg?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "흥국생명, 풀세트 끝 도로공사 제압…현대캐피탈 선두 질주",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVb1RQMlJXWFlFVUhVXzNEU1FFY3ZqZjZoNkxaWFNxbTlydFZIT1EwNm9JWW1rd0xzVTAzV0l0U1h6TkNUS2FDX3g5Tlg4T3dpT0N3SEFDTkNHMTRsVmpqYkRESWJ1UEFGYmRZYUFjenlCUEdt0gFmQVVfeXFMTmtCcm40NE50eWdyRW1EUXl0Z2U3Tmplc2prUDM2Qi1lR0NGbWtKU3FRNEp4MWNCYW9COS1ST1NjcFIwUVpka1RjenZWMlJyUTNRbGhvVWRQcGlxNFNMWnRIRmhVSWl3?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "'킨델란 미들 기용' 흥국생명 요시하라 감독 \"후위에서도 활용할 수 있다\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsZ1RUaVRHVjBQUUdIUzVkNmFMc2NQRzNtRllSaVIzSFBvV3J2dmZreDZTN1VGX1lNZG0xYXBGTk52bkd1UFhGSkROMGk5ajhQaGdreWQxa3hSVjU4?oc=5",
+              "source": "뉴스핌"
+            }
+          ],
+          "description": "흥국생명이 도로공사를 풀세트 접전 끝에 꺾으며 승점을 추가했다. 요시하라 감독은 외국인 선수 킨델란을 미들 블로커로 기용하는 실험적 운용을 이어가며 후위 활용 가능성도 열어뒀다. 같은 날 현대캐피탈은 KB손보를 제치고 리그 선두를 유지해, V리그 상위권 경쟁이 치열하게 전개되고 있다.",
+          "headline": "흥국생명, 도로공사 풀세트 끝 제압"
+        },
+        {
+          "rank": 3,
+          "word": "삼성",
+          "count": 2,
+          "articles": [
+            {
+              "title": "삼성도 뚫렸나… 협력사 통해 클라우드 해킹 정황 포착",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcnVSTUszYXpwYU82eUtZeDJzYjdVZHd1bnRPZnNqUmZhODVDZ2o1MGpqUHEzbjZmVjZHanFJUUxQa0VhaW5fbE45V1lKSEpuQzFBYUtLanJVWDd2N2hta2hwSVVBbGlBQ0l3TjlnOHHSAXRBVV95cUxQcTJ5YmlqcEdSWjg5SmJpSU1mR0NmV21PRnZUdTRhRTVFWGZGRERoeEg3QjRMME5ELWNGSXhRRnM1QTdDTjYwMERRWG5CZDlVbUszMXpFaERPMUg1T1JvOHVVOU9hZnVsS2JvNUFJX0h6c0w0Vg?oc=5",
+              "source": "IT조선"
+            },
+            {
+              "title": "'삼성 로봇 공개도 안 했는데'…벌써 주가 들썩이는 회사들 [종목+]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Tk9VVHpyZEhmQ01WcVlqbDg1YUtPbC1TM3czUGlkV2lGVVQwNGQwT1VBa0k5RmZjRnRYaDd5SndGdlFoYU9SaW4yY2RXM1pJdFp6cGQxM1RGdw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "삼성 3900억 투자한 기술 빼돌려 SK하이닉스 납품 시도…반도체업계 '술렁'",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Tbm9WVEFOWUdYckFjVUE5TjMzaVl1WGgzaktDRlRmd2VDMUxwdjZvaVhiOEZiWkV5b2w4YVNOTFVVU1JpTTVFcDlKYw?oc=5",
+              "source": "아이뉴스24"
+            }
+          ],
+          "description": "삼성 협력사를 통한 클라우드 해킹 정황이 포착돼 보안 우려가 커지고 있다. 또한 삼성이 3900억 원을 투자한 반도체 기술을 빼돌려 SK하이닉스에 납품하려 한 사건이 드러나 업계가 술렁이고 있다. 한편 아직 공개되지 않은 삼성 로봇 관련 소식에 관련 종목 주가가 들썩이는 모습도 포착됐다.",
+          "headline": "삼성, 협력사 통해 클라우드 해킹 정황"
+        },
+        {
+          "rank": 4,
+          "word": "창기",
+          "count": 2,
+          "articles": [
+            {
+              "title": "‘창기 트윈스’의 마지막 작별 인사…홍창기 품은 KIA, 중견수로는 안쓴다? 이제는 김호령 잡기",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SLUttbGN2OEIwbF8xTmN2YjRMckRURGxJQVh4MGJaRE1fZkU0X1BtbjgyRDBqd3lGY0xucF9ROE9oSE1BaXpfMFJnbTJWUUpyR0tKTw?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "'창기 트윈스'의 마지막 작별 인사...홍창기 품은 KIA, 중견수로는 안쓴다? 이제는 김호령 잡기",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UUU1MUnJOakFzbmYzZFB4NXZZazdzQXBmc2lwcnVqVC1KN1dMa1o0WnVKQk12d0UzLWx4UE5QUURkMGFibENXQWQxSEhSZnBrY1E?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "“(김)호령이 다음주에 온다” KIA의 마지막 퍼즐은 호령존…혹시 놓쳐도 홍창기 중견수 기용은 NO",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RZ3FTbWNsWVZWYkVxam5IaldhWkRzSUxKc1ZUaUlTa3lfckUwX2cwQ211d01HQl8zMGZCRG0yMF82X3pua3dSUTEzWktnM21BUldsWTZKT2xVaHhFZmlBTA?oc=5",
+              "source": "마이데일리"
+            }
+          ],
+          "description": "홍창기가 KIA 타이거즈로 이적했지만, 구단이 중견수 자리에 그를 기용하지 않을 가능성이 거론되고 있다. KIA는 김호령 영입을 마무리 단계에서 추진 중이며, 김호령이 중견수로 낙점될 경우 홍창기는 다른 포지션에서 활용될 전망이다. '창기 트윈스'라 불린 LG 시절 조합의 마지막 작별 인사와 함께, KIA의 외야 퍼즐이 어떻게 맞춰질지 관심이 쏠린다.",
+          "headline": "홍창기, KIA 이적 후 중견수 기용 불투명"
+        },
+        {
+          "rank": 5,
+          "word": "안세영",
+          "count": 1,
+          "articles": [
+            {
+              "title": "안세영, 中 왕즈이에 0대2 충격패…58연승 무산·시즌 12승 신기록도 불발",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMU9id0Yzb0ZxTzRQV2NaZFlLOGUzMVNMaHZxcjF0TlQ1N0tzT0pCd1JpNUU2SV94MXJDWVpQWnZ5NWtwdVdmTTl4X1I5MTlxekt4dFlGdXBCN2F2Ui1yMS1sV0MyNjNrbWFuVko1T1hPY1pqNllRSmdtM2UyTUh2RnFVdV9ZYWdyTXhmZklrc3RESnlVSG9ZS0NHWEJaUQ?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "안세영, 왕중왕전 충격 탈락…시즌 12번째 우승 불발",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GbThqczEwb2trYWpvekZESmRWNWU2eEVieExmMTd5X1QxQUdCYWpwMU4xUzFvQzlwdXdaUUJxaldsY2NCQWxFUFhrRUFwdlo2R3o0OU5ZRlF2Q25XejMyQnVEb1FUQ2s?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "배드민턴: 안세영, 왕즈이에 패하며 준결승 진출 실패로 12번째 우승 무산 – 월드투어 파이널스 2026 준결승 대진",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDdfV0c2Ykx5ZWwzbG1wSHEzM2ppNVJyWHQ5aDBOd0o2S0pnT1FLYWxYY29fcmNVM1NEWFRJaU1VSTROTWVwQ3FUeVBrNnFHbnpCSjh5aVRKRVA4elJLdldjQVVQdE9EZlh1ZnpBQjBwaEowMV9lMDY0dkd2MkNIdGFSZFhhN3JDd19NeVZCNzkyUlUwMzJram92aXlQRWRHYTExdEdPVUdhTW55cW9ReFMxNTNucnZwS1ptdw?oc=5",
+              "source": "Olympic Channel"
+            }
+          ],
+          "description": "안세영이 왕중왕전 조별리그에서 중국의 왕즈이에게 0-2로 완패하며 57연승이 종료됐다. 시즌 12번째 우승과 최다승 신기록 모두 이번 대회에서 이루지 못했다. 국내 최정상 배드민턴 선수로서 올 시즌 압도적인 성과를 이어왔던 안세영이 연승 행진을 멈춘 만큼, 다음 대회에서의 재기 여부에 이목이 집중된다.",
+          "headline": "안세영, 왕즈이에 패배·57연승 마감"
+        }
+      ]
+    }
+  }
+}
