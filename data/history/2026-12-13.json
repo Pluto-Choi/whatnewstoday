@@ -1,509 +1,507 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13 05:16",
+  "updated_at": "2026-12-13 17:27",
   "briefing": {
-    "text": "트럼프 중재로 러시아와 우크라이나가 성탄절·새해를 전후한 임시휴전에 합의하고 3,404명 규모의 포로 교환을 준비 중이지만, 푸틴 회견 직후 러시아의 대공습이 이어지며 합의의 실효성에 의구심이 제기되고 있다.\n\n연예계에서는 걸그룹 출신 지예은이 위댐보이즈 바타와 비공개 결혼식을 올렸고, KBS 드라마 '사랑이 온다'에서 안희연의 오열 열연이 시청자 반응을 이끌며 함께 화제가 됐다.\n\n스포츠에서는 삼성 라이온즈의 프랜차이즈 스타 구자욱이 308억 원에 SSG 랜더스로 이적해 삼성 팬들 사이에 아쉬움이 번지고 있으며, 넷플릭스는 5조 3,100억 원을 들여 미국 내 월드컵 독점 중계권을 따내 접근성 논란을 불렀다.\n\n기술·경제 분야에서는 AI 기업 앤트로픽이 AI 파국 위험 등급을 '낮음'에서 '불확실'로 상향하며 경고음을 울렸고, 양자컴퓨터 위협이 커지는 가운데 한국의 양자내성암호 지원 수준이 세계 최하위라는 지적도 나왔다.",
-    "period": "아침",
-    "generated_at": "2026-12-13 05:16"
+    "text": "트럼프 대통령과 푸틴 대통령이 한시 휴전과 포로 교환에 합의했으나, 젤렌스키 우크라이나 대통령을 배제한 채 이뤄진 협상이라는 점에서 국제사회의 논란이 일고 있다.\n\n국내에서는 광주 아파트에서 50대 남성이 여성 3명에게 흉기를 휘둘러 2명이 숨지고 1명이 중상을 입는 사건이 발생했으며, 같은 날 감사를 받던 공무원이 저수지에서 숨진 채 발견되는 사건도 잇따랐다.\n\n경제 분야에서는 삼성전자의 반도체 핵심 기술을 빼돌려 피해액만 3900억 원에 달하는 산업스파이 사건이 충격을 주는 가운데, SK하이닉스는 GSA 어워즈에서 2년 연속 수상하며 대조적인 흐름을 보였다. 삼성전자는 AI 반도체 설계 기업 리벨리온에 대한 지분 투자 검토 소식도 전해졌다.\n\n연예·스포츠에서는 방송인 지예은과 바타가 오늘 결혼식을 올려 화제를 모은 가운데, 손흥민은 토트넘 경기에서 멀티골을 터뜨리고 10년 동료 요리스에게 작별 인사를 전해 팬들의 감성을 자극했다.",
+    "period": "저녁",
+    "generated_at": "2026-12-13 17:27"
   },
   "categories": {
     "오늘의 이슈": {
-      "summary": "트럼프-푸틴, 연말연초 한시 휴전 및 포로 교환 합의 · 남부·동해안 눈비 예보",
+      "summary": "트럼프, 푸틴 G20 화상 참석·공세 중단 시사 · 광주 아파트 흉기 난동 2명 사망 · 세르비아 폭발물 공장 대폭발 사보타주 의심",
       "keywords": [
         {
           "rank": 1,
           "word": "트럼프",
-          "count": 3,
+          "count": 4,
           "articles": [
             {
-              "title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TLU90MUNIMXVxRENaYlUxS1Y5WGNBeEREVlVxRVkxb25naVlPUFdOUmtsd3VrWGFvVDFKa01CQ2xYQl9CNVlMR3kzWTFrT3JIM210YVBTWnQ1VUHSAWBBVV95cUxOUlVBZU5OSk8xcnpjTkozX3BuUHpQRnhWUUtsOTMwUkIzMGllaHBhajlpaWd5NTlnY2s1VFdUUEppeUhXUndWR2tTUDh1SG9MSnVod1FZbnpyRjh4R0JVV2w?oc=5",
+              "title": "트럼프 \"푸틴, G20 정상회의에 화상으로 참석\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Valg4Y2N0b2RVMUJoMXdDd3E3emhDZ1J4Z2loZGlpX09jOVBHRUQ0bFJZYllKSUhaV2xTWHpuNXNnSDdHS0ZZNUtEbVJSeTYwR3VORlBHOGV0cXM?oc=5",
               "source": "연합뉴스"
+            },
+            {
+              "title": "트럼프 “푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다”",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MQldFXzNycVJiZlBRMk4wNm1VVUV2cU5icmFNamZiUmtaeExlanVTaGt3RERnZ0M3UHh3cm9EQXhMWEpmU1RnbFB3SmpYX1ZYcy1NeFF5WWZyWUpOZ2ZBZ25mb2tqQQ?oc=5",
+              "source": "KBS 뉴스"
             },
             {
               "title": "젤렌스키 빼놓고…트럼프-푸틴, 한시 휴전 및 포로 교환 합의",
               "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nbjF2M3Y1Nm1vRWs2cGxFc2hQdHBFN1o3NFFGS0tRMkpjWkFVVlVhamZ5bnRNMEVNRzJMRGNJbEJZSUlncVMzWlF5azMxLXg4QjJuZ1ZhX3VKcHQ3X1JJQWh3T0NfRFl6alBZQjJLcjhaMEHSAWZBVV95cUxPTm5LTDRYdThxQkRXbUpfSG5KVDQzNkxiNXdiNGtMd0I4WG9Ma3B6UG5JNnJaM3BNRmR2QmJBRjYzVDRweENiTnNDRThMU1c3cGE5c3dGQW9GUm9GaGRhOVNGcVlueWc?oc=5",
               "source": "동아일보"
-            },
-            {
-              "title": "'트럼프 중재' 러·우크라 임시휴전 합의…러 \"푸틴이 먼저 제안\"",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPdWpaWFYza3hGOWk5bUttUWxLTFhLY0xyRkljNGdsTXFKd0g3MUJGblJkYVNZQVJzQWVzTDM2Umt2YTRxYjV3Y2ZUazJSUGNxZi1vaGhTa3VrQTJ1QnVkYlpfbFFtMFZv0gFuQVVfeXFMTXdsaHdGUXRmTGFob3pCcFM5YTB2am1jcXBkU3hoQmh6QXpRWWg3MHJ1Wm1PdGthb1pGV3VSNFRDakhLbXZ1UDNoNzFyTTFZTFE4QkVtNjB6Zk8teEQ0VHZrVV9MX1dOWFZzQTE1a3c?oc=5",
-              "source": "머니투데이"
             }
           ],
-          "description": "트럼프 전 대통령의 중재로 러시아와 우크라이나가 연말연초 임시휴전에 합의했다. 트럼프는 푸틴이 두 차례 휴전에 동의했다고 밝혔고, 크렘린궁은 푸틴이 먼저 제안한 것이라고 맞섰다. 젤렌스키는 성탄절·새해 휴전안을 지지하며 3,404명 포로 교환을 준비 중이라고 밝혔다. 한편 트럼프는 1월 만료 예정인 미·중 무역 휴전 연장도 추진하고 있어, 대외 협상 전선에서 동시다발적으로 움직이고 있다.",
-          "headline": "트럼프 중재, 러·우크라 임시휴전 합의"
+          "description": "트럼프 미국 대통령과 푸틴 러시아 대통령이 한시 휴전 및 포로 교환에 합의했다. 트럼프는 푸틴이 공세를 중단할 것이라고 밝히며 젤렌스키와의 통화 분위기도 좋았다고 전했다. 다만 이번 합의는 젤렌스키 우크라이나 대통령을 배제한 채 이뤄져 논란이 일고 있다. 트럼프는 푸틴이 G20 정상회의에 화상으로 참석할 것이라고도 언급했다.",
+          "headline": "트럼프-푸틴, 휴전·포로 교환 합의"
         },
         {
           "rank": 2,
-          "word": "남부",
+          "word": "촉구",
           "count": 2,
           "articles": [
             {
-              "title": "남부·동해안 눈비…밤부터 강원 산지 ‘30cm’ 대설",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WV0oyVEpZZXdzNkxnY3otQV9yUjNlOTl0MmVRclozNW56TEQzeVQybmQ5ZVRrZXJTSmhoczVJYXBKcTlBemJEUkJ2Z3NQcnVweHhxdTd6RUl3RUU?oc=5",
-              "source": "KBS 뉴스"
+              "title": "피살된 요리사 량제차이 유족, 연대 촉구...미국 전역서 추모 집회",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lYllhWUFicW9KSk8xUXgyYVpNNjQ3UjhIRkRNbUxSTGdUS1F6YjdyaXRQOGFicC1SN2ZXS1FxeHRDWDZMSUhVWnJiVnF6VWNzbnlzaXA2cUgtVWF3SkHSAWNBVV95cUxQYmJ0N2cxQldPaXROWmJTUlBDQXo3RVl5RVRnS29DbDMzdW5GR2NOYVdyanQyMWV1UnN4NmxsQ21ldkY0T2o1Y1F5Zi15LS1YSjF4UWFZVVRtRUlRLUNKajJKMjQ?oc=5",
+              "source": "BBC"
             },
             {
-              "title": "내일 남부·동해안 눈비...다음 주 영상권",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0U1d1YkNMcWRiM2VYM0s5b1ljV2JKSGdDdzhwRWU5ZGxlS1owZzBmSVZvRnFodXNZSHJsMUxLMHVvRTVoczQ4NHd1b1JycTdpMnAtOHBhUW0yd2gwd0E?oc=5",
-              "source": "YTN"
+              "title": "뉴욕서 피습 사망한 중국인 추모 집회, 세계 곳곳서 열려-Xinhua",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11QnlnaHFpRVJwV3d0d0dUNVJZWWhyQU1DemhWc1J2NGU2RUdvOFpEcTVmZDd3bnBid3Zza19JS09mYTlkdlpaSEl4cG5mcXU4cU9BVnpiZ0FwVlZUV3RHYmdpSWlabmlnTjkyTEtzMl9zSUZWR1E?oc=5",
+              "source": "신화망"
             },
             {
-              "title": "아침 전국 영하권 추위…남부·동해안 눈비[오늘날씨]",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QMElpVW8yQy1rUDE4dGp5YTR1OThkUkxTSndsYUNHVFZKMm5HOGlZUmExYjVoUTVwVHBuZktnekc1QTJiTW5YNHNuZXNPeTZjaDhBckVKLWp3T1dHRVFFadIBeEFVX3lxTFA2Rm80WV82NmVLMThXeDl2UFFJSHJ6X2tocVNETDVQY2JEUXJLbm1xVzNMcHhoTnF5c3hoYzFOWDZiclM2TjBwQmdKRkxMTmV5ZjVJS01Nc3F3UktPRE9LVGU2eTdWRUp1YmFGZGhnY2ZtNjM2dTRJMw?oc=5",
-              "source": "뉴시스"
+              "title": "미·캐나다 84개 도시서 피살 중국계 요리사 추모…트럼프, 소년범 처벌 강화 촉구",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9teXpUWXp2aFhneWN6RVp5NG5fOXR0WEp1ZDhZV1NuN0tTSGZtOTRVVExsVEFlbkZNb1N1SjFyRUgxWlcwaWN0WENwd3g3alNDWGJadU1reHJKYTJNbGJjU3dzZU55cG8xMFNlZ2J3?oc=5",
+              "source": "아시아투데이"
             }
           ],
-          "description": "오늘 남부 지방과 동해안에 눈비가 내리고, 밤부터는 강원 산지에 최대 30cm의 대설이 예보됐다. 아침 기온은 전국적으로 영하권을 기록하며 한파가 이어지고 있다. 다음 주에는 기온이 영상권으로 오를 전망이다.",
-          "headline": "남부·동해안 눈비, 강원 산지 대설 예보"
+          "description": "미국과 캐나다 등 세계 84개 도시에서 피살된 중국계 요리사 량제차이를 추모하는 집회가 열렸다. 유족은 연대를 촉구했으며 뉴욕을 비롯한 미국 전역과 해외에서 추모 행렬이 이어졌다. 트럼프 대통령은 이 사건을 계기로 소년범 처벌 강화를 촉구했다. 오늘 처음 등장한 키워드다.",
+          "headline": "피살 중국계 요리사 추모, 세계 84개 도시로 확산"
         },
         {
           "rank": 3,
-          "word": "휴전",
+          "word": "광주",
           "count": 2,
           "articles": [
             {
-              "title": "푸틴 회견 직후 우크라 대공습…트럼프 “푸틴, 연말 연초 휴전 동의”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UYk12NlBPZjBPemZLQk84VE95UkdpYjFQZm5SLUFHYjBaQ1JwZWY3U1p0WkJha0pZWmZ0djJMeWtJaFRSRE80UlJwSnVRRG9mNTUwb0JNdjNtM2c?oc=5",
-              "source": "KBS 뉴스"
+              "title": "전남광주통합특별시, 어린이와 함께 안전문화 확산 다짐",
+              "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBjVHpBeDFGS2ZEQ0kzSnJaOW9rWTlmbmVHdjVmd3Y2U04wZWI0emdvTlpCMzBmNTc5MFBWcXdORGl5c3VW?oc=5",
+              "source": "일등방송"
             },
             {
-              "title": "트럼프, 미·중 1월 10일 만료 예정 ‘무역 휴전 연장’",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6QThQOHZPU20tdnZBbV9JWlpxMFJPQTh3SGhOWFNfTWNUcVFZUDZSbFFkem5yYlBQYng0TVp6TUgyOXRKM1huQk5iQ25HWmxROTZsd2NReFktY0FpQ1RGS08zWVZkdU9WRXplR0F3?oc=5",
-              "source": "뉴스타운"
+              "title": "전남광주시-서구-광산구",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxZWt0MGhSbnJvNFdBOXFBLUxfbUFmSkc1aGpTNWZfbF9fSS16OHhQYXZ1cVlJRm9fR3NkR3ZLNXpMLUlWVlk5cjEzNFBuQ1Fla0owMVJqQVZjbHVERExPWXlJTQ?oc=5",
+              "source": "에너지경제신문"
             },
             {
-              "title": "젤렌스키, 트럼프 ‘제안 성탄절·새해 휴전’ 지지…3404명 포로 교환 준비",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlcDhsSlRvV3VtZ2hvNG9mbGZNOVR3Zk5XUzliY0xrUTMyV3VsSWxkdXg0YlNaUUJoNFpkOE1Ra1M2R3d1TzdtVUxCOE1SalcxMnJ4T1BDbEVqdw?oc=5",
-              "source": "경향신문"
+              "title": "전남광주서 50대 男, 여성 3명에 칼부림…2명 사망, 1명 중상",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YXzV2bzEzelZVWW1obUN5VGVjVlFBcmkzbHc2NDRSNWxuek1mVGRRQjlSS2NjOTkxeHRuT3hZWl9FaF9heS03Y2xVeDFPUVd2RTlFYTlDRG5nOHhKd3hR?oc=5",
+              "source": "뉴스1"
             }
           ],
-          "description": "트럼프 중재로 러시아와 우크라이나가 성탄절·새해를 전후한 임시휴전에 합의하고, 3,404명 규모의 포로 교환도 준비 중이다. 그러나 푸틴 회견 직후 러시아가 우크라이나를 대공습해 합의의 실효성에 의구심도 나온다. 한편 트럼프는 미·중 무역 휴전 연장도 함께 추진하며 휴전 외교에 적극적으로 나서고 있다. 어제 5위에서 오늘 3위로 올라섰다.",
-          "headline": "러·우크라 연말연초 휴전 합의, 포로 교환도"
+          "description": "광주 아파트에서 50대 남성이 여성 3명에게 흉기를 휘둘러 2명이 숨지고 1명이 중상을 입었다. 같은 날 광주에서는 감사를 받던 공무원이 저수지에서 숨진 채 발견되는 사건도 잇따라 발생했다. 오늘 처음 등장한 키워드다.",
+          "headline": "광주 아파트서 50대 칼부림, 여성 2명 사망"
         },
         {
           "rank": 4,
-          "word": "남성",
+          "word": "사망",
           "count": 2,
           "articles": [
             {
-              "title": "가평 금은방서 3천만 원어치 귀금속 훔친 50대 남성 검거‥경찰 \"여죄 조사 중\"",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrRlIyejNuUUxQU09QUldsa3ZXZjR3TDJfLVBIV3JKRGxBNE9RejdTajFSWjVuVlFmRjcwd1BuSHV3dVdBTkJUMk9aczV0NXMtaDVWSWVSaGhLMkxjSUlNX3E4aHNSWkNyM0ZWZFNuOGpuc1ZTOC03atIBeEFVX3lxTE5LYTRoYlFpVDV6ZVpxMDJkV0ZtVVl1a2pERllGazlIVjJ6YzVmdUkwMWlsVDBkai05VjlzdElSczVULU1DejllNG9PU0d0WFZnOGp1UWZiREtDc3hyNTMzd0F2S1kxbk5lUXRfNElDMThtMVFUQmh3cg?oc=5",
-              "source": "MBC 뉴스"
+              "title": "전남광주 아파트서 흉기 난동…여성 2명 사망",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2RFJCeW5UVmlsU2FWNTRNQk1YUFVLUUxRdEhIeW1yQ0RCTVQwQmUyQTBoeU5iOEtfOXVkVHBkaG9RSHl2S0dzazNNUDdpeEdQV3BzVUtzenFSQm9LZmR0VU90RE0xcU1OWlE?oc=5",
+              "source": "광주드림"
             },
             {
-              "title": "파타야 콘도서 한국인 여성 시신 발견…태국 경찰, 한국인 남성 체포",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT014aDRhRHJoOTJuNV8xd1h4cFZxTXJNZ2tnMkVYUTA1ZWZKdjNkbEtmNmhCT3dqZ0QtZ2ZqWTVVcXhNcXVBbUd2bVdxX1BfTmRwVXRqM2I4TjdXRlpUOWVQQm1DNFJNODNHUzNSLUFhTm1CVTBkWFRVWF9CWE4yMVV6eWlRenF6RGdQNDI0OA?oc=5",
-              "source": "news.sbs.co.kr"
+              "title": "전남광주 아파트에서 50대 흉기 난동...2명 사망·1명 중상",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1TENNSnVWTDF0dEZBM240YnhWWlNSaWdkcmY4Q2QzeU1PWDhKbW1LZ3h1dEtJV2NyY0xmbExYUlJ4ZjhKbHctb09scGJXQjlyM3JtWXVtOFltZDZldW43NEFWdmExUlRYbi1xeU9BQQ?oc=5",
+              "source": "YTN"
             },
             {
-              "title": "파타야 콘도서 2주 지난 한국인 여성 시신…20대 한국인 남성 체포",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hbmNDczhmQmZoaVRkOGVVZUNwc3I4R3Q5Y0o0aVhVRkVuLTJfUml4S2VzQnhUcTg1VE42bVFjclhEeEE0dXFlWTI4R2lfZG8yVC11NnY4Q1lQeHgtT0psQUhReHZHQnc?oc=5",
-              "source": "연합뉴스TV"
+              "title": "감사받던 전남광주 공무원, 저수지서 숨진 채 발견",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YZGdjeWdfUjR2c21HSDYyNWpaV2ljMWluOEgzSS1fVzl4ZjQtUnFVVE1sUHBUQzVoM0drS19ERDZ2LUx4QjlzOVlkcFhRYzVYaFcxaA?oc=5",
+              "source": "JTBC"
             }
           ],
-          "description": "태국 파타야 콘도에서 한국인 여성의 시신이 발견되고, 태국 경찰이 20대 한국인 남성을 체포했다. 시신은 발견 당시 사망 후 약 2주가 지난 상태였던 것으로 전해진다. 국내에서는 가평 금은방에서 3,000만 원어치 귀금속을 훔친 50대 남성도 검거돼 경찰이 여죄를 조사 중이다. 오늘 처음 등장한 키워드다.",
-          "headline": "태국 파타야서 한국인 여성 사망, 남성 체포"
+          "description": "광주에서 50대 남성이 아파트에서 흉기를 휘둘러 여성 2명이 사망하고 1명이 중상을 입는 사건이 발생했다. 같은 날 감사를 받던 광주 공무원이 저수지에서 숨진 채 발견돼 경찰이 경위를 조사 중이다. 광주에서 하루 사이 복수의 사망 사건이 연달아 발생하며 충격을 주고 있다.",
+          "headline": "광주 흉기 난동·공무원 변사…잇단 사망 사건"
         },
         {
           "rank": 5,
-          "word": "경찰",
+          "word": "포함",
           "count": 2,
           "articles": [
             {
-              "title": "밝았던 경찰점퍼… 이젠 무게잡는다",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZUFBfV0hYTlo3dDZjdVZxak5TY1FkOHQ0Z2hKdC0tR1VHSVk4R0l2NU5idS1lcEtwYXFIV1o1ZG42S3YyeC1zUHRyUXBCTFZCcHNidE4wUDYtSVB0M2F4UjR0d2t6QjctMXh1cTFFYThVSkszY3fSAWZBVV95cUxQaDJmZDZPWldSVTBMTE9qMXRwcnVqbG9QR0N3MHhwOGdkN3IzVW85cXE3ZWZGME00X0JuMXdkLWVLYVhheVJaU0xISGduUlNSZkw3RGRwR29rQnUtb0VZd0pURVNtY2c?oc=5",
-              "source": "동아일보"
+              "title": "세르비아 폭발 11명 사망, 1772명 부상…사보타주 가능성 포함해 조사",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yZU1tSDQ3WjhySjhpOUtjQm01cjZmS3Vwd1dfZS1wQWp1dGNBSGYyR0V3NklrMVZMdjExN3Z0dk9vdm43MlpyeFJMblZ2MFJsUHZ2QzlEdmd3dw?oc=5",
+              "source": "경향신문"
             },
             {
-              "title": "경찰 계급도 몰라… 거짓말 못지않은 한준호의 ‘무능’",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUnRncm5yRGlNc3d0UlY3b09QNmxxOE9ENHNBNl9yMU5PNV9LM09yZXRiSEs5b0xrMGNLMjRIVGdDNEdiWG9ULURXT0NBc2Y0NEFBUWJOZHhPQWxTYlktWGhNeTZXcFNSX2ktbElRa3R2R1JtQzhPNDNBSGE5a1l0Z3M5eEEwZw?oc=5",
-              "source": "조선일보"
+              "title": "세르비아 폭발물 공장 '대폭발'에 수천 명 부상…'파괴 공작'도 의심 [지금이뉴스]",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zRnF3Y1JWQlV3WVJ6aUEwb0lla0dlemhaYk1XanktS2hCNUxIbGR2QWVpc3ppN1RJRFdWZkdlbXJhMFpEeldxa0NPT2FWZVBDN1RQZTE1ZXROSWV6MmhJaVhMNmhpYWtIck1ZakpIcEZBajBCenc?oc=5",
+              "source": "YTN"
             },
             {
-              "title": "한준호, 경찰계급 묻자 경장·경사 빼고 \"순경·경위·경감·경정\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yaXVMN3hZUldSaG04U3F2LVJLeV93Vi1wUzJQOGpJTWU4WnJFZE05Z3BpYVd6S1NUSllQV1hTeHNScEMyTGI2b3pEODFtUUF5d2F3c3FScjE4X3PSAWBBVV95cUxQR1Jia19QTnVURU9tOXcycjhxYmFQdVRFQXZJOGxqQnp2OHZwTUk1VWFKYWZJZmp0cGVjbnFFNEg0VDZyM2ROcGFJb0Jhd2NwNmIyWU1keHpIZnFiaE0wSkc?oc=5",
+              "title": "세르비아 공장 폭발 11명 사망·1600명 부상…\"사보타주도 의심\"(종합2보)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VUDdESl9JelVEYW9rdlBOcGlLQjd5SzVDVzJYdng3Y21zdmw0RERPaVB1cHRmcTN6c0RjeC1SRjNJWDFFaE03bFZiYjZVV29lQi1GR2ozUXNDdknSAWBBVV95cUxPWFNZbUI1T1NnT3hqZVU3ZTl4TEpyNzBveVFBc2dwRVI1TTRXM3hodTVxWGlzUE9yWGl5Tlo4SVdRd1VOd2kwbHBTajRiS09kdlZzV25qTEFWSUpyd2NhY0M?oc=5",
               "source": "연합뉴스"
             }
           ],
-          "description": "한준호 의원이 경찰 계급을 묻는 질문에 경장·경사를 빠뜨리고 답해 '무능' 논란이 일고 있다. 허위 발언 못지않은 무지라는 비판이 나오는 가운데, 경찰 관련 국정감사 또는 청문회 발언이 도마에 오른 것으로 보인다. 한편 경찰 점퍼 디자인이 밝은 색에서 무게감 있는 색으로 바뀐다는 소식도 함께 화제가 됐다.",
-          "headline": "한준호, 경찰 계급 오답 논란"
+          "description": "세르비아 폭발물 공장에서 대규모 폭발이 발생해 11명이 숨지고 1,700명이 넘는 부상자가 나왔다. 당국은 사고 원인으로 사보타주(파괴 공작) 가능성을 포함해 조사를 진행 중이다. 폭발 규모가 워낙 커 수천 명이 피해를 입은 것으로 전해지며 국제적인 주목을 받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "세르비아 공장 대폭발, 11명 사망·1700여 명 부상"
         }
       ]
     },
     "경제": {
-      "summary": "서울 아파트값 상승폭 축소 · 앤트로픽, AI 자동 연구 위험도 '불확실'로 상향 · 한국 양자내성암호 지원 세계 최하위",
+      "summary": "삼성 반도체 기술유출 혐의 로펌 대표 구속기소 · 가구 간 자산 격차 심화로 상위 20%가 전체의 65.5% 차지",
       "keywords": [
         {
           "rank": 1,
-          "word": "아이",
-          "count": 2,
+          "word": "반도체",
+          "count": 4,
           "articles": [
             {
-              "title": "주진모♥민혜연, 결혼 7년만 첫 아이 성별 공개…\"아들 원해\"",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3QlJrM2Q3bUx6UnpxZHdxQ29qcnM0YWFOLXJfcmFkVnlxbkZEbE5kYnExUUZyZjROU1F2UDNtMWw3ZkcwVG52T1JtRkRiaWdyeU5MaE5QcDZ0ZzNxYXJ2QnphRkNWaDdOM29icC1HS1k0Y2vSAXhBVV95cUxNQjJneFFlWmI2Y3Z4bjA5cFhSemFpOEgzSGRBNTcwTjBBLVNWeWJzZE9veVh0THQ5c1Z5d09sU3RzNHBseVJ6ckU0T2VxOE1Jc19TTFVvLUNrc3VieVBZOGptLTllWEJ1T3hNbHRLN0VDUVpLbmFGdDE?oc=5",
-              "source": "머니투데이"
+              "title": "삼성 3900억 반도체 기술유출…年5100억 노린 로펌 대표 구속기소",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOTFzTkp3THhpSERrQmwzeXhkYjJsNkRfNUJ2RDd1cXBtVWcyenh6b1lBVDVPT0l5TkRsV2wtYnkyZjJBZG9QaHNqeEhuNGEwemk5OWJfNV9VYWdDSHU5cmhoRFRYSHhicGJfYmFDWjJmWk1WN2F0VWFWTFFkcVZRbg?oc=5",
+              "source": "이데일리"
             },
             {
-              "title": "감튀·주스 즐겨 먹은 3살 아이, 5살 되니 ‘깜짝’… 불안·산만함 커졌다",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1paVVFcFBSdndYQ01wWnI4RzlwZHd3V0NGNjRyN3RZT1BwbGRmZEJzZnVSNVhwd3pWSi1uVW84QlpycWFtNnlpSENrUXhfdw?oc=5",
-              "source": "매일경제"
+              "title": "SK하이닉스, ‘반도체 업계 오스카’ GSA 어워즈 2년 연속 수상",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wUGtNSWRaeHR1bkQyeTVoZzNlU1dYb1phRGoyQlBJY1NaLXZyMkwtQ0xMcmdWODJNRzJEanc3aktCcXFvbFBJeXpudnlyaTNtemfSAVNBVV95cUxNcFZCSlNtcGk3VF9PNTNiLTlrWEJwWTBDSGlpN2s2RXR4QWdsakt1VFFvdVpzZEo0SkdYZDkyVzNMLS1GZUdlei0ycEJsb0Y4NTE2TQ?oc=5",
+              "source": "서울경제"
             },
             {
-              "title": "백신면역연합 캄보디아 대표 \"백신 사각지대에 놓인 아이 4만명\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HeGlCTVJpWlpRSEZtVkxEZjB4VlNtZ3pEeTVuTU12SE9yYlZIZ1FvcUhQdEhoQ0VtbW1Nc1ByUkJtSklra3dJc0VJUEtXbXh5VnQ4OTRnb21TR2vSAWBBVV95cUxOaU9raWE5OGxIV1AzTkdoWTNwQlBkdXk0eHdtUEhtZ0l3VTRhVjB6OW4tZGp6QnBrWElicEhsV1UzcjJzS0FmU3Y3OGtqN0xhRDBJbVoxMXA4ekNSenY0TFQ?oc=5",
-              "source": "연합뉴스"
+              "title": "SK하이닉스, 2년 연속 'GSA 어워즈' 아·태 우수 반도체 기업상 수상",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jR2pPeHJHZVFFcldJTlZtd3g4S0I3ZmVVY1lpTjRFLVRIaU1ZM05mWUtjT0xPbmZBdGFCcldna3NjQ2pUQnR0b0lucUptSktFTTRtNlln?oc=5",
+              "source": "지디넷코리아"
             }
           ],
-          "description": "배우 주진모와 민혜연 부부가 결혼 7년 만에 첫 아이의 성별을 공개해 화제다. 아들을 원한다고 밝힌 것으로 전해졌다. 한편 유아기 식습관이 정서 발달에 영향을 미친다는 연구 결과와 백신 사각지대에 놓인 캄보디아 아동 문제도 오늘 함께 주목받고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "주진모 부부, 결혼 7년 만에 첫 아이 성별 공개"
+          "description": "삼성전자의 반도체 핵심 기술을 빼돌려 연 5100억 원 수익을 노린 로펌 대표가 구속기소됐다. 유출 피해액만 3900억 원에 달하는 대형 산업스파이 사건이다. 한편 SK하이닉스는 반도체 업계의 오스카로 불리는 GSA 어워즈에서 아시아·태평양 우수 반도체 기업상을 2년 연속 수상하며 기술 경쟁력을 인정받았다. 반도체 키워드는 3일 연속 1위를 기록 중이다.",
+          "headline": "삼성 기술유출 3900억, SK하이닉스 2년 연속 수상"
         },
         {
           "rank": 2,
-          "word": "암호",
-          "count": 2,
+          "word": "삼성전자",
+          "count": 3,
           "articles": [
             {
-              "title": "비트코인 붕괴 대안 양자내성암호 지원 세계 최하위",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GX0RQaW1uQXBDbjBENUxJZW5TVUFQYVFmei1JT2x1cFZ1MWRFRHJna0M4azZ4SFFDbUpkRDUyNHZXczZDSF9uWDFTREFvOENOczR1NzdzY2lIaS1icXpIZ2RON3BGY25XZUxxVHRaOA?oc=5",
-              "source": "YTN"
+              "title": "5조원 굴리는 남자가 말했다, 삼전엔 1월 돼야 산타가 온다",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2ZJbzBpVV9QdmdFY09HOEN2WXA0aVlQS3R1bFpDQlZ1TVJQOG8zbnZCSWljdnBuNkw3SVBycVdFa1NhZ3FxUk9zOWhYTVV5UGtBV1A4a2R4Sl9jdFlTb3ZzRDE0alk3OUdHdkpYM2VjM0xsc25GeEE3c0xpQ2R5Zkxvd3NwOWxNUVJjRG53?oc=5",
+              "source": "조선일보"
             },
             {
-              "title": "\"양자컴퓨터가 암호 다 뚫는다\"…美, 양자 기술 전 세계 수출 빗장 걸었다",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUGRsZ1NFNEkzTHdHMXp1RlQ5dWM1V0g1RlcxcGY4N21pV25JbjdveTV6ZFhHN3pBdVQ2b2ZKR3pwYU9aWjJtLVZPMHBRQXdCYkVXcXIyVXU2akNQdnBzVkFkU2RLaExTcVVoYk5Gc2tPR015V2FtWlA1cndhRThPQllR?oc=5",
-              "source": "글로벌이코노믹"
+              "title": "2027 CES의 삼성전자 로봇 얼굴은 여성일까",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hVGowX25ZaVZqVEZpM0o3azVSU2NGemdFeW53TUhlUkFvN1BBMm9yT044cmlyQXdtVTdBRjlORzF5SkRCbVNkMnA0RWNpU3JXVTJJMEhLR1J4STBLZ1E?oc=5",
+              "source": "뉴스투데이"
             },
             {
-              "title": "비트코인 붕괴 대안 양자내성암호 지원 세계 최하위",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUSW9fSDlhSDVDWlVGV0VQWTkzeUxQNUp5S25LMUZhZTlCcXZFV1JlRC1zSnFncUlGbTBZcUtUNThTMU03TlAtYUo2V1NwUzRmZmM0Zl9DcllHRF9zVVE?oc=5",
-              "source": "YTN"
+              "title": "삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jVkRIMjk3THNXZ3J3cUI4OFVEc3F1MU43YWUyUm8ydm92bXpRTmZHTG5XT192dHhaTktKOHJfYmdXUmJIdHd0RlBwOE1uS0EyRHByMW01TzNNWE3SAWBBVV95cUxPeXA2MkZSZDNMNklTNnU1Zi16dm1XODlQVVhiY0JILU9ac2EzMGZqMmhCTmlZOWJCVlhwVEN1RFFLbWJZUk84LWZ0VExWLWtWUEVvZ0c2TjFvRHNET2R3Nk8?oc=5",
+              "source": "연합뉴스"
             }
           ],
-          "description": "비트코인 등 기존 암호 체계를 무력화할 수 있는 양자컴퓨터 위협이 커지는 가운데, 한국의 양자내성암호 지원 수준이 세계 최하위라는 지적이 나왔다. 양자내성암호란 양자컴퓨터로도 해독이 불가능하도록 설계된 차세대 암호 기술이다. 미국은 이미 양자 기술의 전 세계 수출에 빗장을 걸며 기술 패권 경쟁에 나선 상황이어서, 한국의 대응 공백이 더욱 부각되고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "양자내성암호 지원, 한국 세계 최하위 수준"
+          "description": "삼성전자가 국내 AI 반도체 설계 기업 리벨리온에 대한 지분 투자를 검토하고 있는 것으로 알려졌다. AI 반도체 경쟁이 가열되는 가운데 삼성이 외부 투자로 생태계 확장에 나서는 행보여서 주목된다. 증시에서는 삼성전자 주가 반등 시점을 두고 1월에야 '산타 랠리'가 가능하다는 전망도 나오고 있으며, 2027 CES 로봇 전시 계획도 화제에 올랐다.",
+          "headline": "삼성전자, 리벨리온 지분 투자 검토"
         },
         {
           "rank": 3,
-          "word": "앤트로픽",
-          "count": 2,
-          "articles": [
-            {
-              "title": "앤트로픽, AI위험 '낮음'→'불확실' 상향…\"업계, AI본질 몰라\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaF9RQWtNZUc2aWF2WDM2cTYxdHFKQ1cwREV0Q1BCQmRPbnJraFRQTXIxWHZCWUVEQVhjLVI4U09hOW13YjMtVU9hbVEwZHJPRFdoUDYyNkFHcTA?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "앤트로픽, AI 자동 연구 파국 위험 '낮음→불확실' 상향",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HR1A5bFdJU3JRT2tVd1BKcHA1ZlNVM3NCSnFxcmpvLVR4Q3FmTzYycXZSSUNuNXBEZkE4d1hkTnFoaU1NbXhYb3dhMGNTQl9RSjhRek94SjB3V3lqY3dndjBsUmdqeHR10gFuQVVfeXFMTklMejYzR0tJbUNVMVJya1RHLVVqdHQxRW9RMzNPaTNYeDJWOXo1Y2wwMlJhb2RuRnpYQ3pNdS1POHpjZnViUzhuV3ZDa0w3cGVDcmc1cFdWSm1rVTA3U1RUMkVxNjlKSEQ1RG1TWnc?oc=5",
-              "source": "머니투데이"
-            },
-            {
-              "title": "“2년 뒤 인간 뛰어넘는 AI”…앤트로픽, 개발 위험 수위 높였다",
-              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4WDdONlg3YkN0SkJ2VDM1U3YtdFltUUNzSmhFWmNUR0M4SXlHS0FHQjAzQjliUGg4MVZ0Nmp3aUt2dHhsOG5rc3pPc0tvaEQwYWlzdjA3bFhKU1FqN25mUE4zZGdDTWU2NW1Rczg4elNJM3plWW8wMTMzQQ?oc=5",
-              "source": "서울신문"
-            }
-          ],
-          "description": "AI 기업 앤트로픽이 AI 자동 연구에 따른 파국적 위험 등급을 기존 '낮음'에서 '불확실'로 상향 조정했다. 앤트로픽은 \"업계가 AI의 본질을 제대로 모른다\"고 경고하며, 2년 안에 인간을 뛰어넘는 AI가 등장할 수 있다고 내다봤다. AI 선두 기업 스스로 위험 수위를 높인 것이어서 업계 안팎의 주목을 받고 있다.",
-          "headline": "앤트로픽, AI 개발 위험 수위 '낮음→불확실'로 상향"
-        },
-        {
-          "rank": 4,
-          "word": "연말",
-          "count": 2,
-          "articles": [
-            {
-              "title": "따뜻한 연말 선물 전해요...크리스마스 마켓 '북적'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOaFI3VExFbU9HYl9xaXNBVDJiUF9XZmlSSTc1bHMxWWt6bXRfZ0Zpd2t4M0FNenVwZFQtaGJaWjRjWUxrOHdwTXcxREF2ZXY2ZkdGbkNmNnlOdGVyT2c?oc=5",
-              "source": "YTN"
-            },
-            {
-              "title": "\"크리스마스 선물부터 홈파티까지\"…유통가, 연말 수요 공략[주말쇼핑포인트]",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zZUoteXIzMzVMbWZJN1Nldmw5QVNjc29tNEI2MUVLb3I5VTNnTFh6Qm1ScHlxQ0dJczktT1JlRVhfSkxqZlU1VkhKSTZQdXpQdk5OZFVjRVN2Y3VlZUxF?oc=5",
-              "source": "뉴스1"
-            },
-            {
-              "title": "크리스마스 불빛 따라 주말 나들이…서부 워싱턴 연말 즐길거리 풍성 > 시애틀 뉴스/핫이슈",
-              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83YkJsalF2SldOZzZMX2d5TjFaNGdQSDVWYlczbVBGcm5RZnhDbGhPb1AwaUhuUkdwejFtYUk1clppWHJBeDRQSmNR?oc=5",
-              "source": "SeattleN"
-            }
-          ],
-          "description": "크리스마스를 앞두고 각지의 크리스마스 마켓이 북적이는 등 연말 나들이 수요가 본격화되고 있다. 국내 유통업계는 선물 수요와 홈파티 트렌드를 겨냥한 연말 마케팅에 집중하는 모습이다. 선물·파티 용품부터 불빛 축제까지 다양한 소비 이벤트가 맞물리며 연말 소비 시즌이 절정으로 치닫고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "크리스마스 앞두고 유통가·나들이 연말 특수 본격화"
-        },
-        {
-          "rank": 5,
           "word": "아파트",
-          "count": 2,
+          "count": 3,
           "articles": [
-            {
-              "title": "강남 집값 꺾이더니 마포까지…서울 아파트값 상승폭 반토막",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aNDB6WGc3R09vc2JXa1NCNHZoWlozZkZkaHNLZUQ2bzdld3Vnbm5Qd0lVOW9FY3BIVkJld0wyRXhvZWo5b1Z0dmFCVVo1Nl9CM1FxNndsRDRDd0VvWkh1TExhMVlMZnMzQUHSAW9BVV95cUxQWVNmbTNwdDFYSnhiZUZxVGFzVFI0eWJSUTFmUko4cWo5ZWE0MVMxcXhXajFPSWtfZ2FZNEE2SjY2aUNVbW5abXNBT2NUU3hKMWRGRlJudlpCSHJDQ0pqREJqSUxFQ1dUa2pxbkU5OHc?oc=5",
-              "source": "머니투데이"
-            },
             {
               "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
               "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FbHVJc3EzYkNCV0ZPdl82RGpvc1gxYTRPaXM4S2lyTjJBYjdyMTdKbUlnYlg2Q21rT212TzRtc2piLVNOUllUSEU4ZDI4NkJfQkptTldFWkZtWHZRbkhFVHN0cG9CMXpxRDgydjlQaFZibGFCbXfSAWZBVV95cUxQcVFqOGwyZGdKVlB0WS0wb0dSd1dmc05EV1E1TTNzRWpvYW9KWV9SQ0FDZndUaWdkZnI0UjV4N29QZ2ZsR3dFemhRSFUya2tINy1CRHFzd1NZazluakg0M1cweVBPWEE?oc=5",
               "source": "동아일보"
             },
             {
-              "title": "아파트 분양가 10년 새 두 배↑…내 집 마련 부담 가중",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ubGlkRUtsUURUOFBISkFoUmNXTFI3MGR2STZGaTB3OExMMDk4cUpXQ0FUcUtXRVBZUHI5OHNjZFlMam0ycVV0NXNFZllPWVpGN2pyNHRUTEI4akl4bDJJenMzUUkzUQ?oc=5",
-              "source": "KBS 뉴스"
+              "title": "골프장·사우나 갖춘 1960년대 아파트…'원조 타워팰리스'를 아시나요",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MQTN4S25UMnFneldpdE4zaHdfMEh0eXVsLUwxMVR6OXNZNnIxc1VzRzMta2h2eFA2Mm1zcVlCM3h6Z0Nwam5aenVXa3FwcW9XZ2NOcDVIZ3J4NE5BaDRZTllQaWt0cjJObGfSAW9BVV95cUxOY2lYdE9BdjdPdGxOZnVmVGJnWko2Z05ZT0JtVE9ZWmZJZUJBWmhYbWFYYzZRRGlRVEhtVV9PWUstYlpCVWFiM08zMExqTGtRRTdlc0hGMEpFZ1p4dWt6QTBETEFWX1FUTnhUZHpPQUk?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "아파트 분양권 투자 미끼 7억원 가로챈 60대 구속",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pczNXbW5sQmxhS3ROWG9qXzhxcVVfSUtndzViVnlKUmR4NzZQNkVRMEJaR3VVT2g5QTN3QmdSQ3FjdlBzTjRwc0ROY0E5am9LYlEybHB4STFDNTJnQ1dHS1JpUFoyS04zSVE?oc=5",
+              "source": "충청매일"
             }
           ],
-          "description": "강남 집값 상승세가 꺾인 데 이어 마포까지 서울 아파트값 상승폭이 반토막 난 것으로 나타났다. 다만 일각에서는 이번 하락이 일시적 조정일 뿐 상승 사이클이 절반에 불과하다는 분석도 나온다. 한편 아파트 분양가는 10년 사이 두 배 가까이 뛰어 내 집 마련 부담이 갈수록 커지고 있다는 지적도 이어지고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "서울 아파트값 상승폭 반토막…강남 이어 마포도 꺾여"
+          "description": "최근 서울 아파트값 하락세에 대해 시장 전문가는 일시 조정일 뿐 상승 사이클이 아직 절반에 불과하다는 분석을 내놨다. 한편 아파트 분양권 투자를 미끼로 7억 원을 가로챈 60대가 구속되는 등 부동산 투자 사기 사건도 이어지고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "서울 아파트값, 하락 아닌 상승 사이클 절반"
+        },
+        {
+          "rank": 4,
+          "word": "해킹",
+          "count": 3,
+          "articles": [
+            {
+              "title": "삼성도 뚫렸나… 협력사 통해 클라우드 해킹 정황 포착",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcnVSTUszYXpwYU82eUtZeDJzYjdVZHd1bnRPZnNqUmZhODVDZ2o1MGpqUHEzbjZmVjZHanFJUUxQa0VhaW5fbE45V1lKSEpuQzFBYUtLanJVWDd2N2hta2hwSVVBbGlBQ0l3TjlnOHHSAXRBVV95cUxQcTJ5YmlqcEdSWjg5SmJpSU1mR0NmV21PRnZUdTRhRTVFWGZGRERoeEg3QjRMME5ELWNGSXhRRnM1QTdDTjYwMERRWG5CZDlVbUszMXpFaERPMUg1T1JvOHVVOU9hZnVsS2JvNUFJX0h6c0w0Vg?oc=5",
+              "source": "IT조선"
+            },
+            {
+              "title": "MS 웹서버 대규모 해킹…3,247대 침해 확인, 랜섬웨어 공격까지 확산",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxaEEwWkJ0VWlLUzJMZWJ4Y2RvNFBXWDl4U0xobzZOVUpXYUk3Y01Wa2I1WG05UmtRaTU1ZGkyU2U2NmtKUUszY1lJLXpMS25DUWthOTMxLTJKRmhDelR1VzNuYWVBOWxSSlZtaQ?oc=5",
+              "source": "데일리시큐"
+            },
+            {
+              "title": "제조업 덮친 랜섬웨어…세계 산업계 해킹 10건 중 7건 집중",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuMlhiWmJDLTVWdnpRMzNvb1JqOVJwYml3MWdfUjg3LXhLcE5SRmRlcU1hWW1zQlpKMjVXcHd5SDJKSTk5NmdDYW1tdkdiS0NGQnd6Vzhvc3lYWktZQWZlT1JIVnU?oc=5",
+              "source": "뉴스1"
+            }
+          ],
+          "description": "마이크로소프트 웹서버 3247대가 대규모 해킹 피해를 입고 랜섬웨어 공격으로까지 번진 사실이 확인됐다. 삼성전자도 협력사를 통한 클라우드 해킹 정황이 포착돼 조사가 진행 중인 것으로 알려졌다. 전 세계 산업계에서 발생하는 해킹 10건 중 7건이 제조업에 집중되는 등 사이버 보안 위협이 산업 전반으로 빠르게 확산되고 있다.",
+          "headline": "MS 웹서버 3247대 해킹, 랜섬웨어 확산"
+        },
+        {
+          "rank": 5,
+          "word": "가구",
+          "count": 2,
+          "articles": [
+            {
+              "title": "가구 간 자산 격차 심화…상위 20%가 전체의 65.5% 차지",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbUZiTVhnQ3ZTLUFSZEhDa0Rpd0huUGpTUTNZV05DY3FyZVBYU3pQREVwN0lfejduUW9YRXVLSHl6Qi01QzE2YmtzNjNtVWpxUW9sajBTWWhvUWs2Wl9SYXYyNDNWYUdIa0RuMVhxRTd5SmZYNjJtNGhkVW8xSVBzTjdzX2U3U1FEQnFN?oc=5",
+              "source": "국제신문"
+            },
+            {
+              "title": "'나 혼자' 경제학…1인 가구 급증에 바뀌는 산업 지형",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jWVA5Tk9HbHZCcS1BTWFLUkpZU3dSb0U5ZzQwajhRZ3E0NUcyUnZRQ2tCVEdYcFlHV295eFBhMnMzWnhKM28zLXc3WFVWcnVmcGFqZllQWENIOEFxRWcwT0RCYk5xUk5SYVZQMWI2NTNYSEk?oc=5",
+              "source": "마켓인"
+            },
+            {
+              "title": "노원 하계 한신동성, 최고 41층·958가구로 재건축",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hM1NWamlXVDVqRGRzdG5hMjRrWS0xNG5WX0d5X2lWSVoyZG5nRjl0OWdhUnp6VldQMk9PTzA0eHZLNnVqMmpoQWoyX1Z5N1huMXF4SGhGUEtiY1lXelVlcFB2TUI2YU5UbUHSAW9BVV95cUxPS0hvTjluMm1kRGppcUFDNW1hbFkyXzBWa0ZGV2tnRFlFU1VOWWNOaWNzQTkyTG5sRDZGdVZiNWQ1M1preGlsZ2wyaGpOOUhzWEFVRXN4bEp6VE41VlltQ09mNVYxYm11NzBidUFsTzA?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "상위 20% 가구가 전체 자산의 65.5%를 차지하는 것으로 나타나 가구 간 자산 격차가 심화되고 있다. 동시에 1인 가구 급증 추세가 소비·유통·주거 등 산업 지형 전반을 바꾸고 있다는 분석도 나온다. '가구'는 오늘 처음 등장한 키워드로, 자산 불평등과 가구 구조 변화라는 두 흐름이 함께 주목받고 있다.",
+          "headline": "상위 20% 가구, 전체 자산 65.5% 차지"
         }
       ]
     },
     "연예": {
-      "summary": "지예은·바타 결혼식에 유재석·김종국 참석 · 드라마 '사랑이 온다' 화제 · 크리스 에반스 K-패션 주목",
+      "summary": "지예은·바타 결혼식에 유재석 사회·김종국 축가 · 김숙, 대만 배우 양밍웨이와 핑크빛 기류 · 기안84 기부 그림 고가 거래 논란",
       "keywords": [
         {
           "rank": 1,
-          "word": "지예은",
+          "word": "기안",
           "count": 2,
           "articles": [
+            {
+              "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lVG5IXzFxbkgwWUdPcFhMQnBxdThXVWdXdGpYQnlObkQ5RFhzY0dMdVBjYlkwb1JWVl81Q0doRHJiS1hsSFlvcTBRMkxWSzJ1VWZJOWY2d3PSAVRBVV95cUxPb0RmTjE1TXM3Nm04ZUxobUw1VU4zcDFkcm92RzRrRDlITjJ4T2ZvRXpueTM0TlM2UVVVc0VjNFI5WXpTVzFXLTY2cTN2T0xxRXdGcUg?oc=5",
+              "source": "세계일보"
+            },
+            {
+              "title": "\"오늘도 안 씻었죠?\"…기안84 정수리 냄새에 유리 질색",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02Z3hEaVBOMUZUQXFCck1tSEVUTS1jM09YQUFyR0Y2MDlUZ2oxTmppQ3o2WjRBUXphXzNyNUlRdVk2QXpZczBmWnRpXzF1NEVCRDdHbk5QUUloT3VnX1Z2d1BYbFA4dEJhRmxxLTR2NmJKeGPSAXhBVV95cUxPQWxZTDRMSmV4ODNQaEtQTFBJc3ZPcDR0Q0JNeVJMSE5nRVpjdXZSeDNpYkJKbjQzM2VrdXFxSVFtSW00NVZ6RVBoaDlWNFhGZ3o1TnBOVWtwTjRwSzRZREdIM0xJcjA4NFFlUEVQbk1RZTkxc0Y2LUI?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "“기안84가 결혼 상담을?”…‘품절녀’ 되는 지예은, 청첩장 모임서 털어놓은 속마음",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKNFpyUzJsRkpPMGtaaDh3TUN5OF91NXVSQnZzQ2FYUUtMUkZwTWZzaEJmQmpZOEx2TU5OYTV6aUtWazF4ejdiTjE4VUlLQnhQUFHSAVNBVV95cUxNT0k4U0lIc1lLZzJWVjZZMVZiYXJ6b3hSZ3VHWUJfTzhTUjVlaEJwLXNqUGdCV0NxR3dpa3VhLVdLNWpUMmp2aDhWS3d0MTJHVUxrbw?oc=5",
+              "source": "서울경제"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "word": "지예은",
+          "count": 1,
+          "articles": [
+            {
+              "title": "지예은♥바타, 결혼식 현장 공개…달콤한 볼 뽀뽀",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GcDFlZUtLSXB1MzdkTGpNU2lKaWxLUDBnVnl3ZGRSbHZKUjQ5Si11WDAyWTZwbnI4S3E4Q3JXV21iWW5qVEpFdDA1QVZjZ0V2QjlWMEFtUmo?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "지예은♥바타 결혼식 공개…김종국 축가에 달달한 눈맞춤",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OR1BCMEktcE1iaEhTM24yY25Ba0RNUDVSQ0VkejFzcjJrY00xbVEwMFoxSERxZWo0eTZ3OE1EWFN2Y2Zaa19LSFNlWUcyOHY1Q1RybC1CQk9Ed004R1BsbNIBeEFVX3lxTE10NmpjbXQxU2JHT2t4REd3VnlGRWJpZEhVR1NLVTl4Z0lnQ3RpWWtEM2w1bjE0YnIyQVpVeGZsUGhlTnhkMHRtLUpKNDkwM2hsSGdIMDRENU54Q3Q5eWNRYzBMNjRMTmZHd29wZHZjSUFyeVFJTGZ3UA?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "교회서 만난 지예은·바타 오늘 결혼…사회 유재석·축가 김종국",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwTWt0Wi1FOUFNV25qcGxwQU03emZDdnNwMjFBRm50U2tzVVRvNG55aHp3TzVraHFUc2c0d0ZDZDM0RVlDeG44Zkg4VFJZcm93c2E2RVF6U3dONGs?oc=5",
+              "source": "경기일보"
+            }
+          ],
+          "description": "방송인 지예은이 오늘 바타와 결혼식을 올렸다. 교회에서 진행된 결혼식에는 유재석이 사회를, 김종국이 축가를 맡아 자리를 빛냈고, 두 사람의 달콤한 볼 뽀뽀와 눈맞춤 장면이 공개되며 훈훈한 반응을 얻고 있다. 어제 4위에서 오늘 2위로 올라서며 관심이 집중됐다.",
+          "headline": "지예은·바타, 오늘 결혼식 올려"
+        },
+        {
+          "rank": 3,
+          "word": "유재석",
+          "count": 1,
+          "articles": [
+            {
+              "title": "유재석, 현금 198억에 강남 땅 두 곳 사더니…이유 있었다 [집코노미-핫!부동산]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBT2dKXzZvOXIxZlUxeEVTR3NWMEFfa09tWDlodlVKbW5iMHZnakhWOUNNUmZxbzJZZ1plYmNSdkNrR3dKV2JjYk5XckllcWkwSnBBTnBhQXN4Zw?oc=5",
+              "source": "한국경제"
+            },
             {
               "title": "지예은♥바타 결혼식, 유재석 사회·김종국 축가…\"행복한 신부\"",
               "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14eUhuRnhLd3FuRFFUT29MeGozVE9HNXJ3NGRLS2plZ1A2QmdOQ1ZxRkRqb3JUenAzalVZbW9yTlVPMkwxdG9VWkoydFBNMTF3UW1aOGlmOFU4THBVUzBhM1NNTzJfM0N4dGtmSVFlVnNsNTjSAXhBVV95cUxPMy1hdlNVQS1fRUx4dFZDRXV3TUlIbUw3Z1NxNUI2MFFRb0tleHdMM1ZtV1BwYzdrMnZ2d25XSGhnUkFXbFlhTEtSNDBYaW44ZGRwckZLZERUTE90eDF5TUg1bk9WZUxVZjJoaGhhZlJNdVVsQ0h2em8?oc=5",
               "source": "머니투데이"
             },
             {
-              "title": "기안84, ‘바타♥’ 지예은 결혼에 현실 자각…“나이 확 느껴져”",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WQUNMZWxzbnVUYjhpVWR1TzI4SzF4cVg5cHB6TG1WVzVQVUFCSXVZdmxRRUI1Y1ZDOVNzMldvN0JBenJVTUkyMWhzMF9MLUlIV2pFOTRPNmcwaXFuRXdCYWFpNWdRX0lkWkpuMFJR?oc=5",
-              "source": "스포츠동아"
-            },
-            {
-              "title": "지예은·위댐보이즈 바타, 오늘(12일) 비공개 결혼",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aSmlmbG5NMTBfV2VNTVZlaVpRMWYyMnRjbUdVeG1fdnhlN0dLX01NVTllYTQ0TUYwSXoxNjg2bEFzMno4eWtHRjU2YmVtVVRtRG94MlNCeUtfMC1fSWpkTXMyeWhMNkRLMWRveF93?oc=5",
-              "source": "국제뉴스"
+              "title": "유재석·김희선 '놀뭐', 올해 자체 최고 시청률 경신 7.0%…2부 기대감↑",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5RXNaUU5ja2dPLUpiWTRlMGlpcU4tdlZJSDVsdmh4ZUs4T1pObFE1X0dLWHNkY3loczNla0lWVnFRWlc4WEVNY0xmVEJ3SG53TzRGcXJBbEU5ZGJZR0lLbQ?oc=5",
+              "source": "뉴스1"
             }
           ],
-          "description": "걸그룹 출신 지예은이 위댐보이즈 바타와 12일 비공개 결혼식을 올렸다. 유재석이 사회를 맡고 김종국이 축가를 불러 자리를 빛혔으며, 지예은은 '행복한 신부'로 소감을 전했다. 결혼 소식을 접한 기안84는 나이를 실감했다며 현실 자각 발언을 남겨 화제가 됐다. 어제 4위에서 오늘 1위로 급상승했다.",
-          "headline": "지예은, 바타와 오늘 결혼식 올려"
-        },
-        {
-          "rank": 2,
-          "word": "사랑이 온다",
-          "count": 1,
-          "articles": [
-            {
-              "title": "‘사랑이 온다’ 박유나, 틱틱대는 말투 뒤에 숨긴 따뜻한 가족애",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RazlkS0MxWFowMVAtcU1GT2I0a29pSjkyLVRGNEhHUmtTc0NSRkwzMFJLcW5GSG9zSkVDdVBKY3lSUVVaUWxHTUdENHBPTzQzVzRrZUt5YnAwMHBqU2RUeEtmZGxaWG5jZ0pJSURB0gFyQVVfeXFMTTJ2Q0tyTktLSDBkZXNrT2ZyTDFxb2pQMzY0OWpoVURPLU1XLVM3azdvb2kzTjVvdVJEbDhvRHdhc2x0QXNCZVc0NHhnQXNaZC1XckY3ZjlLSXM2WUMtVDhoaXJLVlZkbG1FUFV3T0dhUGpR?oc=5",
-              "source": "시선뉴스"
-            },
-            {
-              "title": "양지은, ‘트로트 여신’에서 ‘OST 퀸’으로…‘사랑이 온다’ OST 12일 공개",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oS294bkk0bmt6S3dYNXEzSHRiWi12Qk5McXd1c3ZWS1pldkRKUlp6UEVUMFJnY1NuUWR0bmV5QmhhbXVDY3F0cnhpbE90SUhhZTJQb29Fd3FRel9VbFVaLTdn?oc=5",
-              "source": "스포츠월드"
-            },
-            {
-              "title": "‘사랑이 온다’ 안희연, 아들 환청에 결국 오열…“아직 미치면 안 돼” 절규",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WOUhKMTlBcUNJN09qMjlwMERFN05oSlFKTjRxV29MOWVSN3d2aXpOczlmT296MDRmcm41VjE4S0I4OEs4R28zcFBoajJZTFJ5Z3k1S2gxWnEtVGMya0HSAWNBVV95cUxQWVV6a0I1U3hUWF91UFV5MTdKMEExWjZrTUxMZ0FUZEN0T2lrTGIwT2JydktZUDBJRDFJOGswRFFBV2VuLURRTzNEUHM4bmtBOXpaN2RWRm9oTEdsdU5MeUtNTmc?oc=5",
-              "source": "스포츠경향"
-            }
-          ],
-          "description": "KBS 드라마 '사랑이 온다'가 감정 몰입도 높은 장면들로 주목받고 있다. 안희연이 아들의 환청 장면에서 오열하며 절규하는 연기가 시청자들의 반응을 이끌었고, 박유나의 까칠한 말투 뒤에 담긴 가족애도 눈길을 끌었다. 트로트 가수 양지은이 참여한 OST도 12일 공개되며 화제에 더해졌다.",
-          "headline": "KBS 드라마 '사랑이 온다' 화제몰이"
-        },
-        {
-          "rank": 3,
-          "word": "안희연",
-          "count": 1,
-          "articles": [
-            {
-              "title": "＂엄마!＂안희연 앞에 나타난 윤하빈 [사랑이 온다] | KBS 261212 방송",
-              "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPUXNhX3J0aVJNS3B6YnhuMFpiUHREcnJ4aU5SYkE4T254Q3d3cWtBX3JSV29qUHR4Ql9yZHFMWFFVS2JYeVRPdzN6cDZLV1lneFFJemQwZHNoRENsUFFvQUdESzJDT2VWVVd0aUZZVy12R0RkTjhyT1RnQnRoWWVmUHNvUUNrQk5OSjBuYklTTjBSX3BRTy1URDRoSm5xdl9tcEV1U3FFd1RHV0dRbDBybG9GeE9FTmpPUmlveE9BdS1GN2lmWUxNc3I2N0RYRjl2cUd6dGc5OWItYV9CY05MaTZWd2I3TktkSzd1aWw3c2VvZjVSc2pjTTMxeFBHNVdCSFpJZTg4c0lpSVFqc1QxcENyRnZ2WXhJYjVDZGFjUzFwYmxVR0xhZFJDb0dsRTdOVTdreXlhczJBT0dfS0FiMmJB?oc=5",
-              "source": "대한민국 대표 공영미디어 KBS"
-            },
-            {
-              "title": "＂아직은 안 무너질거야＂씩씩한 엄마가 되겠다는 안희연 [사랑이 온다] | KBS 261212 방송",
-              "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOQXp4LWF3ckhoVU1jbTU2SWJuQ1FQOWw5QnJ4Y3BnUjI2dU5NeFBYckhrYVFaRUp3WVZPY2RaSENKbFpHRXVUVmNzdEdqOE1iVklBZVk3RkZ4UWVWOEtpSnNHeG1aT3hIM1JETTU0UFN5RzZ2UmNxZmFEcl9sZzBmbHN6dldNNTVTNG45cEJzYkV2akkzWmZxczBBU2FLTTJOZ2ZoemF0c1UwWjZUeXhBUVhyVWFxQWVLNTY3dGNQNGxLUlVGM2hhNDR4bTRXdDhmSER4WHVmbklTZThHTHNFVEloTVlJcS0tdHgtakFmX0I1M3JNZFAydTdmSmJpSnVEemJCR283YVhjNDUtQUc3VGh6V1dxWlV5d1J5SlotNmFlNm1LQWVmUDFkVTJIMkRBNS1lSG56NGJlSmh5UWZCbA?oc=5",
-              "source": "대한민국 대표 공영미디어 KBS"
-            },
-            {
-              "title": "'사랑이온다' 윤하빈, 결국 안희연 찾아왔다...눈물의 상봉",
-              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54UnJELVBrWGRCbTBWYlBBUjNnQTdQQkV1Qmk3eUJzR0tXX09sOGVsLUtVNk44TmV5bUtNeWtqWWFoZl9BMnI2elJrUzVsZDQ?oc=5",
-              "source": "조이뉴스24"
-            }
-          ],
-          "description": "배우 안희연이 KBS 드라마 '사랑이 온다'에서 아들 환청 장면을 연기하며 오열, 강렬한 인상을 남겼다. 극 중 아들 윤하빈이 결국 안희연을 찾아와 눈물의 상봉을 이루는 장면도 방영돼 시청자들의 감정을 자극했다. '아직 미치면 안 돼'라는 절규와 씩씩한 엄마가 되겠다는 다짐이 화제가 되며 오늘 처음 트렌드에 진입했다.",
-          "headline": "안희연, '사랑이 온다'서 눈물 열연"
+          "description": "유재석이 오늘 열린 지예은·바타 결혼식에서 사회를 맡아 화제를 모았다. 한편 그가 진행하는 예능 '놀뭐'는 올해 자체 최고 시청률 7.0%를 경신하며 2부에 대한 기대감도 높아지고 있다. 부동산 측면에서는 강남 땅 두 곳을 현금 198억 원에 매입한 사실도 재조명됐다.",
+          "headline": "유재석, 지예은 결혼식 사회 맡아"
         },
         {
           "rank": 4,
-          "word": "크리스 에반스",
+          "word": "김숙",
           "count": 1,
           "articles": [
             {
-              "title": "여전히 가슴이 설렌다, 배우 크리스 에반스",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1Y0R1WnQ2akFYWjVvWHB3a2VNRTlGU0p0QjljRktwVkg5QXlDM1RmdnMwcjcwSlQxS2lRSS1OU2VuazhpbHZSbXlvMUl2ZEttTUdyZ1lIYw?oc=5",
-              "source": "씨네21"
+              "title": "김숙, ‘대만의 변요한’ 양밍웨이와 글로벌 핑크빛 기류",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GV2xpNUk3REtkdHR5Mmtvb0RGeUUwZlpWWlQyeDJnRzg3MTZNUVY5RXUzb20xR3RLajFyRzRISkh5cU1hYVdMRDk1VEs0T3dBQm1FdVhSWXVVQl8wbnhJQVZLdEFwZlFzTndrRUJn?oc=5",
+              "source": "국제뉴스"
             },
             {
-              "title": "크리스 에반스, 그린카펫서 K-패션 눈길",
-              "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFByQ0U5ak1DWG03UzY2Uk9kcnVZcm1VYlcwMnVfTzc4Skp1QXowZ0w3Sk90OFdDWDdDZFR3cHNFMUFaenh2X0E?oc=5",
-              "source": "TIN뉴스"
+              "title": "인사말 전하는 김숙",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtWkFNV2k3OVBJRWJOQVIxUXVPdmdWdnhZYUNOMlExWDNLVjdkMzRmSGMwdEJaemRialc3WUtnN0d2ZnU2N0xsOHBGc2xrNUIzYTJnQ2dMV3dsRFNN?oc=5",
+              "source": "뉴스핌"
             },
             {
-              "title": "‘어벤져스: 둠스데이’ 크리스 에반스, K-패션 입었다",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NWJTRFR5dlA2Tmh5YjNXekwyT2Q4bnZJX1lnUXBvLUdUa1p4dzVaWkdacU9YOGJVdkxOVlJnUEVnVmlNZ2FSMlBRbkZWc0xQeHUtMGxjaWozeEp3bXfSAWNBVV95cUxNQndnd1ZwdWh3Nng1UDRzNE1KMnp5SkVaR3hseGR2RnFLelIzRTJPNE02ZTh6QnZJZEduWlZnNk1PR3liTU8wcDc1SzZ2NWpCcUtNVlVpdlJndTBxQXVDYnpTVjQ?oc=5",
-              "source": "스포츠경향"
+              "title": "김숙, 구본승은 잊었나..'대만의 변요한' 양밍웨이와 핑크빛♥︎ '직진 플러팅 '사당귀')",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SRFlPNGFZU09kTjF3X0RfdnRMVlZnQUxIM0ZqV0ZEcmxvYzA2LVRyQUJwS0ZVcTY1bWRYd2N1RUFqVFg1RFhWNzg1LW9NaWpyTUZZMg?oc=5",
+              "source": "OSEN"
             }
           ],
-          "description": "할리우드 배우 크리스 에반스가 그린카펫 행사에서 K-패션을 입어 국내외의 시선을 모았다. '어벤져스: 둠스데이' 관련 일정으로 주목받고 있는 가운데 한국 패션 브랜드를 선택한 점이 특히 화제가 됐다.",
-          "headline": "크리스 에반스, 그린카펫서 K-패션 착용"
+          "description": "방송인 김숙이 대만 배우 양밍웨이와 글로벌 핑크빛 기류를 형성해 눈길을 끌고 있다. 프로그램 안에서 적극적인 플러팅을 선보이며 화제가 됐고, 과거 인연으로 거론되는 구본승과의 비교도 함께 주목받고 있다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "김숙, '대만의 변요한'과 핑크빛 기류"
         },
         {
           "rank": 5,
-          "word": "오행별",
+          "word": "구본승",
           "count": 1,
           "articles": [
             {
-              "title": "2026년 12월 13일 오행별 행운의 컬러",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GU0pyektQRmduMzdQY2tkaTR5V2JxVEpZbDFiZjRTSlFpck1XcjlNcVpFY3FrRjZkclZwNThRU245Z3o3V1k2Mkltck9mTUVXTjFMV2tZNVd4UQ?oc=5",
-              "source": "한국경제"
+              "title": "김숙, 구본승은 잊었나..'대만의 변요한' 양밍웨이와 핑크빛♥︎ '직진 플러팅 '사당귀')",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaXJlOG82X1J4eVNoaV9YT3EwTWFkd0ZnOThpXzd6VXFQR1JkU05ydU1VU2w0T1JvLS1zVVh0R2tfUjhWOGJmVFlwQlVSWDlCQ1h2bDZabjRlb0dkNkJDUGdjbDF5ZlVTQmZvUklwNkp3ZWVXNlBzMkkwb3dVM3ZmYVNUUFZSdEhLd0RHcy1xREQxd1hLUFF5eUlBVjJwVWpOeWJjd21kTdIBpwFBVV95cUxOaXJlOG82X1J4eVNoaV9YT3EwTWFkd0ZnOThpXzd6VXFQR1JkU05ydU1VU2w0T1JvLS1zVVh0R2tfUjhWOGJmVFlwQlVSWDlCQ1h2bDZabjRlb0dkNkJDUGdjbDF5ZlVTQmZvUklwNkp3ZWVXNlBzMkkwb3dVM3ZmYVNUUFZSdEhLd0RHcy1xREQxd1hLUFF5eUlBVjJwVWpOeWJjd21kTQ?oc=5",
+              "source": "Chosunbiz"
             },
             {
-              "title": "2026년 12월 12일 오행별 행운의 컬러",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sWFluQW02cW1LamFCTzZjcHhfb01wZWdMdzMwbjZKelJXOXh3Z2E3d2w4blE4Y3VMcnY1dGx2SW1Wa184bVBaUDJBZ200MHplZEM1MnpGYVA2Zw?oc=5",
-              "source": "한국경제"
+              "title": "구본승 KTE 대표, \"해상과 육상을 동시에…글로벌 전력제어 시장 공략\"",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GNHJRaGRuSFViMHFIY1Q3SFN1d0ZZMlZKblVGUnNqZ1dVOHMwX2Y2N1hqVTlrRnNSSk0zeEttRWpsU0NvVmdBZnI5YS00b2s4U3k2bUw4Sjc4SFRiVEE?oc=5",
+              "source": "뉴스톱"
             },
             {
-              "title": "2026년 12월 10일 오행별 행운의 컬러",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xZ1dnTmgyelFsZkpfYkVrZ0JYOXJQR0sya1pmS1R1V193RkVadE9BTDYyVWlPU3lvZFVMd1ZVbzRWX1FGUE5saGVpTXplS0FmZ3hvd0QxZ2NVdw?oc=5",
+              "title": "케이티이 구본승 대표, 해수부 장관 표창…조선·해양산업 발전 공로",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wTWFIVmthQW4yNmQ1bllWSkNIdXJoVHdzN0pVcmZDLVlhVDM2eUpNY2FFaFZEdzlqSVc2ekVNVmFHNFBDRU9qTUI5ZWF0cUJOaEE4T0xSWTl5QQ?oc=5",
               "source": "한국경제"
             }
           ],
-          "description": "오행별 행운의 컬러 콘텐츠가 매일 꾸준히 기사로 발행되며 연예 트렌드에 이름을 올리고 있다. 오행(목·화·토·금·수)에 따라 그날의 행운 컬러를 안내하는 형식으로, 일종의 운세 콘텐츠로서 고정 독자층의 관심을 받고 있다.",
-          "headline": "오행별 행운의 컬러, 매일 화제"
+          "description": "김숙이 대만 배우 양밍웨이와 핑크빛 기류를 보이면서, 과거 그와 교제설이 돌았던 구본승이 함께 화제에 올랐다. 한편 기업인으로 활동 중인 동명의 구본승 KTE 대표는 해수부 장관 표창을 받으며 조선·해양산업 분야에서의 성과를 인정받기도 했다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "구본승, 김숙 새 연애설에 재소환"
         }
       ]
     },
     "스포츠": {
-      "summary": "넷플릭스가 5조원대 월드컵 중계권 획득·구자욱 SSG 이적·손흥민 소속 토트넘 상대 우루과이전 예고·삼성화재 배구 2연패 탈출",
+      "summary": "손흥민, MLS 발언 오해로 해명되며 요리스에 작별 인사 · 벤투 전북 감독 연봉 36억으로 K리그 최고 수준 보도",
       "keywords": [
         {
           "rank": 1,
-          "word": "월드컵",
-          "count": 3,
-          "articles": [
-            {
-              "title": "넷플릭스, 5조원 베팅 월드컵 중계권 따냈다…돈 내고 봐야할 판",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UX1UzNmM2STUxUGp3U0FOdE9TWEZMaG1ISWpPc3RrVW02MG4zSm9EUWc3aWYzZHJGOXB6cnVSbk1ETkxOaHhtQlVmZ2c2bUt1anBCd0hudzhFeGVJ?oc=5",
-              "source": "네이트"
-            },
-            {
-              "title": "‘무려 5조 3100억 베팅’ 넷플릭스, 월드컵 중계권 싹쓸이…경쟁사 폭스 “축구 접근성 위기”",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LR0VweEF3N2NEcjQ4Ri0xRkZmbF94VExBMl9lTkl1UmdqWDR0LVZrUkhiYTZYTGtQNFc0eGQtVkxyYXg3Y0l4dzRYcGNtVTByQ0JfcA?oc=5",
-              "source": "OSEN"
-            },
-            {
-              "title": "월드컵 시청 유료 되나…넷플릭스, ‘4조원’으로 미국 내 독점 중계권 확보",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LQlFsN05teHd2dGpocGJVVG91OWh0SGF3aWx0aVFiNkdIeXNMVlNOR09WYkdpMF9jVUFtQkFqZ25TSHNCMzlXc2FFTVpXNFRxb2dzUVo3OENSZU9nZTVhQw?oc=5",
-              "source": "한겨레"
-            }
-          ],
-          "description": "넷플릭스가 5조 3100억 원을 베팅해 미국 내 월드컵 독점 중계권을 확보했다. 이에 따라 미국 시청자들은 월드컵을 보려면 넷플릭스에 유료 가입해야 하는 상황이 됐다. 경쟁사 폭스는 \"축구 접근성 위기\"라며 강하게 반발했다. 무료로 시청해 온 미국 팬들의 반응과 함께, 이 모델이 타 국가로 확산될지 여부에도 관심이 모인다.",
-          "headline": "넷플릭스, 월드컵 중계권 5조에 따내"
-        },
-        {
-          "rank": 2,
-          "word": "구자욱",
+          "word": "손흥민",
           "count": 2,
           "articles": [
             {
-              "title": "\"갑작스럽게 작별인사 드립니다\" 삼성이 찍은 구자욱 보상선수, 이렇게 예의바른 청년이었다니",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ya3lSeHBDTzFMUE56b01ZU0pIbHdXU0Z5Zmx0SEtuYm8yZTNQdkk1dWE2b1VrUUJNQU8wdHBxdnhuREhIaGswRGMxeWN6cU9RemhWTVZZLVhEOE04U0wwOGQwS3Ewc1ptNTdxSTZrQ2o?oc=5",
-              "source": "SPOTV NEWS"
+              "title": "손흥민 'MLS 압박감 없다' 발언, 오해였다는 보도",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWGNMZ2ZveHA4NFlwdG9YRGY5RkVSZWhPUVlNVW45THFYaXczR0FkYk95Q2FxTTFPaGNDUWtkRHdTSDNVcEUtRVJfRW1XLWR2d2s4NGtUMGZ4WVk1bWNMdzk5NUtWdjdfRlNUd1pCUzdRMXc1ZTMwaVllWQ?oc=5",
+              "source": "시사매거진"
             },
             {
-              "title": "구자욱 308억 영입, 그래도 SSG는 최정·김광현이 해줘야 한다 \"스프링캠프 100% 합류 자신\"",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNS11SVhhOGpEOU12Wl91RU1VbndIcHJ1TWU5czhjUnFEUFd2RzJwMnphZzlJT3YyVXRWVnVKV2NCSS1PalJJMVItWWVnVlAtU2U3VlVpd0tZLVhGemg4S3luLWtDTmFlN1h2QktsOGJ4eUJMNjlLR0Y2eFJvZTNxbjRyMA?oc=5",
-              "source": "조선일보"
+              "title": "“나의 골키퍼, 함께해 행운이었다”…손흥민, 10년 동료 요리스에 작별인사",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEpwRERyVEE1bXVyZjlBTkVlYVVSUmNrZGladFZ5MHNMUEJVS0YyQTlfVGFzbFpvdzgyMXc2aF9LUVZ5UFNOUURpNDBEbFA0cHVwcnBhVUJHd001aTNhZUdQczEyc1IzUE52MnV3ZHg4R2VtSjhJNmFULTlJMjlXRA?oc=5",
+              "source": "이데일리"
             },
             {
-              "title": "구자욱 이적에 돌아선 삼성 팬심…프랜차이즈 스타에게 팬들이 바라는 것은",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WUFFZYjNLT1B0bVY0aTZ5Y0NSa3owanduUW9IWXV2X1hBcER2Q0xxV20tbUZRQURhQTcwVjhucktyalY3bUV2b2U3cmllNFExcVZuNjY4VmZiazhqLU40S1I2eFNGaGZRamtEQkZ2Zw?oc=5",
-              "source": "전남일보|진일보"
+              "title": "\"쏘니는 내 우상!\" 손흥민 위엄 미쳤다...독일서도 '찰칵 세리머니' 폭발, 멀티골 작렬한 토트넘 초신성 \"이제는 행운의 부적 같아\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43bWV0UjRscUtFREY4ZlRVakk5V3F0Vy1NdFBBTUJDUFVtVWxMbFQ5SlJVd3VjbU1kVkloYlExNDFRemhTbFBicFFtX1loUzlXdWRRTHlzMWZfUEx1RFFJWDJNRnZjTDRDZ2fSAW9BVV95cUxPRE5xcjhFZVBPT09IWEpzTF84TXcxbk9kOTdWUkg2WnZ1MHRORTl2YmNoRTkwUF9wTGxmSDN0dEJ1YnBGR2ViRWNFR3dYNUNYNkF6UU9vZjNIWWUyRTJ2QVh3OFhVYm9iWmdwTE9IUGM?oc=5",
+              "source": "머니투데이"
             }
           ],
-          "description": "삼성 라이온즈의 프랜차이즈 스타 구자욱이 308억 원에 SSG 랜더스로 이적했다. 삼성 팬들 사이에서는 프랜차이즈 스타의 갑작스러운 떠남에 아쉬움과 서운함이 교차하고 있으며, 삼성이 보상선수로 지명한 선수의 작별 인사도 화제가 됐다. SSG 입장에서는 최정·김광현과 함께 구자욱이 스프링캠프부터 100% 합류할 것으로 기대를 모은다. 어제 4위에서 오늘 2위로 뛰어오르며 뜨거운 관심을 받고 있다.",
-          "headline": "구자욱, SSG에 308억 이적…삼성 팬 술렁"
+          "description": "손흥민이 토트넘 경기에서 멀티골을 터뜨리며 활약한 가운데, 10년 동료 요리스에게 작별 인사를 전해 화제가 됐다. 요리스의 이적에 맞춰 손흥민이 SNS에 남긴 메시지가 팬들의 감성을 자극했고, 독일 출신 토트넘 신성도 '손흥민은 내 우상'이라며 공개적으로 존경을 표했다. 한편 MLS 이적설과 관련해 '압박감 없다'는 발언이 오해였다는 보도도 나와, 손흥민의 거취를 둘러싼 관심이 이어지고 있다.",
+          "headline": "손흥민, 멀티골·요리스 작별인사 화제"
+        },
+        {
+          "rank": 2,
+          "word": "동료",
+          "count": 2,
+          "articles": [
+            {
+              "title": "육아휴직 내고 자기계발 찬스?… 속끓는 동료들",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrN1BYcGZReURYQktXQXdTQjRZOHJVWTdZSFp4WW5kQkIwNzNmYjNZcEYxMWpWc0JVMHJtNVVJNl9VMElNOTBRNjFxazFtYkJPZWYtU2FBMmRFOXRiemVvME5pdEtaSG1OVDBWZFllNA?oc=5",
+              "source": "서울신문"
+            },
+            {
+              "title": "'지독한 승격 잔혹사' 서울이랜드, 3년째 좌절했어도 '이번이 가장 잔인해'... 추가시간 실점→옛 동료 비수까지 [광주 현장]",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56akoxYjFVblZzOVhnTThCVmY2MzY5cU83Q0poczhWN0pIVlFLZmhva1V3Z2N0a0hFd0pkamRfUjVFeDBoZHhFVEhDVk9ZMnJmazJweXNOeVdGaXQ4cnduVTNXUENSeFVlNWFKNzBMU18tOVJZZlE?oc=5",
+              "source": "스타뉴스"
+            },
+            {
+              "title": "박지현의 새 동료는 누구…글로벌 여자농구 ‘프로젝트 B’, 내년 1월 서울서 첫 드래프트",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KcHJKTHBHaDZaX3B3MFJwcDIxRGp3a21WVUY2MlFPVm5KaFhrcEJhWFkyYUxWOGV5OHhXSldYZnBuOGlHUmpsRVdtYTNCd3d3X2FPMmRXUjR1NENFZFHSAWNBVV95cUxNQkl5RUxiNE1rdEwxZ0NkdUN0TUREZFhYNlB6SlRjbk5VSlk4RzlUNk1MOTFGQjg0UnI2UHRkU1BGeXdIdzRvM09jSmlPYnQ4RUFvTXNfSDhjdDBwTk8zUk1Fak0?oc=5",
+              "source": "스포츠경향"
+            }
+          ],
+          "description": "오늘 '동료' 키워드는 스포츠와 사회 전반에 걸쳐 다양한 맥락에서 동시에 주목받고 있다. K리그에서는 서울이랜드가 추가시간 실점에 이어 옛 동료의 결정적 한 방까지 맞으며 3년 연속 승격에 실패해 '가장 잔인한 좌절'이라는 평가가 나왔고, 여자농구에서는 박지현의 글로벌 프로젝트 B 합류 소식과 함께 새 동료 구성에 관심이 쏠렸다. 직장 내 육아휴직을 둘러싼 동료 갈등 문제도 함께 조명되며 키워드 화제성을 끌어올렸다. 오늘 처음 등장한 키워드다.",
+          "headline": "스포츠·사회 각 분야서 '동료' 이슈 부상"
         },
         {
           "rank": 3,
+          "word": "몸값",
+          "count": 2,
+          "articles": [
+            {
+              "title": "이런 외국인 에이스가 또 있을까…어린 시절의 꿈은 美에서, 야구 인생의 전성기는 광주에서, 동료들 위해 몸값까지 낮춘 네일",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhRzlyVXRSd0NwanE1SW5Cdk1ORVQ1Z2dEd0NqTmdzZWNneWZFN0VkV2h6amo5UDFCQWlILXQwOXZyMVBOLWttejE1Y0t4OF9iLWVudkcwdEd0c1hOelFZR19KRC10OHlmQkHSAW9BVV95cUxOYnUxR1V2UEFVMy1NalhiNDJHT2NfeXZHTmt4WFJJelRxd2FLc2NHTUZ2ejBmSUVwLUFEeEd0LXBpUjJTaG5VMER6N3BKMWNzNUQwZjJYb0FtaVh2amNuT1lpUE13ODZBYWtQWWpOZjg?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "‘통합시’ 간판 바꿔 달자 몸값부터 챙기는 전남광주시의원",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5adGdwMko2NVpOY3k1eDR5S0RkRUZ6ZXhyOWtYWTFwS2Q0dHF0OHFtNjJpcmM5ZTJodTQwWG1KODZBYWE1eGxxNWktcUJwSUc0S1k2ZlpvUFJVOE5PN0JBdjVoZVBiUzhpb3c?oc=5",
+              "source": "광주드림"
+            },
+            {
+              "title": "전남광주 코스피 ‘몸값 1위’ 대한조선…한전은 반토막",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FMi00bVhkS0JyelZWRk1oR1ZBd0V4cmo2UXdiQS1RQll2d1doVnRjcE0xdENQV3k3NnJiSWhVU1ZsYWxfb0JkUUxhMmVmQjQzckVYSHZBTU9Oa1I5Qkx4Y0w4UDJ1X3Jnd05Wcnc5TQ?oc=5",
+              "source": "전남일보|진일보"
+            }
+          ],
+          "description": "광주 소속 외국인 에이스 네일이 동료들을 위해 스스로 몸값을 낮췄다는 사실이 알려져 훈훈한 반응을 얻고 있다. 어린 시절 미국에서 꿈을 키우고 야구 전성기를 광주에서 보낸 그의 행보가 재조명됐다. 한편 전남·광주 통합시 출범 논의 속에 시의원들의 몸값 챙기기 논란과 대한조선의 코스피 몸값 1위 소식도 함께 화제를 모았다. 오늘 처음 등장한 키워드다.",
+          "headline": "외국인 선수 네일, 동료 위해 몸값 낮춰"
+        },
+        {
+          "rank": 4,
           "word": "정관장",
           "count": 2,
           "articles": [
             {
-              "title": "정관장, 이너제틱 새 모델에 안은진…홍삼·콜라겐 '이너케어' 공략",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Pdmc4ZldLTzFENmNHUjdyX25OZFIzRE94V1hTVmR0NlZNR0dxMDR3R3lHZjhmN01PMFphUC1yaV9IanRYeTEyalhRZUQ2azFHalFwZGkxaWJ5b3pQWkR4WVhCZDN3eW9hWnVEOHpOUdIBc0FVX3lxTFBJSVRuTF9UVk5fUGpMX3ZIaVoxUU9ySGx6OXhLTUJCdVRmU0Mydy1ha2JsNzY3RmU5NWM1M3FId3hIeFhsc3pTMmhmelJaU0tRVFV0RFNrRHEtSVEwVmo1RmZYOUhPNlZPbHhIWVNyTVJLWmM?oc=5",
-              "source": "뉴스웍스"
-            },
-            {
-              "title": "프로농구 정관장, 소노 꺾고 3연승…5명이 두 자릿수 득점",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00cTNGb05PcjV5OE84Q1pncF9uYXd3NlgwZ0RubzBNQWlDa0podWlqR1hENlpINDQ4OFFETWxiZ3YyTmRQdUkxTmtQU0FBX3lJRi1EUnVTZGM4b2PSAWBBVV95cUxONE9DcXdzZWdFc2ZhZmZ4dG9sNlNIMy1YQkhta0s1LVU1WndnNTJTQVhGVEtrSi1FYTFMaEZrLWc1YTdsQUI5Y3l3ZzgwSlpkeWdnV1pOdVVyZ1VDWHBiMGw?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "정관장 레드하이, 스턴트 스페셜 공연",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfVHN6TVBCcUg4S3ZjaDl1Q1BPLWxwX0stTW1SNHhfQnNGQWR6TDhLbzB0VTZCZXJQRm9YTTVpc09NdEFHbHVUckNCWUtORWpPR1JXQkoyelBFb3Y4eEJvRFYybm40dmNyWUFyZ1hvdlg?oc=5",
-              "source": "점프볼"
-            }
-          ],
-          "description": "프로농구 정관장이 소노를 상대로 승리를 거두며 3연승을 달렸다. 이날 경기에서는 5명이 동시에 두 자릿수 득점을 올리는 고른 활약이 돋보였다. 한편 정관장은 헬스케어 브랜드 이너제틱의 새 모델로 배우 안은진을 발탁하고 홍삼·콜라겐 라인업 공략에도 나서는 등 스포츠와 브랜드 양쪽에서 주목을 받고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "정관장 농구단, 소노 꺾고 3연승 질주"
-        },
-        {
-          "rank": 4,
-          "word": "캡틴",
-          "count": 2,
-          "articles": [
-            {
-              "title": "\"흥민아 나 먼저 간다!\" 프랑스의 영원한 캡틴 요리스, 39세에 골키퍼 장갑 벗고 은퇴선언",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DZjRCMjBrSjRfaVYxQ2Ywd0xBbmp5WFBIcTl0S215QU5HbUZwXzM4RVZRZmhENm5RTFZoX2VQRm5POVlXbDBQQXJ0Ukp6R0s2cEd2MEo2QzJoYm9pcmQxbXhLaTg3eFJ0SkHSAW9BVV95cUxNb2JBbm54RjR2QkxkUTZwU205UzJVOENTeExsWXpCd0pLc2phZnFTNnQ0ekp3NXRpb2VLZ1NHWnRDREFqMnpQYjBCVjRBTVZPTVJ2djBoeDNZdW9IV2xsNWc2M2R5dHFremFoOFo0Qm8?oc=5",
-              "source": "머니투데이"
-            },
-            {
-              "title": "'흥민아, 반갑다' 한국 찾은 벤탄쿠르 \"SON이 얼마나 대단한 선수인지는 우루과이 선수들이 다 알아, 실점하지 않도록 잘 준비해야 한다\"…포를란 감독 \"항상 까다로운 韓\" 경계",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13S2tWZjVaaWNOTHY2Z1dZTWJVZ09KVENBUHZDRzYwZDJRV0hTZ1VhT2NnQmV4TGE5Qld6dG5QNEZKM3Jrb3VBaTlaRWNWamNLZ25xczRvbndOWGxEWHBwQ3BzWXJraWZUbTdwRThZa1l3OEdKdGd5MERnRTdkUQ?oc=5",
-              "source": "스포츠조선"
-            },
-            {
-              "title": "\"흥민아, 나 조용히 복귀했어\" 포스테코글루, 3개월 만에 전격 컴백…하지만 감독이 아니네",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeTRSV2VfbWh6a3AyYTA5cjZwck1sT1lqVHBodEtSQWZERWZyeVA5a3VwVEVzVGprVDh4VG9jMnY1ZnhZbkVHb3lxMmNlWFhtRHpCeXYxd00xYlJ0QXoxdm51WHh4emlld0cxODlmYVdrUGh5d2l3UThiaDlwckl6YVZVSUdJY2ItNERZ?oc=5",
-              "source": "조선일보"
-            }
-          ],
-          "description": "프랑스 국가대표팀의 영원한 캡틴 위고 요리스가 39세를 일기로 골키퍼 장갑을 벗고 은퇴를 선언했다. 손흥민과 토트넘에서 오랜 세월 동료로 함께한 인연으로 국내 팬들에게도 각별한 선수다. 한편 손흥민과 맞붙을 우루과이의 벤탄쿠르는 한국을 찾아 \"SON이 얼마나 대단한 선수인지 우루과이 선수들이 다 안다\"며 경계심을 드러냈다. 오늘 처음 등장한 키워드다.",
-          "headline": "요리스, 39세에 현역 은퇴 선언"
-        },
-        {
-          "rank": 5,
-          "word": "삼성화재",
-          "count": 2,
-          "articles": [
-            {
-              "title": "12일 KOVO 한국전력-삼성화재전, 삼성화재 블로킹 13-5 우위",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GME9fM0dHQnhpV19jSDRpQWpRMkVBX2kzNzg5YnVOcjN1V294UWpVQkVwcXd1WHFZOGdHVXlQT0VOMkNOb1FzZmN6YlZnRHhVZFVPeWdaN3NTcVpv?oc=5",
+              "title": "13일 KBL 서울 SK-안양 정관장전 기록, SK 2점슛 성공률 우위",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KSkpCY3g1UlRpd1BqNUwxLW50c3A0SFhPSEV3SnlEcThudzNnR0tPUmlvMnJSWktTcWNGbXJXRjRGa1BkbWt3OVVQbVBDdDc0MTdTNWJ2N2E1NDdx?oc=5",
               "source": "뉴스핌"
             },
             {
-              "title": "삼성화재, 풀세트 끝 한전 잡고 2연패 탈출…기업은행, 2위 도약(종합)",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFejFVSzJxcDhDeWJFdWFyVDh3dW0wZno0T1lDTVR1MGRrMzJxTTJhQU1CaHpxWFZ2ekNoejRxekxhLXc5R2Q2a1hJTlVoMHhvUHpadWwtYnlyZw?oc=5",
-              "source": "뉴스1"
+              "title": "13일 KBL SK-정관장전, 톨렌티노 돌아온 SK…정관장 4연승 막을까",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SZ1Flc0tNTnpDZDBYMmNlTjhvWnF5RHZyRTd0YU8ycEN6WFV1eDNLWFN2MVdYSGkyY0V6T3M1bE5NYlBySUZFcTdRNHk1VHg4V1c1Y1BrMkZZdUM3?oc=5",
+              "source": "뉴스핌"
             },
             {
-              "title": "‘삼성화재 연패 탈출’ 5세트 11-14 대역전극, 믿을 수 없는 한전 쇼의 범실 릴레이",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XNWRPZ3VPcmJpRnUxU3VETWlkSDBNRWZlaGdfajMyWmpFeFZQU2E1WUxkMEpRdGY4dTk3NTlXUzNlbHpmaVM5UjBFYldSbFM0LVZsT0Nsc2dzYjI0SmJBMzFISdIBY0FVX3lxTE5XNWRPZ3VPcmJpRnUxU3VETWlkSDBNRWZlaGdfajMyWmpFeFZQU2E1WUxkMEpRdGY4dTk3NTlXUzNlbHpmaVM5UjBFYldSbFM0LVZsT0Nsc2dzYjI0SmJBMzFISQ?oc=5",
-              "source": "스포츠경향"
+              "title": "'선두 질주' 정관장, 소노 추격 81-76 뿌리치며 쾌조의 3연승…삼성은 DB에 대패",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXUDBkcHVDT3NUMERIOGRvUVhyVDRZWThDejRrOEV2SUxuTXFQR2ZEVEN1aGZvVmNBUTJtZThoZXdnZ3JWVDh6TVJPOTgwZC1Sc0JyTkxkWEtIN2UwYldDdkFwNE96TWpoV2R1TzhsNkMxdw?oc=5",
+              "source": "스포츠타임스"
             }
           ],
-          "description": "프로배구 삼성화재가 한국전력과의 접전 끝에 풀세트 대역전승을 거두며 2연패에서 벗어났다. 5세트에서 11-14로 뒤지던 상황을 뒤집는 극적인 승리였으며, 블로킹에서도 13-5로 한전을 압도했다. 이날 기업은행도 승리하며 2위로 도약하는 등 KOVO 여러 팀의 순위 경쟁이 치열하게 전개되고 있다.",
-          "headline": "삼성화재, 풀세트 대역전으로 2연패 탈출"
+          "description": "KBL 안양 정관장이 소노를 81-76으로 제압하고 3연승을 달리며 선두 질주를 이어가고 있다. 오늘(13일) SK와의 경기에서는 톨렌티노가 복귀한 SK가 정관장의 4연승을 막을 수 있을지 주목됐다. 정관장은 이번 시즌 꾸준한 승률로 KBL 상위권을 유지하며 우승 경쟁의 핵심 변수로 떠오르고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "정관장, 소노 꺾고 3연승 선두 질주"
+        },
+        {
+          "rank": 5,
+          "word": "연봉",
+          "count": 2,
+          "articles": [
+            {
+              "title": "포르투갈 매체 \"벤투, 2년 연봉 총액 72억원\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pSDV6NWdwSnVfSlJGdE5Gdk04R1QycWxOUmJpOHpaT0s5b1JZRlNkVFF1azlaRVk2NDJSdGNPTkJ4ZkxJTndQV05XYzVZakdNOE5KNFRtMEVwS0xZ?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "벤투 전북 연봉 36억 보도…K리그·KBO 감독 크게 웃돌아",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuNnNqNWw2S2NCOFphM3RPWUUxRC1IYmVLSlFvM3pfX21FUnBoNnl6a2RuU09wLXRSYnJ1b0FpOHB3Q1RSN21oNG5paVl4aml0cXBTQ3NQbmVJMk1ydThCQzg2TlVGS2paTWMxWA?oc=5",
+              "source": "콜뉴스24"
+            },
+            {
+              "title": "'전북 신임 감독' 벤투, 연봉 36억?…한국 축구 사령탑 연봉 역사는",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10X2EzM0RMMzhDbTNwTGF6Q1VEcmhkQVJoZ1ZPSHhCNTZyN2x5LTk1MlZRR0dxc2JDOXJ6emktWk9vNVRlVWlCVEVIbUI1ZVpORUR3bG9lekZkSlRBcGpuatIBeEFVX3lxTFBVcGt6bnRlbkxDblZPWEx1c1NpRktQZWxtZkstWEdLTlYxcXVDUEMzbE80Z0xpcFVYaW5LZ291REF4emRMZEVzREQ4QlZJU0F2RnNWR2M3SHJPVHgtWEl1a0hUV2lSSG1fenFDdGtVZHU4bkZ6clFaYQ?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "전북 현대 신임 감독으로 선임된 벤투의 연봉이 연간 36억 원(2년 총액 72억 원) 수준이라는 포르투갈 매체 보도가 나와 화제다. 이는 K리그는 물론 KBO 감독 연봉도 크게 웃도는 수치로, 한국 축구 사령탑 연봉 역사에서 최고 수준으로 평가된다. 2022 카타르 월드컵에서 한국을 16강으로 이끌었던 벤투 감독의 복귀인 만큼 그 처우에 대한 관심도 높다. 오늘 처음 등장한 키워드다.",
+          "headline": "벤투 전북 감독 연봉 36억, 역대 최고 수준"
         }
       ]
     }
