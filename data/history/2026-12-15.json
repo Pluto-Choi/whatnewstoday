@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15 05:16",
+  "briefing": {
+    "text": "G20 정상회의에서 트럼프가 시진핑에게 옆자리와 첫 발언권을 내주며 미·중 밀착 행보를 과시했고, 이란 핵 협상·우크라이나 종전·쿠바 군사작전 준비 등 외교·안보 발언이 동시다발로 쏟아졌다.\n\n국내 정치에서는 헌법재판소가 조희대 대법원장 탄핵심판의 수명재판관을 진보·보수 각 1명씩 지정했고, 민주당은 오늘 의원총회를 열어 탄핵 여론전을 논의했다. 한준호 의원 관련 악재가 겹치며 당내 부담도 커지는 모양새다.\n\n경제 분야에서는 AI 인프라 투자 열풍 속 반도체 담보 대출이 300조 원에 달한다는 경고가 나왔고, 공급망 플랫폼 엠로클라우드는 해킹으로 닷새간 서비스를 중단하며 보안 취약점 문제를 다시 수면 위로 끌어올렸다.\n\n연예·스포츠에서는 배우 하정우가 차정원과 오늘 결혼식을 올렸고, 안세영은 승률 97.3%로 시즌을 마감하며 눈물과 함께 귀국했다. KIA 김도영은 역대 최고액 계약으로 일본 매체의 주목을 받았고, 전 국가대표 감독 벤투의 K리그 입성도 확정됐다.",
+    "period": "아침",
+    "generated_at": "2026-12-15 05:16"
+  },
+  "categories": {
+    "오늘의 이슈": {
+      "summary": "트럼프, G20서 시진핑 밀착·쿠바 군사작전 검토 · 오늘 밤 쌍둥이자리 유성우 올해 마지막 우주쇼",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "트럼프",
+          "count": 3,
+          "articles": [
+            {
+              "title": "G20서 시진핑만 챙긴 트럼프…옆자리도 첫 발언도 내줬다",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzVjU2lHaGZqNjNlR3hLUWtIVmxZbE5fWjR5djNDLWdMZUNWWHIzcmpVQmRhS3BCN1dEajYzTEFrdWNWT241V3pIVDRQYXVZSUprbmxKdnlCMmlMRTRQTVl0WXBrdElYWnBPX0VNYzNIaGpaWXdCeDR5akx3MjhURXdMbjNkVGtzS0VLQXMtTE1MY1FNYnU5VS1MSG56UQ?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "“미, 쿠바 정권 교체 군사작전 준비”…트럼프 “차기 후보 찾았다”",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5OV9zZndteElIZHU5MU5iSFZrZWhBbWE2b3VRNVBVYkw2bEROMUhXN3VaNzduTy1Pem1jN24zeUh3RlI2Yng0QU11QUtnMGhiYmI0cDBiYUZvWTdsODFkWkV1ZExWa29nY1lWN0pfQQ?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "트럼프 \"이란·우크라戰 끝내고 싶다…中과 원유정제 합의 희망\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5udVMzSDRzUDV5SHo4Q2ExT1VxRDdHMzNDanMzMlowRzNvQTUyQVdiZHl3eDU3V25FMVA4N1lKS2VUQjFGa2ZmTmlRUkVFOV8wZXo3TU5hRnB4OEXSAWBBVV95cUxOTHZ3bXhNRkgyUDYwb0ZDX2xNVG5MUDB2alVYQkI2LUR1V0VfVEtfX3ZwdzRSTHNPT0g0SWRVREVQcHgzZEJrRHFfU1lrZ2JlYkNHcVRQRFlJaTRDV085Tlc?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "G20 정상회의에서 트럼프가 시진핑에게 옆자리와 첫 발언권까지 내주며 각별한 예우를 보였다. 한편 트럼프는 쿠바 정권 교체를 위한 군사작전을 준비 중이라는 보도와 함께 '차기 후보를 찾았다'는 발언도 내놓았다. 이란 핵 협상과 우크라이나 전쟁 종전 의지도 밝히며, 중국과의 원유 정제 분야 합의에 대한 기대감도 드러냈다. 외교·안보 전반에서 트럼프발 행보가 동시다발적으로 쏟아지고 있다.",
+          "headline": "트럼프, G20서 시진핑 옆자리·첫 발언 내줘"
+        },
+        {
+          "rank": 2,
+          "word": "우주",
+          "count": 3,
+          "articles": [
+            {
+              "title": "오늘 밤 쌍둥이자리 유성우 쏟아진다...올해 마지막 우주쇼",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdkliLTJkSmJaRkFzbHdzRHMzdzltZ1lfTHpFek1mc2xZdVdaT2hJRGdfazFYaFZJWE55U2lfQTJnS3ZMQjJWbzhaSEhYZ0xSNS1WVzVRWFdWc0tJSlgwcWRDb01iVE1pZ0ZhdGlzY1lraDNXdWdBU2xOTURHTHpydnlNcGROUV9ETVk4dQ?oc=5",
+              "source": "YTN 사이언스"
+            },
+            {
+              "title": "14일 밤부터 15일 새벽, 올해 마지막 우주쇼 ‘쌍둥이자리 유성우’ 쏟아진다",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLXV4c3ZFa1dLTUNTVTZaNWl1c2JHcG1FQlh0WnpERXhfNUhVZ21CeVRzWVc5VUhXaDlTRmNjc3JUeDV6V0RMWTcydGdPR3dZY2t0WTdGcG5Qc3MyTmFIakY4bW04b1VJNkt2QTd2SDV6RWoxdGVjMmk4VUEyUzZCemtCdW5VZmQxQWVVMHFKNA?oc=5",
+              "source": "사이언스타임즈"
+            },
+            {
+              "title": "오늘밤 ‘별똥별 우주쇼’…시간당 최대 150개 예상",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16RldtLW5rQlVoa2NtV2lmQnhNRHp5RmFUS09uelcxUG9lYzNxRHoxNlpBQ3dpSGc3RDlwM1F6VEFLT2E5WXdlZXMxYk0zd29WelhWZ3RCcnpodnJTeW9EczRBUU9IZw?oc=5",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "description": "14일 밤부터 15일 새벽 사이 올해 마지막 우주쇼인 쌍둥이자리 유성우가 절정을 맞는다. 시간당 최대 150개의 별똥별이 쏟아질 것으로 예상되며, 맑은 하늘이라면 육안으로도 관측 가능하다. 연말을 앞두고 천문 이벤트에 대한 관심이 높아지면서 어제 5위에서 오늘 2위로 급상승했다.",
+          "headline": "쌍둥이자리 유성우, 오늘 밤 쏟아진다"
+        },
+        {
+          "rank": 3,
+          "word": "탄핵",
+          "count": 2,
+          "articles": [
+            {
+              "title": "헌재 ‘조희대 탄핵심판’ 수명재판관에 진보·보수 재판관 1명씩",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNDRWOVBWd2piek0xRkpiTS1DVkJTSmMtN2dFVFJQWUd4aWhCUTNRWjJJTEJHNUQ0UktVVTFvSmhVTDJzSEZjM09XMjRNZzYyTmZHa2RleHltVTU5OFhjTGZSRVFCTUMxendwQkZXTjQ3Zw?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "탄핵 이어 한준호까지‥'악화된 여론' 커지는 부담",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zSFBFakEwajVpSk9nZGNMem5KbEtqeWVFa0FqQkprSUFmUkY4ME1CQ3hoendSb2lNYkx4LUY4SUhaTXBaTjdDTVl6NFZMU3VqU05TU1cwVXJ3SVcxdWZmek1hb2Z3YW5PbFQzRUx6VUJJNERSNUg2cDdB0gF6QVVfeXFMT1M3MGpQTXJQa1duSnFBNms3TFJHN2hvT0FCQ0VEcjBIRVBndnYyeE9meE5JRmEzaEhXbENueTNjMnFHUTE5ZktrUVljcExMTnM0V1BLRVlkTDJ3dW96S0xvZjVIVGFqd0F6cFB5RjBJOVUtYTZQR1R3SWc?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "민주, 오늘 정국 현안 놓고 의총…조희대 탄핵 여론전",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OTnJGcWZsNG0yUmxIOXhfdGxNVk5KS255bm9RME0xVGs0MTFyMTliamxtNzl6Y041YzRyeld1dVNRM1E4eGRqaUlUZnM2cmpud2k4MC1FV3BhMGdzbHVxa256RGhaY0E4RXpRVDI5azdScXptYVdB?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "헌법재판소가 조희대 대법원장 탄핵심판의 수명재판관으로 진보·보수 성향 재판관 각 1명씩을 지정했다. 민주당은 오늘 의원총회를 열어 조희대 탄핵 관련 여론전 등 정국 현안을 논의한다. 그러나 탄핵 정국이 이어지는 가운데 한준호 의원 관련 악재까지 겹치며 여론 악화에 대한 당내 부담도 커지고 있다.",
+          "headline": "조희대 탄핵심판, 헌재 수명재판관 지정"
+        },
+        {
+          "rank": 4,
+          "word": "무역",
+          "count": 2,
+          "articles": [
+            {
+              "title": "트럼프 \"관세\" vs 시진핑 \"개방\"…보호무역·자유무역 대조",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NMXF5OHU2bkVWVzk4Z011RlotRmlOUlpqMlFnNktQY2k1RkFFbkhYaktvVWg4YzNLellPLUxqOTgtWVRzRGZ5TG1nRzJ5SHBleDBaRVVCTEYwU0Zw?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "트럼프 \"이재명 대통령 만날 것\"…美무역대표, 또 한국 거론",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IVEZxUTJMVmcwTi1KREhpZ2F2eG9WV3lhdHlJX1I0MDFqRUJQaDRjU1NhSWlYcm1FZl9yVzZJNzJMVWYxcWxLc19DTWdZQTRjRVJLSW83YW8yejFUMTc5WlBzejhKUjQ?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "시진핑, 트럼프 면전서 \"무역 불균형 해법은 인위적 제한 아닌 협력 확대\"",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORkhFbGhsWmRBcHU0RnVDbGdONmpsdXJTcXdNc29CbVJ4bXpQclp3M3FXOGpFd09KM29kZXZ4UktndmtMY05PelFtc0VoLW1GcEo2YlFEN2tKenlNN0N0ekFNdHQwNzVFOEotWXZJQzVYOWpFQnFQQ0RuRlB0M3UybmNtT2xRQQ?oc=5",
+              "source": "news.sbs.co.kr"
+            }
+          ],
+          "description": "G20 무대에서 트럼프의 보호무역과 시진핑의 자유무역 기조가 정면으로 맞붙었다. 시진핑은 트럼프 면전에서 무역 불균형의 해법은 인위적 제한이 아닌 협력 확대에 있다고 직접 반박했다. 미국 무역대표부는 또다시 한국을 거론했고, 트럼프는 이재명 대통령과의 면담 가능성도 시사했다. 미·중 무역 갈등의 향방이 한국 통상에도 직접 영향을 미칠 수 있어 주목된다. 오늘 처음 등장한 키워드다.",
+          "headline": "트럼프 '관세' vs 시진핑 '개방' 정면 충돌"
+        },
+        {
+          "rank": 5,
+          "word": "게임",
+          "count": 2,
+          "articles": [
+            {
+              "title": "게임 개발 경험 없이 AI로 3주 만에 고향을 144km² 오픈 월드로 만들었다",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81QXBXVkNfNXd5ZHBFT21KX2thVkJvdndISXotTElFSXZnZV93UzNPTThHTV9XNDZmZ2c4a3BjdE9aQlRGaDJmNHhncw?oc=5",
+              "source": "GeekNews"
+            },
+            {
+              "title": "스팀 수난시대",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaZm9IVGJzX3dnVlRCaldqcjdySXhwQ1ZfVVl5THlETHUzM05Cdlhtd09Xa0ZGd0JWRmc3cS1BMnduY2ZablJhWjZBUm9GbE00TGVVSnJaYWjSAVtBVV95cUxQa2dndzkzdGpzNl9mbHdBOEZ6VTdDcVlIaEZxZkgwTGR6eERneVpqQWFOMS1ZNWVDNkxrTXc4TUh0ZURnclFYX0J3a2ZEMDEwUjhMZjRwajlGb0tB?oc=5",
+              "source": "게임메카"
+            },
+            {
+              "title": "AI도 게임에 정신 팔린다?... 게임 활용한 AI 공격 회피 기법 눈길",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kaTBFOWxVYUJrLUdfdGgxcFB1NnlvdFFZWlFia1NZU1JuWEtzVTE5SkRWN0VacHl6dDFNU25mUXpZYzdVWWhsZ3JOa0hHZmhUOXQ4c1N2NVlhQjJScEhOZ3ZUbmozU0V5NnB3?oc=5",
+              "source": "보안뉴스"
+            }
+          ],
+          "description": "게임 개발 경험이 전혀 없는 개인이 AI를 활용해 단 3주 만에 고향을 무대로 한 144km² 규모의 오픈 월드 게임을 완성해 화제다. AI가 게임 개발 진입 장벽을 급격히 낮추고 있음을 보여주는 사례로 주목받고 있다. 한편 AI를 게임 환경에서 훈련시켜 공격 회피 기법을 개발하는 연구도 등장하는 등, 게임과 AI의 결합이 다양한 방향으로 확장되는 흐름이 이어지고 있다.",
+          "headline": "AI로 3주 만에 144km² 오픈월드 게임 개발"
+        }
+      ]
+    },
+    "경제": {
+      "summary": "DB하이텍의 메타 AI글라스 공급망 진입 · 카카오 AI비서 '톡톡박사' 출시 및 구글 AI 안경에 카톡 탑재",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "업계",
+          "count": 3,
+          "articles": [
+            {
+              "title": "제주 카지노 업계 “오픈카지노 도입 검토하자”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xS1ZwVHRTR3hmLTRVZWI0NHRtelg5d0RHcEJfOEpUa2xsRlhiaU5KQXM1eEdTSWo5bzJmS2NSRDc3ZmM0Wlhkb292ZEtsbzZfOWV5SHVUNmFienM5bVNyZmRwVUtpekFQZHlR?oc=5",
+              "source": "제주의소리"
+            },
+            {
+              "title": "5년 이내 준공 못하면 세금 폭탄… 업계 \"현실 외면\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iem1Db0NZRUdLQlVWZG1wYW5JX2xjRmdwR0JhMXgtODFCaE9hTHVlRnZ3c091NEkzVmprVVp5Y0hEWFRfNFlqY1FOVThBMUs0R05qOU93ZGhDUQ?oc=5",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "“히데오, 너 때문에” 얼굴 비췄더니 판매량 난리났다…식품업계가 광고에 수천억 쓰는 이유",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EQ1RUakZSeE5SRXJwTG5VMlp5TVVJQ2w0OVBoVjNkZVlNQ1JhR3lYVHRSYnNmNEFaRFVLTmt6WnJfZlZqRi05ZWtPandHWGx2MVHSAVNBVV95cUxPWnZSLXJaQmVLQlRuZHU0aVdZNEF1S3paWExOUEJqREt1V0RTcnVncHZKYTNCaXhfOHpPUEpBdlMwYldhR0lzSFZUdzloYnplZ1Bmaw?oc=5",
+              "source": "서울경제"
+            }
+          ],
+          "description": "제주 카지노 업계가 오픈카지노 도입 검토를 공식 제안하며 주목받고 있다. 한편 5년 이내 준공 요건을 충족 못 하면 세금 폭탄을 맞는 규제에 대해 업계는 '현실을 외면한 정책'이라며 반발하고 있다. 식품업계에서는 유명인을 내세운 광고 효과로 판매량이 급등하는 사례가 조명되며 수천억 원대 광고비 집행 이유가 화제다. 오늘 처음 등장한 키워드다.",
+          "headline": "오픈카지노 도입·광고비 논란, 업계 화제"
+        },
+        {
+          "rank": 2,
+          "word": "반도체",
+          "count": 3,
+          "articles": [
+            {
+              "title": "DB하이텍, 메타 AI글라스 공급망 뚫었다…5조 전력반도체 시장 공략",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IaUdRbmsxY01ISUd6cERhSE1VSmk4NmVZWlZlQWVBd3QwZ2oyT3YtLWIyVUN6VXZOWGJDb291UGhCX1JTY2gzOHl1MmF5U1h6clHSAVNBVV95cUxOUDliV1JDOFMyV2lIbHB4UGtoMDlpUzh4VnVaS0gyQjVCVEQ0cmNjYWJBcnFndUFHV3UySDhuTEZUSUE4ajN4Z1BGVllqUzBteGtlRQ?oc=5",
+              "source": "서울경제"
+            },
+            {
+              "title": "AI칩까지 저당…300兆 반도체 담보 대출의 그림자",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZG5GUGhqa1hWa3d1REEzYnhtZlNYTVFUOGZnTkRVbHRVLVJ5bkRTZHFUT0NJV3FFNC1jN3JYZWJYYUVtSDhuVkhvUUx6dHNjMVZZM0JVRWxvdmVQUlZ1TlF5eGFDYmF2bmRpRFB3M2tjcUxFc1hJQmhaX0pieXROMA?oc=5",
+              "source": "이데일리"
+            },
+            {
+              "title": "AI 인프라투자에 쌓이는 빚…고금리·반도체가치하락 '겹부담'",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ROEFMQXR2QnVMREJsX0dYOHJLQks5ODVFUkE0SkRERDhqd183YmFVY3UtVmxVUkJuQi1MM1V6U3hNZGhzRlJBX0dLZTAtcGlPemMxUXduYmhzNzcyNnVzdGZDTzZFU0Ew0gFuQVVfeXFMTUtyc3lmcHdobGt3eHZvTlI5djUzRUxqMl9NTVVyRGhtT3pfS2Y0a3liZm9NbC1xbU1UczlFRFlReVB1UU9zM05QYkdFNXpjOWhnYlFUUlQtbG90Sm9PRWdDZGZxS0l6eHhCLV9SV3c?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "AI 인프라 투자 열풍 속에 반도체를 담보로 한 대출 규모가 300조 원에 달한다는 경고가 나왔다. 고금리 환경에서 반도체 가치 하락까지 겹치면 담보 부실화 위험이 커질 수 있다는 분석이다. 한편 DB하이텍은 메타 AI 글라스 공급망에 진입하며 5조 원 규모 전력반도체 시장 공략에 나섰다는 소식도 전해졌다. 최근 2주간 꾸준히 상위권을 유지 중인 키워드다.",
+          "headline": "AI 인프라 투자에 반도체 담보 대출 300조 경고"
+        },
+        {
+          "rank": 3,
+          "word": "해킹",
+          "count": 3,
+          "articles": [
+            {
+              "title": "엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVEpiYkdyMzRVT1pSWHRvV1NsTEtEdXNjbmFIb25LMGwzN0h4azBFbENVazJaZzh4TkttTkg4c3RVbUc5N3JfSjdSV2w0MWtqUFl5T2JTUnh4WFJBc2k4STAyWlNhMENPdTFF?oc=5",
+              "source": "보안뉴스"
+            },
+            {
+              "title": "해킹 막는 보안 장치가 오히려 해킹 도왔다",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeUdzZTRmeEtoeGtldDJBby1pczBKUndsV3E0Mzd3NklGTDZxNVhpdlhkcVRFWlNyT3JVVFRKMHRnTkVIbU5MajF3QzZNbGxDY3JDMGJ2elZGY2dWQW1TbVByWFd3V0ZWN3hCMmlISVpuaFZhdlhCZmZ2RF92UWNMNjRuNA?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "AI 해킹 우려에 보안주 강세 마감…일부 상한가(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91TkxkT042Tm1TTFVuMTdzN1RqZjdGT2RJWVM3c2hIa18zdjBQMUVrZThXYlJwSU9RSTBoQ1ZWRW1RdjBJLU5RZ0s1aGg1YWhKSDNlZHVXdDQ5Yzg?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "공급망 관리 플랫폼 엠로클라우드가 해킹으로 공급사 정보가 유출된 정황이 드러나 닷새간 서비스 운영을 중단했다. 보안 장치가 오히려 해킹에 악용됐다는 사례도 보고되며 보안 취약점 문제가 부각됐다. AI를 활용한 해킹 위협이 커지는 가운데 보안주는 강세로 마감했으며 일부 종목은 상한가를 기록했다.",
+          "headline": "엠로클라우드 해킹, 닷새간 운영 중단"
+        },
+        {
+          "rank": 4,
+          "word": "비서",
+          "count": 2,
+          "articles": [
+            {
+              "title": "전화-카톡-TV로 부르는 AI비서, 열차 예매도 척척",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QczIyX2U5SnhrM2UzVmlfelE5Z01RbXprYXVhYS1WVHZnV1R3dlQ5MUIxRWZOYW9ubTNjRjhQejZ4c0IxeGJSZ2NOTV9CWG0tYWRTOU50V0M2OVRqck1jZkdra1FDYVNkNGNlU3F4SnRjWGs2Q3fSAWZBVV95cUxOaEFXbjBYRGhNbkwxM1NocTNxVmdVU0VocWZySVBIaHNHNE8yZ243b19XZ2hIalItNzNBOGp4dmRDai01RElIQnM4ZGhDd3pGRk0zZ3daaXV5c1ZQYm82M2ZIZTIzUFE?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "AI 비서 각축장 된 한국…업계 합의는 '숙제'",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FX3BUX29zbWxhQnhkYzF6aVFybGFqdzl0cHl0X2NFQmVDME5JMVVtWTgyankzTi15Y01fcVZXVmd4WGpnd3p2dEdFZmNieVNOTGo0aWtR?oc=5",
+              "source": "지디넷코리아"
+            },
+            {
+              "title": "“이 직원은 시키지않아도 알아서 일합니다”…구글의 AI비서 무료공개",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TcUhadlVfWks4TVdmU2V0R243aVZIckVpSzRJOXRFSjFGdUg2Q3V1Y1pGQVdTZjI4WnJ5bVl0MUJ5X01sNTJWejdwTXhzR2tTRFRDUm9R?oc=5",
+              "source": "매일경제"
+            }
+          ],
+          "description": "전화·카카오톡·TV 등 다양한 채널을 통해 열차 예매까지 처리하는 AI 비서 서비스가 주목받고 있다. 구글은 스스로 알아서 일하는 AI 비서를 무료 공개하며 시장 공략에 나섰고, 국내외 기업들의 경쟁이 본격화되고 있다. 다만 업계 내 표준·호환성 합의는 아직 숙제로 남아 있다는 지적도 나온다. 오늘 처음 등장한 키워드다.",
+          "headline": "AI 비서, 열차 예매까지 척척…각축전 본격화"
+        },
+        {
+          "rank": 5,
+          "word": "카톡",
+          "count": 2,
+          "articles": [
+            {
+              "title": "“매일쓰는 카톡에서 바로쓰는 5,000만 국민 모두의 AI” 카카오 컨소시엄, ‘톡톡박사’ 출시",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NMGZyYklrcHozcmdEWDB0ZW1ST0JiNExyVlh0NllwMloyb3U0ZWIxVmNkbE1BZ1pDM3d5SXRfRzQ3bV83dW01dDFPeW9tVjVqYk1lS2t3?oc=5",
+              "source": "카카오"
+            },
+            {
+              "title": "카카오, 구글 AI 안경에 ‘카톡’ 탑재…폰 안 꺼내고 음성 답장",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xbFQyRVZ5dzExLUxtRnJzOE9yV1ZoaE1jdTlVcVRrZ3NoTTdCSEdnclFWaV9mN3RCU3ZDZmtoWTlZYVhpWVFtUDh3QmtpR3FhOEdvZmVTT2ViaFIwMEJWYg?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "취향 안 맞는 카톡 선물, 거절하자니 미안…현금화해도 될까[이슈N]",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GdlpENHZUY0J0TEdjZDZnSEpWdWo3dVpIWGhmamdyWnlmZENIanp2SmlFTVNxM0hvZzFIUjlFLTBwTFY2bnFMclAxcGpPQ1AwaDRRVXhBSVkxQ21xUkVmQdIBeEFVX3lxTE1wSV94cXpVSkd0STVBclUycU80dmtLejd6N1cwSXJ2MEtpVm5IQkNHNUZ2a3RINUNBWUJocTByR1p1ZHdhVEk1YjMxdUFkX3EwVEdhSmpPc25fSm5oczdmNHBnQUc3VDhFcTVNc1FJTW9QMHMzcVdwaw?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "카카오 컨소시엄이 카카오톡 기반 AI 서비스 '톡톡박사'를 출시하며 5,000만 사용자를 겨냥한 AI 대중화에 나섰다. 카카오는 구글 AI 안경에도 카톡을 연동해 스마트폰을 꺼내지 않고 음성으로 답장을 보낼 수 있는 기능도 선보였다. 한편 취향에 맞지 않는 카톡 선물을 현금화할 수 있는지에 대한 소비자 관심도 함께 화제가 됐다. 오늘 처음 등장한 키워드다.",
+          "headline": "카카오, 카톡에 AI '톡톡박사' 탑재 출시"
+        }
+      ]
+    },
+    "연예": {
+      "summary": "하정우 결혼식·김종현 열애 확인·이재욱 군 복무 중 부상 수술·이창동 신작 오스카 행보·리 메이저스 별세",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "하정우",
+          "count": 1,
+          "articles": [
+            {
+              "title": "하정우♥차정원, 철통보안이라더니..'무늬만 비공개' 결혼식 된 이유 [Oh!쎈 이슈]",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmlDQkpXN1hhakRiNlFoOXRyRjBLMWtFdEU5V3FSMVhpc2lTT1FfTTRGVTRCV19PR3VIRHZOeWY5LXVuVFI0VkdzN1IyWG04RDRkTmo4bW1pVkpYaW5KbHR0NXBfb21vbU1NOXJseDJHN0FHcXJUcDZaemdycGhfbWVBbXhkeTl4dC1UV2ZKZw?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "‘새신랑’ 하정우, 결혼식 답례품에 “샴페인 몸에 잘 뿌리세요”",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON2VrcGJ3TWxyU2licWQ1VXpJYWVXMHQxOTZCNGh5bGw4eXd2dTZweHV4Y0EyNkRFTDZkdjZScnVCcmN4U2NrWHhGakdadk93TE93X2xtMWplNTRQYjF1RUlVSThXM1AzdDBnTEhNWVQ2dGxsRHNVSFlPd0FSWjlFNmsyUVlTQi1CdEc0alQ2NA?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnZmF4LWxWTnFUZG5Hb2toRGhpWnNFUGswSjJLVld0bzl2WWpxcEdBRk5RUkZJc2Jwang4NTRZbG1mSHU3LVlGSDc5bGQ0VVBCNlY3cXliemkxcGPSAWBBVV95cUxNRHVTSUdhR3ZDSGVGekhBa3JJOE1NMHlncFpnQzBTU2FITm9uTkduUk1CclFyQ0cyTkhCWlhsZ0RpM0ppSy1fUEhXRnM2VV9hek90QmctaXpqbkNtWXhwU1c?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "배우 하정우가 차정원과 오늘 결혼식을 올리며 화제를 모으고 있다. 두 사람은 \"과분한 사랑을 평생 돌려드리겠다\"는 소감을 전했다. 비공개 결혼식을 선언했으나 관련 소식이 잇따라 알려지며 '무늬만 비공개'가 됐다는 반응도 나왔다. 하정우는 결혼식 답례품으로 샴페인을 준비해 \"몸에 잘 뿌리세요\"라는 유머 넘치는 메시지를 남기기도 했다.",
+          "headline": "하정우·차정원, 오늘 결혼식 올려"
+        },
+        {
+          "rank": 2,
+          "word": "김종현",
+          "count": 1,
+          "articles": [
+            {
+              "title": "\"같은 집 같은데\" 김종현·이현주 '열애' 맞았다…\"동거는 아냐\" 일축",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xekhNdnJlV1hlT2NiekRnaFlXWDZpekNPZXdxWm9ZZzgzNDVFVENPY0NDcF9NRmtFWm95TEZzR1ZwLUZkRDZwZXBLcUlJQWFQT21ZcDJ3U0tkTU9LYVVSUzVOandOdVpnRW1ybEIyZ29nM1XSAXhBVV95cUxOOTlkZmVocTJaUEg2UDNYOWE1WTV0VkJJQzZNMVMyd2EyNXNEc1ZvRTRMX3ZibzcwdEtOSnlpTkVQOE8yX1p6LThxZWlsUmRKSGNLMFRvbnRNeVpabE5EYjlNYXlNWkY1blhRcTVxWnZoV3phSFUzeGk?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "김종현, 전역 후 첫 팬콘서트 'HAPPY CEREMONY'..신곡 '행복지수' 무대 공개",
+              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTlNfaUlpU2ZUd0FCMFNNWTU3Q1dHZkl1azRYWnEtRC1XS3pyQm9Qa3JoMTJ0cGxQdEV1dEJWdnZTS1FrU2ppYmVaV2pSNTRYU185R25uekdxRHFiMnFOTmhnbEtQUEpWUmhZTklieFdmeXp2eGxWZW0zR3lNdW9lS1NfeW50TWdMeXc?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "김종현·이현주, 아이돌 출신 커플 탄생…동거설엔 “법적 대응”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4alpUeUNiNUNmOG5fdWJMeVVJY2xpWnNndUtpWUpKNGZ5TWliVUNHRjJJNmhoZTAxTC1XVzVqczJmODY4a2lBRGMtWVNLeHBEQk93MEx3?oc=5",
+              "source": "중앙일보"
+            }
+          ],
+          "description": "아이돌 출신 배우 김종현과 이현주가 열애 사실을 공식 인정했다. 같은 집으로 추정되는 사진이 공개되며 동거설이 불거졌으나 측은 '동거는 아니다'라며 법적 대응까지 시사했다. 한편 김종현은 전역 후 첫 팬콘서트 'HAPPY CEREMONY'를 열고 신곡 '행복지수' 무대를 공개하기도 했다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "김종현·이현주 열애 인정, 동거설 부인"
+        },
+        {
+          "rank": 3,
+          "word": "이재욱",
+          "count": 1,
+          "articles": [
+            {
+              "title": "이재욱, 군복무 중 어깨 다쳐 수술…\"재활치료 받으며 복무\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hdEhRS01nLXNTVU8xRUMtZVJaLXFEaWEzZFFockw4Q0U0ZEIzM2VTWnFxTU9oVzZub25kWGp3eGZWcWh6OGhsVy04VXVzRWFteUpmci1TRzlweTDSAWBBVV95cUxPMzlENkk2RTctUzRESThkR1p3OUV1amdjTkRZYTN0Vmpic0VlckJZbXNhbVEzVE9aRUZrTEtKdkdYX0JDVTBmaTNEQTVibDhrU0FsQlRwMTh0SHZ0S2xEWmo?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "세븐틴 호시에 이재욱까지… 군 복무 중 부상",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCWlZQMHdJOFdmMkxnMENvQjVYcWZpdzBWWHdiRzlmSDZHX21WOG5nR3E3Vm5MM0ptM29uOEtPSHpVZW5GWi1NTDFLdkxaS2ZYaU9tLXVlX2o1TmRyZ3h3NldvaGdCQl8tZmF1QnBDc2HSAXRBVV95cUxQWjR5V0FPSi1Bd0xYd0ViWjQyVlNKdHV5NFV3aU5ldm5TUTdndjhuOXVpd19waVJRaENpWmdwdTJ2bEU2TUZnZE5zeTl4OTNFS2FoWmxOWC16cmRaNlVDdFJ0Qk5jNF92ek54WXdFOHFkMkFLMQ?oc=5",
+              "source": "뉴스클레임"
+            },
+            {
+              "title": "이재욱, 군 훈련 중 어깨 다쳐 수술…“재활치료 받으며 복무 중”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50Mk43dWk0QVI3a0tEeUZWU0pFMnJZZWo5WTdBWHVhWmVkZTM0Y1RqTm1OMlVkMEloWDBVeUZHWjQyZnFwX1YyQ3B4a1I3MjdMR3BwTFZR?oc=5",
+              "source": "중앙일보"
+            }
+          ],
+          "description": "배우 이재욱이 군 훈련 중 어깨를 다쳐 수술을 받은 것으로 알려졌다. 현재 재활치료를 받으며 복무를 이어가고 있다고 전해진다. 앞서 그룹 세븐틴 호시도 군 복무 중 부상을 입은 바 있어, 연예인 군 복무 중 부상 문제가 연이어 주목받고 있다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "이재욱, 군 복무 중 어깨 수술"
+        },
+        {
+          "rank": 4,
+          "word": "가능한 사랑",
+          "count": 1,
+          "articles": [
+            {
+              "title": "이창동의 ‘가능한 사랑’ 오스카 향해 한 발 더…",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjNpNVduaDdadzBzb1d3S0FPMUt3TWlId0FneFVtVi1QTEplNG1Tc2liOVFhczhNMWJnZUtJbWJwaVBTc3BFZmFkTmw3MHZJZWpEMlZCa0RFVFdOT1JtbTJETHA4ZjRhZWo2aTR1Y3hTeGNRWl9tcXZySnVjV3RkU2YyR2Z2b1dJaGpYaU12YkRfRlVM?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "'가능한 사랑' 신예 최민, BH엔터와 전속계약…이병헌·김고은과 한솥밥",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96QkIxZURQeUYwR1pRd3IxU0tGVHRBRDdlUFh6UGlONlB5TTBSUS1zSDJSdkY0MlJUalg2WHdtX2g5emdRdHRhZ0NnSVJ6WlZjcTRHSklOQlZwWVRT?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "‘가능한 사랑’, 가디언이 뽑은 올해 최고의 영화 5위",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81REF5VExKUzNYNlc0dDBYTktDS3VyNEkzSGtvMnR2MHcxWXNxallFNlZCTERyaW1Zd2dEMmRuTFYzS0MwWC1obk81UnhFNXVneEdfbEVjeldZWDg?oc=5",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "description": "이창동 감독의 신작 '가능한 사랑'이 오스카 행보에 한 발 더 다가서며 주목받고 있다. 영국 유력 매체 가디언이 선정한 올해 최고의 영화 5위에 오르는 등 국제적 호평이 이어지고 있다. 영화에 출연한 신예 배우 최민은 BH엔터테인먼트와 전속계약을 맺으며 이병헌·김고은과 같은 소속사 식구가 됐다.",
+          "headline": "'가능한 사랑', 오스카·가디언 주목"
+        },
+        {
+          "rank": 5,
+          "word": "리 메이저스",
+          "count": 1,
+          "articles": [
+            {
+              "title": "‘600만불의 사나이’ 리 메이저스 별세",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWRWRrRWd6ek81cF8xbFZVeUM1UEdEWnc1aGFURXg3ck41aDQ2WFlNSXJtZ0tTWFVFRnNEUUFPWlR2T2JrYzBYanNkbUo4UXdMRnZ2bFBob0s0MGZnU0NjQkVxY0FpVmFG?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "리 메이저스를 기리며, ‘600만불 사나이’는 소머즈와 맺어졌을까 [송원섭의 와칭]",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rc3JLTU1DVUxRLTVpYkcxU2pDMDg0TDFzVFNTTnc5dzBCUW1rU2R1SUFrTXhZaVM5OU5IYnY1MWNkTnpJc1RWcWUtZW5ibGQ4WDBlUUFn?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "'600만 불의 사나이' 미국 배우 리 메이저스 별세",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PVGN1V2MtX3E1WDJBU3AzRFU0S0hwNkpmLTh1SmNUdU9adkFhSy1NS3RQVGdxN21xRVJGR2llZWRzQ2Q5U1QzSnNrOE5UUFh1X2JhdjAwWWw4QnRXR1E?oc=5",
+              "source": "YTN"
+            }
+          ],
+          "description": "미국 드라마 '600만불의 사나이'로 세계적 명성을 얻은 배우 리 메이저스가 별세했다. '600만불의 사나이'는 1970년대 초인적 능력을 가진 주인공을 내세운 SF 드라마로, 리 메이저스는 주연으로 큰 인기를 누렸다. 그의 타계 소식에 출연작과 함께한 삶을 돌아보는 추모 콘텐츠도 함께 화제가 됐다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "'600만불의 사나이' 리 메이저스 별세"
+        }
+      ]
+    },
+    "스포츠": {
+      "summary": "안세영 97.3% 승률 시즌 마감·김도영 골든글러브 2위·벤투 K리그 입성·김민수 리그컵 우승·라건아 KBL 필드골 1위 신기록",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "안세영",
+          "count": 3,
+          "articles": [
+            {
+              "title": "안세영, 승률 97.3%로 시즌 마감…최종전 눈물 딛고 귀국",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aSk10ZlEwQ1RST2FhamwzaWpZeDVrcWFEdm10M0h3V3pYak1vdVlsRkdvQlBHc1BqVHlGaGdxUWRIVDBEQ2F2TFU4b2gzV2FkQ0h3bUdBWUNSZDREX3BCQg?oc=5",
+              "source": "제주교통복지신문"
+            },
+            {
+              "title": "서승재-김원호조 왕중왕전 2연패… 안세영 눈물 닦아줬다",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51eFB6aWszRHhxUTlqb2M0ZjRoRmR1dUZ0MlhqOGVsQ0lSNEtyTUVBMUZOSnF2TS1NTVJnMlBkZUxHSVdCM0xXblpfclN5czh2Q0htSzhTb2llclY4RmRPMkhXZEJYMXNPclRObjFrQW1RTE9K0gFmQVVfeXFMTnVYNktkdUwwTGYwTHR1QXBZUURxVlBlVWdYMFM4SUxzMWhlaHNjY05qYTZxSVQtYWhBYXNSNzRZM3U1ZENZTk9BSGc5QXk0MXhZLTZZQ0hwczVqUXJrUnB4VFFFa1BB?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "올해 단 2패에도 분루 삼킨 안세영 \"더 단단한 선수 되고 싶다\"",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeEJnc20wTlNUdGFOeGFuVXgyTjB6THBjMEx2OERFekJDSVplZi1PV3JfOXVMRGNqOF9OVWVCNVNKWHBGc1VtUUZrSFBNOTk5RnlXRkVDQUpaUl9BTG5veC1Gc01BWkxNQ2pqWXlRYjFsaGxUWDNvN2t5MHBoLU1wQkVENUp2WnExdi1B?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "안세영이 올 시즌 단 2패를 기록하며 승률 97.3%로 시즌을 마무리했다. 세계 최정상급 성적에도 불구하고 최종전 직후 눈물을 보인 그는 '더 단단한 선수가 되고 싶다'는 말을 남기고 귀국했다. 한편 혼합복식 서승재·김원호 조가 왕중왕전 2연패를 달성하며 안세영의 아쉬움을 조금이나마 덜어줬다.",
+          "headline": "안세영, 승률 97.3%로 시즌 마감"
+        },
+        {
+          "rank": 2,
+          "word": "김도영",
+          "count": 1,
+          "articles": [
+            {
+              "title": "김도영 ‘행복한 피곤함’ 마무리… “내년엔 안현민과 선의의 경쟁”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oU3NKVy1EYnE1ZDIxNjN4NGhTdVdiWFpvTGVRa2lQYnMtSS0xNHZmY28wV2ZLbmlNdWVEbjZQQ19BUGh6UjkyYUFBY1BqX1h2cW1CRTRpbFhzNHRhZWpUNFk5WTQ1bzhfRjFkMEZFRFd6V0lM0gFmQVVfeXFMUDBfMUFUQm9GRWtNdE81RVFyYmloRi1mMzhJc0drR3JkTWNHajJUcU1TOWN6TTZ0TVJobmw0QUswd0Z2aTJ3RzhIZ0xmRDRFa2xlUGNRSm5EVzZXSDZQVXhxM01IYjFR?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "'97% 골든글러브' 김도영도 못 넘었다! 허웅 306표 차 2위 탈환, 이강인은 무려 39주 연속 1위",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hZ3pid3lFRTZmR2JUQ2l0Tk9MZ1Z2UU9VOEp6UzBGaC04VlFoWVpvbFRhaEpzVnlfeE1wVU9qY25iMmlxYTNSbmgtd2VtWXFfN25RTmc3X2ZKTUNTMWJfY0lqLUFob29MN2fSAW9BVV95cUxNN3F4UVJlSHdaN0ptUEN4X0FUNXoyclA4d3JJcjhyeGVlcjVUT2hXMkt5b3NsZ01aMzJENlNpVkpfVWFtUjJ5RU9DYU1aMXVsUi1ycWkycE16MjNuRXg2aU5pYmM4dGlVVFZqeHF6YTQ?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "연봉 반 토막에서 역대 최고액으로…일본 매체도 주목한 '슈퍼스타' 김도영의 화려한 부활",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2NC1uQmtUek9rdGxfTDVIOVhtbGw3MjdLREt5QnNrMTVZTlIzS3hxbkM3eXZObVg5WTVDOEpPaWo2TTlCT1NFTTU5ai1WTEZoQTZoR1ZIMTlwbzg?oc=5",
+              "source": "일간스포츠"
+            }
+          ],
+          "description": "KIA 김도영이 연봉 반 토막의 위기에서 역대 최고액 계약으로 화려하게 부활하며 일본 매체까지 '슈퍼스타'로 주목했다. 골든글러브 97% 득표율을 기록할 만큼 압도적인 한 해를 보냈으나 허웅에게 306표 차로 2위에 머물렀고, 이강인은 39주 연속 1위를 지켜냈다. 시즌을 마친 김도영은 '행복한 피곤함'이라며 내년엔 안현민과 선의의 경쟁을 예고했다.",
+          "headline": "김도영, 연봉 최고액 계약…일본도 주목"
+        },
+        {
+          "rank": 3,
+          "word": "파울루 벤투",
+          "count": 1,
+          "articles": [
+            {
+              "title": "FC서울 vs 수원 삼성 '슈퍼매치' 부활→파울루 벤투 K리그 입성…'굿바이' 2026년, 더 기대 모으는 2027년",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yMVBjRjE0RmI0d3RZZmZUamJuRU96OVNibFlOdUVfU3lJX3BrOS1GdjZMeWQwZlZKVDZFd0ZhTkNxNklaOWgyMkIzSDAxS0VHUzRmeTdETjA4SDhmVEozcFNSM3pKMmRqZG40czR2Zm9RQnAxLVotMjI1VVNzZw?oc=5",
+              "source": "스포츠조선"
+            },
+            {
+              "title": "④14개팀·슈퍼매치·벤투…더 볼 맛 날 2027 K리그1",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBam93R0JpRUVlSlVhWUV5cGZfaU5xWnpwblVndDRnVFVuZ0lwbmFJYmZDY3VpTzFaTERzeDFXVUlXd2wxMml5aS1Mb0ZtVEwxWHgzMVV0c1N4Um_SAWBBVV95cUxOLUdhdDZDNzNMc2ZRSHpEeWotb2Jnc1hZaTI0MTNaTWxUbzk1V0VxbUxreGU4Vm9vQmtueUVuSEdVNWdqMXRkb0ZYSnJUTWdoSjE0RXhrbzFMc2pRSWZhNXU?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "K리그1 14개팀 ‘슈퍼매치’ 부활…벤투 사제 대결",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNHRJeWowRzV4QnJsRVU0R0NZX0ZBTVZYcFdiWUtnekxYOHBvbVpUcmFIZU11RmdZQUxHYzlPdTQ5M1h1YXpmNkpKVVdFbTlqNkhEZFJaRUt2YVAzSFVRQ2JjbzIxMWdfb2F2cmZkT29Sa3dOWjhidkdTSjNwVllfS1UyZHl3T0NNOF9JVTJR?oc=5",
+              "source": "국제신문"
+            }
+          ],
+          "description": "전 한국 국가대표팀 감독 파울루 벤투가 K리그에 입성하며 2027 시즌을 더욱 기대하게 만드는 화제의 인물로 떠올랐다. 여기에 K리그1이 14개 팀으로 확대되고 FC서울과 수원 삼성의 '슈퍼매치'가 부활하면서 2027 시즌이 풍성해질 전망이다. 벤투 사제 간 맞대결 가능성도 주목받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "벤투 감독, K리그 입성 확정"
+        },
+        {
+          "rank": 4,
+          "word": "김민수",
+          "count": 2,
+          "articles": [
+            {
+              "title": "스코틀랜드 레인저스 김민수, 1골 1도움 맹활약‥'리그컵 우승'",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjTHBkYkJaeF9zVkRnNm5rVXlCWVpPTTRRWk92QUkzdzZsb2Npa19hVFBpb1ZDVDM0Nm1ZdmtJZ0tIbUViOW1oa1NPVWxVQnpLODlwZ19OUjAwcUg3bEdnekhvZDJZa0wyZUxSRjQ0MzV1R0tDOGNB0gF3QVVfeXFMT1Z5UmUxVWYtZV9iVFVkOU96dGFmTEltVmVQTDlOcnc5NjlfMHpVNW4zaHh5UVJUTFg4RFZDSmNidzVIQ0dGRXlsWGI1UHZzdlZwZ01OakJILXpCcDhUckZOdURuNUEzM2JuTWFjNFNfT1dLRjFNdWc?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "엄지성·양현준·김민수, 유럽서 나란히 존재감…젊은 코리안리거의 성장",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxWlNqTXdoUzZFYVFKRGNrZ2RDRENqd0hGRjNoQmtBVGpzZ3J0LVhmSFpTaHBQbGNnWkVLSVJLR2Vaa3Q1NlBJbTlvSURTYVZLUlFBT1N5NzVMMkppRE4xXw?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "’포스트 손흥민’ 김민수, 프로 첫 트로피…리그컵 결승 ’MVP’",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fNW0wRkI4Nm44Tmc0MjNZSGliM1BsN193ZmJNU1pOdloteFFxTUdrU3dhWFFMLV9xYkRKemRobWZObnh5bjcxT0hkOS1VYjVoUGFxVjF0ZFBLN3g3T19URUNocnJvMDA?oc=5",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "description": "스코틀랜드 레인저스의 김민수가 리그컵 결승에서 1골 1도움을 기록하며 MVP에 선정되고 프로 첫 트로피를 품에 안았다. '포스트 손흥민'으로 불리며 큰 기대를 받아온 그가 유럽 무대에서 존재감을 본격적으로 발휘한 순간이다. 엄지성·양현준과 함께 유럽에서 나란히 활약하며 젊은 코리안리거들의 동반 성장도 주목받고 있다.",
+          "headline": "김민수, 리그컵 결승 MVP·첫 트로피"
+        },
+        {
+          "rank": 5,
+          "word": "라건아",
+          "count": 1,
+          "articles": [
+            {
+              "title": "라건아, KBL 역대 필드골 성공 1위 대기록 작성",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UZnZSU3RrMUoxbFE0eWkzOXd4c2I1Z0F3WkZQTlA3bEJlY0U4QWVkallQN09vOVVZcTNjTmY2Vk1IMDNVUWZQLVZhYjVsb3AzWFBiOGRwYm9zenRPQThGYQ?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "라건아, 후반은 내가 지배",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQUxfNkVaTmk2T25VSDc1WmdYcWJvY3FQMDFIQ21JeUpzYnhNRURmOXNFaWZIeVJjSm1xNnJaR0xPNlBuU2JuWE1lTHA4QlV3Z3FFeWdnTjZoWmVqa2lSWXZBQ0U0X0lVbzRMcXh3NHp6M0Y4T0JRU3BscFRkdnVNU2E0ME1KY2c0?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "'장수 외인'의 위용... 라건아·자밀 워니, 대기록 쓰고 팀 상승세 견인",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EWDlfOHdVNFZPTTA1TEpVREhVNUFyXy1iNEdpY2t0ZG51SHJSbDZWUEd4clhMaWVZY2VySWFETmJCY2xQeklWOGc5ZkU3QjBVZUVORDhSMS1sdUd5MXJ4VDVqU1AwZUdPN2VSUmgxc1M1TDjSAXNBVV95cUxNRFg5Xzh3VTRWT00wNUxKVURIVTVBcl8tYjRHaWNrdGRudUhyUmw2VlBHeHJYTGllWWNlcklhRE5iQmNsUHpJVjhnOWZFN0IwVWVFTkQ4UjEtbHVHeTFyeFQ1alNQMGVHTzdlUlJoMXNTNUw4?oc=5",
+              "source": "한국일보"
+            }
+          ],
+          "description": "라건아가 KBL 역대 필드골 성공 1위라는 대기록을 작성하며 '장수 외인'의 위용을 과시했다. 자밀 워니와 함께 대기록을 쓰며 팀 상승세를 함께 이끌고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "라건아, KBL 역대 필드골 성공 1위 대기록"
+        }
+      ]
+    }
+  }
+}
