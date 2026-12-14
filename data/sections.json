@@ -126,5 +126,37 @@
     ],
     "headline": "NASA, 차세대 망원경 첫 사진 공개",
     "generated_at": "2026-12-14 17:31 KST"
+  },
+  "게임": {
+    "sections": [
+      {
+        "heading": "테트리스로 AI 해킹을 막는다",
+        "body": "게임을 활용해 AI 공격 에이전트의 주의를 분산시키는 연구가 주목받고 있다. 보안 연구진이 취약한 환경을 점검하도록 AI 에이전트를 투입한 뒤, 그 경로에 테트리스·스페이스 인베이더·넷핵 등 게임을 배치한 결과 한 모델은 주어진 120분 중 104분을 게임 플레이에 소비한 것으로 보고됐다. 이 실험에서 AI의 해킹 목표 달성률은 21% 줄었고, 작업에 걸리는 시간은 두 배 이상으로 늘어났다."
+      },
+      {
+        "heading": "오노마AI, 게임 에셋 벤치마크 외부 검증 나서",
+        "body": "웹툰 AI 플랫폼 '투툰'으로 CES 혁신상을 2년 연속 수상한 오노마AI가 게임 AI 벤치마크 검증에 참여한다고 14일 알려졌다. 앵커노드와 업스테이지가 공동 개발 중인 'AI 게임 에셋 벤치마크'는 AI가 게임 그래픽 에셋의 제작 규격을 이해하고 결과물의 적합성을 판단하는 능력을 평가한다. 오노마AI는 평가 키트를 별도 환경에서 실행해 같은 판정 결과가 나오는지 검증하며, 평가 문제와 채점기·정답 데이터는 이달 중 오픈소스로 공개될 예정이다."
+      },
+      {
+        "heading": "스팀, 잇따른 소송으로 '수난시대'",
+        "body": "Valve의 PC 게임 플랫폼 스팀이 세계 각지에서 법적 분쟁에 휘말리는 '수난시대'를 맞고 있다. 영국에서는 소비자 최대 약 1,400만 명이 30% 수수료를 과다 청구했다며 약 6억 5,600만 파운드 규모의 집단소송을 제기했고, 뉴욕주 법무장관도 확률형 아이템이 사실상 도박에 해당한다며 Valve를 상대로 소송을 냈다. 가격 담합 혐의 소송까지 더해지며, 세계 최대 PC 게임 플랫폼의 비즈니스 모델을 둘러싼 논란이 이어지고 있다."
+      }
+    ],
+    "sources": [
+      {
+        "title": "'CES 혁신상' 오노마AI, 게임 AI 벤치마크 검증 나선다",
+        "url": "https://www.unicornfactory.co.kr/article/2026121411481748739"
+      },
+      {
+        "title": "AI 사이버 공격을 막는 비결? 테트리스와 비디오 게임의 역설",
+        "url": "https://startupschool.cc/news/researchers-derailed-ai-cyberattacks-with-video-games-d2e288"
+      },
+      {
+        "title": "Steam Operator Valve Faces £656M Class-Action Lawsuit Over 30% Cut",
+        "url": "https://wccftech.com/steam-operator-valve-faces-a-656m-class-action-lawsuit-over-its-excessive-30-cut-of-all-steam-sales/amp/"
+      }
+    ],
+    "headline": "AI·스팀, 게임 업계 新화두로 부상",
+    "generated_at": "2026-12-14 19:10 KST"
   }
 }
