@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16 05:17",
+  "briefing": {
+    "text": "트럼프 대통령이 한·일 정상과의 면담에서 알래스카 LNG 프로젝트를 직접 거론하며 에너지·외교 현안을 한꺼번에 압박하는 외교전이 오늘 한국의 가장 큰 관심을 끌었다.\n\n트럼프는 같은 자리에서 우크라이나 전쟁과 이란 문제를 끝내고 싶다는 의지를 밝히고, 중국과의 원유정제 합의도 희망한다고 덧붙였다. 이재명 대통령이 'G20 다시 위대하게'라고 화답하자 트럼프가 '베리 나이스'라고 반응한 장면도 주목받았다.\n\n국내 정치에서는 리얼미터 조사에서 국민의힘 지지율이 45.0%로 반등한 반면 이재명 대통령 지지율은 취임 후 최저인 33.2%로 떨어진 가운데, 국민의힘이 대법원장 탄핵 소추에 반발해 국회 전면 보이콧과 강남역 장외투쟁을 시작했다. 친명계 내부에서도 '절망'이라는 반응이 나오며 여야 모두 2030 여론을 놓고 긴장감을 높이고 있다.\n\n경제면에서는 한국 수출이 역대 최대인 월 1,217억 달러를 기록하며 연간 누적 1.1조 달러를 돌파했고, 반도체가 처음으로 전체 수출의 절반을 넘어섰다. 코스피가 5000선을 간신히 지켜내는 불안한 흐름 속에 맥쿼리가 목표 범위로 5000~1만을 제시해 투자자들의 이목을 끌었으며, AI 개발자들이 종말을 대비해 식량·무기를 비축한다는 보도와 마이크로소프트의 'AI 퍼펙트스톰' 경고도 화제를 모았다.\n\n스포츠에서는 패리스 배스가 46점 폭발로 KT의 원정 4연패 탈출을 이끌었고, 오현규가 교체 투입 4분 만에 멀티골을 터뜨리며 베식타시 11년 만의 기록을 세웠으며, 고 최동원이 야구 선수 최초로 대한민국 스포츠영웅에 헌액되며 그 업적이 공식 인정받았다.",
+    "period": "아침",
+    "generated_at": "2026-12-16 05:17"
+  },
+  "categories": {
+    "오늘의 이슈": {
+      "summary": "국힘, 출퇴근길 장외 선전전 본격화·트럼프 이란·우크라전 종식 및 중국과 원유정제 합의 희망",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "트럼프",
+          "count": 3,
+          "articles": [
+            {
+              "title": "이 대통령 \"G20 다시 위대하게\"…트럼프 \"베리 나이스\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BTVdXUXVTTXNnQjA3OXpTaFUtVzFlWE5jOHNFS3NVc2h2bGdqbmkxOXJEX09sUlZHTTNOeFo5aThIc2dOOHdqTWcwOW1XSW1felVjcA?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "트럼프, 한일 정상 앞에서 ‘알래스카 LNG’ 또 거론",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10R3FYRDZ5UTk0SmFBSFZqVVhlWlAtbGlRQnQ3UFFFLUVZWUNnV2dJSkstMnM2SUdiVWk3aTE0T3VlZ0ZZbDVGU1VuODB0MEJTYzZXNzVDaGhQQ2s?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "트럼프, 한일 정상 면전서 알래스카 LNG 거론…\"연간 2000만t 수출\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96M3R5NDFtRWQ1M05QQUFaZlVBU0V3bXlHTWVJbXFBaE9FYVlnTS1RQUF0ZjJSd1Z1TVNkSXFRNHIxOVB0eGFJN0VFSTM2Skk4dHppVzhSVVdLQmFIOTRCT9IBeEFVX3lxTFBmU3A0czFqaGtLTEczRWVBbGIyMVBsczJaNy1QQlVJSVR5dmo3a05rQkd0VGMzbWwyZTJka0RBNjYxblMyMlZiVVNjeWxTME5DYW1kMlhyajZYMXVGaFUwVW5KTkVlb2huQTFZUFU0TnJiRnBVeVpQbg?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "트럼프 대통령이 한국·일본 정상과의 면담 자리에서 알래스카 LNG 프로젝트를 직접 거론하며 연간 2000만t 수출 가능성을 언급했다. 이재명 대통령이 'G20 다시 위대하게'라고 화답하자 트럼프가 '베리 나이스'라고 반응하는 장면도 주목받았다. 한편 트럼프는 이란 문제와 우크라이나 전쟁을 끝내고 싶다는 의사를 밝히고, 중국과의 원유정제 합의도 희망한다고 덧붙였다.",
+          "headline": "트럼프, 한일 정상에 알래스카 LNG 압박"
+        },
+        {
+          "rank": 2,
+          "word": "우크라",
+          "count": 2,
+          "articles": [
+            {
+              "title": "트럼프 \"이란·우크라戰 끝내고 싶다…中과 원유정제 합의 희망\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOWQ4dTNSTmdtTmhoOUlCRVRuM3lmS0JOVlllU1pYdWRsSG1FUm5iQ2o4MHdQZWlrQzUwdGFuTDBmaHNWSFN4c3FyNGRqaWo0TGxEVExfa3pieW_SAWBBVV95cUxOMUsyNW1ITHFZa1ZBYnMyTmF2cEhSOUVjVUtzanhfRi1ESE9jdmRYTEZCQ3ltZEtGTzZWQmx0cVlENnB2ZmtqckVsY1pqNFI5UVNHcDlSZHhrdWhFRmVDcU0?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "트럼프 \"이란·우크라전 종식 희망…중국과 원유정제 합의도\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VSjluVGYxeHZJUjZpclE0bU03R3BVcnc5ZHVNX1Vzd19CZHgzU2tPdXdmVkFrYVBiSkNYS2haSzNzc29qX2c4Q1FUOVV5X3BUeTBlTUN3U1Btc2VTUUFXYWxGd0lDZlk?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "트럼프 \"이란·우크라戰 끝내고 싶다‥시진핑 \"무역 불균형 해법은 협력 확대\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IUjlzUTNRdndyc3k0dk5mNW9NNHJKSnRXZUpqZDhUMm1IOHhGUGtBWm5ZU1NDcDdNa3RXZXVZeGJTNTNYWF82OVNsR2dXUjQwM3EtdjdfckVQN0hxSklMMWxRWmZ5d2wzeXl6Sm1FTHZHNHpBZ0HSAXZBVV95cUxNclpYQVhLZEk3ZXkwTzVLVWoxQkhQR0p2VE1xemNLUmV4b1dBekw1eDhfd0hGYWlaa1lucW1FdFU2a0dpV1NEVDBJaUpmRGQtejktZjRZd3F6S0tkcjE4cjhfQzVVQWctVF9JRFNTakFnQnlMNnF3?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "트럼프 대통령이 이란 문제와 우크라이나 전쟁을 끝내고 싶다고 공개적으로 밝혔다. 같은 자리에서 중국과의 원유정제 합의도 희망한다고 언급해, 에너지·외교 현안을 한꺼번에 거론했다. 시진핑 주석은 무역 불균형 해법으로 협력 확대를 제시하며 맞받았다.",
+          "headline": "트럼프, 우크라·이란전 종식 의지 표명"
+        },
+        {
+          "rank": 3,
+          "word": "국힘",
+          "count": 1,
+          "articles": [
+            {
+              "title": "李지지율 33.2% 취임 후 최저…민주 31.5%·국힘 45.0% [리얼미터]",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjR0g0bTZHLTN5dXhFUU1UbnJaWWRWOGY3aE91dUNxS0Rldkg5aEVpYVRpaUQ0WjBWTlk3YU1QOFJEcHZHUUxieUNnM2tvRWdBeGRsN0hn?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "친명도 \"실망을 넘어 절망\"…‘2030 분노’ 파고드는 국힘",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDcTZBemZwQWRuU25HQlBwemtUTzdraENBV1lPVUZOeHA5NWhON0xoUlQ2eEJxeW44Y2NCQUFjdC1aaHV2TTZKbW42YkRTTDdjOHB0RQ?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "'서영교·박주민' 탄핵소추단 공개‥국힘은 강남역 '집결'",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAydXBGNDNwOFJOVHhmb3N5blg2ZkR5ZklUSEwxSnYtSFdQOEZFTXRONzNuY2dEdDl3N2VfSFVxREN0OTQ3b3RMQlF4ZjJ6WGRuYnNZVWZQYUo3NmF5Y3dWUUJ5cTAxYTM4VU1tZ1FVbEhGZGtNLThDSUpR0gF6QVVfeXFMTXZ4aG1MeUR0VW9fVDU1aDVxeEJxZHJpTVJkWGVOajVlR21uTGpad1NKa3VKWFkwOW0xa3YxVnZHdXVKZUlDRC13ZFdDMUdwM3ZPUVRydlFycW52UWZHZ3U5VTVpMGFvV0pjYzhadE9pZkdfYnJKWER6TVE?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "리얼미터 조사에서 국민의힘 지지율이 45.0%를 기록한 가운데, 이재명 대통령 지지율은 취임 후 최저인 33.2%로 떨어졌다. 국민의힘은 대법원장 탄핵 소추에 반발해 국회 전면 보이콧을 선언하고 강남역 등 거리로 나서는 장외투쟁을 시작했다. 친명계에서도 '실망을 넘어 절망'이라는 반응이 나오는 등 2030 여론을 둘러싼 여야 경쟁이 가열되고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "국힘, 지지율 반등 속 장외투쟁 본격화"
+        },
+        {
+          "rank": 4,
+          "word": "출퇴근",
+          "count": 1,
+          "articles": [
+            {
+              "title": "국힘, 출퇴근길 피켓시위 ‘거리 여론전’",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2N1drc1YzR2ZLUGRMVFR1SG9QcHUtR0ZsdEM4b3BVR0VyV0dIXzUyTXg0V0F2NHBGR1o2YllUYWlfUVBfT3dUblowcVkxWXdFWko1bHJsR004SzdRUndfWnVtQlU1RUUybDZJTHVSSl9hMEZOMElR0gFmQVVfeXFMTU55MEpGc3J1WWtCaGxkV0N3TDFQemNxb3RhdGNRNUE4cDQtdFVXMHVVaTJzNmpJX21NeUtBZUdLbVpxZ2dlOFgwR0lyeFlWTXh3WnVybEVmUFc4WnZoSnl4dFN5WnBB?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "국힘, 출퇴근 선전전…지하철역 손팻말·시민들에 유인물 배포",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtSWt6R0JVYlNLQWdkaktyR2dEMHJpd243Q2NSS1ZzN2lYMndEa0xfNXM2SVZrZVEzOWRSUURKTGlXRzdPRGZpeGJwT2VtV0VjWnNpdXhIUTJObGxKNlRBU3NNb2JKdUVXUTFkLTFadzh5OE9H?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "국힘, 국회 전면 보이콧…반대서명·출퇴근 투쟁 전개",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hakxHcEZNMGwyVTNRTHdZLThOWGc4cnFEX0tncmZKMTZ1VTkzR2Y1ZWZ1RXQ2V3N3Zkx0Qm1lU3FWUDJ2Zmt2aVMzR2JINmwzNGNNRzZmT0ZFTXdFcF9KZGFzcEdiLUxjNTV2bU1B?oc=5",
+              "source": "아시아투데이"
+            }
+          ],
+          "description": "국민의힘이 대법원장 탄핵 반대 여론전의 일환으로 출퇴근 시간대 지하철역 앞 손팻말 시위와 유인물 배포에 나섰다. 국회 보이콧과 반대 서명운동을 병행하며 장외투쟁을 조직적으로 전개하는 모습이다. 오늘 처음 등장한 키워드다.",
+          "headline": "국힘, 출퇴근길 피켓시위로 거리 여론전"
+        },
+        {
+          "rank": 5,
+          "word": "선전전",
+          "count": 1,
+          "articles": [
+            {
+              "title": "국민의힘, ‘대법원장 탄핵 반대’ 본격 장외 투쟁…“출근길 선전전·팝업 캠페인”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CbWpkNklXZlJBMWFPOG1jc01RRFdrYzd1Rm5KSTJza2tlVzIzaTZ1RVVKSlRqcXRvOTF2aWdqcTR0UXJwQUxlb1RxMWVUMG5LMjQ4S2ZrSnB0YmM?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "국힘, 국회 대신 거리로…강남역 출근길 선전전 시작으로 장외투쟁 본격화",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55TTVHZkxOZkQ5Ry0xVExWUGllaUZ2LWZtaDJXazdXdkhnME5MeXdPQW9YOTdlbmlfb1c2RWZlMkpOa2hSTmpOQXJpbk1heFdzRnhOckVIdXhHVDRjSm9xNnBQOEtZc09CSjlNYVl3?oc=5",
+              "source": "폴리뉴스 Polinews"
+            },
+            {
+              "title": "국힘, ‘조희대·한준호’ 앞세워 대국민 여론전…“계엄 성찰 없는 투쟁, 민심잡기 한계” 의견도",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EaDZIUFdKVHlHU091RXNfdXZ2OHZwMjdRNzZ2dWQ3ZFBXNGpsbk11VGNGTHBFZG9fQ0NHUjZXa0Q1V1RFLTdsZG5QbTV2X0VZLTlEZnl1LVJFdW5XdnFz0gFfQVVfeXFMT0RoNkhQV0pUeUdTT3VFc191dnY4dnAyN1E3NnZ1ZDdkUFc0amxuTXVUY0ZMcEVkb19DQ0dSNldrRDVXVEUtN2xkblBtNXZfRVktOURmeXUtUkV1bld2cXM?oc=5",
+              "source": "경향신문"
+            }
+          ],
+          "description": "국민의힘이 강남역 출근길 선전전을 시작으로 대법원장 탄핵 반대 장외투쟁을 본격화했다. 조희대 대법원장과 한준호 의원을 앞세운 대국민 여론전도 병행하며 팝업 캠페인 등 다양한 방식을 동원하고 있다. 다만 '계엄에 대한 성찰 없는 투쟁은 민심 잡기에 한계가 있다'는 내부 우려도 제기됐다. 오늘 처음 등장한 키워드다.",
+          "headline": "국힘, 강남역 출근길 선전전으로 장외투쟁 시작"
+        }
+      ]
+    },
+    "경제": {
+      "summary": "반도체 수출이 한국 전체 수출의 절반을 넘으며 ICT 수출 역대 최대 기록 · 맥쿼리는 내년 코스피 최대 1만 전망 제시 · 한전, 전력망 55조 투자에 전기료 원가 회수 우려",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "수출",
+          "count": 4,
+          "articles": [
+            {
+              "title": "반도체, 사상 처음 韓 전체 수출의 절반 넘어…11월 ICT 수출 역대 최대",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10cEFBakk5bHltZ2djTl9vcmJCdlB3MHU2SXZWSDh4U1BlZEJqLWc4d1ZhQ1ViRG9KUjhkNnVRZFVpaFpFekx4YV91ejhpS1FqVDhCbzY0b2xmMUw4LUNneUlQWFZnRXJVWHVwMi02cUpqLWdFd0HSAWZBVV95cUxNVTJNcFVQam5Wc2xaMGxFenUtSHpBdW9Gb3hvaWdEUzdMRDRfVVl6NnlWb29KeXIxT3dxYTJpSXZKX0ZJXy03b1B2b1JBTkRiaFFKMjZLclZHdmsxUDY0NTVWeXlCU0E?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "거침없는 수출… 1조弗 돌파 25일 만에 1.1조弗도 넘어",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5M01DdU0xell2dEdVSTEyVFNaLTZqdVp5MUoxdHN2U1hxVVRlTjUydURCam5qQV9xR1BRZEZGRmtoUGREZVBoamoyU0VYVzlIa3fSAVNBVV95cUxOOWpHQWl1bzNpODNPdnhkaDZSQUlzcHVVVUh4R09zTzUwZTlsTE9Fb0hFTUkzSzFDNWY3SUllTThQTW1iSk41cTJpcC1YcHBhZEFFaw?oc=5",
+              "source": "서울경제"
+            },
+            {
+              "title": "지난달 수출 1천217억 달러 '역대 최대'‥반도체가 증가세 이끌어",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85R3pxWElIR3lZU0ZPeW9JMHVSVW1UeWU1WlRsY3AzYU16MGVSZHVVY0M1QjJPOGlMbmxlMmpEM093dFVpVVNPa1o4Y2Fub3plUXZkXzd3UEVxTG5icFpicHNLOVg2RFc1Qlcxd1NSN2pDYnNlR0HSAXZBVV95cUxPeGpFZDRzZm1tUDl4ejhoYjg2cHBlb2lSMTJ4LUdpamg1XzhHYWpZTkFxMlJ6WGxOTEc3d2hJUTJDTmNwQlYxUGR3aFQ3UExwZm92SjZxczZPajZzcFAzMWtNbWttTlhRNjN2dVJGOXE1Z195RVB3?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "지난달 한국 수출이 1,217억 달러로 역대 최대를 기록하며, 연간 누적으로도 1조 달러 돌파 25일 만에 1.1조 달러를 넘어섰다. 반도체가 사상 처음으로 전체 수출의 절반을 웃돌았고, 11월 ICT 수출도 역대 최대치를 경신하며 증가세를 주도했다. 반도체 슈퍼사이클과 글로벌 AI 투자 확대가 맞물리며 수출 호조가 이어지는 흐름이다. 수출은 어제 5위에서 오늘 1위로 급상승했다.",
+          "headline": "한국 수출 1.1조 달러 돌파, 역대 최대"
+        },
+        {
+          "rank": 2,
+          "word": "코스피",
+          "count": 3,
+          "articles": [
+            {
+              "title": "5000피 깨졌는데…맥쿼리 “내년 1만선 가능, 매력적 진입 구간”",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0VHUGFvM2RxWTV5UkltRTQ0NTdLbC1uVGF0VmlhaDlXV3pra2llOGRYLUhYeENoMnlJSk80R21rbUFIU3JUZTZzZzFCRnFwTjBET0lwbE55ajU5Q0NfWm53ZGZpUzh0aWhfb0t2SWxKdDU1MENXbDIybTlXN19uQw?oc=5",
+              "source": "이데일리"
+            },
+            {
+              "title": "맥쿼리 “내년 코스피 5000~1만 전망…삼전·닉스 저가 매력 부각”",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VWWZKNnl0RUwyNjM0ZHNXTVhkcFFaR1JrM2luMksweURDbjlxd1d4blRObTFNMXVzRF9fRk5qaVMwUkZuUWJJVUoyeWlDdF8wblZacGx2SVJxT3Q1aVZqYkpURnp0OUgzOEtyQmtoODEwVTFvemfSAWZBVV95cUxNX2hUZl9WODRkNEFTdnJBMDZfM29IVmF4OFpoeEN4Y2VaT1UzZzdON0k2MHpZYmV6YzZUY1FYMFQ5WG1mYjU5UzBwdEhsZFBPNmdvWlJPMGJuakZKcXg1VzV6MngwX3c?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Jd2NxcjFJc244dWNfYmZnQXhWbVpWUjM5aGxiaEJkTkMySlhTWVVJbFZjU1RMaHNiV3I2eVJKZGotSmtRMDNUN3RuWEdEVnJXeFI2UnVUNndDdw?oc=5",
+              "source": "한국경제"
+            }
+          ],
+          "description": "코스피가 5000선을 간신히 지켜내는 불안한 흐름 속에, 맥쿼리가 내년 코스피 목표 범위로 5000~1만을 제시하며 투자자들의 이목을 끌고 있다. 맥쿼리는 현재 구간을 '매력적인 진입 구간'으로 평가하고 삼성전자·SK하이닉스의 저가 매력도 부각했다. 지수 약세에 불안해하던 개인 투자자들 사이에서 이 보고서가 화제가 되고 있다.",
+          "headline": "코스피 5000선 위태, 맥쿼리 '1만' 전망 주목"
+        },
+        {
+          "rank": 3,
+          "word": "식량",
+          "count": 3,
+          "articles": [
+            {
+              "title": "\"AI 개발자들, 지구종말 걱정해 식량·무기 쟁여 지하생활\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SMVJURjFrRmdQa01tdllNVjZIVE9zNWxKMWRHX01SSTdkazNNcDZBRlVuNUw5eTVJTGlxQWl6WTE1V2FBdFhvam13bzlXOUg5TE5FUkU1UERBZGvSAWBBVV95cUxNczNkY0VnSWR6RDlHTHFvQmZrUV9KWldHbHV1WXVZd3FYblBPUENGRFA5ZmdUaHBnNktpWjlNQ0MzYjg0eERNNWIyZXVlMTNNbEE0aEZZOHRuR1RicURGY3Q?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "품종개발 넘어 산업화까지…식량과학원, 올 한 해 연구성과 빛났다",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43LUFHSmttdjYxS3pudE9zenZ6S2hIa3VmcVU0UjEyOWtnTTBPNm1SY0hkV25PM2xKeDBHMGxhbVMtb3JyS2xOOTVGM0JkeUlhay0zMHd3OFRTc252cTlvb3dPVEhReVZndE5r0gFwQVVfeXFMT0l1TUwxRGJCVC03UThla1ZVQW1qMnBFbnFvU25ORFdpQ3dHdGNrOU9tRTBITzJ2UExzTnczRG5Ya3Y2OXNaV2Y1cDJlTGdQdmhJLVpCOE1OV1hhdXhod2w1VWVEdmZwVVcyN29wbmJnUg?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "“60일 안에 식량·물·전기 마비”…‘AI 퍼펙트스톰’ 경고 날린 MS사장",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mR3BSck4yRmdGT2NIWW1BRm8xaHlSTFFGSWRXUXB1emp4WWFkVXFsb1hNRFhSV2tjb2h2SWNZWnVlZnNZWjNRYmt0dVoza2gwT083Q3ZR?oc=5",
+              "source": "중앙일보"
+            }
+          ],
+          "description": "AI 개발자들이 지구 종말을 우려해 식량과 무기를 쌓아두고 지하생활을 준비한다는 보도가 나오며 화제를 모으고 있다. 마이크로소프트 사장은 AI로 인해 60일 안에 식량·물·전기가 마비될 수 있다는 'AI 퍼펙트스톰' 경고를 내놓기도 했다. AI 기술 발전이 오히려 사회 기반 인프라와 식량 안보에 대한 불안을 키우는 역설적 상황이 주목받는 분위기다. 오늘 처음 등장한 키워드다.",
+          "headline": "AI 개발자들, 식량·무기 비축 지하생활 논란"
+        },
+        {
+          "rank": 4,
+          "word": "전기",
+          "count": 3,
+          "articles": [
+            {
+              "title": "전력망에 55조 쓸 한전⋯전기료로 원가 못 건지면 차입 부담[대한민국 전기국가 2035⑱]",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96NTdsN2dZT2RObWRlVWtnMGN0TG5WZUlVNndlLVRGU3FPNm5rcm50dTZMRDVuX3NzbU5ZT2VYZmNidWc1U0t1RFRGRUZzOUNJMDRYVg?oc=5",
+              "source": "이투데이"
+            },
+            {
+              "title": "\"버스가 날아갔다니까!\" 초토화‥'돌진' 또 중국산 전기버스",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HSXhFZ05ZMWdPck1IYmowUkdiU3J2VUY5ZHhrWWJYOXREWmE0X1RuLTVoRkt5aHpwUmxWWGw4dFpOOW1HM2Nwd2djZ0JFeVdZS0R3MzRIVmJRdFpqNzVnSGt3b2Y5cWJ1ZEV5azlCOW9sVlpnV3d2dnNB0gF6QVVfeXFMTzVySThTQkFYZ0s0aWRDeUJOcmdKM1hwWm5BNUdmSVN1X2hzY3FHZmtWR1IteTFjVWFwVk96YlFQeDg3NHhPUFQ1ZFV1em9xNjRVaTdtay1vYUhVSzg0ZDNyeWcydVB2U0ZYei1PNC1Lb1NxNUc5aG1kN0E?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "삼성, 전기·중공업 등 6곳에 최대 300% 한계돌파 격려금",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fWEgzQVNEOGpFQ1NxaUZ6bk5ueDJjVV9VUFFTRjNxeEpYN3hzMHhuQWdKMmZTOGZZY043UmFEcTM3ME1FQjNPLUJoODBqdXU3bC1HeXZOeWFzdnPSAWBBVV95cUxQNjRwb3FJN2p6SzdLaEFoYURkQVAxSFNEMW41WkU2WmZucmdxMTdwbGkyWVhISE1mOThycmdDRVE5Zm1Ca1FrTnlTeW9GdUkxVWw2YkdaTVQ1U3dLYXQwWVM?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "한국전력이 전력망 구축에 55조 원을 투입할 계획이지만, 전기요금으로 원가를 회수하지 못하면 차입 부담이 커질 수 있다는 우려가 제기됐다. 한편 중국산 전기버스의 돌진 사고로 안전 문제가 다시 도마에 올랐고, 삼성은 전기·중공업 등 6개 계열사에 최대 300%의 한계돌파 격려금을 지급하기로 해 눈길을 끌었다. 오늘 처음 등장한 키워드다.",
+          "headline": "한전, 전력망에 55조 투자 계획 공개"
+        },
+        {
+          "rank": 5,
+          "word": "일본",
+          "count": 3,
+          "articles": [
+            {
+              "title": "\"연봉 1400만원 깎여도 간다\"…일본으로 향하는 韓 청년들",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUxCQ05tZmpyTTFTQktWV2tqUFpCQi12UHJTRnNaa2JpZG9SZk5YME5KT3ZRV1hnbEZhMDI3ajgtRU5SaEh4dlFBMHVDM3ZmYTl6enhtUXdQZllDSWE5ajdCWm5Fdld1dWM3NTlXcUFJWlQ1VXRNQzlnajVzbThJeA?oc=5",
+              "source": "이데일리"
+            },
+            {
+              "title": "강원도의회, 일본 나가노현 의회와 교류·협력 기반 강화",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5UEprang0NlRQR3M3WkhHSFRiWWh5dzF2MzF3Qnl0ZlNhcHc0OE5nb3Z1eng4ZE5fb1hPOWJxb3k3SDFGelFlVUx3N01WcE9zTndDSzR2Q2Zjc0nSAWBBVV95cUxQWEtqSWtibzBXVWFhYllVVU94YnhjUVRhN1lwV01kVU9oV05IMHFaR1hYVHlPc2ZGYW1pM0RWZ2RhUk9lczVlX3l0UFQxNENYcGVURk9UMFNtZEprN29hX28?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "日 언론 \"SK하이닉스, 일본에 반도체 후공정 공장 신설 추진\"",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IYXVsUTY3ZTV6QjJ1VnZ6b2Z4S0NwQmIwdEkxb050WWpYZlRFSnZmbFlZODJLS0pFZ3ZWQW1jNVhrcUNvNHlEeTJ4MjczQ1ZCUHFQWlI2WmRrU3k5U1ZDMURnclVJTHRjenJ3?oc=5",
+              "source": "주간조선"
+            }
+          ],
+          "description": "연봉이 1,400만 원 줄어드는 조건에도 일본으로 취업을 택하는 한국 청년들이 늘고 있다는 보도가 화제다. 국내 취업난과 일본의 만성적 인력 부족이 맞물린 결과로, 양국 간 노동 이동이 새로운 흐름으로 부상하고 있다. 한편 일본 언론은 SK하이닉스가 일본에 반도체 후공정 공장 신설을 추진 중이라고 보도해, 한일 산업 협력 차원에서도 주목받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "연봉 깎여도 일본行…韓 청년 취업 이동 화제"
+        }
+      ]
+    },
+    "연예": {
+      "summary": "하정우 결혼 답례품 화제, 유재석 강남 부동산 매입 · 이혜영, 이상민 빚 40억 대신 갚았다고 폭로",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "하정우",
+          "count": 2,
+          "articles": [
+            {
+              "title": "“향수 차갑게 해서 드세요”...하정우♥차정원, 결혼식 답례품도 화제",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TRmJTaGljS19xV2F5WUY1TUNkQlBWcFJwM29fb1ZhZHhjemNqNU5zUy1KaHlLZlBDa3hQQjhMT3NIbW1UNjFBbTVnbWhvX0d3N2ZKUmlJVjE?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "“하정우 결혼식 답례 와인, 살 수 있대”···성수동 세븐일레븐 팝업서 판매",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EVDNZMXpjLW1DR3lKS1BYYVUtNkdzalF0SjdGbTBpQXRKY0RJbGgzQk9BSVQ2N1BlbVlwaGNUa1o0V1J3WlZ0U3UyNjY1LXNzZ2lRdTdJdnNZQdIBX0FVX3lxTFBhZENZMmpBME5zZU5EbjRUYmFGbWZSSzVwRUFyaFhMZldFMjJ1S1JJcTYtb3M5SncydjZRVjZaOTJ5X3A3VXM3VVBZM19vM08wN3NMdWRHRm1aT2ZqYjZj?oc=5",
+              "source": "경향신문"
+            },
+            {
+              "title": "‘♥차정원’ 하정우, 결혼 前 겹경사 터졌다",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwd0VZYjhzNHQwTjM5cEprc0hQcVVXSVFINDk0anFTalhPU19OLUczRkdGQUw4emEzZWFwM2hFLTA5ZmF5YXpCVVloSThnRGpRc09oM2xuNVdsbFFPV3fSAWNBVV95cUxPWDJ2RjFiNml3YXpIRzV1VHJ0emVmTmJibGJseUtkZm9NVWRxXzFidTBiU3pkbHByNVdkUmlHT2pSQVMzMm1tODY4T0tPS0l5NzNPbERlRW9NRlNwR2tGcXF5S1k?oc=5",
+              "source": "스포츠경향"
+            }
+          ],
+          "description": "배우 하정우와 차정원의 결혼식 답례품이 화제다. 답례 와인을 성수동 세븐일레븐 팝업스토어에서 구매할 수 있다는 소식이 전해지며 관심이 쏠렸다. 결혼 전 겹경사가 터졌다는 소식도 함께 보도되며, 두 사람의 결혼을 둘러싼 다양한 이야기가 연일 화제를 이어가고 있다.",
+          "headline": "하정우 결혼 답례품까지 화제"
+        },
+        {
+          "rank": 2,
+          "word": "유재석",
+          "count": 2,
+          "articles": [
+            {
+              "title": "유재석, 현금 198억에 강남 땅 두 곳 사더니…이유 있었다 [집코노미-핫!부동산]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBT2dKXzZvOXIxZlUxeEVTR3NWMEFfa09tWDlodlVKbW5iMHZnakhWOUNNUmZxbzJZZ1plYmNSdkNrR3dKV2JjYk5XckllcWkwSnBBTnBhQXN4Zw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "한효주ㆍ공명, 오늘(15일) '틈만나면' 출격⋯유재석과 북촌 나들이",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FMUlwRm1sbU9BZFRDRUhMcnJYalNsQ0ZJdU03SjhYUlFBVlNYcFFJaUJVOUJBVkwtUmZ2aGVjY3lBelJjcWYwVU9BYk1vbWlib0tzUg?oc=5",
+              "source": "이투데이"
+            },
+            {
+              "title": "“무려 15년 연속 1위”…올해를 빛낸 예능방송인 유재석, 2위는?",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mTGdqNzdCNzFBbDZ3UjdNbmxBWHVpaXgzSEpxaThCQ2pKd29hcWY5enoybmMxSC1uNDRPVk42d3A0ZmJxNzNPVjYyZUU3ZHVUc0JkRg?oc=5",
+              "source": "매일경제"
+            }
+          ],
+          "description": "유재석이 올해를 빛낸 예능 방송인으로 15년 연속 1위를 차지했다. 한편 강남 땅 두 곳을 현금 198억 원에 매입한 사실도 재조명되며 부동산 행보에도 눈길이 쏠렸다. 새 예능 프로그램 '틈만나면'에 한효주·공명과 함께 출격해 북촌 나들이를 선보이는 등 예능 활동도 활발히 이어가고 있다.",
+          "headline": "유재석, 예능 1위 15년 연속 수성"
+        },
+        {
+          "rank": 3,
+          "word": "옥문아",
+          "count": 2,
+          "articles": [
+            {
+              "title": "'옥문아' 송은이 \"불륜 사건으로 사옥 카페 CCTV, 법원 제출 명령...깜짝 놀랐다\"",
+              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QeXZockM4X0kzT0lwSHpXUG5ZZ05GSkJ2Q0pjOFlDM3JSMnZ0RGJPNjNPTDNhckdoUHpNa3Y3WGJXbTJVcXpRQXBuOXFjX0U?oc=5",
+              "source": "조이뉴스24"
+            },
+            {
+              "title": "김준호♥김지민, 내년 2월 출산 앞두고 '옥문아' 출격…김종국에 '임신 꿀팁' 전수",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjlJZWlNQXZYeVJJaFFXdkMwLVgzeXc3aEJRQmhXQXJRRWNmRzFYUDNJdkNnbVZ6bmdsQTV3SVkxLVFBdTllN3drRG84ZEFxU3F2eUV4WENyVWJ6NkNVa2xOb3JBQWFuSW11d2lOekcwNkNkdXk0M0J2aXBwT3hfN2dLZDDSAZgBQVVfeXFMTWIxSlE2cF91RlhUeExiVXNNbFJ4RUJtNXZtNDZvU0xnTmpqTDhldjlEVmxFMVMxMnhlcVU5YUtwbWVhdlJCeFpJYW1CSlNUVVp3eTAzQzhHVWZXME4xSFhPd3pkOHpxVnUtaFFUNnItbEl6MkhiQk45UXpiek9hcUd3Rkw4OHhRVlNPVzhhUnEtaW5HMXFFOHE?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "인'스타'그램 세상|'예비아빠' 김준호, ♥김지민과 '옥문아' 나들이⋯7년만 KBS 출연",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pbThiQU14YVRDQXVMYnV3QzdkV19DYTd6Qm16MzhqSWp3YUk3VTdNZGpTZHpOa0JreHRST1ZmMEN4aExFRDRBV1JOVVFKWGVjeTRwQWZiaTRyQUNNMU5FTGpNZEFOU2owY3hwd29WZGRfdjZOaUVhdHdoOTI?oc=5",
+              "source": "ZUM 뉴스"
+            }
+          ],
+          "description": "'옥문아'(옥탑방의 문제아들)에 내년 2월 출산을 앞둔 김준호·김지민 부부가 출격해 김종국에게 임신 꿀팁을 전수했다. 김준호에게는 7년 만의 KBS 출연이기도 해 화제를 모았다. 한편 출연진 송은이는 불륜 사건으로 사옥 카페 CCTV가 법원 제출 명령을 받았다고 밝혀 프로그램 안팎의 이야기가 동시에 주목받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "김준호·김지민 부부, '옥문아' 출격"
+        },
+        {
+          "rank": 4,
+          "word": "카리",
+          "count": 2,
+          "articles": [
+            {
+              "title": "카시카리 연은총재 \"AI, 닷컴 때와 달라\"…'거품론' 반박",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xeUtreUxJY3lOZDU1Q3VfVVpyUlVNaDNkQ0VaempXWTdJSXlQOGNjWU9YVGVETm9tZHY4d1lWbloyRTNQLWsyNjNYdDBtM1JjNTg1WWFRSHdYNDhyRUJQdEprdTdrV1RY0gFuQVVfeXFMTjN1YnRfZjFjQi1FdllRbHYycE1oVDVET0J1MmRJMDlsNThIWktPMnphVkh5VEpPeWVXRG9kc0l2Uy1NNWtydzIxcHR4WERuZEdEdmo1bkJpbTg3cDhDRE96ZEZIWTM0OGVwY2k4c1E?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "'암호화폐에는 실질적인 사용 사례가 없다' — 연준의 카슈카리",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ1FiMHFUR2dIV1ZRMFNFV05vcHl6LUZfX2NKZ0R2TEtndExLTzFWMFVrTlVyeWpaR1NpeTZhX09sLVU4YUxqcldTQ3psU05RcVZVNERIT3E3MnVKRnItdEtXUWxkU3kzRUlsSHUtVzVlclVSN3BsaTJlVXFiR0kwR1lKN1Zyem5vN2E5RTJZcw?oc=5",
+              "source": "CoinMarketCap"
+            },
+            {
+              "title": "카시카리 미니애폴리스 연은 총재 \"물가 여전히 높아…인플레이션 억제에 전념\"",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VLTJSVjBaZFlIZS1ULTFFMTVKYlhQSnc3RDZPdkNkNGlSMm5VLU1tYld3US1ubkFEUDVoalg0VWthRXV2cm1IUF9BZ0kwbUdq?oc=5",
+              "source": "블루밍비트"
+            }
+          ],
+          "description": "닐 카시카리 미니애폴리스 연방준비은행 총재가 'AI는 닷컴 버블 때와 다르다'며 거품론을 정면 반박했다. 그는 동시에 물가가 여전히 높다며 인플레이션 억제에 전념하겠다는 입장도 밝혔다. 암호화폐에 대해서는 실질적 사용 사례가 없다고 선을 그었다. 오늘 처음 등장한 키워드다.",
+          "headline": "카시카리 연은 총재, AI 거품론 반박"
+        },
+        {
+          "rank": 5,
+          "word": "이혜영",
+          "count": 1,
+          "articles": [
+            {
+              "title": "이혜영 \"40억 빚 떠안았다\" vs 이상민 \"모든 채무 내가 변제\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DME9XNDJZdkJMMUp1RFF3VzdFUzFheFh0dW5UY2F6RHpMclBYWXJWSmJ6THlINVlhemdGZWk4U19QY3o2eDM5V2V0d3MzcGp3TnlCUmw1bnh1VEQ3V2NwR2FnUUJ6Wk9RVWRMamtOMHJTY2fSAXhBVV95cUxOWV9pUndsZEhMV0xXUzVMZWZwZi1kRlZTVTZXWTJlclV0ZzRSeGtrZDRaOGcxLVQ3UTNzc3Z2T1dXVXV6b1E5ZTFaUFZIdVF1Q1cxdVBXclpEYjdrZjJQdVMyLXZHUnZLU3FQd2hBS3JTWG9yMDJhbVA?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "이혜영 “이혼후 이상민 빚 40억 대신 갚아…알았다면 이혼 안했다”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vOUtSWjc2M29LLUtzVExHblNFcEg3dXdrUDVBSXRSREFrRVN2QUNoOTZhSVg0TDhQeHBCclpQUE9aVmpybV9zOUU2R3BBLUJkbnRnZE5n?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "\"40억 대신 갚아\" 이혜영 고백에...\"이상민 사과해라\" SNS 발칵",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnVzJtUjhPdUNMX3ZZU2ZaWmdmNXFMdEdyLXEzMlJsZ0RTTmptNjBpRmtqQnQtMXVjTXZWX0E3bmtKbUtTaHFLY2ZOazFmZHVpV0dTcldSSDBoZmNQcUZPeTQxX3BreFFLcFIwVFNiMnMwQkHSAXhBVV95cUxNV0hoc3pVa1VlMUdlTlV1djBmNW8zbEstUkV6enFtcUhJeVF4REtlVDlUb0FiOUtTSkp1d2czUDdLeVhWbGxpdGwyRWxGVFctT0VNcHNPS1Y0TXBVUUF0bXpNUXFHcEZOWjktdkdGc3NDWmNDM3gwUzE?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "배우 이혜영이 이상민과 이혼 후 그의 빚 40억 원을 대신 갚았다고 직접 고백해 파장이 일고 있다. 이혜영은 \"미리 알았다면 이혼하지 않았을 것\"이라고 밝혔고, 이에 대해 이상민은 \"모든 채무는 내가 변제했다\"고 반박해 양측 주장이 엇갈리고 있다. 이혜영의 고백이 알려지자 SNS에서는 이상민의 사과를 요구하는 목소리가 거세게 일고 있다.",
+          "headline": "이혜영 \"이상민 빚 40억 대신 갚았다\" 고백"
+        }
+      ]
+    },
+    "스포츠": {
+      "summary": "배스가 시즌 최다 46점으로 KT의 원정 4연패를 끊었고, 오현규는 4분 만에 멀티골로 베식타시 11년 만의 기록을 세웠으며, 고 최동원이 야구인 최초로 스포츠 영웅에 헌액됐다.",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "배스",
+          "count": 1,
+          "articles": [
+            {
+              "title": "배스, 시즌 최다 46점…프로농구 kt, SK 꺾고 원정 4연패 탈출",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rZjByRXJGQV9FRUlEb3RhTXo4ZVVUdEdieHhlQ2xvaWM1Yjl3dnhnYWJuNHc4N3VOeWhrMWVFTzIxMEtKZEtpVXBscWdtdnZ6bFRKdU1vSnRFWTTSAWBBVV95cUxOMlVUUzdESmxmVG42U25lanpFMHdvaEh5V3RYU01vSFhrOGp2eGdSVjNfU2ZfMWJCX1FYYWpwajBsZFh6dmc0OEFESnpZQWp3aFdUT28xdm51bnlsaEFFcXg?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "‘이버츠·현주엽 소환’ 배스, KT 최초 4경기 연속 30+점",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ucWpodWNWVXJudENZSnZzRjhiZV9kdDFGcWwzQ3NZZ1RoZmJpbzZxOS1QUGpUSU9mZXJhZ080TmVPV0hkckxiWVNoeTV6d0tHblZPWGZhVUpnUmdZRjJDV3RXelJsWXJRNWg4QzF4WjQ?oc=5",
+              "source": "점프볼"
+            },
+            {
+              "title": "패리스 배스 46점 폭발! 에이스 대결 자밀 워니에 완승. KT, SK 완패. 1대1로 배스를 막을 순 없었다",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMzdLVGNDdjk3RzBPaF9pLUg0SFViVU9yc2dRdUR4LXA4WEdMVDlEZmloTFUxYVlia0ZxRkJHbmdTOV9tTlo3YklPQWFPTmlRQU9QWThaMTZFaUFnYXpaR2h5RUdFYjNoQVNSTmptc2hkVUNFOV9ScmwwTU51Zi1GQnhsTHN3UQ?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "패리스 배스가 46점을 터뜨리며 KT가 SK를 꺾고 원정 4연패에서 벗어났다. 배스는 KT 구단 역사상 최초로 4경기 연속 30점 이상을 기록하며, 과거 이버츠·현주엽에 비견되는 활약이라는 평가를 받았다. 에이스 대결에서 자밀 워니를 완전히 압도한 이번 경기로 배스는 팀의 절대적인 에이스임을 다시 한번 입증했다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "배스, 시즌 최다 46점 폭발…KT 원정 4연패 탈출"
+        },
+        {
+          "rank": 2,
+          "word": "오현규",
+          "count": 1,
+          "articles": [
+            {
+              "title": "오현규, 4분 만에 멀티골 폭발…튀르키예 현지 언론 극찬, 베식타시 11년 만의 기록",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZaEo2TXNrWER3VDNJQUZBbnR0cDRzUjRPeDNNNXh4STY0T2lsbGNnaG1pTWNyRlV6NnpBd3NaVmNuZWZTVVVCVWxTYV84dS00aGo1Z01SNlZxc25BeGhkTkVoQWo4M00?oc=5",
+              "source": "제민일보"
+            },
+            {
+              "title": "’물오른’ 김민수·엄지성·오현규…대표팀 경쟁 후끈",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jQnJwdTFDdGRIWGJtbURzc1BpS2FjSzIyVXpRbDk3aUY5ZHZGLTZVc3pZU2tiandNUFQyYmp0SFAwYUlxQzFhSGs2UTMtekRnYXQ3VVd4MVpXdF8wZnNQN2VXUm1Qanc?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "교체 투입 오현규, 2경기 연속 멀티골",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ob01wWVdLZmtsZHAxVURhOElsZ3VBNkM4SDNDVENveUlwQWlfVTNQckpMQ0pjb3hnc0gwMjN0bUs5czhYdFFKSkFpOXVvSzQxSGMzWDZOTXhpai1xREpsMlZqTUpnZw?oc=5",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "description": "오현규가 교체 투입 후 단 4분 만에 멀티골을 폭발시키며 튀르키예 현지 언론의 극찬을 받았다. 이번 활약으로 베식타시 구단의 11년 만의 기록도 함께 작성됐다. 2경기 연속 멀티골이라는 뜨거운 폼을 이어가며 국내에서도 대표팀 경쟁 구도에서 주목받는 존재로 떠올랐다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "오현규, 4분 만에 멀티골…베식타시 11년 만의 기록"
+        },
+        {
+          "rank": 3,
+          "word": "최동원",
+          "count": 1,
+          "articles": [
+            {
+              "title": "故 최동원, 야구 최초 대한민국 스포츠영웅 헌액…\"불굴의 투지, 귀감 되길\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFdWt0X3JmUi1rWmNLZjBXQXNIaUt5Nll0MmtkSTRQZWI3cE1nNDhxcllKRGRLUllic1gzWHVRRURCd0diRjhOaUtnd1JERzZCRG9lX1VjZlA0U3N3QklfY9IBeEFVX3lxTFA3SHNJVWJMdVFCRWg4dU1RbUprZE5lT1VuZFZHX3VuYm9ScVJBU1B3RUVld0E4MTVoVGFIa21JR1JaMEpjOFBBbFFxeDZCb3hrY1pNeXlsU3FxWV9UQUVDZWMzODM0aGpvS01XZ1MzeDdZWmdOeWtiWA?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "'불멸의 투혼' 최동원, 야구인 첫 '스포츠 영웅' 헌액",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xTEo3Rmg4bkhFQVBXV3ktUTdkQV9FYTRoWlhJcFgtV05vY0JEdF9xdUVDT1lFVEhOQUNMWm9JN3JUdExnUm1zRHVQRExvSXNpSHJ5dThTcTlLc2lLYWpWTkxxcVRjRV9ZWEE?oc=5",
+              "source": "SBS 뉴스"
+            },
+            {
+              "title": "‘마운드의 전설’ 고 최동원, 야구선수로는 첫 대한민국 스포츠영웅 헌액",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14VnVieHlMNzB1a3doYUk1Y2ozTWk4MzdyamFYV1FmaTdXLXVqN2xIb1F0Q1hIdlM5aWJiQkw0UTAtR3lRUm5HS3ZBa1FEeGxlQ1pQU0EzNXpTZ9IBX0FVX3lxTFBiaVc3bHlibG5FeHZ4Q0JlS2N5di1oZlRRQ29zYmJQSVhjbE5VNFlOTEJYZEtJb2lRcmt0b0d2LUZYSTBlcjNxd1ZpSkNjTFpRak9femlUSGJGdVV0UEhV?oc=5",
+              "source": "경향신문"
+            }
+          ],
+          "description": "고 최동원이 야구 선수로는 최초로 대한민국 스포츠영웅에 헌액됐다. 스포츠영웅 제도는 한국 스포츠 발전에 헌신한 인물을 기리는 공식 헌액 제도로, 야구 종목에서 선정된 것은 이번이 처음이다. '마운드의 전설'로 불리며 불굴의 투지와 투혼으로 한국 야구 역사에 깊은 발자취를 남긴 최동원의 업적이 공식적으로 인정받은 것으로, 오늘 처음 화제에 오른 키워드다.",
+          "headline": "고 최동원, 야구 최초 스포츠영웅 헌액"
+        },
+        {
+          "rank": 4,
+          "word": "안세영",
+          "count": 2,
+          "articles": [
+            {
+              "title": "안세영도 고민하는 15점제, 中 천위페이는 농담까지 하며 반겼다 \"나이가 들었다, 내게 더 적합\"... 왕즈이도 동계훈련부터 집중 준비",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02TlNyNFRfZk9TUXI4eFZXTGJZZE50VWZQZmQwSFdQTVZkX1kxX3BtUllSbThyR3drbF9KdHA1Y25rLVVHaHlOdFR4WWdfa0c2S3hLY1JraW1PYnBaNHoyUzZZaFpRZ01EWEHSAW9BVV95cUxNV3UyTHFMUEE2a0lwRkd5UDNZWFJqa0w4aDlMOERhdEdxZTBpU21tRnQ0S1RtU2Z0RmwzanVrU0tqajBwRXdSejRfajdGcnBzVU80bEJmcGloVHdwbWQ0a0NGZGE2bVRIeWxESExVR1k?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "\"내년엔 이길 수 있을지도?\" 안세영에 3-21로 무너졌는데! 日 20세 신성, 자신감 생겼다...\"기세만으로 한 게임 딴 게 아냐\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sWHk5RnRidE9OWFhYNWdNbFJ0cHRwaS1zNjdORTItY3FSVU5lV3RaS1JhSE5PWXV3V1hfNENlbktoeFZFYXFab3NuVXZSYUp4Nk92aw?oc=5",
+              "source": "OSEN"
+            },
+            {
+              "title": "배드민턴 월드투어 파이널스 2026: 안세영 포함 한국 선수단 전 경기 결과 모아보기",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzdYVmM1SXlqMi13a2YzMk81ZFR4UU1jbk9va0FHTEppQm0wOXVpRXJzc0tzSXFkRUJzSWVlYXVvT2VvQjRfajhMd2M0REFCRlNEeVVoVUdRVGhwTGluQzhfNUN1elJTTXE2d3lNaFRIcXRFLThWT3lqUmdKMUd2UlZUMzVVYW5OTEJETExDU0ZMOFhzb3kw?oc=5",
+              "source": "Olympic Channel"
+            }
+          ],
+          "description": "배드민턴 월드투어 파이널스에 출전한 안세영을 둘러싸고 15점제 도입 논의가 뜨겁다. 중국의 천위페이는 15점제가 자신에게 유리하다며 긍정적인 반응을 보였고, 안세영 역시 새로운 규칙에 대한 고민을 이어가고 있다. 한편 안세영에게 3-21로 완패했던 일본 20세 신성은 자신감을 되찾았다며 재도전 의지를 밝혀 향후 대결에도 관심이 쏠린다.",
+          "headline": "안세영, 15점제 도입 논의 속 월드투어 파이널스 출전"
+        },
+        {
+          "rank": 5,
+          "word": "이소희",
+          "count": 2,
+          "articles": [
+            {
+              "title": "신한은행 노구치, WKBL 올스타 팬 투표 중간 1위…이소희 2위",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SaVFoRWF3anNra0Z6bTJ6X1haUkJMZ2w4WWNfU2kxcll6NkNKRHY2MXA0cFpPTjB3ZDZpRUdCWUFCU1pmZVZyYndVUkFlVmtUM1B5OVcwNDhIZDjSAWBBVV95cUxOQkJCd1VKeERWYjJNb1JTZ2RCWWxRVkMtLXp2enNLTlBhYTZESXJpbVV4SVV1NFBCbi0teVpKMHlib1FRd2h4UUJhTFNrMEoyUnMwRm0wR0l4anJmdkFvd1I?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "박정은 감독, 리카와 이소희 오늘 경기 좋아",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYy1WU3FuU3Iyc05PTXpVYlFmSnoyUFc0TFVjbl9Vd2RYYXVnZndOVmtyRDdZSnVTM0dqMmpFM2Q2WmstU3R2NFA5N294eUZycFRGVzZDcFZXYVc4aFJHcF9XLUliOC1LbnVqYklieTlQLThQamFjb0JhamFhT1dmN211MmFyTF9G?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "이소희-백하나 ‘마지막을 함께’[포토]",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1dmcxX18yam5oV2tnMS1MeV85S3phb2s0SUh1NE9GaWNLWmtfc18xY0YyVnNNbUp3RmZ4Wk9IQ3B4OW8xdldkQ0UtYTJabXo3TFZFeA?oc=5",
+              "source": "www.xportsnews.com"
+            }
+          ],
+          "description": "WKBL 올스타 팬 투표 중간 집계에서 이소희가 2위에 올랐으며, 1위는 신한은행 노구치가 차지했다. 박정은 감독은 리카와 함께 이소희의 경기력을 긍정적으로 평가하며 주목했다. 이소희는 백하나와 함께 나란히 사진에 담기는 등 팬들의 꾸준한 사랑을 받고 있다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "이소희, WKBL 올스타 팬 투표 2위 기록"
+        }
+      ]
+    }
+  }
+}
