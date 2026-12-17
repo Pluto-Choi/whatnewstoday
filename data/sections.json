@@ -94,5 +94,69 @@
     ],
     "headline": "",
     "generated_at": "2026-12-17 17:31 KST"
+  },
+  "권한": {
+    "sections": [
+      {
+        "heading": "김은혜 의원, 문 정부 '부동산 블랙리스트' 의혹 공개",
+        "body": "국민의힘 김은혜 의원은 2019년 11월 작성된 것으로 추정되는 '부동산 전문가 현황' 문건을 공개했다. 문건에는 문재인 정부의 부동산 정책을 비판한 전문가 19명의 주요 발언과 부동산 자산 현황이 담긴 것으로 알려졌다. 국민의힘은 당 차원의 법적 대응을 추진하기로 했으며, 홍지선 국토부 장관은 사실 여부를 확인하겠다고 답했다."
+      },
+      {
+        "heading": "AI 보안, 비용 아닌 투자로… 정부·금융권 체계 구축 가속",
+        "body": "이억원 금융위원장은 AI 보안 역량을 갖춘 금융사에 대해 망분리를 전면 해제하는 방안 마련에 속도를 내겠다고 강조한 것으로 전해졌다. 정부도 고성능 AI를 활용한 사이버 공격 위협에 대응하기 위해 민관 합동 대응체계 구축에 나서며, 2027년부터 독자 AI 기반의 'AI 보안주권' 확보를 목표로 하고 있다. 국가AI전략위원회 산하 사이버복원력 태스크포스(TF)도 최근 출범하며 보안 체계 강화 움직임이 본격화되고 있다."
+      },
+      {
+        "heading": "챗GPT, 12월 반복 장애로 유료 서비스 신뢰도 논란",
+        "body": "오픈AI의 챗GPT는 12월 들어 로그인·접속 장애가 연이어 발생하며 유료 서비스 신뢰도에 의문이 제기됐다. 12월 6일에는 다중인증(MFA) 오류로 약 1시간 30분 동안 로그인이 지연됐고, 12월 10일에는 대화 로딩 오류와 챗GPT Work 설정 실패가 발생했다. 오픈AI는 각 사안을 당일 복구했다고 밝혔지만, 한 매체는 이를 '12월 연속 10일 장애'로 보도하며 플랫폼 안정성에 대한 우려가 커지고 있다는 지적이 나온다."
+      }
+    ],
+    "sources": [
+      {
+        "title": "국민의힘 김은혜 의원 '부동산 전문가 현황' 문건 공개",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/07/2026100700239.html"
+      },
+      {
+        "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+        "url": "https://bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix"
+      },
+      {
+        "title": "OpenAI outage, 6 December 2026: ChatGPT and Login",
+        "url": "https://uptimerobot.com/is-it-down/openai/2026-12-06/"
+      }
+    ],
+    "headline": "오늘 처음 급부상한 '권한' 키워드",
+    "generated_at": "2026-12-17 19:12 KST"
+  },
+  "겨울": {
+    "sections": [
+      {
+        "heading": "겨울 비 그치고 영하권 한파… 동지 앞두고 추위 본격화",
+        "body": "12월 초 이례적인 겨울 비가 이어지다 서울이 13일 만에 영하권으로 떨어지며 본격적인 한파가 예고됐다. 동지(12월 22일)를 앞두고 기온이 더 내려갈 것으로 전망돼 갑작스러운 추위 대비가 필요하다. 서울시는 올겨울 취약계층 보호를 위한 한파 종합대책을 가동하며 한파쉼터와 기후동행쉼터를 3월 15일까지 운영할 예정이다."
+      },
+      {
+        "heading": "대방어 대신 이것… 가성비 겨울 별미 생선 주목",
+        "body": "올겨울 대방어 가격이 급등하면서 광어보다 훨씬 저렴한 가격에 풍미를 즐길 수 있는 계절 수산물이 주목받고 있다. 수산 전문가들은 12월 제철을 맞은 생선 중 가성비 높은 대안 수산물을 적극 추천하고 있다. 이마트 등 대형 마트에서도 겨울 제철 식재료를 최대 30% 할인 판매하며 소비자 관심을 끌고 있다."
+      },
+      {
+        "heading": "도서관·공공시설로 에너지 절약하며 따뜻하게",
+        "body": "급격한 기온 하강이 예고된 가운데 도서관을 비롯한 공공 실내 공간을 에너지 절약형 겨울나기 거점으로 활용하려는 관심이 높아지고 있다. 서울시는 한파쉼터와 기후동행쉼터를 운영하며 무료로 따뜻하게 시간을 보낼 수 있는 공간을 제공하고 있다. 집 난방비를 줄이면서도 지식을 쌓을 수 있는 도서관 활용이 겨울 생활 팁으로 주목받고 있다."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Seoul falls below freezing for first time in 13 days, more winter rain expected",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/seoul-falls-below-freezing-for-first-time-in-13-days-more-winter-rain-expected"
+      },
+      {
+        "title": "비싼 돈 주고 대방어 먹지 마세요…전문가가 강력 추천한 12월 '수산물'은?",
+        "url": "https://www.wikitree.co.kr/articles/1179700"
+      },
+      {
+        "title": "지금 먹기 딱 좋다… 이마트가 작정하고 최대 30% 할인하는 '겨울 고급 식재료'",
+        "url": "https://www.wikitree.co.kr/articles/1182315"
+      }
+    ],
+    "headline": "동지 앞두고 영하 8도, 진짜 겨울 온다",
+    "generated_at": "2026-12-17 19:12 KST"
   }
 }
