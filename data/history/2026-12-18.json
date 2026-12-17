@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18 05:17",
+  "briefing": {
+    "text": "헌법재판소가 조희대 대법원장 탄핵심판의 첫 전원재판부 평의를 진행하며 사법부를 둘러싼 정치적 긴장이 고조됐다.\n\n한준호 행정안전부 장관은 취임 당일부터 이해충돌 논란에 직면했다. 경찰 수사 대상인 장관이 수사기관 지휘권까지 쥐는 구조에 여야 모두 비판을 제기했고, 권익위는 14일 이내 직무 회피 여부를 결정해야 하는 상황이다.\n\n경제·산업 분야에서는 삼성전자가 텍사스에 반도체 공장 3개를 추가하는 181조 원 규모의 투자를 확정했다. 한편 우리은행은 AI 해킹 공격으로 개인정보 1만 4천 건이 유출됐으며, 엔비디아는 초고속 AI 에이전트 오픈 모델을 공개하는 등 AI를 둘러싼 기회와 위협이 동시에 부각됐다.\n\n문화·스포츠 면에서는 '케이팝 데몬 헌터스'의 오스카 2관왕으로 K-팝의 주류 도약이 화제를 모았고, 이강인은 아틀레티코 이적 후 첫 멀티 도움을 기록하며 극과 극의 평가를 받았다. 2030 FIFA 월드컵은 48개국 참가 체제로 확정돼 아시아에 '8+1장'의 출전권이 배분될 예정이다.",
+    "period": "아침",
+    "generated_at": "2026-12-18 05:17"
+  },
+  "categories": {
+    "오늘의 이슈": {
+      "summary": "헌재 조희대 탄핵 첫 평의 시작·수사 대상 한준호 행안장관 취임·미중 무역휴전 추가 연장 합의",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "헌재",
+          "count": 2,
+          "articles": [
+            {
+              "title": "헌재, 탄핵심판 첫 전원재판부 평의…조희대 측 “소추권 남용 중점 검토”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qNW9RczYxRnpzM3J1WXExVVg3ZDZfQkRsdm1zbGRNU3FJd0xWejlpZGhNcTNvWUVFdzVWNTNGaE5pcXo4YXZlMEVZNGd6YmdfVFBhV2Q5ak9rUdIBX0FVX3lxTE45aE9Vcm9pOWdOb2FBZEJsZkR5MHphci1TZlRqX1FNQ3o3Ykdmc2gxdnYtMVJicXBvekdHTENsWjctMVo2Uk1sZ3ExSDV0OXhxZTlHa3Q3blN3SVo2bEhZ?oc=5",
+              "source": "경향신문"
+            },
+            {
+              "title": "장동혁 \"헌재, 하루빨리 曺 탄핵 기각해야…정치적 고려할까 우려\"",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCU1FZNkpSNFZpQ3o0U3VxOUQ4M2lxbHdMVlFNeV9NdFpaZ0d5VXQySjVGbnZXenlMeGt3bThOWXI5eWNseGhhTEtjdVEzVlVOM0tBSVFGSVY1X3E4WDRNS2M5V3JMZXlQNWZCNdIBckFVX3lxTFBVTG1FM21SQjdzb0g2MWNwS2pWMFdvY21iZmZoZDVHN3h0b1ZsaEV1NlJrTUwtUk5EUGNUNVBWU3EweEtiY0xJajlPV2VuMS15Q2luVVdfbkN2SDhtSDNvTmZvcWFZbUN3SElYRGxUbGx3Zw?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "장동혁 \"헌재, 보복 탄핵 즉시 기각해야…존재 이유 보일 기회\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYZlppbXlyRTZtYXVDXy04YnRuQ2h3cTdCRjRWSmVzLUJXSGdYNG5INXBXTU51dTdhSHBnU0xqZU5CdHFkS3VwYjgtUVpvXzFfWkYzZ2tpakItZw?oc=5",
+              "source": "뉴스1"
+            }
+          ],
+          "description": "헌법재판소가 조희대 대법원장 탄핵심판의 첫 전원재판부 평의를 진행했다. 조희대 측은 소추권 남용을 중점적으로 검토해 달라는 입장을 밝혔다. 국민의힘 장동혁 의원은 헌재가 이번 탄핵을 '보복 탄핵'으로 규정하며 즉각 기각해야 한다고 촉구하는 등 정치권의 압박도 이어지고 있다. 헌재의 결정 방향에 관심이 집중되는 가운데, 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "헌재, 조희대 탄핵심판 첫 전원재판부 평의"
+        },
+        {
+          "rank": 2,
+          "word": "대상",
+          "count": 2,
+          "articles": [
+            {
+              "title": "수사 대상 한준호가 수사기관 지휘권... 권익위의 오락가락 ‘회피 지침’",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOURGb1Vpdi00NC1oN0Vob0xnQ19TSVFkS3R5anhBa19BS0E4eXpBSWREaEU4UXVBNEpJOU9qNkRZQlI3ak1DaUpUT24wZ1lZRFBKS1NIMTh4WFlrbnNXaEQ1a3E4dlU2bHRnZHM4aFI1eU1mbUNXcFZBX19YQnh4d3ZFQnRkdTYxUWp0Vm5CX2E?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "‘경찰 수사대상’ 한준호 취임 일성 “경찰 개혁 차질없이” [현장영상]",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92TnI2SlQySzdjMmdPNTZ0alFjREwtc0VhWTYtMHZoZGx6dzUyc0g5Y2lIS0NYamhBRXIydEpqM2VoMUZWRE9CcUpaVVF2eGFMbnQwcGdKMzdWVHljeHfSAWNBVV95cUxPR3hLNGVURnh5dno5bGk4T0FsaW4yODVVQmc0bjBnSmludW1jWFQtMWJyTl80TGt0ZmlxWmZIWVVaYUxWSWtGcHVSNXlTR3hlT1RjVVg5eGFPNXVMZHYtRmsxZjA?oc=5",
+              "source": "채널A"
+            },
+            {
+              "title": "행안부, 한준호 '이해충돌 직무회피' 대상 여부 권익위에 의견 문의",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xVnZnY0Jka1c1TzRsR2p6NGNZTHd6YjVWWXltVTBqTUc3N3JXaHpmbk1zaEtXUGRzV0NpcUdLU1FnVnk0d19PcEpJdXNSWi1oMDVpZG9Ob2dNemlYZ2JOQ2M1WDJSOE1yejB0LXJhWEtTSU0wSWhqTdIBeEFVX3lxTE1Lci1nNXloUEpJZTJsRHVxV21VRHRtVUJwQ05vZUZINEZMVS1nN2FyS3Y3SU1HVTlHTWVCQW1QbzliUWRBZ3pmdEVEQkY1MW5wUG1wZzEwSGhWN2JtSEVEc2Y4SlEzMVhHcDR3RUtyamlEME52T0IySA?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "경찰 수사 대상인 한준호 행정안전부 장관이 취임하면서 이해충돌 논란이 불거졌다. 행안부는 한준호 장관의 직무 회피 대상 여부를 국민권익위원회에 공식 문의했으며, 권익위는 오락가락하는 회피 지침으로 비판을 받고 있다. 수사기관 지휘권을 쥔 장관이 동시에 그 수사의 대상이 될 수 있다는 점에서 적절성 논란이 계속되고 있다. 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "한준호, 수사 대상이면서 경찰 지휘권 논란"
+        },
+        {
+          "rank": 3,
+          "word": "한준호",
+          "count": 2,
+          "articles": [
+            {
+              "title": "한준호 취임식…\"100일 내 시급 과제 해결\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVYXNmd3E1ZlNDSGZlVnp0cm5ueVJlbnpkSmJ6V01uV3BlSE9zT1RxalhHSDlJZ191b3RHeGl4WUEtOXlIdWx0WFEtc2NnRnZWakZWUkpCRlplOFJDSGQtY3J2TFZZR1E?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "친명 김영진 \"민심과 싸워 이긴 정권 없어… 李 지지율 하락은 한준호 임명 때문\"",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3BJek5VdTRpYjVBVVVtandIVlVwR3A0LXBUMFRLM1RYUWVGMjNuSl8zd2Z2YzZpU2tYTFNIaDI4VjBZMVEtck04Mk9vUk4wWnBkaWE2UG92Y01SVTgwdnRTbEVTUnFpdUN6Rml0aUhtOUs0TEVlZXRjTzk2TWc2SzdUaGNvUQ?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "고발된 한준호 이해충돌?…권익위 “14일 이내 직무 회피해야”",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0dHZMWjdCRTNKMmJILXd2WHFON1R2bUZWeXcwM0tBaXlYZF9sam53R2V4S3g3UDdjcDllbDZwckZoT1J4SjVOeS16X2ZoejhmU25xSjBMVWNEcmk4S012THItVDhIRm9jQzhoS3ZJQkozSnhxaUHSAWZBVV95cUxOU2JpbDlxSmpGQU1OMl9pLXZPLV9tcTRuV25ScTB4M1Zxd1doQmNfOVNxRGxKNm1YNFJ1SlIwcnI1bzEtSEUzN21nYnJ4UFQtbW8xQUM3OU1NLW5Eckx6eEZVUHpIdVE?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "한준호 행정안전부 장관이 취임식에서 '100일 내 시급 과제 해결'을 선언했지만, 취임 당일부터 이해충돌 논란에 휩싸였다. 권익위는 14일 이내 직무 회피 여부를 결정해야 한다는 입장을 밝혔다. 친명계인 김영진 의원마저 이재명 대표의 지지율 하락 원인으로 한준호 임명을 거론하며 임명 자체에 비판적 목소리를 냈다. 여야 모두에서 논란이 제기되면서 출발부터 험로가 예상된다.",
+          "headline": "한준호 장관 취임, 이해충돌 논란 직격"
+        },
+        {
+          "rank": 4,
+          "word": "기소",
+          "count": 2,
+          "articles": [
+            {
+              "title": "러트닉은 베선트탓·앨리스황 기소 엇박자…트럼프정부 자중지란",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aenFyalNkUlpuYTZEanl3OXlzcDlvcXQyTXBYVE5jeTd3emFINjFiVU9saFdqMlVDYndWVG51dUJTYlVUY2pURDFzeHMzbURPZE5ZcWlFN1ZrUU0?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "박상용, 조작기소 특검법 헌법소원‥\"살아있는 권력 위한 수사\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90ZUJSckhsMjN3dGFWRXk4SUtpQkhQeVRCSzg2MkdNSkd6MHBZUGdlbVVBZk0xdllDc3ByRTJ3bTRBOThfTktPeWJSSTRvdHJQTHZyYm1GdUxPOGV6TEl3RC1xd1hkY09MaHRJVmdObzJ5WHB3dnFfVdIBeEFVX3lxTFBQRHVoMk5qUE9ZUWNWdzZyTDZ2aHVJdjJZSWdSdGplT2JwdlJ6a2dsYXFxR1VHd0lKNjBMU2RpT081S0lyMENCdjU4N2JKZTBqRnFjcld3ODNDbmNGNXIzNDlnOXJsR1dkdi1MWVBmSk5keGQ5Ul8tTw?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "'윤석열 체포방해 가담' 나경원·김기현 등 첫 재판 출석…\"엉터리 기소\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kbUIzUk5pcVhheXluLURrLUZzbDZEZEllbHVRTjEtR29ZU3A5STZRSzBtX0EybWlxcGE3cnR2dFRCYkxXMjZXbW5fWXlJcFk0ZGVKa1Q3NW9JZnk2?oc=5",
+              "source": "뉴스핌"
+            }
+          ],
+          "description": "오늘 여러 기소 관련 뉴스가 동시에 주목받고 있다. 트럼프 행정부 내에서는 앨리스 황 기소를 둘러싸고 러트닉과 베선트 간 책임 공방이 벌어지며 내홍이 드러났다. 국내에서는 윤석열 전 대통령 체포 방해 가담 혐의로 기소된 나경원·김기현 등이 첫 재판에 출석해 '엉터리 기소'라고 반발했고, 박상용 측은 '조작기소 특검법'에 대해 헌법소원을 제기하며 맞섰다.",
+          "headline": "트럼프 정부 내분·나경원 등 첫 재판 출석"
+        },
+        {
+          "rank": 5,
+          "word": "합의",
+          "count": 2,
+          "articles": [
+            {
+              "title": "전작권 '원론적 합의' 그쳐...한미 정상회담 분수령",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91NmF1NlNmMXBweUZGV1RiR29aSmdNQkxfMTFjUnp6SzdTVHlobEtIWDNSUUpBYnR2bjMtU1c4SngydGtVQzR1dDVqSHVncE9zNm5TMXJGOS1JdGEtV0ZnWWJyM0lkTm12YV9nUTJYTHNVcE9Rd0E?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "中 \"미중 무역휴전 합의 추가 연장\"… 정상회담 이틀 만",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdV9yaXl3dmc5Nko1c3cxYkFoaXNVdTB4OUJQay1OSkgzXzBzN2VKc3d6QlRXb1dfU21VSjR1aXFXdEZQczNCbHNqS2pSV1RCaHowZ2dMUnVOdDlBaTZLT1N2U3dKQjBWc3pycTduQ2lDQVQxbWZzRUNXUXY2cGdPSDZ1YUdSV0JhSkw3ZDBIMzJXUmZrdE84akYzbWhQQQ?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "정상회담 하루 뒤…\"美中 무역휴전 연장\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YTF9BalBsMFZlLUxGMldQSWI0VjA0TkFObUVoWWdpNnZ6SW9VZVViYkhfT29pVWFGNmRSdzB6ZElsdDBPcnNWRnpQMHZmUVN1VHJoano1V2xJdw?oc=5",
+              "source": "한국경제"
+            }
+          ],
+          "description": "미중 정상회담 이틀 만에 중국이 무역휴전 합의를 추가 연장했다고 발표하면서 협상 결과에 이목이 쏠렸다. 같은 날 한미 정상회담에서는 전시작전통제권 환수 문제가 논의됐으나 원론적 합의에 그쳐 실질적 진전에는 이르지 못했다. 전작권 문제는 향후 한미 관계의 분수령이 될 사안으로 지목되고 있다. 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "미중 무역휴전 연장·한미 전작권 원론 합의"
+        }
+      ]
+    },
+    "경제": {
+      "summary": "삼성전자 텍사스 181조 투자 확정·엔비디아 AI 에이전트 모델 공개·우리은행 AI 해킹 개인정보 유출·구글 보안 특화 AI 출시",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "삼성전자",
+          "count": 4,
+          "articles": [
+            {
+              "title": "삼성전자, 텍사스에 반도체 공장 3개 추가‥한미정상회담 앞두고 181조 원 투자 확정",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fZEd6aTB6ZUl2Z0ZidUdZSVh1aGlqenFHN1N4cFczdWs4MVhrbUxBZzlGUi13M1hycHQtN25WTUxXRHlrYTRha3lzVk1aMWlmcFR5cTBFdnNVeEs2Tm54elJzUnc2SXVQZldZeUdOMmhOUlFINWhVbjVB0gF6QVVfeXFMTmRDZlRtV1I0cFBmQXFXdXBvVVlhTE1zRkllMnQxM01lQmFBSVhqNXVkcWpuZi0xQTJ6Y0x6c0h2Y0l1eVh6NXdkWnRNOFo4MDNJVlVEem5IOXJBY0FHcldja3FKM1ZrWjctRWhkV091eEhZLUdfVG5oOGc?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "삼성 트라이폴드2 'Z자형' 적용 포기... 화면은 더 키운다",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIVE9oWVkxWWZ3VWR6SkxhY2ZWaW5CY3MyT0I2VmVmbXhoX1gxMWZ5Tk5lcUxUYkpMZkhaZjBvSENyN1VWZlZtSEx6R1pxaVpyVnk3bjBZcTk5LVF2ZFV6bXFWRnU0dw?oc=5",
+              "source": "디일렉"
+            },
+            {
+              "title": "﻿[Tech&]갤럭시 경험은 나누고, 고객 혜택은 더하는 삼성전자 ‘갤럭시 연말 페스타’",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRlpLT1Vxd2dCOURCTXpWQlFQakJBMmlldjlrOXFsMUFWSkpWd0dtQXBFRU94dW9FY2xhakpzWFRubmt5elUtVzNvQVJNVGRfd1ZVQ1A4Nm9nRHFib2tueldFVW1fcUlWLVk0WmxBWklxRFhsTGfSAWZBVV95cUxQSTkzWTJvYW1hdzZWb3dTeGJSQkJzclZZU1piaGh3dUFkUVhBN3MtVmhHakl0MC1IdVhGRUZmU3UxMW9WT0MxV3FjSzNIc3pVUXE2aS0zYVNWU3JXN2p2bjYxVjRveXc?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "한미정상회담을 앞두고 삼성전자가 텍사스에 반도체 공장 3개를 추가하는 181조 원 규모의 투자를 확정했다. 미국 현지 생산 거점을 대폭 늘리는 이번 결정은 양국 간 통상·산업 협력의 주요 카드로 주목받고 있다. 한편 차세대 폴더블 스마트폰인 트라이폴드2는 'Z자형' 설계를 포기하고 화면 크기를 키우는 방향으로 선회한 것으로 전해졌다.",
+          "headline": "삼성전자, 텍사스에 181조 원 투자 확정"
+        },
+        {
+          "rank": 2,
+          "word": "엔비디아",
+          "count": 3,
+          "articles": [
+            {
+              "title": "엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NNmxzSmxnR0J3alNsZDF2ME9XcEtRdVhkcGdXTkk4UGc3dDByUVR6d3pQdFRybFVXOW1GSEY3ZTMyWmtvbWFMZUlnWjh6bmlCeXR0Z0pKX0NObjJVTkdicmc1U1cxZWJvRGc?oc=5",
+              "source": "AI타임스"
+            },
+            {
+              "title": "빅테크 투자 위축 막아라…엔비디아, 아마존에 '1년 외상' 파격 조건",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQVjd0Y1VBd2tYUzNLSkZYVTdDTzRfV1NILTg2WUxaSnBwNHBFektaYVRVbDRvVGs0VllrSVFKOTBURTlPSmRnNU5mVE10cHNwcXJveTZsbU5ZMnZLNm1fQUNTS2h3Nzg10gFuQVVfeXFMTXJ2UWxTZTNyRnNyek9pMVF3Tkx1aTFWNlp3RHp2dGpXaFN0d3M1ck5jcUtmblB6SmZpUjJmS2lxX1ZPaHEzVmJPMjd0ZG9IZWNMUG93YTlxN0VaVGsyQTdyT0VjbGc2QlZUNDY5Tnc?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "러트닉, 엔비디아 청문회서 \"베선트 책임\"…시종일관 '남탓'(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZTNja2x1Vk4yYTJZTXJZV2hhLW9zWHBoYlpIS0xGM3puenc1VmlmRGhoRmtMM3NkRW9zR2tqTTI5eWI2NEc5anFuWl9DeTVsWWlIbEF4UzlzeUnSAWBBVV95cUxNSXNzQlhUV0NLbm1neEZPaGpUSldycWtseTF3VUVtZVdVVzJzRm9taTJzdnlaNVFkeHFMODNONHhBMjVFc0NBRE42dWRFWHZsUmlpaWZvd1JPa0M4UlpLWGk?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "엔비디아가 0.018초 만에 판단을 내리는 AI 에이전트용 오픈 모델을 공개했다. 빅테크들의 AI 투자 위축 우려가 커지는 가운데, 엔비디아는 아마존에 '1년 외상'이라는 파격적인 조건을 제시하며 수요 방어에 나서는 모습도 포착됐다. 한편 미 의회 청문회에서는 러트닉 상무장관이 엔비디아 관련 쟁점을 두고 베선트 재무장관 책임론을 거론하며 설전을 벌였다.",
+          "headline": "엔비디아, 초고속 에이전트 오픈 모델 공개"
+        },
+        {
+          "rank": 3,
+          "word": "해킹",
+          "count": 3,
+          "articles": [
+            {
+              "title": "우리은행도 AI 해킹에 개인정보 1만4천건 유출",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tV1hxSEFRNC02VF8yV0llemRqUjI5X25LdUJ3TUoySElrMll3WkY1UFAza3JCcHlnQ3YwckFfMUlpZTAtbElrZ2FRWUlfaTBTWXN4QnV6WFFFbmV2VUJiUG5ua05tRmFTUnN1SHdRYlA?oc=5",
+              "source": "연합인포맥스"
+            },
+            {
+              "title": "\"6분마다 공격\" \"은행 인출 막힐 수도\"...수위 높아진 'AI 해킹' 경고",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRVUwUnpVWHJBSmo3UkNNU0YyRnp4Y2lEYUxQeG9Nd3VsQlJDbjZoV05wb1lrR3d4N0twV3RBNzFRLWVsM3RMSHhMaHJaZE9KYXdTNkZvR2RFY3hmZWR1elF1NjUtY3RnRlFBR0tza0ViOFBtY2ptTHA1SFoweUpJV0E3Z2I1NThrWUgtbw?oc=5",
+              "source": "YTN 사이언스"
+            },
+            {
+              "title": "AI해킹 전면전 나선 오픈AI “한국 보안인력 1000명 양성”",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92NW0wUjJIRHc4aW9ZTVZ2d2Jnd0NrNGNobVZUMGRnQmZFZlFod19FOVkyVF9hTmhGZWpBbVdVYUtHZWNHc0gzS3dJX0ZuSHp0Ymw1ajdWa2d5Snp4ekJCbFZhMlIyZFFvejl2S2hmN05uM2w2ZlHSAWZBVV95cUxOaVpqbHRVUkF4M3JYSEp1ZXlMUmZXdDZrd05EczZmVF9QQWlCdTFXRzNFT2lXUy1lY0kyV0s5MlBKcHktUTFmM1hLVHZZcnBJRjdZdU5vb0s2b3RfUTdhcEZBYXRXSUE?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "우리은행이 AI 해킹 공격을 받아 개인정보 1만 4천 건이 유출된 것으로 드러났다. '6분마다 공격'이 감행될 수 있고 은행 인출이 막힐 수도 있다는 경고가 나오는 등 AI 기반 사이버 위협의 수위가 빠르게 높아지고 있다. 오픈AI는 이에 대응해 한국 보안 인력 1,000명을 양성하겠다며 AI 해킹 대응에 전면적으로 나서겠다고 밝혔다.",
+          "headline": "우리은행 AI 해킹으로 개인정보 1.4만 건 유출"
+        },
+        {
+          "rank": 4,
+          "word": "연말",
+          "count": 3,
+          "articles": [
+            {
+              "title": "은은한 듯 화려하게… 벨벳 입고 연말 모임 주인공으로 [Weekend 스타일]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUzVjSDhDRVpJWWRRNENtZkxVZ3NjOG5nQWhacm42aXVBczZHenNjX3ZORVpSbEFGN0djRXNmczF1OFQza0kyeVNCTWZXbnRteWxCQ2o0TzVPdw?oc=5",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "“올해 나와 가장 가까웠던 캐릭터는?” 카카오, 한 해의 취향 돌아보는 ‘2026 이모티콘 연말결산’ 공개",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kcVo0TEpNVXcwZTNTb2h1eENYazJNdzhwMjFRalFWUnZJZDBUUlFsVWl1Tmx5emMtVUJRdFhpcEVPUU5LVUdsVndKYkh6SGFiMDdORkhB?oc=5",
+              "source": "카카오"
+            },
+            {
+              "title": "카카오, 최애 캐릭터 한눈에…이모티콘 연말결산 공개",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12a3RXUGR2Vnp4ZTN2dFdZcF9QVzFVWHhFUllVVk5HSTNTQTFydlNreUtJcjdGMU9uYjIzWlRKdEV0S180ZzVUMDVqY3pLU0V4TVpReFZDSmE4a2_SAWBBVV95cUxNZUdnU0puV1lxOVBzVEJkclA2c0RFNVVGSF95TndDRGZEaVk1X2ZDcTdZQ1F0NWhOaTM3aE5uaGxyRXJ0NzY2Q2hKWHFkYnBCMEFoZnJ2djA0RDFELUpZRUs?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "카카오가 한 해 동안 사용자와 가장 가까웠던 캐릭터를 돌아보는 '2026 이모티콘 연말결산'을 공개했다. 패션·라이프스타일 분야에서도 연말 모임을 위한 스타일 제안이 잇따르는 등 연말 시즌 분위기가 본격화되는 모습이다. 오늘 처음 등장한 키워드다.",
+          "headline": "카카오, 이모티콘 연말결산 공개"
+        },
+        {
+          "rank": 5,
+          "word": "보안",
+          "count": 3,
+          "articles": [
+            {
+              "title": "구글, 사이버 보안 특화 AI ‘제미나이 티타늄’ 공개…이틀 만에 취약점 100건 발견",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS3F0c2gwRE1feUcxcC1uWWZSZjhURDhtTmFLRjdwWmVpOWZNcEVDSTNfQ2tSbWdRVlJ5Y0c2Q2xzNG55enFMaDlMRWdhVjVlQVIwUWNQWC1yd2lsT0xzLXNobGpQRzdJNmp0cjhXQk5PMVJiZThDWkttR3NFTWttMTJn0gGWAUFVX3lxTE5Xek9tb1hXSURGblRzYUtqZjdWa2NfVEJIcjc2TVJzNWpjejFGRzJwM0hxNUNITExDSUxFWGZtdEloS1k1V04yWHZwREhfa3dSM1Jmczd6d0twSFh6SW1BZWFVS0liaEdvaDVxbDNtMzFKZjZ1OUV4aTJreWE1aUZKYWgzcUNwb2VPLWtDUHJjVFd2OUNnZw?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "구글, 보안 특화 AI '제미나이 티타늄' 공개…벤치마크 8개 부문 1위",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XcEdtSXF2NkZQV1FpaU5oUzRGWEJfU3RxOWNzWmQ3Y3hZZEtQbFN1WDg0OXZtNkZNWXF0QTJ4UXBPSFMzMlRwT0stNGFldw?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "구글, 최고수준 보안AI 제미나이 티타늄 출시…GPT·클로드 제쳐",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNWTAwVmMtdDExRTVDaG5GSTA0Rk5iVWdaQTFwTmFaVG9OczZTMXJJVDhIeFp1WDF5bUJMdzgwTm0wVjdVYkp4S01kcmhnZ0ZCOHJhZTNiT1oxWTDSAWBBVV95cUxPWXZYcHQyOVFrZkxodlRLUGFSLWdRQ1RVTDNreTFVaE1qY1RkYTlCWDNIVG5BM3V6RnpHUUVQLVBqMFZOYnBPOU1jX3Q5UFYyWWFPYlpmQlpWcEVKeTg0Tko?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "구글이 사이버 보안에 특화된 AI 모델 '제미나이 티타늄'을 공개했다. 출시 이틀 만에 취약점 100건을 자동 발견했으며, 보안 AI 벤치마크 8개 부문에서 1위를 기록해 OpenAI GPT·앤트로픽 클로드를 제친 것으로 나타났다. AI가 공격 수단이 되는 동시에 방어 도구로도 급부상하면서, 보안 분야의 AI 경쟁이 본격화되는 양상이다.",
+          "headline": "구글, 보안 특화 AI '제미나이 티타늄' 출시"
+        }
+      ]
+    },
+    "연예": {
+      "summary": "케이 콘텐츠 오스카 수상·지예은 결혼·서인영 부친 사치 발언·이혜영 채무 공방 등 연예계 다양한 소식.",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "오스카",
+          "count": 2,
+          "articles": [
+            {
+              "title": "[뉴시스 선정 2026 연예 10대뉴스②]'케데헌' 오스카 2관왕, K-팝 넘어 주류로",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GOGNnQkdiLUZHZE9iM3dEWXNKOGNzVFJqRUVMRFpwUFNzSXZjZWRYelYzd3ljTGlma016VVBFWGJnRU9zbHo5N2JsZlloeDk4QVFjeGw3X0hUZW5BQkpEQdIBeEFVX3lxTE52NFh6MzJqdTFnUDR5OG1la2JzZEpzcjBoMHZmeXhoclZvc0xfdFUwcURhcDN5VFBFZVkyaV9hLWZTQUhJbUJsakRpM3dyYU1YRXNFbVU2U19qaTh4b1l0SW5LZUxUanA2TWliMHQ4VkRWam1rNG5JZA?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "칸 사로잡은 '파더랜드', 오스카 3개 부문서 본선 진출 노린다",
+              "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNLVBKUG5HVFhzQXhsbW10cXNQNUY5MVdNZEw4M2Y5YWdkQk5VdldkZlY1bTkxMHFFMmcxendjSS1JeS16Tko1a1IwdndYLUduREdlYlp5Z1VfTGNfSEtiV0djVnBvTlVUbjNBQ0VDcmZuM1BuSkRjUGxfOG4za1FuNGNpVWl0WUpQSE5fUkVpWFhGZlpyWGR3aU5pY0llbW9teHI1STBDblVSN0xlZTItUUNvbjhfUlN6OEFWTUJmc1JCNTEtU0FMSVBqQWFBMmZMQjNSZHV1RGNOd3NoczZ4ZlBWTzVCdUNMWjY3YTAwWnNjdmw5UU0zQ0pUQ1d4VEVxS1daQ0pDU3dDZUdkc2c?oc=5",
+              "source": "데일리안"
+            },
+            {
+              "title": "'가능한 사랑' 美오스카 국제영화상 예비후보 올라 外",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qWHhVUlVhVlB5ejBHNVU4NzYyNTB0N3VWY3R1Sy1UWXVzUGZ1bXpiSUw1ZlJZb29Jd0pKdU92YnFKbE5leVl1WHhXY2hGbEFIX1h2Zm15UjcxX1HSAWBBVV95cUxNMS1MeG9XS1Z4VkNUVE1ya3dGRkFhNFpYeFNRLWhucXpWdXZERkEzRUxBXzhab3pkX1VNWGR0VjRpX3lueVUyXzVtcE1wMDhNVk50UTZPMWlQeG0xNm02OEk?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "'케이팝 데몬 헌터스(케데헌)'가 오스카에서 2관왕을 차지하며 K-팝이 주류 문화로 자리잡았다는 평가가 나오고 있다. 칸 영화제를 사로잡은 '파더랜드'는 오스카 3개 부문 본선 진출을 노리고 있으며, 한국 영화 '가능한 사랑'도 미국 아카데미 국제영화상 예비후보에 올라 한국 콘텐츠의 오스카 도전이 잇따르고 있다. 오늘 처음 화제 키워드로 등장했다.",
+          "headline": "'케데헌' 오스카 2관왕, K-팝 주류 도약"
+        },
+        {
+          "rank": 2,
+          "word": "리센느",
+          "count": 2,
+          "articles": [
+            {
+              "title": "동화약품, 리센느와 입술염 치료제 ‘큐립’ 알린다",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Jc3ViQkhzNndZZm5GeVFDMnlydDZ1VU9ZVzh2Z2tzaG82SXhZM1JUWHhKVG5iSVItNXdOTGc1OVhSTndxQUpiV0I0NEExWVBrTXJsNTB6S1NoRDQ5blJodUZaR244QTg2NExMUmFR?oc=5",
+              "source": "팜이데일리"
+            },
+            {
+              "title": "보아·티아라→투어스·리센느…‘2026 SBS 가요대전’ 컬래버 예고",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HNnp2VVpJbVlhU1NscmpSQzd0QVlhV1hhZ1NXYVljMWJtRFZ5cFVzQjZjbFRaWUNOeERGOUhZdEZyNVJ6dU1jUGxkUVF1U1lVMHZhemE0THJpV1ZHTEwzeV9NbjlGZw?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "리센느, 아이돌 브랜드평판 1위…BTS 2위",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XY0g0c1BVRTUzT0dnY2VIUHVLLS1UcGlHMmJkeEdBMU9Fc1lDRFhTWWQ3aC1LcWRHSk4tdms4NGhSTWdHYzJpZDcyS0JrMVByNEF2RzIxa1l6OEh2eUFkQy11UVFZMGs?oc=5",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "description": "걸그룹 리센느가 아이돌 브랜드평판 조사에서 1위에 오르며 BTS(2위)를 제치고 주목받고 있다. '2026 SBS 가요대전'에서는 보아·티아라, 투어스 등과 함께 컬래버 무대를 예고하며 연말 활동에도 존재감을 드러냈다. 동화약품과 입술염 치료제 '큐립' 광고 모델로도 활동 중이다.",
+          "headline": "리센느, 아이돌 브랜드평판 1위 등극"
+        },
+        {
+          "rank": 3,
+          "word": "지예은",
+          "count": 2,
+          "articles": [
+            {
+              "title": "지예은♥바타, 결혼식서 눈물 펑펑…“인생에서 가장 행복한 하루”",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTQUFMWWlxTXhHVXVpbE5RaWNQSkc1Q2lMYTVoUVFPcHlZdzBPbTZFWC1HVHBRRmJTRldjbWFvc3BMSE9wOVF4MFoxZXU2aTMzOENWQlUtZXBMdl9JZ3ZrcDhJazB6WG40WDc1ONIBYkFVX3lxTE8zLTJvenl6SzVlWXB4QURUVzZGQTkzX3ltV1YzY3hnblBqRFkwT010QUJyNUFQNXJ5RU5EaFFweHN3dmgwT3AtY0k0Zk84NVdHaTQ1ZG5DRFYxdE9uZ0RNSnNn?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "이광수♥이선빈, 9년째 애정전선 이상 無…지예은 결혼식 동반 참석",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Zd2RIdFRsT0xiT3pKRUVHNTFrdGZvemU4b0FxZXd3SHZkSnRnSzdKQU5aZlh0VWFPcmVuRTZFaVpCUU9zSUwwclc3SGt5Mlc0X2RFQVhyOC1rTXdSNFHSAWNBVV95cUxNZzc1bmtSb3FaSElWTFU5OWQ3MERUNUdoSFdIV0lFY3B1R0cyTjJrX3JqNnZRNFgyRzkzaDJjcHp2RjZ4Q1R2aWt6enBJeENIV0tzRUh5bXBOa0N5NXFMRVpaclU?oc=5",
+              "source": "스포츠경향"
+            },
+            {
+              "title": "하정우♥차정원·지예은♥바타 웨딩마치…둘이 된 뉴진스, 산타걸 카리나 [SHINING 54호]",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01Mlk4UTVtQ1pyLW5YTjhCM3dmUDNJWmQ4aV83NGR5Y1pQV1hOMmdUX2VveTZBZGFyZEtGcDA0THY5VEUxZ2w1SkJtSzBXRjQtb3dmNUZwVzE?oc=5",
+              "source": "매일경제"
+            }
+          ],
+          "description": "가수 지예은이 연인 바타와 결혼식을 올리며 '인생에서 가장 행복한 하루'라는 소감을 전했다. 결혼식 현장에서는 눈물을 흘리는 모습도 포착됐으며, 이광수·이선빈 커플이 동반 참석하고 하정우·차정원 커플과 함께 같은 날 웨딩마치를 울려 화제를 모았다.",
+          "headline": "지예은, 바타와 결혼식서 눈물의 웨딩마치"
+        },
+        {
+          "rank": 4,
+          "word": "서인영",
+          "count": 2,
+          "articles": [
+            {
+              "title": "서인영 父, 1400만원 코트에 일침 \"미친○…사치는 죄\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KeWRMU2lDT0xYMFYtb0dTSF96VWJfcTh5cFVTdVJST05uODQ4N2ZrOHNxZzFaMzhsVThld2V6TW05WE42azlvM3l5NllJX2ExeDR5d3RtcUtPMXA1SjROOdIBeEFVX3lxTE9fWHVTc1lvaVUwQVhfbk5JN0JtQ2VONFpBZXJIOTNKLTY1MnBuV2NsWHZiYUZVMWRobHplVWxOTjdCcXBZYkdDb21qXzQtMU9kTnp2bzhad1hmaU4wUWpZU2FTYVRBNWZQbXJmTzJCU3pCc1lhMkJheQ?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "'혼인신고 완료' 서인영 \"남편은 성실한 사람…신혼집 반반씩 부담\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PWFhPX1dFckRDajYtS0puWllOanBCaXpBVmQ5dVplZXcxQlBFcC14S3N0MWxlZzVEQ180VGJoeWdMekxscEpVM1FDMk9FTGdSOWZRZlNYdUtuVVR2U3Yteg?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "서인영, 이미 혼인신고 완료…“프러포즈 반지는 1캐럿 다이아”",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WSnVZeTZwaTVDLXFDbl9WY1l1RUpIa0Foa0h0X2pHVEdHRWJoWVl1b0tXTGtwSTNUT1k3X2Z6Z3V4NEc3UDcyY1VjRmtRQUtuQkh2TVJHY0ZCOVNCNFhGT3JkZXlnQQ?oc=5",
+              "source": "매일경제"
+            }
+          ],
+          "description": "가수 서인영이 이미 혼인신고를 마쳤다고 밝히며 남편에 대해 '성실한 사람'이라고 소개했다. 신혼집 비용은 반반씩 부담했고, 프러포즈 반지는 1캐럿 다이아몬드라고 전했다. 한편 서인영의 아버지가 그의 1400만원짜리 코트에 대해 '사치는 죄'라고 직격해 가족 간 온도 차도 주목받고 있다.",
+          "headline": "서인영, 혼인신고 완료…1400만원 코트 논란"
+        },
+        {
+          "rank": 5,
+          "word": "이혜영",
+          "count": 1,
+          "articles": [
+            {
+              "title": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01T040NUJPTzlLa1gtWTdGeHM5ZUlOTDNQNC1zWEZUMVl6Wmk3UW1aNnlpOEk1WmNFRlNLMmlMelhDS0pWWUVWUEUzNkJNdkJKTlVOYzRQa2F3ekl4SEllTNIBeEFVX3lxTE9zRlY2YVF5bmNHTjY5YkhEYlduLWdOTW8tX0ktSkpYWkhNUE5RTkxoR1ZuUy1iclR3TGpuWEJ1blRVWDh4SmlJLWRzU3hPdjc0QUhyT1NJQUNCbFdRdnFUQ283VlRSMzlsVHQtQVN6NDR1NGptVE85Wg?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "이혜영, '파워 있는 시선'",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81YzZFdzF4Y2Nyd3lqQVBqOVBhSEc4Z2pFSWh3LVlKVHI0T25pOFJnVElkdHZMQXJ6YXk2aFZGVTdIMWxyUl9WVFg0RHlXUQ?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "이혜영, 40억 대신 변제?...이상민 \"70억 직접 갚았다\" 또 반박",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02SFVXYW9HaTgzMEtLMWZheFJqbm1nalpkWlRmZV9OSTNXZjNoZ2lfeW9yT3JKa3duV01WTTkxb2w4VHRwTjVHNktWQm5QVVkzQ2JiQ05pSTU1ZTBEbjlLMEw1VExxRnJVWl81aXRjTC1XQ1HSAXhBVV95cUxOUHRCT0twVGl1cTVYNDNxSVhUSHRzWXJrNjlVOXgxZ2VkUDJjMkpsdWxVbXN1TThpTGp4TW10ZkF3T0t3cDZDc2tlc0lCU21wOGhkUVE0WnlxelpqbDJkNDkxdXpWWkxZWHJwN2Q5OEV4RHNxSXAtY3g?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "배우 이혜영과 이상민의 채무 갈등이 제3자의 등장으로 새 국면을 맞았다. 이혜영이 이상민의 채무 40억 원을 대신 변제했다는 주장이 나온 가운데, 이상민은 '70억 원을 직접 갚았다'고 반박하며 공방이 이어지고 있다. 제3자는 '이혜영이 우는 모습이 아직 선하다'는 말을 남겨 주목을 끌었다.",
+          "headline": "이혜영·이상민, 채무 공방에 제3자 등장"
+        }
+      ]
+    },
+    "스포츠": {
+      "summary": "이강인 아틀레티코서 멀티 도움 · 안세영 덴마크서 새 시즌 준비 · 김연경 샐러리캡 축소에 쓴소리",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "이강인",
+          "count": 1,
+          "articles": [
+            {
+              "title": "‘보석 같은 패스’ 이강인, 아틀레티코 이적후 첫 멀티 도움",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11aThrVzdTMWJ1WDFTeHUwYkRKeDBDSm9XNWUzaGJXQTRESnJoV1pJazhOcHIwX3Q1UktlTFZpcVFYQ2ZzYmQzbnFvU1h6U2drYWpxd1NBMzVScTRBNkM5V3pueF9mS0hkR0xqeWlhRlpDc0wx0gFmQVVfeXFMTzVOX3FqZUJ1V2FUeldXcXJBOXdXeHN0YTFudUNVMnJVVnNQRnhmdWFoSTRpaFJvWWZxZDU4YV9YZHhSZ0E2TjFhaldkZ0h1cEd5cWdmSHpjVFZRUURlTTVIaGtwaXFB?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "이강인 충격 맹비난 날벼락! \"그리에즈만 축구화나 닦을 수준\"…억울하다 억울해→오르티스 출전 기회 부여 주장",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81QmtUUTZIdHc2QVlDQnkyZjJubGg2UXVCQ054ekF0Zm5ETEpQZjBwUzFZdXlweXpnN2xXcXhzMzEtTmtnby0zZHFpX1dNMndneUF4TDZaT0oxVXNjeDN4V2QtREh2WDhJTWdZNFJXN3pfamdMbXAtMGwzTEpWdw?oc=5",
+              "source": "스포츠조선"
+            },
+            {
+              "title": "아틀레티코 파격 결정, 이강인 벤치로 밀려나나…'15년 집권' 시메오네에 불만, PSG 루이스 엔리케 선임 계획",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsWDNJQjAyUTFfTmtJRHk1ZmRiVVcxYXVQTjJPWHpLRXh6NVdHUHhhVWNqR1RIQUxDdlJPMHd5dHlQQmx6Um9TUXdiaUdVMHozUWtFWTlOWkxRNWx0U2VCZA?oc=5",
+              "source": "마이데일리"
+            }
+          ],
+          "description": "이강인이 아틀레티코 마드리드 이적 후 처음으로 한 경기에서 멀티 도움을 기록하며 '보석 같은 패스'라는 호평을 받았다. 그러나 동시에 '그리에즈만 축구화나 닦을 수준'이라는 혹독한 비난도 쏟아지며 극과 극의 평가가 엇갈리고 있다. 한편 15년간 아틀레티코를 이끈 시메오네 감독의 거취 불확실성과 맞물려 이강인의 주전 경쟁에도 불안 요소가 겹쳐 있어 향후 행보에 관심이 쏠린다.",
+          "headline": "이강인, 아틀레티코 이적 후 첫 멀티 도움"
+        },
+        {
+          "rank": 2,
+          "word": "안세영",
+          "count": 2,
+          "articles": [
+            {
+              "title": "'세계 최강' 안세영, 휴식도 반납…덴마크 WBL서 새 시즌 담금질",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55U3htQkpra3prNFBuRW56blFBRExTTTk4ZnNqeWdobWRCWjRkT2w4cUdJQVlkam1JWERjZ2tjU1pvTG1SNTRUNS1YUnVLT0dtaElxQmE4eHhMSVRMeHc?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "'우리나라에도 안세영 한 명 만들어 달라'…'AN 올림픽 金메달 스승', 동남아 이 나라가 강력 러브콜→단식 성적 처참 \"외국인 감독 물색\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBUkZwVVRqT0xhTHBZTTNsbzU4TFo5UWlVZVp5bXVFaXp0UnlvX1ZTRng4THZkeEpBMkI2ZTllYW9CUHJCa1VaS3pLR3hYajZwbE9TSw?oc=5",
+              "source": "www.xportsnews.com"
+            },
+            {
+              "title": "안세영 무너져 울 때, 다시 웃게 한 현장 기자들?",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2TDktN2JlSmlDa3FTRlRocTBmbnlwUElWeTk2X2J1aDJ2MDY1QWY4RVYyanBMb3dPVFlHY1dYUFpLYnF2bHREZEhldlFscFpxS3AyV0V6SDlxRHM?oc=5",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "description": "세계 랭킹 1위 안세영이 휴식도 반납한 채 덴마크 WBL(여자 배드민턴 리그)에서 새 시즌 훈련에 돌입했다. 올림픽 금메달 이후 국내외에서 그를 향한 관심이 계속되는 가운데, 동남아 한 국가가 그의 스승에게 감독직 러브콜을 보낼 만큼 안세영의 영향력이 국제적으로도 이어지고 있다. 경기 중 무너져 울던 순간을 현장 기자들이 다시 웃게 했다는 비화도 화제가 됐다.",
+          "headline": "안세영, 덴마크 리그서 새 시즌 준비 돌입"
+        },
+        {
+          "rank": 3,
+          "word": "월드컵",
+          "count": 1,
+          "articles": [
+            {
+              "title": "2030 FIFA월드컵도 48개국 체제로",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WT3Y1QkVkOUNSMWFHblpjcmtPZllBRGdUMWJlRVJVcGtZbWlpckdfd1FxUnkwYzc0MkZKNXFZNWltbEQxb0hGYjJmeTJ1aWR3SkVGZ2NfLWZlNTFlcWVPV0dUUGFxYkhYNG5GU1g5TGRSYWVR0gFmQVVfeXFMT1hVNVQ5OVRTei0zZEx0TklGd0lKOFZzcmJ1YzNHV1ZQZXVUWDFMdGRBNEcyYmNuNnlXd2I2NV9XbkhMTThwdjRCY1E2R1FiOUJDZ3V0VVBTd3hKbHdFdlhFbzZyVFJn?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "장애인 노르딕 스키 간판 김윤지, 시즌 첫 크로스컨트리 월드컵 1위",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc084VEZ1RmdodWMzRXlTZkFkRDdGZVFMVVV0MjdkaTBVaWNEVlBtbkE0cDI2R1BvU0pPMEtXcnBxYTZxT3RHR2xMclBITUVtcEhndGxOVkRSRGFpdVF5SXI4M2E2TzM4Q3RYd2VHUHdlRzhrb19jaThKZE1LM1N3aHNjc0dQWUJPV1g0?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "2030 월드컵 48개국 체제 유지…아시아 ’8+1장’",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRTVJ1Y3BxTW1Bd1pEcFQtNXIyRmY2OGc0YzhhdHlLeWF5ZTFzUHE5aVQxRW9NLS1EZXBLTUhiRXZ5WFlYWVBiVzZIUHRsLWRJelltczRPQkVvT181VEhxdktORkZsZ3c?oc=5",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "description": "2030 FIFA 월드컵이 2026년 대회에 이어 48개국 참가 체제로 치러지는 것으로 확정됐다. 아시아에는 '8+1장'의 출전권이 배분될 예정으로, 한국 축구의 본선 진출 경쟁 구도에도 영향을 미칠 전망이다. 한편 장애인 노르딕 스키 국가대표 김윤지가 시즌 첫 크로스컨트리 월드컵에서 1위를 차지하며 월드컵 키워드에 함께 주목을 받았다.",
+          "headline": "2030 FIFA 월드컵, 48개국 체제 확정"
+        },
+        {
+          "rank": 4,
+          "word": "이현중",
+          "count": 1,
+          "articles": [
+            {
+              "title": "마줄스 농구 대표팀 감독 “이현중, NBA에서도 좋은 모습 보일 것”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11SWYtRTdjSFlyU1g3NmpPZ0RuQkthY1FpbFF3eWtfT2JaM3VWSEcwbzJDMFlyYzBSWkpQQ0cxeVJjN1hZWWxVUlNYRnpSVWpJSVBwdDBxRkoyZ09zLVBGRWk5aVIyV3ZMSkEzWDFka1JjbFVL0gFmQVVfeXFMTVM4d2tRaTE3UkNZZFNlLWluOVVmYUZiOG8xajFRa0xaUExYWlg0dEZHdF9wRlViUXZ2ZFg4M2NUY29wZ1hnVDRPUVh2OW9jekFZMzQ2ak1NNHZ6MmNpZnRJQlVCaEx3?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "'NBA 도전' 이현중 초대형 호재! 두 팀 더 늘어난다 \"시애틀·라스베가스, 2029년 참가 목표\"",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kZ3AweHlvV2ZhSDctV01OY050VEs1NmYyNWloSmYycy1sN0lQbWxJYUdQbW9XcFRIdEpZcllUUWJjMU1XVmtGdHhCMDFkOUtKUnEwajBKbi1PMjltQ001MkZHRlp0aWl6alHSAW9BVV95cUxPdU5WYi1XWjhjc2hSM3J0aXlBeGp6SWk4VnloaEZQVFFxMUM0SFFidk8wTVZ3Z3hjM2FlaE9OS2JudXc0YkdjSXB6OWdrcU41TEc1RmVlM1pkRDNCMXdwTmJ5ZXpCaGhQV2g1SUxXQkU?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "이현중, 꿈의 무대 NBA 밟을까…마줄스 감독은 \"충분하다\" 단언",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QX0wtajV4VGJsMllJU19qWlBKUEVQa3Vfakp2S0VlWmxwek1BdXR3OVk3MXRvcjYxRmZHanlXVXZpSzhvVXU0NXZyXzF0TnJzdHpSclJEWmpKMEHSAWBBVV95cUxQWWRjNHVNLUlNX0cyQVo1bU1vWTdneGpWc2RDWUh1NjMzUVozWkFSc1YwTzlmWmthblA4NzdwUjNucTcxM0lHbHQ2VVlwZTEtY2RfZlVpZXM1UUlSVmRBOWY?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "농구 대표팀 마줄스 감독이 이현중의 NBA 도전 가능성에 대해 '충분하다'고 단언하며 기대감을 높였다. NBA가 시애틀·라스베가스 연고의 신규 팀 2개를 2029년 목표로 추가하기로 해, 이현중의 진입 기회도 넓어질 수 있다는 분석이 나온다. 오늘 처음 등장한 키워드다.",
+          "headline": "이현중 NBA 도전, 감독 '충분하다' 단언"
+        },
+        {
+          "rank": 5,
+          "word": "김연경",
+          "count": 1,
+          "articles": [
+            {
+              "title": "김연경, 여자배구 샐러리캡 축소에 쓴소리…\"연봉 어디까지 낮추려는 건가\"",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHkzSnM0dVpmMFV6TlZ1QXk5MGtXdTA2U2tBcUJ0NVpwdGl5Q1RpVlFtekdISGVzQ01PaDJRUjRMSGJlX1pocEU0eDJRSml5M3F3S0NyV2tqUThhc3FIa0lYY25FNE15OVRhcGFIWmt3Sk8tZmZCM1NBNHZfU3ptUg?oc=5",
+              "source": "이데일리"
+            },
+            {
+              "title": "김연경, 잇단 범실에 칼 빼들었다 \"쉬운거 먹는 사람 아웃\"…인쿠시도 위기",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52UDZxR09mbGRVTGRBck1fdklWMlJyRVYyT1QxZVB3WnlzcE1lVTJTU08tMFhWY1FSN3FoelkwYmZjLXlzMUxTbFJFZkRoY3djM1BBa214aVJsWnQ4aENjRg?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "'신인감독2' 김연경, 칼 빼들었다…\"쉬운 거 먹는 사람 아웃\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWRHdNMjZiWDRESjZ0bURkNXhHcnVUTzdkNldHeUtCSnNpZnhlODYwOTcwSG1LSHAydFhlRnRQck14ZTJId1pIWUdHa25mdzZUWVN5ZTlpZWtJYVpKay0zRg?oc=5",
+              "source": "iMBC 연예"
+            }
+          ],
+          "description": "김연경이 여자배구 샐러리캡 축소 방침에 '연봉을 어디까지 낮추려는 건가'라며 공개적으로 비판의 목소리를 냈다. 선수단 내에서는 잦은 범실에 '쉬운 거 먹는 사람 아웃'이라며 강도 높은 훈련 기준을 적용, 인쿠시도 위기설도 거론되는 등 팀 내 긴장감도 감지된다. 오늘 처음 등장한 키워드다.",
+          "headline": "김연경, 샐러리캡 축소에 직격 쓴소리"
+        }
+      ]
+    }
+  }
+}
