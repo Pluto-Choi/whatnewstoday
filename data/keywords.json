@@ -1,296 +1,312 @@
 {
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18 17:27",
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19 05:17",
   "briefing": {
-    "text": "조희대 대법원장 탄핵소추를 둘러싼 파장이 대학가와 법조계로 번지며 사회 전반의 논란으로 확산되고 있다.\n\n고려대 학생총회가 2년 만에 소집돼 탄핵소추 규탄 결의를 채택했고, 전국 10개 대학 총학생회가 공동행동을 논의하는 등 반발이 이어지고 있다. 이종석 전 헌재소장은 이번 탄핵이 사법부 전체의 문제라고 경고했다.\n\n국내 정치에서는 더불어민주당 내 갈등도 표면화됐다. 박지원 의원이 김민석 최고위원을 면전에서 질타하며 지도부 말썽을 지적했고, 여당은 지지율에 '2'자가 등장하자 전 국민 현금 지원 카드까지 꺼내 들었다.\n\n경제 분야에서는 세 가지 굵직한 소식이 겹쳤다. 삼성전자 출신 한국인 기술자가 중국에서 반간첩법 적용으로 징역 8년을 선고받았고, 정부의 공공기관 2차 지방이전 발표에 한국은행이 집단 성명으로 맞섰다. 일본은행은 기준금리를 1.5%로 올려 31년 만에 최고치를 기록하며 글로벌 재긴축 흐름에 가세했다.\n\n트럼프 대통령은 미·중 무역휴전 연장 가능성을 조건부로 시사했고, 미스터트롯4는 첫 방송 시청률 10.6%로 출발했으며, 송혜교는 음원 수익 약 5천만 원을 유기동물을 위해 전액 기부해 화제를 모았다.",
-    "period": "저녁",
-    "generated_at": "2026-12-18 17:27"
+    "text": "이재명 대통령이 트럼프와의 첫 대면 회담을 위해 마이애미에 도착하며 한미 정상외교가 초미의 관심사로 떠오른 가운데, 국내에서는 조희대 대법원장 탄핵 역풍으로 대통령 지지율이 갤럽 조사 기준 31%로 역대 최저를 기록했다.\n\n지지율 하락과 호남·3040 이탈 조짐에 위기감을 느낀 민주당은 김민석 대표 주도로 소속 의원들에게 언행 주의령을 내리며 수습에 나섰다.\n\n금융권에서는 우리은행이 AI 해킹으로 개인정보 1만 4천여 건을 유출해 4대 은행 모두 피해를 입은 사실이 확인됐고, 상상인플러스저축은행도 고객 통장 비밀번호 유출 피해가 드러나며 금융 사이버 보안에 대한 경고음이 잇따랐다. 또한 일본이 최상위 안보전략 문서에 독도 영유권 주장을 재차 명기하자 외교부와 국방부가 즉각 강경 대응 방침을 밝혔다.\n\n스포츠·연예 분야에서는 두산 정수빈이 4년 최대 44억 원 FA 계약을 체결했고, 전도연 주연 '가능한 사랑'이 런던비평가협회상 5개 부문 후보에 오르며 국제 무대에서 다시 주목받았다.",
+    "period": "아침",
+    "generated_at": "2026-12-19 05:17"
   },
   "categories": {
     "오늘의 이슈": {
-      "summary": "대학가, 조희대 탄핵소추 규탄 공동행동 확산 · 민주당 김민석 발언 논란 · 트럼프, 미중 무역휴전 연장 가능성 시사",
+      "summary": "이재명 대통령 트럼프 회담 임박한 가운데, 조희대 탄핵·한준호 임명 여파로 민주당 지지율 급락·국민의힘 장외 여론전 전개.",
       "keywords": [
         {
           "rank": 1,
-          "word": "조희대",
-          "count": 2,
+          "word": "트럼프",
+          "count": 4,
           "articles": [
             {
-              "title": "고려대 학생총회서 조희대 탄핵소추 규탄 결의…2년 만에 정치 현안 표결",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wYjlWZkprdnBvSUpRbUsxUHlLMkVhc0dFT0FmOU5rSV80ZTBfR0lhNGtxUEpvSmxpU2dEMzVQVTdHM0kxTFdEMm9GakY1dF8zNzRuMW1jcFhxUdIBX0FVX3lxTE1GaWhaNVZrUWVMSGFUVUk4VXl2WmotRnltdEtZR2VGLTlRT1QwOXRNbjl4MjlRbVQ5bmV0MmFwcWw4UWtDQmY5Znlxd2FFdWpkTlR3T1hiYk1CdXN1VmJj?oc=5",
-              "source": "경향신문"
-            },
-            {
-              "title": "정성호 “조희대 탄핵 기각되면 김민석 책임질 수밖에”",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTQ2doYnVWWExtMnFoTUFrdFkyRzdiN1hHMEtNQmpRdUlLazF1TmMwdURtYlJVTmRES1J6U2VzcXhpV1U3ZTQ5LUc3ZDZkVmIw?oc=5",
-              "source": "문화일보"
-            },
-            {
-              "title": "이종석 전 헌재소장 \"조희대 탄핵 소추, 개인 아닌 사법부 전체 문제\"",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fcHNyUXN1RVRhNHk0U0ZzZWdGOE9fLVpwTFpIWS1WY0dSTTdLdHR2N25lUzdNbmIxcmhzQ25ORV9BUVBuVlJoZlNrSENSdDZfay1KbzhVTEQzb2N4ckdXdFhYbjhWOGkxZU040gFwQVVfeXFMTk5rcTJVT3VRUGtMc0t1UGhsWnJqRTdyZ2hIMExwaHhLTzNsNlNpaTBYUWhvM0NwV05yZVNxNy1aTjE5V21GczNkdWFEejVkS0t2ajZ5WDhlUmJEMlpuSnpPcV9rSzQ4Z0ItcXpqQnFpaA?oc=5",
+              "title": "李대통령, 비바람 속 마이애미 도착…트럼프 회담 '임박'·골프는 '미정'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94OGVpWjM0UnpDSzRBMnBoS0s4ek5WdUtpXzBEY3FZbHhHa25ObXRZUXRqRUdKM0UxSDdpSzdsblZfRHNjTURBdFJxZjNCelNTbjBvRnJPU0dPMmR3ZTRjb0J4ZHZaRFZJSTBRatIBckFVX3lxTE50RU9UdUhPMTZPd1FfR09PRTNfbGcxRWZyakxobzUzZ2E1RmN5TlhZQnVVSkxhcnlhV0JVazh1Z3dtcl9Jcjl3ODF3aGFvRGJiaVJrRThXcEdONko0OG9YMUUtRTFOV1dzNnZuV3ZxRDQzdw?oc=5",
               "source": "머니투데이"
-            }
-          ],
-          "description": "고려대 학생총회가 2년 만에 열려 조희대 대법원장 탄핵소추를 규탄하는 결의를 채택했다. 전국 10개 대학 총학생회가 공동행동을 논의하는 등 대학가로 반발이 확산되는 한편, 이종석 전 헌재소장은 이번 탄핵 소추가 개인이 아닌 사법부 전체의 문제라고 경고했다. 국회에서는 탄핵이 기각될 경우 주도한 측이 책임을 져야 한다는 정치권 내 비판도 나오고 있어 논란이 지속되고 있다.",
-          "headline": "조희대 탄핵소추, 대학가·법조계 파장"
-        },
-        {
-          "rank": 2,
-          "word": "김민석",
-          "count": 2,
-          "articles": [
-            {
-              "title": "박지원, 김민석 면전 비판‥\"지도부에서 왜 자꾸 말썽 생기나\"",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSdHB3MGhkYzZlSU5PdjZiTXZlc3JmZXRsdmhUMGtvbVRPQ0VLVmE2UHlpREV5RkluelBDc1VCQjFuMm5WWE1sdlZDbzhVVG5hek5XRjdIdHNCdi1TWkQ4cFlGTGtpakd0cXRSNzFuUGVYdDFETDk5cDdR0gF6QVVfeXFMTi1iS2hCWmo5REQxWnpoV1VQZmpfZWxMZVVKVFdFc3VzY0h4aEJfZHB1WGVlSmg2TjUwYkdHd3UyUnBFMzFlYkd0VjIyOFdXZkhRaUJYWmF5U3RKd2E0SllOelhUYVpfbkFwRDlQd3VlNV9ybjdoekhrZWc?oc=5",
-              "source": "MBC 뉴스"
             },
             {
-              "title": "김민석, '지지율 반전 복안' 질문에 \"경제온기 전달방법 찾겠다\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82NkRnNkZ0M25pbDYwc3QtNUtIR2JCUnpTRTlEYkZ5YVNrbkRXSkgyS1RUY1dCUzFMLXZ3d3k3T21xeVF6b3VEVkxaVEhGS1NfMUhBM0RXSENWa2_SAWBBVV95cUxNVF9CMUdEYmkyWVJMYXI1NkhlQWxjY19tSDlmcUowUHk4X21Ndkt3ZDVkbzB5NmRIdWlzVktaclBvb18wanhKdDR4bXprYjJJUWwyM3VKeUlFTEFsT05DRDU?oc=5",
-              "source": "연합뉴스"
+              "title": "코인 띄우더니 정작 본인은…돈방석 앉은 트럼프 '투자 본능'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jSXh1LVJDMUVpWUtRU0pvVHF4SUlQMnNtSnMxOVB6M2kyZVdXZFNhQk14ejBrcVNOQjNRZDZiREdoS3p1cUtRQVVzVU9fdWJRRTZSY3ZEdHBMZw?oc=5",
+              "source": "한국경제"
             },
             {
-              "title": "지지율 ‘2’자 나오자… 與 “전국민 현금 지원 검토”",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdHU0YUllVnJJSmhTNnlGOEdJa0l5Uks2TG1XelpfY20xRkxTSXNyeEdqaE85RlNwX0RMaWZPdHp5MjJPT2NfV1p0UWJmT2hNRXdzYlF4YTQ5aTJXMXpnMFB3UFdsaVlOZFVaai16UU41MGZzcFJYQXV0OFQ5Y2ZieDNLZHNwUQ?oc=5",
-              "source": "조선일보"
-            }
-          ],
-          "description": "더불어민주당 김민석 최고위원이 당 지지율 반전을 위한 복안을 묻는 질문에 '경제 온기 전달 방법을 찾겠다'고 밝혔다. 같은 날 박지원 의원은 김민석을 면전에서 비판하며 '지도부에서 왜 자꾸 말썽이 생기냐'고 질타해 당내 갈등이 드러났다. 한편 여당 지지율에 '2'자가 나오자 여권에서는 전 국민 현금 지원 검토 카드까지 거론되고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "김민석, 지지율 반전 복안 질문에 답변"
-        },
-        {
-          "rank": 3,
-          "word": "연장",
-          "count": 2,
-          "articles": [
-            {
-              "title": "트럼프, 미·중 무역휴전 연장에 \"올바른 합의하면 그럴 것\"",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SM2dXU1F1QzhJcDkxTjIyNUY3bXVwNzRjTG11MVJ3S2RhUmZsQmo3R05WM1pTZGJSTEdTYUgyOVRpemExVFFVWWNzMjZPb0hkRVZUdm9VRFdvNE9GREt5SXpkNl9BbkpCa1BGbWhKUzJhTHJCQWfSAXZBVV95cUxPZzFndTZGZG1YSnhwNWdLME5FMUZJRkc3bE1aUzFUdC04TmN2Um1aMVkzYkd2TjZlaHl5ZUtLTEFrYWxUd3lfVkUyVEkyV1RIZWNSMXFoNFVndVlEcm9MWWl2aWFHVWFlYmF2bFFsX3Znd1ozRDRB?oc=5",
-              "source": "MBC 뉴스"
-            },
-            {
-              "title": "트럼프, 미중 무역휴전 연장에 \"올바른 합의하면 그럴 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vczJsb3hDd214ZWc4akFsWFFxVFRQaHpodzJnZGE0N29RTl9kOXZjTm5QaUZ0cE81OV9nQUFFVURYRDZhQ3FpREhrSWstazd4dzNIWUx4Wi1WLXfSAWBBVV95cUxPSGpsQlRteHZuRHBOVFNIX0dfU0lQSUgzc0tXR1cxVDZxUkxGd2NBUUk0ZmlEWHU3TE1VRkx3YS14WllwVVROUzVYM21SZnAxYkpuUDZyNUlaNUNyRmlSWTA?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "트럼프 \"올바른 합의하면 미중 무역휴전 연장\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhamc5RE45LTBMQUNJWjdwMGVCWWZvUmRJNlF3bnAxaTRMbDZNWmhxb1RXenlYMUtZem9yVW5MUGZmR3ItMEJDQ1h4MTFlTXo2T003alZOblRtOHEzQWxUd19sQ2M3WVU?oc=5",
-              "source": "연합뉴스TV"
-            }
-          ],
-          "description": "도널드 트럼프 미국 대통령이 미·중 무역휴전 연장 여부에 대해 '올바른 합의가 이뤄지면 그럴 것'이라고 밝히며 조건부 연장 가능성을 시사했다. 미국과 중국은 앞서 90일간 상호 고율 관세를 유예하는 무역휴전에 합의한 바 있으며, 이번 발언은 협상 타결을 전제로 휴전 기간을 더 늘릴 수 있음을 내비친 것으로 해석된다. 향후 양국 협상 진행 상황에 따라 글로벌 무역 환경에 미치는 영향이 주목된다. 오늘 처음 등장한 키워드다.",
-          "headline": "트럼프 '미중 무역휴전 연장' 가능성 시사"
-        },
-        {
-          "rank": 4,
-          "word": "창기",
-          "count": 2,
-          "articles": [],
-          "description": "오늘 처음 등장한 키워드로 집계됐으나, 현재 확인 가능한 관련 기사가 없어 구체적인 내용을 전달하기 어렵다.",
-          "headline": "창기, 오늘 주목받은 키워드"
-        },
-        {
-          "rank": 5,
-          "word": "대학",
-          "count": 1,
-          "articles": [
-            {
-              "title": "대학가 '조희대 탄핵규탄' 공동행동 번지나…10개 대학 의견수렴",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NaEp0dERpaFRzc3FvMWdGc3p6dDhEX3BZR05xaXBySDh3Z2p6cXZpTjFyc2R5MWdWdmtKTE9vOTRMOWpyb0dQLUdlN3JKSkU1a0ZLeE5FZkZsbGvSAWBBVV95cUxNOW1jZXBHNUFOQnN3YVNXaWRXZHdhdTBWWU9IRVVfMHN1UTVNeVFrMXBwUENaaVJOWVY5eEotbTN0MGV4NFJ6TUpDQy1OSjhOTEpjTm5fSDVRdlZPZ3VlYkQ?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "대학 총학생회들, 조희대 탄핵소추에 '공동행동' 만든다",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmMDJOQjRRVHVjVXNiUGR4bzFzSzVneWU2dk0zY1JuR2w5aUl5N1NRVFI2ckd4allPTm44MjhqbXhzcFRkQWdnNGdGZGhBMnBNbi10ZVNPb0JtcXNRODRjcFdjYmRycHpTd3ZkQTExVk4xRVI4a20w0gF0QVVfeXFMTWdxSWV6clJJMjlUQ2JmNExXNV9ZRVI5RVpfSDNNeUNCQlEtYUlBSmpFZklxOXBKUGhub1RiWlZrVVdfVzMyZkJURldTMFFVZDRrVUFxNV9EaTV1QU1HMTVrUlhDeHY4OWVKTnk4MWxPc2djZ04?oc=5",
-              "source": "OhmyNews"
-            },
-            {
-              "title": "고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rWmhwakZoSDF2a3BLRjdfRlBmSEQyVHBDZnZkMGNSOW54UkVjOTNTZjE3SWNlcTlrUjV5Q2cxLWNpbXJsUUNCR01nMnhXMjNDb3hjeWlQRGE2UTVpdlR2b05wcEZGeHlxbmNFZWtIaw?oc=5",
+              "title": "아이젠코트 \"가자 옐로라인 군 철수 안 해\"...22일 트럼프와 회담",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUVGZva0lYcGt5ZWFPVUFTVk4xTmRHaTd4U3I2SnAwSGFOc0gyUWEtSGVRUzVXSUx1OWFIOV9ENjY1WUZydDBBd0Jua1VDclAtV0JiT0xRS3BnaFNTVkE?oc=5",
               "source": "YTN"
             }
           ],
-          "description": "고려대 학생총회가 조희대 대법원장 탄핵소추 규탄 결의를 채택한 데 이어, 전국 10개 대학 총학생회가 공동행동 결성을 논의하며 대학가의 움직임이 확산되고 있다. 2년 만에 열린 고려대 학생총회가 정치 현안을 직접 표결에 부쳤다는 점에서 주목을 받고 있으며, 향후 더 많은 대학으로 연대가 이어질지 관심이 집중된다.",
-          "headline": "전국 대학가, 조희대 탄핵규탄 공동행동 추진"
+          "description": "이재명 대통령이 비바람 속에 마이애미에 도착하며 트럼프와의 회담이 임박했다. 한미 정상 간 첫 대면 외교가 주목받는 가운데, 골프 일정은 아직 미정인 것으로 전해진다. 한편 가자지구 문제와 관련해 이스라엘 측 인사도 22일 트럼프와 별도 회담을 앞두고 있어, 트럼프를 둘러싼 외교 일정이 집중되는 하루다. 트럼프가 코인 사업으로 막대한 수익을 올렸다는 보도도 함께 화제를 모으고 있다.",
+          "headline": "이재명, 트럼프와 회담 임박"
+        },
+        {
+          "rank": 2,
+          "word": "탄핵",
+          "count": 3,
+          "articles": [
+            {
+              "title": "호남·3040 돌아섰다…지지율 최저 결정타 ‘한준호 임명·조희대 탄핵’",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYl9PMUo5WmZyZTFYS0hQMUQ3ZGpDQTdwWnFjVFVHaDhlQ1ZfQXVwVHRBdlF6RnoyZmpaSUVfWWFrOHprNHdzQVpzRWtydVBuekZCNlhfMV9pVERCT0lMekxYZ29vYnJjRFBjTXpkOERURTZa?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "李 부정평가 처음으로 60% 넘었다…‘조희대 탄핵-한준호 임명’ 여파",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92ZndxOHFKazl5ck0wU3ZJZXpkMkJ3R2dlM1RkdmdqRjVMa1c4UnUtVW9KeXpGX3lqYUIwazRWODZuZUlPX3Npd25ZOXItdk1VVERBcXlIMnV0YnJjVU53MTJOeVo4c1gybERYV3NaREJDb19SXzJv0gFmQVVfeXFMTzBhX0ktd19mSlZyWjFKaW5LV2RFUFFYWUhGQktObXpCSVBwUlh3NFdIY0Z5U0FVaTRYazJ5TWpmTFM3QUJ2N1dIa0lTWF9hME5MR1VLXzZRWEpTX3lIWHhCWXVBUjJ3?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "대통령 지지율 31% 역대 최저...조희대 탄핵 반대 54% [갤럽]",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MNnBIcTRQQ1VLbU10MzRaNG90MkJGTkVMeWlFcEF3NEtSQ2Z2dEpBcnMxY0RVdGxrNmRkYTJIejNOdU1kVnRLOWR2NzRWY2lkNHZtZVpBNEJXSUtyUmc?oc=5",
+              "source": "YTN"
+            }
+          ],
+          "description": "조희대 대법원장 탄핵 추진과 한준호 임명 여파로 이재명 대통령 부정평가가 처음으로 60%를 넘어섰다. 갤럽 조사에서 대통령 지지율은 31%로 역대 최저를 기록했으며, 조희대 탄핵에 반대한다는 응답도 54%에 달했다. 호남과 3040 지지층까지 이탈하는 조짐이 나타나면서 민주당 내부에서도 역풍을 우려하는 목소리가 커지고 있다.",
+          "headline": "조희대 탄핵 역풍, 이재명 지지율 최저"
+        },
+        {
+          "rank": 3,
+          "word": "주의",
+          "count": 2,
+          "articles": [
+            {
+              "title": "민주당 김민석 대표, ‘언행 주의령’ 내린 까닭",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwckxJcjBmQjZabDNsSFptbmE4UWpfRUdWZmMyRGRMSGl5OXhGZDdERm5IWVN4dVhWSmh1RDJOVENNbHNLRDFYbktkajU3TmhLN0J3WElHU0Q2UDBaVEdJdG5xNmpRdjl2N2l30gFvQVVfeXFMTmxBRVY4RFRnLURzRk1VUjQ5aWFudjdTZUZsYmJMM2xrWnNpNTl6aFQ3dkw5UmdWX0xDRlNNa2g2ZUZqLXZlWkVrRVZ2c1pHajFRNGVsX00xaEVNOE5UNnZQWVFSVE5BQlU2YkppMUI4?oc=5",
+              "source": "시사위크"
+            },
+            {
+              "title": "[김능구·서용주의 직언직썰 12월②][전문] 조희대 탄핵 역풍 맞은 민주당… 민심 경청하고 민생으로 돌파구 열어야",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aeVpKZ3RtLVl2dmpWeEdPS0ozZ1YyU2s4WFhfdGVvMlhDLWtCS0V3Y3hPLWt2NU1OMFJrcG4xcG9taXp4SHVIQ1RQLVVLdG5La0JpSFZuX3NkU2ZEMEx4MmxFN1ZiMmtXVjNlSFdR?oc=5",
+              "source": "폴리뉴스 Polinews"
+            },
+            {
+              "title": "민주당의 패배 의식과 보신주의",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNOTBmUlNuWEFKb3dvZ05OcFoyR2t1cmsycEd0cTlxc2xlaU5mZWtpX1oza3B0N25pNTJsLWVWQ0N2LVJ3NzJWMmRLQklIU2t6NndnSXV6SHRreFpIVGRfLW1JYW5iWUVJM1Vn0gFvQVVfeXFMTkhTY1VrZEVDWVBYTzJiUTBDYWtzZGlGeEVwSzJ6QXgzUzQyT2hvNjhYc3JaYTlkX0liRFpZU2R0SmdnejB0VFh3cGhpRVpxUlJLWTdKMEwxb1VEQzNXQzVfYmdBYldSQUhJeFhxWENr?oc=5",
+              "source": "투데이신문"
+            }
+          ],
+          "description": "조희대 탄핵 역풍이 거세지자 민주당 김민석 대표가 소속 의원들에게 언행 주의령을 내렸다. 탄핵 정국에서 불필요한 발언이 민심 이탈을 가속화할 수 있다는 판단에 따른 조치로 풀이된다. 당 안팎에서는 패배 의식과 보신주의를 경계하면서 민생 중심으로 돌파구를 마련해야 한다는 지적도 나오고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "민주당, 의원들에 '언행 주의령' 내려"
+        },
+        {
+          "rank": 4,
+          "word": "반대",
+          "count": 2,
+          "articles": [
+            {
+              "title": "국민의힘, ‘탄핵 반대’ 시민문화제·도보행진…장외 여론전 총력",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nd1RjZEJYSE91U2JiZ0UyUkdVXzB5OHlCYXp0Z0Q0UjJqdzlNTW9wdmw0RXE4ZXZsWTJQYVJQNHgwOWx5WkJYOGVFS0pVbVZCdEVPTDR5TGpOMU0?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "6일 차, 국회 부결 촉구부터 대학 긴급행동·시민 문화제까지",
+              "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VVWExV0ZVdTZackNUZmphc2xhUmljR2JCX0EwY0J1ak4yZWd5dTRyNjZ0NVFweGc3UmhCZnFya3kzazQ?oc=5",
+              "source": "자주시보"
+            },
+            {
+              "title": "제주생명평화대행진, 성산서 제2공항 반대 문화제...\"반드시 막아낼 것\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zUjR6ZWpFQ0thejVOeUVJX04yTHFubk9BNkRGUk5uQzd2VDdSbGozR1NFYnViTEZzdm91TFo0ZFlyc0J0NFFGY0NabV8xR3YyQ3pJVFRJaG5peFZueUJoMnc1ak0wdjhwc1V1ZjZwTXkxeWc?oc=5",
+              "source": "헤드라인제주"
+            }
+          ],
+          "description": "국민의힘이 탄핵 반대를 내걸고 시민문화제와 도보행진 등 장외 여론전에 총력을 기울이고 있다. 국회 부결 촉구 집회, 대학 긴급행동, 시민 문화제 등 6일째 연속 행동이 이어지며 반대 여론 결집에 나선 모습이다. 제주에서는 제2공항 반대 문화제도 열리는 등 '반대' 키워드가 여러 현안에 걸쳐 동시에 부상하고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "국민의힘, 탄핵 반대 장외 여론전 총력"
+        },
+        {
+          "rank": 5,
+          "word": "시민",
+          "count": 2,
+          "articles": [
+            {
+              "title": "국민의힘, 19일 ‘사법독립 수호’ 토요시민문화제 개최",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYN1JLeGlraG5MZUZHUEpkLVFUMHliWHpEZXE5Z1BhYTdfQm1scHRQVFBfZ055OHI0OWQ1M3puRVlTNHN6RGdsSVc1Y19rMDUzTDhoZjV1dDIzQ0toa3lCTGdKWjhiTmdvT3NDYg?oc=5",
+              "source": "프리진경제"
+            },
+            {
+              "title": "제정 78년, 국가보안법 폐지 부산시민문화제 열려",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSSlI3QzlET2xoQVRtdUlEM3R6SzVWams4QXpUcTlJX3dFR3k3VFNndXRVbzJGaXd4VEQ5VHY2WGpNWGZTMzZReVc4Nm9XaFhzUEVKTmdxYjRxOFBXV21XTHpJNm9WRVpsNHNSaDhB0gFyQVVfeXFMTnBsRjV6Z2d6cUY0RVN2d01NM0YweW9TbzRiamNGYUZ6cVlMM25VSFFzT3RKdlY0MVhlejNsOTBHc2l6d3Zlbm5GdnNmdTh0S25KM3dUaWhwMmE1bUZyVVlldTF4OFZINlBYN0tuTDQwUUpB?oc=5",
+              "source": "노동과세계"
+            },
+            {
+              "title": "통영시민 작품 발표 ‘통영시 주민자치 문화제’ 성료",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMT2JYc3N5VFZURjNWMmttQjBra0pQcVJublI3b1ZuWnpmSUhOX1BXbXdtUktOM1BwWVFxb211dmstUVRmTXFUUm5mdU8tc3RoNjdsLUdIcEZ1WWVreUU4LWZlbHgyZnB3TUE?oc=5",
+              "source": "경남도민일보"
+            }
+          ],
+          "description": "탄핵 정국을 배경으로 국민의힘이 19일 '사법독립 수호' 토요시민문화제를 개최하는 등 각지에서 시민 참여 행사가 잇따르고 있다. 같은 날 제정 78년을 맞은 국가보안법 폐지를 촉구하는 부산 시민문화제도 열렸으며, 통영에서는 주민자치 문화제가 성료했다. 정치·시민사회 양쪽에서 광장 여론전이 동시다발적으로 펼쳐지는 양상이다. 오늘 처음 등장한 키워드다.",
+          "headline": "탄핵 정국 속 시민문화제 잇따라 열려"
         }
       ]
     },
     "경제": {
-      "summary": "일본은행이 31년 만에 금리를 1.5%로 올렸으며 · 정부의 공공기관 2차 지방이전 계획 발표에 한은이 반발했다.",
+      "summary": "상상인플러스저축은행·우리은행 해킹으로 고객 정보 유출 / LG전자 내년 경영전략 점검 회의 개최",
       "keywords": [
         {
           "rank": 1,
-          "word": "반도체",
+          "word": "통장",
           "count": 3,
           "articles": [
             {
-              "title": "중국, '반간첩법 혐의' 한국 반도체 기술자에 징역 8년",
-              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EZDNVSWVnajFHNUNyMVVDX0cyLTJuUzZWanp0RHY1OTNZWE1JVlVmeWFrLXViSGZtb2t1Q3lSNXVwOGtxM0RLb2RRR204QVhjRXo2ektJeXZTWGZxQTVhelBhNjlUcWlOTkNmRWxwbXg5Wk80aHRSWWxoNNIBe0FVX3lxTE5sWlJFSkNhQXJKbFF2a1RsQm52cnZZdUF2ZlFQdU1feF9NT3VUdHVTWERFdFZVRmpwZmZkSi1GM3BDcjRkTVVaRnBpWFRSeDRwRHRxbE01OWVEOUNla1I2cWdreEJZeS1ReG02ZzJ1OS05NFRaOHJUYV9EQQ?oc=5",
-              "source": "MBC 뉴스"
+              "title": "상상인플러스저축은행 또 해킹…통장 비밀번호까지 유출",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZX3VmVHI0b0RiU25iVk9aSkxtczJRTnBnV3h4eXNfRHNwSV9sRXI1RVh6SC1yeEI4LVdyUjN5TTFGV2tkd0VVa2NuVDcwaDJXSVRaVzIxSkF5RWfSAWBBVV95cUxPZDdsQWhUVVBtakVERVpLZEwtdE5ybEZZTE1GY0V2ZDVVVEZ6djR0cHNKMVdoZFlKQUxYaFNYXzRaQWtTeWNRLTRhanBQdjB6LXpIdktfdUtTYkdZejdBQ3U?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "‘반도체 기술 중국 유출 정황’ 제보한 삼성전자 출신 한국인 기술자, 중국 첫 반간첩법 적용돼 징역 8년",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OSlQwdmFXeGI5N3dQdzRUb1J3Ym5qSWpERTBjY3o1S2NJTjNDX1hyLU9XdTdURUhEa0hoYnRvZTZZbm94MlVnN1ZYWDZUd2tSMHp0enhGX2ROUdIBX0FVX3lxTE1QVjF4OW10Y2dtbW5tNWM0Qy14R2JuMFJkdEE1S3RWTEdoam9iSDFlZlEzOWtYSE5OeG5ySVVSbGppbUxTUEVFNDZITVkySU05a2ZWV25OWmQ0Zjdyc2M4?oc=5",
-              "source": "경향신문"
+              "title": "청년의 든든한 자산 형성 사다리, '으뜸관악 청년통장' 7년간 총 780명 지원",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZkpjZ19QRjFYOHRwbHNfbE1YY1VYOUM3eEttb0ZtVW02M1hXWjNlY2F0eUg0cHRTTm1tTXg0cVVUSUJkYlZaMjBYQnhkZnZJdGIyaXNmSmRockE?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "‘반도체 기술 유출 제보’ 구금 韓기술자에…中, 징역 8년 선고",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3RGFiZnExU19BQWRBaGVKM1VzWmx2YnJBalQ3YTE5VXhFb0QwaE9ndmRYcmNiTXBtTjJ1ODF1aTdMXzJia1JxOFlnWm1XLTJsaTJERjhB?oc=5",
-              "source": "중앙일보"
+              "title": "광양시 중마동 통장협의회, 연말 이웃사랑 실천 > 뉴스",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Dc1NxY3UwR3E0TGIxNUJwbzZPaWlOMU05VE15Ni1ISW1CNG9lbzA5NmYzT1QxMFNQRVhmbHM3azhLLTkwc0FfUC1JYw?oc=5",
+              "source": "더코리아"
             }
           ],
-          "description": "중국이 반도체 기술 유출 정황을 제보한 삼성전자 출신 한국인 기술자에게 반간첩법을 적용해 징역 8년을 선고했다. 한국인에게 중국 반간첩법이 적용된 것은 이번이 처음으로, 기술 유출을 제보한 당사자가 오히려 처벌받은 사안이라 논란이 크다. 한·중 간 기술 패권 갈등이 첨예해지는 가운데, 반도체 기술 보호와 중국 현지 활동 한국인의 법적 리스크 문제가 동시에 주목받고 있다.",
-          "headline": "한국 반도체 기술자, 중국서 징역 8년"
+          "description": "상상인플러스저축은행이 또다시 해킹 피해를 입어 고객 통장 비밀번호까지 유출된 것으로 드러났다. 반복된 보안 사고로 저축은행권 정보보호 체계에 대한 우려가 커지고 있다. 한편 관악구의 '으뜸관악 청년통장'이 7년간 780명의 청년 자산 형성을 지원한 성과도 함께 주목받았다. 오늘 처음 등장한 키워드다.",
+          "headline": "상상인플러스저축은행, 해킹으로 통장 비밀번호 유출"
         },
         {
           "rank": 2,
-          "word": "지방",
-          "count": 2,
+          "word": "해킹",
+          "count": 3,
           "articles": [
             {
-              "title": "정부, 23일 공공기관 2차 지방이전 계획 발표",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Zd2pJTXNXek9xWmFyaFBsMTNZSUU3ejFjNXk3UWgwd2xkVzQyUlRldFhFQWZJeHNOMHBrS19CZnBOa3k1SkgzdGRwUU1ReVBKOUlPMWQxQWs5b03SAWBBVV95cUxPQTZvaWt2cHp2SHRfSEJXUW9oRHgzSEN4Q2F3MVBQYzVlZ3RSR1BvbmFscnFOV0RDN1RsU0t0LXRrX19CNkFCVTlWcWoxNm1KYlE4Qm0zZHNnZGdRbS0wdTA?oc=5",
-              "source": "연합뉴스"
+              "title": "해킹 포럼도 털렸다?... 경쟁 포럼서 데이터 유출 주장",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IRThwdWRTb0FZSlVtT0EtM2puVER5M3UtemVNQWFvLWVHQjVYSjBIc0owUFhnNkc5T0pyM1RSaEIxbFNOY2dMcGJrWkY4MW56RW1TVWV6MVVLdVFseW9zc295cTFlN3JSMEtR?oc=5",
+              "source": "보안뉴스"
             },
-            {
-              "title": "한은 총재에 이어 부서장들도 \"지방 이전 논의 중단하라\" 공동성명",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UN2c3VVRybTNOdW9TdTRwZWJmLXFqVGYtTk1Hd05fMVJ3b2Rxa2FvMEVMZ3NnemlqaFlZVDY3WC1weVNSRUY2RzVMYVVqLVBjZEVGdUhuVDJfOFE1SEtVYTFFc0VOYzZhX0VIOTZwRnFRdVJDU0HSAXZBVV95cUxNTnloMGNEUk40TFhjVFNJRXhDaFpOeVhUOWZPU1BicnRGaW1ReW83Q2RYdGFsVWlEY0ZpaEpsMThCWWRuS1NhVkZOcjFMRTZqbVViY25oQUJ3NTQ3eVVKb3F2SGRjTVlvQVJ5LTQzaEhoLTNHQkd3?oc=5",
-              "source": "MBC 뉴스"
-            },
-            {
-              "title": "지방소멸 불길, 서울까지 번졌다…노·도·강 빨간불",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb0NKVGJHeHFJV3RJaWJsaW9Nazc0LXZhYXdfdjdVNjY0bnNGT3ZrTzVXaXdjUWZQY0ljbklQTDgwR2p0VXNXekZBMmlkT2dYbGZ2Q3pWUHRUU1JFVHJjUmVKMzFrVllXYXJKVDRBTDhFRDAxenJVS2t0dDFvRVVjTA?oc=5",
-              "source": "이데일리"
-            }
-          ],
-          "description": "정부가 23일 공공기관 2차 지방이전 계획을 공식 발표한 가운데, 한국은행 총재에 이어 부서장들까지 집단 성명을 내며 지방 이전 논의 중단을 촉구해 갈등이 격화되고 있다. 한편 지방소멸 위기가 노원·도봉·강북 등 서울 외곽 지역으로까지 번지고 있다는 분석도 나와, 이전 정책의 실효성과 수도권 집중 문제가 함께 도마에 올랐다. 오늘 처음 등장한 키워드다.",
-          "headline": "정부, 공공기관 2차 지방이전 계획 발표"
-        },
-        {
-          "rank": 3,
-          "word": "일본",
-          "count": 2,
-          "articles": [
-            {
-              "title": "일본마저 금리 올렸다…그래도 한국보다 낮은 1.5% [지금뉴스]",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMVdYMkp2azZvalNWWnpWeXFGN2NPdXMxT1JSQUEyNk83RWhHQmJrTmdtanJNSjJvRWFvOENIWE1IZUZKZkgzcE0yTV9pS3lhUHUzc3R2a2dUOVE?oc=5",
-              "source": "KBS 뉴스"
-            },
-            {
-              "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94T0ZWd21lVUZIOGx6ZW5sM1JPRW9YN2ZUaDJNX0tFb0VTMlBDMEtVVEdNWnBHRTA3TVdkdE1ra25NWEpvVzkzcHhjc1lqdUVFLXg2TnJzR0hKS0XSAWBBVV95cUxPU1hjU2d3ckVhY3pTNkxEdTBGMjNIZDRFNS1zVUhvd3BMcUgzczdCbndablBISmlwdjZNcFNfR2MwcnN0VWZsZXo3akVMVm4zWmNnemRVU3dISEdodE9GaUs?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "'전 세계적 재긴축'…미국 이어 유로존·일본도 금리인상",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YWUJCaE9xOHlyZl9WcmI3WnQxa0NaTzZqNDVOeVY3OXJQVGo3d1owUXZrdWFPZ0pRaVFXOEtDOXFkZVlOV2NIX0wtRnRkbnlNNVZTaEd3S1lIdTNUanVOd3NTaWRGcTAxQlE?oc=5",
-              "source": "SBS 뉴스"
-            }
-          ],
-          "description": "일본은행이 기준금리를 1.5%로 올리며 31년 만에 최고 수준을 기록했다. 미국에 이어 유로존과 일본까지 금리를 인상하면서 '전 세계적 재긴축' 흐름이 뚜렷해지고 있다. 인상 후에도 일본 금리는 한국보다 낮은 수준이지만, 엔화 강세와 글로벌 자금 흐름 변화에 대한 시장의 관심이 집중되고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "일본은행, 금리 1.5%로 인상…31년 만에 최고"
-        },
-        {
-          "rank": 4,
-          "word": "은행",
-          "count": 2,
-          "articles": [
             {
               "title": "우리은행 해킹, 개인정보 1만4175건 유출…대부분 직원 정보",
               "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jb2RoWXNYNklEZ3ZqdjVZWE90ZHl6U3VuQnRYQnNNTjVWaFl3WGNwNWp3RzJ4Zk5zNFZtdGdTa3htQ0dDTXFHeFl1a3NLVm84NnAwcmRqa0tyZ3pzdWl3S3RkUFhKdFAtVUQ0aFNZLUs1QmlCcUHSAWZBVV95cUxPZFdiMHFwV1lGY0JZMEZsQjFTMnFTS3hLQks5SG9YcXUweHM5U25pLVgxQ3Jad1NnMHBwbTY4TXgwZzF1Y0k3NTlZdWpIckgyNkR4U1VmZzRlM0RkbHpHX1dXTlNuZUE?oc=5",
               "source": "동아일보"
             },
             {
-              "title": "울산 국회의원 6명 \"부산은행-경남은행 졸속 합병 중단하라\"",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5OHozN3hmZGZUWllFaFY1RGZIdzFYeGpJYjl3NDV0Y0loX3B6UFVNUE1BOV9OSVUwZEFQcG1RMnQ0QmdfeTFiNHVLVHhDUEo3Tnc?oc=5",
-              "source": "매일경제 마켓"
-            },
-            {
-              "title": "김기현·박성민 \"부산·경남은행 합병 중단\"…BNK '메가뱅크'에 제동",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rXzJQLW00NWhJLU1rYnR6UGE3SlFuVERmalIzVFc5S1Eyd0szSUFvb29mbjhzNUR2SkttT09sSFVHY1J3ajFPVkVGb3RTUmNtcm9WNmR0cTRndw?oc=5",
-              "source": "파이낸셜뉴스"
+              "title": "결국 우리은행마저 AI 해킹에 뚫렸다…4대 은행 모두 해킹 피해",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1MVQ5UVVOS2ZtZ2VuaVdSZTlFYlA0OTQ4VEpyYm1fOExxNlAyeWpDcW9LMWVIbXMxb2dHenlabUZ6NThBYkQydTdBbnEwM0UtdE9weloxNjFNQl9WTXRTMtIBeEFVX3lxTFBzdzEyOHl2QUVEcU1YT2d3bVA1dFk5YTNMdXdZR1FaalNfb1V1NUhRQ2RTaDNFNG9OenRpV3M1ZXpBWVN3bDVqcG42ZFo2X2pHY1EzZ0l5ZnpPWTZfRGVVS0Q2WHZ2SEZ4ZWQ0RS1KS0ZqWllLVmJucg?oc=5",
+              "source": "뉴시스"
             }
           ],
-          "description": "우리은행이 해킹 공격을 받아 개인정보 1만4175건이 유출됐으며, 유출된 정보는 대부분 직원 정보인 것으로 확인됐다. 한편 BNK금융그룹의 부산은행·경남은행 합병 계획에 대해 울산 지역 국회의원 6명과 김기현·박성민 의원 등이 졸속 합병 중단을 촉구하며 제동을 걸었다. 금융권 보안 사고와 지역 은행 재편을 둘러싼 정치권 갈등이 동시에 불거진 하루다.",
-          "headline": "우리은행 해킹으로 개인정보 1.4만 건 유출"
+          "description": "우리은행이 AI 해킹에 뚫리며 개인정보 1만 4175건이 유출됐고, 이로써 4대 은행 모두 해킹 피해를 입은 것으로 확인됐다. 유출된 정보는 대부분 직원 정보인 것으로 알려졌다. 금융권 전반의 사이버 보안 취약성이 잇따라 드러나면서 대응 강화 요구가 높아지고 있다. 해킹 포럼 자체가 경쟁 포럼으로부터 데이터 유출 공격을 받았다는 주장도 제기돼 보안 위협의 범위가 광범위함을 보여줬다.",
+          "headline": "우리은행 해킹…4대 은행 모두 피해"
         },
         {
-          "rank": 5,
-          "word": "증시",
+          "rank": 3,
+          "word": "일본",
+          "count": 3,
+          "articles": [
+            {
+              "title": "'日 최상위 안보문서'에 \"독도는 일본땅\"‥정부, 즉각 강경 대응",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OZUVrQWFnb2IwRUM2aXluU24yMFU0cl8tYmZzRVJrc0NfSGwzZGd2V0RRRWFMcEszc21yZ3pxT1NEdnQ4dng5dmhtTmdFejl2NEYwSm42UlFaSzUzN28tNHNxTTJjbXZIZC1BamRERFVEZjBDT3FXVlBB0gF6QVVfeXFMTjAwTVRXZ2l4SzUyUmZ3TWFtYk1ZWWRIY0p5M2tTSFF2ajdjQzA5SFF3eE1WUzZhMUxSSTNVemFRd3UxZ3dMM2FCYW1NZ3hDS3h5dUYxXzg4UkZrQWR6WDZkOEt4M1IwSHQyRUlHVnRHYWx5UUVjdmpGMlE?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "“독도 일본 땅” 일, 안보전략서 또 주장…정부 “즉각 철회 촉구”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Qd0pIQzhockVSS1M2c19Tb1RpcFRwSlVjV0t6c055eGFnR2FyQzNmMkhDc3VmclUtQm1Hd1YwUE9oMUFsai1zUG85QmRTbzREd0gyTW85UEhMdDV1SV9sYjRQS3VkTHNHMUpXMVJONk9IcWFH?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "일본, 안보문서 개정에 ‘독도 영유권’ 주장…국방부 \"단호 대응\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1UW9LVXZWQzMxSkRpM2RINkJuQUpieWpWWlZ0dzRVSjNZNGE0SHFoRGhxZmVMUVNwRG9ueTA0ZXZWbXRGS0RUMGd2Z3o1N2JId1hZbA?oc=5",
+              "source": "JTBC"
+            }
+          ],
+          "description": "일본이 최상위 안보전략 문서 개정에 독도 영유권 주장을 다시 포함시키자 한국 정부가 즉각 강경 대응에 나섰다. 외교부는 즉각 철회를 촉구했고 국방부도 단호히 대응하겠다는 입장을 밝혔다. 일본의 안보문서 내 독도 영유권 주장은 반복되는 사안이지만, 최상위 안보문서에 명기됐다는 점에서 외교적 파장이 주목된다.",
+          "headline": "일본, 안보문서에 또 '독도는 일본 땅' 명기"
+        },
+        {
+          "rank": 4,
+          "word": "지방",
           "count": 2,
           "articles": [
             {
-              "title": "아시아증시, 日 금리 인상에도 상승⋯닛케이 1.2%↑",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80RG1TRkZhd3RWRnNSZy16NTh4WjZnbFJqd3ExemxtNFZGTWpNTFh3LXZPbkZ4ZlhaTmZUSDhvakJKeHkzdzdtbzdySTVxVXJ1bjdjQw?oc=5",
-              "source": "이투데이"
+              "title": "與 \"한은 보고서대로라면 한은부터 지방 이전해야\"",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYVjlhc0ZGb0xVUTF3WUVMNGNJcWRzaDRicWVhSVZSZDJlLUxzSVpuVEUyZkt5UzFpSU5kSXFfTFZoakNuZHNFQzB2RXV0YWVFcnlRZjhELVYyOFFoaFNidzBocHp2VnZ2eDRpUUZUZWk?oc=5",
+              "source": "연합인포맥스"
             },
             {
-              "title": "미래기금 20조, 증시 투입 … '가뭄에 단비'",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOajRIR0ZFY2tiSzcxOVBhQ250aDc0WEtxeGZpZFU5REowNXJfaV84U0NLWnh6OHFmR1hVT3M0ckgtVFBINkFWU0JYekxFcDNCdmc?oc=5",
-              "source": "매일경제 마켓"
+              "title": "“지방의회 독립성 확보해야 진정한 자치분권 실현”",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nVjdsSFcwcTd5YlZTbm1jWWh0b0dJX1lZSUxid0VoZlN1TXNHbVdHLUpHWnYxaTdHdmRfVjVsYmpIZmxWTUJDNWlYNkxldUJjQlJsYm5yWl9KZE5qZkkxMlBvREhFWkNuTHQ2QUNSZWFuc19IUWc?oc=5",
+              "source": "동아일보"
             },
             {
-              "title": "\"증시 핵심 변수는 실적신뢰…삼전닉스 내년 1분기 전후 반등할 것\"",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLTllab0IwZjVLLTAzMC1TblFCZFQwREdjM3hTNElrTlJDTnp3aU1jczFZV3RaVld6aUVhODFoZkhEX2ZHNkJPTXRuMEdmMHI0WFpyTmNEdWFyZw?oc=5",
-              "source": "한국경제"
+              "title": "‘23일까지 엠바고’ 문구까지…공공기관 지방이전 지라시 확산에 정부 수사 의뢰 검토",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zaG00bzZPY2Q4Y0Q4RkFXazVZOWVocGZOaHlLM3NxaTNXVHRSakRVNThpaXhJRllpNVZwR3FlNkxVOGhxb0hVM0NxTWd5aFdYSms4VTdsWnRERk0?oc=5",
+              "source": "에너지경제신문"
             }
           ],
-          "description": "미래기금 20조 원이 증시에 투입되기로 하면서 시장에 단비가 될지 주목된다. 일본의 금리 인상에도 아시아 증시는 상승세를 보였으며, 닛케이는 1.2% 올랐다. 전문가들은 증시의 핵심 변수로 실적 신뢰를 꼽으며, 삼성전자와 SK하이닉스가 내년 1분기 전후로 반등할 것이라는 전망을 내놓고 있다.",
-          "headline": "미래기금 20조, 증시 투입 결정"
+          "description": "엠바고 문구까지 삽입된 공공기관 지방이전 관련 허위 지라시가 확산되자 정부가 수사 의뢰 검토에 나섰다. 여당에서는 한국은행 보고서를 거론하며 한은 본점의 지방 이전을 역으로 제기하는 등 지방 이전 논의가 정치권으로도 번지고 있다. 지방의회 독립성 확보와 자치분권 실현을 요구하는 목소리도 함께 나오며 지방 관련 정책 이슈가 복합적으로 화제를 모으고 있다.",
+          "headline": "공공기관 지방이전 지라시 확산, 정부 수사 의뢰 검토"
+        },
+        {
+          "rank": 5,
+          "word": "경영",
+          "count": 2,
+          "articles": [
+            {
+              "title": "LG전자, 내년 경영전략 점검…확대경영회의 外",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQeWRQU2ZrdU1IOXNXdmhOMU8ta196bFZmUHEtOWwzNmRiV0p1cXdrZm9adG5KMTRKYUN2TTZEQjFHODlnakNBWElmTXkzQzVXUDdlTDNCTGYzYlXSAWBBVV95cUxPRHQyNHl2Qlk2WTQyb1o2alEydXcyU1p4cGRmb0lZTUVXMEVTZVdxY1c5Z1FaMFA2LXphOFhyY0ljdGdmdG5lOEI4Zjd1SXRiSnN2NkYyVXpCcFQzV3BkazE?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "LG전자, 내년 경영전략 점검…류재철 CEO 주관 확대경영회의",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kdktUc2doT0ZmTzNndm5rRGtSMUFzcjVvZTdtbm1rTndaeUFrSHVkajZXbkxMazMxazB5Q0xBdzZLbmdyWmQ1VDFZSzVEQmdsY1gzWWVpUjRubTjSAWBBVV95cUxPMFJSQ2F0cFJZaHcta1Y4ZDk5NkRQREw4NGVUa3NjakxTX1V0ZURQbjNJbzVFSWlyXzRhQVM3SXJ2dVk1V3pHWXRYUHBGYU51MklpcjBsZHlRYW40NnA3b0U?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "LG전자, 확대경영회의 개최...류재철 CEO 주재 사업 점검",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54emIzd2hYekVJVzhvTG5jd25RSFh5U1R6Q256cGtFRHM4UHRzeTdteEdab3J1U3N2TkRhaktwZnhtNHo3UHFyUGRna0R1OVA0eTdHR1JB?oc=5",
+              "source": "지디넷코리아"
+            }
+          ],
+          "description": "LG전자가 류재철 CEO 주재로 확대경영회의를 열고 내년도 경영전략을 점검했다. 연말을 앞두고 사업 방향과 전략을 재정비하는 자리로, 주요 사업 부문 전반에 대한 점검이 이뤄진 것으로 전해진다. 오늘 처음 등장한 키워드다.",
+          "headline": "LG전자, 류재철 CEO 주재 확대경영회의 개최"
         }
       ]
     },
     "연예": {
-      "summary": "정은채·김충재가 3년 공개 열애 끝에 결별했으며, 미스터트롯4에 새 도전자들이 등장했고 송혜교는 수익금을 전액 기부했다.",
+      "summary": "전도연, 런던비평가협회상 주연상 후보 도전 · 하정우 결혼 · 정은채·김충재 3년 열애 결별",
       "keywords": [
         {
           "rank": 1,
-          "word": "미스터트롯4",
+          "word": "전도연",
           "count": 2,
           "articles": [
             {
-              "title": "설운도 \"형편없다\" 혹평 딛고…아들 이승현, '미스터트롯4' 올하트 '눈물'",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85aGtMcmlUc3FpUXo5VTc0d0x4a2hqN25RSFV1T1ZLM3NTTDNxM2JDQWNJcm8zVm1obE43WTlOaldFcl9YOVZwaFNFdFMwZTlsNk1hbjZPODFnV05UMms2ZtIBeEFVX3lxTE91NnF6b0YydmVXa1RSZlBOM01lN00tTW1WWTg3Y3lteGdacGRfeXpmMmthU0dCRU1aLU5ITXQ1UTBHcFp1czBnUGtGTklabUhjMWNvc1Q3aG13emNGTk1ySlRZOTc0NlR5bzlUajhOZDRaZHh6YXFVbQ?oc=5",
-              "source": "뉴시스"
+              "title": "전도연, 연기력 이어 자연미까지 주목… \"시술 안 하는 배우로 유명\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IelBFVEpaYzlQRVAtenBkVkxNX0tDcUJwZ1hkQkFvZkpjLWxYNm9oczRRYmxTeGNYR3FhYmxiNTlSR2JZeDZCcTYyYWRFZkwxdGJkc1JEMVRiMzBYMS1lSU03VTNhakZla1EtMEU4R2xqNnPSAXhBVV95cUxPaXE1REljaEdLY3ozbmF1S1ZELWJzVkVXRmdsYjNpWGh1SEZFekdwbzh5cDVXVDB6Z2RaYVZGRDFTMFhQZm1sMGFRaUZkeVoyY2lHc1NUejJzX1ZrWUh0ejBFREh0cmxKSGFiQkRrbldBWVQwRjRmbHI?oc=5",
+              "source": "머니투데이"
             },
             {
-              "title": "‘사랑해 이 말밖엔’ 리치, 미스터트롯4 도전…발라드 가수의 트로트 변신",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5COVUwWDE4aHlTM3JpblNOS3FMUXdLQ2lNal9IQlJwS3ZGR29ENWs5VFRZYjhqOFB4U2JHVnpWWU56dDNJY0VYSXBzMzNNTHRZaURwQ0Q5UFY5RUJGbzVsZHA2N0tUWXM?oc=5",
-              "source": "제민일보"
+              "title": "‘가능한 사랑’, 런던비평가협회상 5개 부문 후보…전도연 주연상 도전",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FYTRuOHIxTGp3bFhUXzRxdG96ckRRUjBMdXlxUnhMb0xVVkRNWXBlc280N0ZFTTFfRWtfYzVsZEtjcGRyd3FMb0xpY0M1V0R6b2tiT3NHZjRGRXNvR0R2dGdKNGdMZw?oc=5",
+              "source": "싱글리스트"
             },
             {
-              "title": "시청률 보증수표의 귀환⋯'미스터트롯4', 첫방송 10.6%",
-              "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjb2VmVkdWTDRiY2ZTWEFDRFhETTVrcnZKaWhRV1NZendOY2RMcWJXZzVtMnRacDFfa1JYUGVCUE02YXJoaVBlOHJmbzV4dEU?oc=5",
-              "source": "조이뉴스24"
+              "title": "‘가능한 사랑’ 전도연, 또 여우주연상",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RU01XRXJRc2lPNFBtRzFkUzk1akNQTDBwZHhrQlpOQktnNEIxR2ZCWUxWMDNYNEhUbTB0Z1R6SXZfZmJYeFlxRjBsTzhSX3UySDY4cDEydFc4QdIBX0FVX3lxTE52QU9UbTRxSWF0Q291VkpFVEpHUURSZkRMWTRyRWViTTJsMmJjcHp1aDU1RXhMbmVSR0o1YVhDUzEwWndKc0xkQ09sYnR5cWtlQ0dOZDB6eVpNNms4YUJv?oc=5",
+              "source": "경향신문"
             }
           ],
-          "description": "미스터트롯4가 첫 방송에서 시청률 10.6%를 기록하며 화려하게 출발했다. 설운도의 아들 이승현이 아버지의 혹평을 딛고 올하트를 받아 눈물을 흘리며 화제를 모았고, 발라드 가수 리치가 트로트로 변신해 도전장을 내밀기도 했다. '시청률 보증수표'라는 수식어에 걸맞게 첫 방송부터 두 자릿수 시청률을 달성하며 오늘 처음 트렌드에 등장했다.",
-          "headline": "미스터트롯4, 첫방송 시청률 10.6%"
+          "description": "전도연이 주연한 영화 '가능한 사랑'이 런던비평가협회상 5개 부문 후보에 오르며 여우주연상 수상에 도전한다. 국제 시상식 무대에서 연이어 주목받는 가운데, 자연스러운 외모를 유지하는 배우로도 화제가 되며 '시술 안 하는 배우'로 재조명받고 있다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "전도연, 런던비평가협회상 여우주연상 도전"
         },
         {
           "rank": 2,
-          "word": "송혜교",
+          "word": "하정우",
           "count": 2,
           "articles": [
             {
-              "title": "송혜교, 화장기 없는 일상 공개…맨입술도 굴욕 없다",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YUEZCYjR2eVdmNnliWmFWMEpnTFl0YWM5LWlLb0xCN3lNNmZ1MF9fRktudVI4cXVoUzdmNC12RElHdVliRVJoM0puMDVEZ3JqRmttZllLbTZWN2hYWDJ2VA?oc=5",
-              "source": "뉴시스"
+              "title": "\"하정우 결혼식 답례품 나도 살래\"…성수동 팝업 떴다",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iQThXcll0cDhfRDhDT2d3VUEtbXdSenV4V01POG1nd2JDZDBKYW9WR1M2ZVJZVDhMMlgwLWVES0JOdXByUFItUU1wOWFtVDhKS0NWUzZrbndyQQ?oc=5",
+              "source": "한국경제"
             },
             {
-              "title": "송혜교, 노래로 번 4978만원 전액 기부…유기동물에 따뜻한 연말 선물",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MaUFzTS02aGZfcVJwNnJRdEozc2lMNmxhR0VFa2ZXZWxWWFpZREVuRnFwLVdXeGFIN1g2ZG56LWJqc2IyZEQ1TDdELU1yZG1JTjZHaURRcm4?oc=5",
-              "source": "매일경제"
+              "title": "차정원, ♥하정우와 결혼 나흘 만에 소감…“많이 속상하고 아쉬워”",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRMXNpd2dDZmRDdllXOGtfMmZoUVdlbXhTTm5hQl9oWTl2VjcwMVBIQ3lhRTM0aHFOSFVHRE9lMUlMYWdnMkJrYUp4VFNWWVF5dDVpekZrdTNHNGhwTE9LWFphN0NtMXFVZHB1Y2Rn?oc=5",
+              "source": "스포츠동아"
             },
             {
-              "title": "송혜교 음원수익 무려 '5천만원' 이었다...전액 '기부' 쾌척 훈훈 ('걍밍경')",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONUtOUHBNc0JpdmpxUy1Rcmo0MHFDdk9HUjBtbkRjWXh0SjFnc05Pc1ZjV21vM18xNDZaWHlZVFhjQlgtWVljWmJ2Vkctc2RUUE1pMElxZTRiazBZTzlfdHZWNlF6NV90SkE2Nk9iV1FBS28yS3ZGU2U1T3AzR2FMRjl1MkVrYV8wSUtKS0ttZw?oc=5",
-              "source": "조선일보"
+              "title": "하정우 방이동 빌딩 바로 옆 건물, 179억에 매각…9년 만에 51억 올라",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yTWVuNDRlRkVCbWw2Z21mbnVPYkZVa3B0bExXbDRMUC02bjVOdWZiZFBuREg2RjVvSFg5Z18xQjFua3FiSHM4Smp1ejRjVnJkR1hSejZNd012VGdnUTZVUGdnTC1VZXpXa2x4d2FINXJ1cklEamfSAWZBVV95cUxOcEIwam1EMHFZNzhOR1NSWDhjeWxfNjFyZHNqbmFJNFcyVS00UzM1V1gzQjVvRl94ODFzMGtNZ3hjaHUxQVNSdEV4LVNwaUdpYVQxOGlOMUUtQUo0eDlmVnF2d01RLVE?oc=5",
+              "source": "동아일보"
             }
           ],
-          "description": "송혜교가 노래로 번 4,978만 원의 음원 수익 전액을 유기동물을 위해 기부해 훈훈함을 전했다. 드라마 '걍밍경'을 통해 쌓인 수익을 연말에 사회에 환원한 것으로, 선한 영향력을 실천한 행보로 주목받고 있다. 한편 화장기 없는 일상 사진을 공개하며 꾸밈없는 미모로도 화제를 모았다.",
-          "headline": "송혜교, 음원 수익 약 5천만 원 전액 기부"
+          "description": "하정우의 결혼 소식이 연일 화제를 이어가고 있다. 결혼식 답례품을 판매하는 성수동 팝업스토어가 열려 팬들의 관심을 끌었고, 배우자 차정원은 결혼 나흘 만에 '속상하고 아쉽다'는 소감을 전했다. 한편 하정우 소유 방이동 빌딩 인근 건물이 179억 원에 매각되며 부동산 행보도 주목받고 있다.",
+          "headline": "하정우 결혼 후 답례품·부동산까지 화제"
         },
         {
           "rank": 3,
@@ -303,9 +319,9 @@
               "source": "서울경제"
             },
             {
-              "title": "'47㎏' 설현, 치킨 2마리→짜파게티→케이크 한 판…야식 끝 이명",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRUjBSc1J3UmYxVlhDZVZHejdxSW9FY3RQVUZucWFoN0c4dWs0NXU2TUxRZlkxcTdDSXNaZThLcGx4SG9ZY2FsQy02WVBPTjBJa2RvODJjaVNJUld1V1NlTdIBeEFVX3lxTFBLUXhTdDJfWW5Dbnk1STBqUlFUb2hOeVFhSThQSWVKeXYtR2w1ZUdxVVZFTXhEbmdZbTRCTi1lNVY0Slo0djNjbUZ1Yk84ZXp1aEp1YXY0UlpXMk1LZjBOU0t5OGlOZUF5cHhNbjNWZ2NRZFY3bUFVMg?oc=5",
-              "source": "뉴시스"
+              "title": "47㎏ 설현, 치킨·짜파게티·케이크 폭식 후…이명 \"삐~\" 깜짝",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UQjFqVThJNnVzY3V4YTJydGRxNHVCMzJxMU5ObjNSckZDZE5rSEFyUnRtOVRSbklwaEJZamlnTGtFRmZVN1JBQ2RHODFnRGh2M1FFWVdVaFpyLWJlb3RTbXJObVMxTjBrM2NxVXl3a2lPSEHSAXhBVV95cUxQS0UybVJaTm1pWW9UQXA4NzhqQ25oZFVjYnUyQzQ1dHdIMGxMZlRBdEV4WmpyMXZvTHhaemk3NlBCMHZNdURmWWowNVB6ZmNkQXdtQ1NQTXVlbTE3ZTNXbjhjM25TZzhDMnpuYzFmZVFnRXNTdzVnenU?oc=5",
+              "source": "머니투데이"
             },
             {
               "title": "원조 ‘등신대 여신’ 설현, 10년 지나도 여전하네",
@@ -313,8 +329,8 @@
               "source": "스포츠서울"
             }
           ],
-          "description": "설현이 출연 중인 작품 현장에서 송혜교의 너덜너덜한 대본과 대조적으로 백지 상태의 대본을 들고 있어 화제가 됐다. 설현 측은 표시를 잘 하지 않는 스타일이라고 해명했다. 한편 47kg의 몸매를 유지하면서도 치킨 2마리, 짜파게티, 케이크 한 판을 먹는 야식 습관이 공개되며 데뷔 10년이 지나도 변함없는 존재감으로 오늘 처음 트렌드에 이름을 올렸다.",
-          "headline": "설현, 대본 준비 방식 공개로 화제"
+          "description": "설현이 송혜교와 비교되는 대본 준비 방식으로 눈길을 끌었다. 너덜너덜할 만큼 메모가 가득한 송혜교와 달리 설현은 '표시를 잘 안 한다'고 밝혀 각자의 작업 스타일이 대조됐다. 또한 47㎏의 몸무게를 유지하면서도 치킨·짜파게티·케이크를 폭식하는 일상을 공개해 화제가 됐으며, 데뷔 10년이 지나도 변함없는 외모로 재조명을 받고 있다.",
+          "headline": "설현, 대본 준비 방식·일상 공개로 화제"
         },
         {
           "rank": 4,
@@ -322,23 +338,23 @@
           "count": 1,
           "articles": [
             {
-              "title": "정은채·김충재, 결국 각자의 길…3년 공개 열애 마침표",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rUkR3TWlfZE85ZXB4RW5IazBFODEwcnROdThqNDloSDdGeU1ybl9lM2JQUFFYWXd2c243dGItQUxXdWpXc0FPTUpUSUg2NGpvSUttSDhkZ2tESDYwN1pWN3dSajRUUDRDaWFlNmNR?oc=5",
-              "source": "스포츠동아"
+              "title": "석 달 전까지 애정 과시했는데…정은채·김충재, 3년만 결별, 왜",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YWmJEbVRwU29HaEVZdnBaRENvUXdVUjBpS29JZWV6Nm5XRWlNYjNzd2FScU9jSkk5cUZxYkxhRUYtM0pMcGpNcGxiZFotR1RQd25kV0M5NFYzcVhBLXZFWDVabzZJM3hSWFJXLXV1dXMtMHfSAXhBVV95cUxPVG5MVm8ycnAxTXFmRjZpQXZHRjJQUTNEUVdYM2ZxVzh0UnNhRV9YaDZ2MW9MQ2V4U1NpdTQtR29ZM0FOd1FPaWw1U3ZhSDZPZDlpYl9ScjBRWGtta0pnOG1QNHZDWFRMdUJaLWhzMTZpMXdFc3hpbTA?oc=5",
+              "source": "머니투데이"
             },
             {
-              "title": "정은채·김충재, 공개 열애 3년 만에 결별…\"서로 응원하는 관계로\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4d2JJQUxxTXUtQ1l0dXdYdkpwaUNiUkFRemxGekpBYVBPc1Z1MEdCX01PcmdYVkp2SzZnN2hzQ25PNnJXajlvbUlIWTY0TFlhclVvXzhWbFVGb0dIaWFGNGFUVlBTOUJyQWc?oc=5",
-              "source": "SBS 뉴스"
+              "title": "그린그린 코르티스, 레드레드 정은채·김충재",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hS2VHLWVkcmhJbUJmcl8wckxpazVKQzVRMDVaMXRPbHpxelE5RWgybzQzVl81NThha3JZUGtOaHNtOUpHTU4zUFRkbVpvNzhJTGhXUkhPbldGUzllcnc3Q9IBeEFVX3lxTFAwUnFnbGNPUHNZTTRDR2M5Ri01TnZ5UGRKYXprYlpBcHJlM2lsWEVsZVdSZ1VlTnY5cnlUMmdnbGkzTWczclRLN3BQOHBoYTB5aGc4S1hNMkJuWTlwR1dLQzBQTE40cUd2ZGN3V2dtUWtyU1hqNnNVbw?oc=5",
+              "source": "뉴시스"
             },
             {
-              "title": "배우 정은채·미술작가 김충재 결별 공식 인정…3년 열애 마침표",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JekwzT1BMbUtYeWJ1eGVtS2dUc0FCaGotd094TXRHWkpyYlpfNktob1JqV2Z3ZE82eWZPVHY3Yzh6RHpVLXJUSkpmRVR6NkhpMl9jaFlIeVk?oc=5",
-              "source": "포커스타임즈"
+              "title": "정은채·김충재, 3년 연애 끝에 결별···“서로의 앞날 응원”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MdjJkUW1DanZaZXBtd3pCc2NVajlGYXh6emRtWXNTVGVTbThZN1VpSXFyUVhRNDNjNEg2S3J2azlaX1F3Z25DSVF5OF93WEc3cDRtblBtanJFd9IBX0FVX3lxTE9NMWU5ZzBPS0hiak5yZWVrQ2lvampkS2FvZm9xMGpWcTdJbUc1VXQ2M2hKcnFvUkhQRFZKbU1HbWRHOWZqVFZoNk9HdEdOU3JtYzRjQnRNeVhEX1NuUnVJ?oc=5",
+              "source": "경향신문"
             }
           ],
-          "description": "배우 정은채와 미술작가 김충재가 약 3년간의 공개 열애를 마무리하고 결별했다. 양측은 서로의 앞날을 응원하는 관계로 남기로 했다고 공식 인정했다. 2022년부터 공개적으로 연애를 이어오던 두 사람의 결별 소식이 전해지며 오늘 트렌드에 처음 등장했다.",
-          "headline": "정은채·김충재, 3년 공개 열애 결별"
+          "description": "배우 정은채와 미술작가 김충재가 3년간의 공개 연애를 마치고 결별했다고 공식 인정했다. 양측은 '서로의 앞날을 응원한다'는 입장을 전했으며, 석 달 전까지도 SNS에서 애정을 과시했던 터라 갑작스러운 결별 소식에 관심이 쏠리고 있다. 현재 두 사람은 SNS 맞팔로우도 끊은 상태다.",
+          "headline": "정은채·김충재, 3년 연애 끝에 결별"
         },
         {
           "rank": 5,
@@ -346,9 +362,9 @@
           "count": 1,
           "articles": [
             {
-              "title": "정은채·김충재 결별…공개 열애 2년 9개월 만",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wNjJ6LWJYTmwtNnUzWHZ4MTNINDhDZWQxdFdQcW40aFA5WW5yVVJDYWJsS3ZEcGd2cXMySGZKejVmS243X0pNeDI0dldpTk13dWZIMzZJMHg4RTdPUXBVaE5CNUhyNW5neFVPZ0RR?oc=5",
-              "source": "스포츠동아"
+              "title": "배우 정은채·미술작가 김충재 결별 공식 인정…3년 열애 마침표",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JekwzT1BMbUtYeWJ1eGVtS2dUc0FCaGotd094TXRHWkpyYlpfNktob1JqV2Z3ZE82eWZPVHY3Yzh6RHpVLXJUSkpmRVR6NkhpMl9jaFlIeVk?oc=5",
+              "source": "포커스타임즈"
             },
             {
               "title": "정은채·김충재, 공개 연애 3년 만에 결별…\"서로의 앞날 응원\"",
@@ -356,31 +372,31 @@
               "source": "연합뉴스TV"
             },
             {
-              "title": "정은채·김충재, 공개 연애 3년 만에 '결별'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UMW9uX0phZm10ZFMtRkpDcnhPejFrRl9FSGRuYXJwcmlpeGRSbFdyQTFtQWFuZlo1UDYtSUhVZ2hjbG9sR2tkVkxERFpKRUZFUDFISFd5YU1YZw?oc=5",
-              "source": "한국경제"
+              "title": "‘결별’ 정은채·김충재…더 이상 SNS ‘맞팔’ 아니다",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxSllJbzRVMW11RGIxY2VQbHRLRG80UkhnNGNiYmVNNXV0SmJsRVA5bXl2eHVqc1YzMkpGS1RROTNpN3piMm1aeXZBdElKNDM5ZG9jemZPVUVWYjQ?oc=5",
+              "source": "일간스포츠"
             }
           ],
-          "description": "미술작가 김충재와 배우 정은채가 공개 연애 약 2년 9개월 만에 결별했다고 공식 확인됐다. 양측은 '서로의 앞날을 응원한다'는 입장을 밝혔다. 두 사람의 결별 소식이 오늘 일제히 보도되며 김충재가 트렌드에 처음 등장했다.",
+          "description": "미술작가 김충재와 배우 정은채가 3년간의 공개 연애를 마무리하고 결별했다. 양측 모두 결별 사실을 공식 인정했으며 '서로의 앞날을 응원한다'는 짧은 입장을 남겼다. SNS 맞팔로우도 해제된 것이 확인되며 완전한 이별이 사실로 굳어지는 모양새다.",
           "headline": "김충재·정은채, 공개 연애 3년 만에 결별"
         }
       ]
     },
     "스포츠": {
-      "summary": "MLB 노사 협상이 두 차례 만남에도 합의 실패로 셧다운 장기화가 전망된다.",
+      "summary": "삼성전자 D램 왕좌 탈환 · 정수빈 두산과 4년 44억 재계약 · 하나은행 여자농구 연승 · KBO 외인 연봉 상한 조정 논의",
       "keywords": [
         {
           "rank": 1,
           "word": "삼성",
-          "count": 4,
+          "count": 3,
           "articles": [
             {
-              "title": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위",
+              "title": "삼성전자의 '반격'…하이닉스에 내줬던 왕좌 되찾는다",
               "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRMTRCTE84R1RRNzA5dTlXUXN0NFFDQ2ZBNG1WTE5hZmJFemh4a256NzYwNjFwaVY2bWZ4bzRqOTdIX1hSN2czZ0JpS3VWV2NmOVdMeU0tS3BZQQ?oc=5",
               "source": "한국경제"
             },
             {
-              "title": "삼성전자, SK하이닉스에 뺏겼던 D램 1위 탈환",
+              "title": "SK하이닉스는 딱 1년 군림… 삼성전자, 다시 D램 왕좌에",
               "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlZxNW5MQk1MTVpXVnM1d1o0ZjdSV0N3dDE2Rm1sM21BUXYxOGxhNmRvYXlVa2t1NmNRMTFTR1JCUkxNY0Z3aUNTSkVGZFJuNzNGNWNPTWl0U2ZuMHhTVk9KaWJYcEIzSXVGRlhzbUwwOWdlWkhRZ1hWbWhocFVKTUwxNA?oc=5",
               "source": "조선일보"
             },
@@ -390,88 +406,104 @@
               "source": "연합뉴스"
             }
           ],
-          "description": "삼성전자가 올해 연간 D램 매출에서 SK하이닉스에 빼앗겼던 1위 자리를 되찾을 것으로 전망된다. SK하이닉스는 HBM 호조에 힘입어 한때 D램 시장 1위에 올랐으나, 삼성전자가 올해 전체 실적 기준으로 선두를 재탈환할 것이란 관측이 나왔다. 어제 5위에서 오늘 1위로 급등하며 단숨에 최상위 화제 키워드로 올라섰다.",
-          "headline": "삼성전자, D램 매출 1위 탈환"
+          "description": "삼성전자가 올해 연간 D램 매출에서 SK하이닉스를 제치고 1위를 되찾을 것이라는 전망이 나왔다. SK하이닉스는 HBM 호황에 힘입어 약 1년간 D램 시장 1위를 유지해왔으나, 삼성전자가 반격에 나서며 왕좌 탈환이 가시화되는 모양새다. 연간 매출 기준으로 삼성이 선두를 되찾으면 SK하이닉스는 2위로 내려앉게 된다.",
+          "headline": "삼성전자, D램 매출 1위 탈환 전망"
         },
         {
           "rank": 2,
-          "word": "안세영",
-          "count": 3,
+          "word": "정수빈",
+          "count": 2,
           "articles": [
             {
-              "title": "뉴시스 이영주 기자, 이달의 보도사진상 스포츠부문 최우수상",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kYzUzZTVHZ1loRHJCa0c4QmJwb1BYYVBpN0g3X0pKY0J3ZUdaNGhrT3h2OUtNdkQySllFRUl3Vm5RSkItLUFtMVlGS1ZlaTJzT3dwMkhMUm1ub1M2dDRietIBeEFVX3lxTE5XcUhfdGZfUWVTeHVhQVd2emxLbk9sYUJIcXItcU9fU3NTNjJjRldfVlFEVjRNQ1djS0VUTThIcVNXRXNacUs2OXdvVk9vRVlSbUxnYmg3OFBfTDNZV2pWN1p6Qk54MWdXWERtTHRsRWdCMThYR0hERw?oc=5",
-              "source": "뉴시스"
+              "title": "딸 출생 앞둔 정수빈, 두산과 4년 최대 44억원 계약",
+              "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOY2RfLTR5cjlwOVJ2N2t4c215Tk1pT2NENFJQWm5SQTdWTU9SbEtVYkVtNnZpWDg4YTZjTjhIWURtSGFKajlCNF94OGVEaDRDelNjVWN1M1RQUWNjdkM2R2g5TXRPQUZraVFRLXVaTGxtZ1RQS3poRThveWE1aGs0cTVzMzlwd3pmQkU1T3drU2xIRzVJVXhCVWMzX08xSkwyWmtrSHBrVFVIY3I0dXh0d3pHZnZpMnZSVDhNVXhzajlYRl9MLUJGN3ZoakI0RVFDdWN1XzhGUkpUWU1rV3c4ZV9PTWtaejFKQXNHQklQMHk3NXFuSlRqRFltdmZBeUJwWjVV?oc=5",
+              "source": "데일리안"
             },
             {
-              "title": "'세계 최강' 안세영, 휴식도 반납…덴마크 WBL서 새 시즌 담금질",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BaDYyQm9JLUtmZFFkSXM5bDhWaHloZzhQd3F1QnpseGVpMnBCUS11LWdhaGt1enZpbjhGR19wc1I2bnFXTWs3UVU1QnVpZlRIdVRLMklB?oc=5",
-              "source": "네이트"
+              "title": "최지훈 67억원→정수빈 44억원→김호령 도대체 얼마 받을까…35세 호령존의 가치, 주도권은 KIA로",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hSDVwUmwzYU1PVV9iMmhOenN4LW4yYTg2NlBXV19ENlZfZldDQS1YSk84U0hjYnZVTzNUSnFwY3ZuaG12ckQwbnI5bG1wTWtEMFM3RVlXUmE4Vkk1RDhLRQ?oc=5",
+              "source": "마이데일리"
             },
             {
-              "title": "중국 언론 김칫국 마신다 \"안세영 세계 1위 흔들릴 수 있다\"…1게임 15점제 도입에 강한 자신감, 왕즈이 추격 뿌리칠까",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQajFCdXhNQlNpX2hPTXE2djlKWk9zdTc5c1FBcHBobk1yVFp3QWdzUXl3V1E3WldDV0JSWHh3bGVnR2g5THNhblBENVdYazlGRGh4bF9KMUl5aWhheHJHUk5PVVo1NGoxcXBNS0d1RzRxWUVKR2w4Qk5VRl9kZDFEUjR6UjJFX0N0eXE0?oc=5",
-              "source": "조선일보"
+              "title": "마침내 두산도 FA 계약 전격 공식발표! '베테랑' FA 정수빈과 4년 최대 44억 원 계약",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEYlpDVkVsV0JuNmVjd0c3ZU1meHo0a2ZoZlR0UU1pa1dKd0JlUVlVVmdGcUp0aWZodmNpNEVGaEZNZklzejViejJLckRsRlNJNVNGaWZwOVVqOXB5NmF1R0hqcVpDQ2VLYXfSAW9BVV95cUxPc1pFWFpSMTU1VTdUOVNjVGhMMDhfbkVmSHVtQWd1TEw2N1hnRl9UQkh6WENUSzJ4TzdBbnV4MkdLdUozbWNiQUgzSC1BeW5pblY1QlRXcTdyUXhmNTBsUmFFRzQwaFVLRF9SRVlXdFk?oc=5",
+              "source": "머니투데이"
             }
           ],
-          "description": "세계 랭킹 1위 안세영이 휴식도 반납하고 덴마크 WBL 리그에 참가하며 새 시즌 담금질에 나섰다. 한편 배드민턴 국제대회에 1게임 15점제 도입이 거론되자 중국 언론은 왕즈이의 추격 가능성을 언급하며 안세영의 1위 자리가 흔들릴 수 있다고 보도했다. 안세영이 이에 맞서 경기력을 끌어올릴 수 있을지 주목된다.",
-          "headline": "안세영, 덴마크 리그서 새 시즌 준비"
+          "description": "두산 베어스가 외야수 정수빈과 4년 최대 44억 원 규모의 FA 계약을 공식 발표했다. 딸 출생을 앞둔 시점에 계약을 마무리하며 화제가 됐고, 앞서 최지훈이 67억 원에 계약한 데 이어 FA 시장의 흐름에 관심이 쏠리고 있다. 다음 차례로 꼽히는 KIA 김호령의 계약 규모에도 이목이 집중된다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "정수빈, 두산과 4년 최대 44억 FA 계약"
         },
         {
           "rank": 3,
-          "word": "창기",
+          "word": "하나은행",
           "count": 2,
-          "articles": [],
-          "description": "오늘 스포츠 분야 화제 키워드로 '창기'가 집계됐으나, 현재 확인되는 관련 기사가 없어 구체적인 화제 배경을 파악하기 어렵다.",
-          "headline": "창기, 오늘 스포츠 화제 키워드 등장"
+          "articles": [
+            {
+              "title": "'사키 극적 동점포' 하나은행, 연장 혈투 끝에 삼성생명 꺾고 시즌 첫 연승",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iVU82ZHZkTjhKYW5zZ0JSU2dIdm1CdkVqc2tKeFhSV1lxd0NTYU1odVY2c2RBc3NtNDkzMGtxNEVtNlNPbzZYamJtejdtT0s5NjVsaGFEM1ZMR3RS?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "하나은행, 현대차·기아 협력사 해외 자금조달 지원",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43SkVBcU5OblZxcXF3SFNDaS1zdENxSHJwTjRtZ2NSZUZXQnROaExJN2VsWDVXX3Z6U1ZQaFZ3ZzlfWUdCNU9rS1hfejNUemZuLTdBZEttRU5yRElBb1lhVzJMQ0NwQWRPV19CbGdaeFg5ZDTSAXdBVV95cUxPYnM5aTZybTNtQldGRlY5UWFRSWlUckFjcWwwUjRXaUtDa1hVNWJLZHJ4TGQ2U3h2Wnl4RU8ya3FYbTNnQmt0UGRMLUxSRzFNUUduNEdmLUNkVjRIb2NEU2FGVG0yeElPWjFqMzkwWnUtMlMzT0VLaw?oc=5",
+              "source": "스트레이트뉴스"
+            },
+            {
+              "title": "“국민·신한 분발하세요”…말자할매가 하나은행 칭찬한 사연은? [김윤주의 금은동]",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QVFlJc2pWX09uS28wRmtuYXgxZmNoRTh1eXV2X05MQnhFRXFRUjNwSU1mb3Y2ejFWVklWUU1kZ3g3aWZUVXpzUEhwcE1nS2hKUmVHVUhScDBPTlVwX2dqa1pn?oc=5",
+              "source": "이코노미스트"
+            }
+          ],
+          "description": "여자농구 하나은행이 사키의 극적인 동점 득점을 발판으로 연장 혈투 끝에 삼성생명을 꺾고 시즌 첫 연승을 달성했다. 짜릿한 역전 드라마로 팬들의 주목을 받으며 오늘 처음 트렌드에 이름을 올렸다.",
+          "headline": "하나은행, 연장 혈투 끝에 삼성생명 격파·시즌 첫 연승"
         },
         {
           "rank": 4,
-          "word": "구성",
+          "word": "후계자",
           "count": 2,
           "articles": [
             {
-              "title": "프로야구 삼성, ‘구위형 투수’ 브라이언 마타 영입…외국인 구성 마무리",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rel9CSEg1QXAzaHBXbXRWVlczcDlCLTJXUW1TTkpLUjMzTGlGVmRYMDEtZHdkVERoVkVQa1I1ZG1qcEhyS25vLWJrSmNXNUMyYjBXaUpDeW5BdzQ?oc=5",
-              "source": "KBS 뉴스"
+              "title": "박찬호 후계자→오지환 후계자, KIA가 호주 유학 보냈던 군필 25세 내야수, 보상선수로 LG에서 꽃 피울까",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rbl9IQ3FNU1ZOX1FiNFA3WlM5elFNVTlWUGxOXzBpMnB2V0dITG93THRleTZLZGRuZlJ4VnVwakxURWJaQllhNEVXejlLNGtlWGVyYkJXNlZCWjUzZXBCX3hVZ0ZyOUNhNWfSAW9BVV95cUxOejFDWThUNHJOSnk2QUtpbmZBS2ZscnBHUFpmNXV0YmdxWXh3VEVNcklGczJ3Ql9Na0Fzcmpsck1tZFp2M0ZiWlJWWFE4cjBzZUEwSU1EU2tfaUw5QkhFaFZHMURRcGJjRG9EWWN5Rms?oc=5",
+              "source": "머니투데이"
             },
             {
-              "title": "삼성 라이온즈, 우완 브라이언 마타 영입…차기 시즌 외국인 선수 구성 완료",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qaVRCU2dyODhXYWJKWXJmdTlPVzV4NkJ6ZW1BUFNMbk16UTBBX29iYndieEFla3NyU2xoTW8zazE2QmpOSDJwVXNTUHhCbzZZNTYybldFYlpEU0o0QnhialRxTW1zZEZwb0FN?oc=5",
-              "source": "영남일보"
+              "title": "'박찬호 후계자' 못 찾은 KIA, 하주석 '깜짝' 영입…내야 강화 기대",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPSmI2WjlLc1UwUXVYYkwtZDBFbnpoVzNtTnhmY3MzV3lmX2VuYmZhdzM0TlVWOXozTENaTGQ4SUpJRUFhYkc1ZmhvWUo2TTJHeFFhZWk2SQ?oc=5",
+              "source": "뉴스1"
             },
             {
-              "title": "프로야구 삼성, 오른팔 투수 마타 영입…외국인 구성 완료",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WM2lldk1BajRaMkQzaTRXRW5fai0teC1MMEF5ZG9VbmNiU2FUbGM4cDA0YTF1RlF4blpldW5IcXk5MGc1SWtURXpQYnV0RjRKR3E2WEE3U2hqLW_SAWBBVV95cUxQbVh2ZU9aakMycnR3VGwtRFpUb3pvRTFOTWVmVjktaURidTkyV25wZUFGX1BvWUQ1UlBvTG9kdURsZUtMZ0ZJQkZWM1g1b3lXWEZicEM0eWlsNlVYV3dpcEk?oc=5",
-              "source": "연합뉴스"
+              "title": "\"박찬호 보고 있나?\" 80억 빈자리 지워버린 '역대급 괴물' 출현…KIA 역사 새로 쓴 '1회 선두타자' 홈런 쾅!",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KSFpKR0E2Um1LbngyaUZuWkIzVHJZVlp5bEhPTW55VXVudW9fSFU2Y3FoN3ZGanpEM0hYckV6ajA4czBOaldrcDBieTEyNGowWnBwdG1FbEZsOG5oNEdob2dEQzJxVG1YZTdIOER6eno4aDRhY1pxTlo3eDZKQQ?oc=5",
+              "source": "스포츠조선"
             }
           ],
-          "description": "프로야구 삼성 라이온즈가 미국 출신 우완 투수 브라이언 마타를 영입하며 차기 시즌 외국인 선수 구성을 마무리했다. 마타는 강한 구위를 앞세운 투수로 평가받으며, 삼성의 선발 또는 불펜 경쟁에 합류할 전망이다. 이번 영입으로 삼성은 내년 시즌을 위한 외국인 로스터를 확정 지었다.",
-          "headline": "삼성 라이온즈, 마타 영입으로 외국인 구성 완료"
+          "description": "KIA 타이거즈가 '박찬호 후계자'로 거론됐던 하주석을 깜짝 영입하며 내야 강화에 나섰다. 한편 호주 유학까지 다녀온 군필 25세 내야수가 보상선수로 LG 트윈스에 합류하게 되면서 그의 성장 가능성에도 관심이 쏠린다. 또 KIA 소속의 한 타자가 1회 선두타자 홈런을 터뜨리며 '역대급 괴물'이라는 평가를 받는 등 KIA발 화제가 겹치며 오늘 처음 트렌드에 등장했다.",
+          "headline": "KIA, '박찬호 후계자' 하주석 영입으로 내야 강화"
         },
         {
           "rank": 5,
-          "word": "만남",
+          "word": "연봉",
           "count": 2,
           "articles": [
             {
-              "title": "MLB·선수노조, 두 번째 만남에도 소득없어…셧다운, 장기화 전망",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tS1RyM0ttNVQ4YTc1djY4bGtCVFREa284OTlicVZucXV0Ynp6dDMyckVvZGhkSXVzZUx6QmdjbkN6a20zdmdvQUpSOEF4WGI5OW5rVHZaS3JPUWdtLXBJbkt3MDUtQ2c?oc=5",
-              "source": "연합뉴스TV"
+              "title": "\"최저 연봉 500만 달러로 높이면…\" 파격 구상! ML 레전드 포수 소신 발언, 젊은 선수들을 부자로 만들자",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlQm0tZnJRXzZHR2IyaGtMS21fQjZZeWVuZ2hIZEZwRUtUbzVHQ3ZkSDlzakMzWl9DanliZU5TcFdGZFlYVkZ5dXJwMTNlcjh3c1BfZ2xsOU4wNXQ1Ry0wYUJhdkhMRFE5YlHSAW9BVV95cUxQWFhoVC05dHZ6a2VZSHRCdnE2VXpudEtHd05mekZkc2lIZUNIeXA1azBQN2FkZ05EakJkOFhEZnhrX2tNVzhFNHFrZUpDZ2VMMW5IbFdJZFllQXBVNHZ6ZjRyRUZUVTlILWlSa2JLWU0?oc=5",
+              "source": "머니투데이"
             },
             {
-              "title": "MLB 노사, 두번째 만남서도 ‘노딜’",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85SldhQkdmZ1pHNU5OcllZT1RrcUIwcTdhS0N3NTlxYWNHLWkwbTl2VmlpbDNGOFE4ekRiM2RiYTNXZFliOWF6cUtzYTJ2OUVRVHfSAVNBVV95cUxPQlhnQzMwekFRb0VGZmhtUUdONFFWYlMwS0QwUFNKYzM3eTB2OXJFTUtkUEEybE1fSVhISjh5S1ZVTjBpZ2RMMGw0dXhPRkYwZndBOA?oc=5",
-              "source": "서울경제"
+              "title": "KBO 신규 외인 100만 달러 상한액 조정하나···ML 노사협약 최저연봉과 연동",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YV3M1ck5kRkdFQ0puNWRNaExlTW8zdUU2SER0b0xPcnZ6ODR6cXYtNl9TTl9fVmROTG5lSnd5OVBPYWI0NHRJS1M1c3JtMWt3WDdIWDVfX3VILVpOcVHSAWNBVV95cUxNQWhhYmtjRHgxQjlyajRyc0QxcEhsUEwxTUdQQU9xdWpFVVJkNmRtUGd5ejUzcnlKWGVYR0ZoanBxVXRfWEZTWXk3cmM5ZVRJbThYM1J4OGI0czZIT3g0NTR5VUk?oc=5",
+              "source": "스포츠경향"
             },
             {
-              "title": "MLB·선수노조, 두 번째 만남도 빈손…직장폐쇄 해 넘긴다",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CRmhnb25ySHR0T0tYR1RCUHRnOE9XV3VjMXZ6NEdOUWIzQlFEYjBpQzlqYTVsdU15T2txNHBseXRrY2wyNkY1VWxacVpBendzdkpZVFhITWNFSnJMU2JDSXVUMmFiRHRMSmc?oc=5",
-              "source": "SBS 뉴스"
+              "title": "ML 최저연봉 100만 달러 시대 임박, KBO 외인 100만 달러 제한 괜찮을까…일본은 4000만 달러 초대형 계약 등장",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDFnODM1ZWJJRzZlaDBLMEROU3ppckFQYThJMG9PRVhiRmV3RnVvM1ZQZG5qZ3BCcjljelBWMjdzX2l6OEVDaUNrV1FfVGM3Mks4bmRJYWtIVU9sYVJFb1BOMnA5SXViamF2MGI2YmllSHpXRlYzbTJNYmJ4bUhZYkIwNA?oc=5",
+              "source": "조선일보"
             }
           ],
-          "description": "MLB와 선수노조가 두 번째 만남을 가졌지만 아무런 성과 없이 협상이 결렬됐다. 양측의 입장 차가 좁혀지지 않으면서 직장폐쇄(셧다운)가 해를 넘길 것이란 전망이 힘을 얻고 있다. 협상 장기화는 내년 시즌 개막 일정에도 영향을 줄 수 있어 우려가 커지고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "MLB 노사, 두 번째 협상도 결렬"
+          "description": "메이저리그(MLB) 최저 연봉이 100만 달러에 근접하면서 KBO의 외국인 선수 연봉 상한액 100만 달러 규정을 재검토해야 한다는 목소리가 커지고 있다. MLB 레전드 포수는 최저 연봉을 500만 달러로 올려 젊은 선수들을 더 대우해야 한다는 소신 발언을 내놓기도 했다. 일본 프로야구에서는 이미 4000만 달러 초대형 계약이 등장한 상황이라, KBO의 외국인 선수 영입 경쟁력 약화에 대한 우려도 제기된다.",
+          "headline": "MLB 최저 연봉 100만 달러 시대 임박, KBO도 영향권"
         }
       ]
     }
