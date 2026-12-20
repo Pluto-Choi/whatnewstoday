@@ -1,138 +1,62 @@
 {
-  "트럼프": {
-    "sections": [
-      {
-        "heading": "마러라고에서 열린 한미 정상 소인수회담",
-        "body": "이재명 대통령이 미국 플로리다의 트럼프 대통령 사저 마러라고를 찾아 정상회담을 가졌다. 회담에서는 핵추진잠수함과 원자력 관련 후속 협의가 주요 의제로 올랐다. 현지 보도에서는 격식을 덜어낸 분위기 속에 소인수 형식의 대화가 이어진 것으로 전해졌다."
-      },
-      {
-        "heading": "핵잠·원자력 협의 가속과 조선 협력",
-        "body": "이 대통령은 트럼프 대통령에게 핵잠·원자력 협의를 속도감 있게 진행하자고 당부한 것으로 알려졌다. 조선 분야 협력 의지도 재확인됐다는 것이 보도의 공통된 내용이다. 핵잠 협의와 관련해서는 내년 초 실무 절차가 이어질 전망이라는 보도가 나왔다."
-      },
-      {
-        "heading": "방위비와 주한미군 발언에 쏠린 관심",
-        "body": "한편 트럼프 대통령이 방위비 문제와 연계해 미군 철수 가능성을 거듭 언급했다는 보도도 있어, 방위비 분담이 한미 간 현안으로 거론된다. 다만 구체적인 협상 내용은 추가 보도를 지켜볼 필요가 있다."
-      }
-    ],
-    "sources": [
-      {
-        "title": "李, 트럼프에 핵잠·원자력 협의 가속하자…조선 협력 재확인",
-        "url": "https://www.hankyung.com/article/2026121902487"
-      },
-      {
-        "title": "한미 정상 핵잠 협의 합의…내년 초 실무 절차",
-        "url": "https://news.jkn.co.kr/post/1178548"
-      },
-      {
-        "title": "韓美 마러라고 정상회담…핵잠·무역적자 협의",
-        "url": "https://news.jkn.co.kr/post/1178731"
-      }
-    ],
-    "headline": "트럼프, 주한미군 철수 카드 또 꺼내",
-    "generated_at": "2026-12-19 19:08 KST"
-  },
   "탄핵": {
     "sections": [
       {
-        "heading": "국회 탄핵소추단 구성",
-        "body": "국회 법제사법위원회 서영교 위원장이 소추단장을, 박주민 의원이 간사를 맡는 조희대 대법원장 탄핵소추단 명단이 12월 15일 발표됐다. 소추단은 법률대리인단 구성도 추후 발표할 예정이라고 전해졌다."
+        "heading": "국회 소추단 구성과 대리인단 선임",
+        "body": "조희대 대법원장 탄핵심판을 앞두고 더불어민주당을 비롯한 범여권 5당이 탄핵소추단을 꾸렸고, 단장은 국회 법제사법위원장인 서영교 의원이 맡았다. 국민의힘은 참여하지 않은 것으로 보도됐다. 소추단 대리인단에는 서상범 변호사의 합류가 사실상 확정된 것으로 전해졌다."
       },
       {
-        "heading": "대리인단 후보로 거론되는 인사들",
-        "body": "국회 측 대리인단 후보로는 한동수 전 대검 감찰부장, 서상범 전 청와대 법무비서관, 이금규 전 순직해병 특검보 등이 거론된 것으로 알려졌다. 다만 최종 확정 여부는 보도마다 차이가 있어 공식 발표를 지켜볼 필요가 있다."
+        "heading": "거론되는 인선",
+        "body": "한동수 전 대검찰청 감찰부장과 순직해병특검 특검보 출신 이금규 변호사도 대리인단 선임이 거론된다고 알려졌다. 이금규 변호사는 합류를 위해 소속 법인에서 사임한 것으로 파악됐다."
       },
       {
         "heading": "조 대법원장 측 대응",
-        "body": "조희대 대법원장 측은 법무법인 청우림과 율우 소속 변호사 4명으로 대리인단을 꾸린 것으로 알려졌으며, 4명 모두 법관 출신이라고 보도됐다."
+        "body": "조 대법원장 측은 이종석·이은애·이진혁·이정민 변호사를 대리인으로 선임했으며, 네 명 모두 법관 출신이다. 양측이 모두 변론 체제를 갖추면서 심판 절차가 본격화될 전망이다."
       }
     ],
     "sources": [
       {
         "title": "曺 대법원장 탄핵소추단 구성… 단장 서영교·간사 박주민",
-        "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231153"
+        "url": "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=231153"
       },
       {
         "title": "한동수 前대검 감찰부장·해병특검 특검보 출신 이금규도 거론",
         "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1455750"
       },
       {
-        "title": "탄핵심판 변론 자청한 연수원 동기들…조희대는 사선변호사 선임할 듯",
-        "url": "https://www.mt.co.kr/article/2026121314053014635"
+        "title": "曺 대법원장 대리인에 이종석 전 헌재소장",
+        "url": "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=231050"
       }
     ],
-    "headline": "조희대 탄핵, 여야 공방 가열",
-    "generated_at": "2026-12-20 17:28 KST"
+    "headline": "조희대 탄핵심판, 국회 대리인단 9명 구성",
+    "generated_at": "2026-12-21 05:17 KST"
   },
-  "조희대": {
+  "반도체": {
     "sections": [
       {
-        "heading": "탄핵심판 준비 본격화",
-        "body": "조희대 대법원장 탄핵소추단이 서영교 단장과 박주민 간사 체제로 꾸려지면서 탄핵심판 준비가 속도를 내고 있다. 소추단은 법률대리인단 구성을 따로 발표할 예정이다."
+        "heading": "반도체 호황 초과세수 활용 촉구",
+        "body": "김민석 더불어민주당 대표는 12월 14일 최고위원회의에서 반도체 호황에 따른 초과 세수 일부를 활용한 대책이 필요하다고 말했다. 명칭이 국민 배당이든 민생 지원이든 상관없다는 입장이며, 당 정책위와 민주연구원이 정부와 협력해 정책을 개발하도록 했다고 알려졌다."
       },
       {
-        "heading": "양측 법률 대응 구도",
-        "body": "국회 측에서는 한동수 전 대검 감찰부장, 서상범 변호사, 이금규 변호사 등이 대리인단 합류 대상으로 거론됐다. 조 대법원장 측은 법관 출신 변호사 4명으로 대리인단을 꾸린 것으로 알려졌다."
+        "heading": "배경과 엇갈린 반응",
+        "body": "김 대표는 앞서 11월 30일 SNS에서 초과 세수를 국민배당이나 K-보너스 형식으로 활용하는 방안을 검토할 때가 됐다고 제안한 바 있다. 국민의힘 장동혁 대표는 국민에게 필요한 것은 일자리이지 배당이 아니라고 비판했고, 재정 건전성 우려를 제기하는 사설도 나왔다. 당 안팎에서는 민생 지원을 위한 추경 편성 가능성도 거론된다."
       }
     ],
     "sources": [
       {
-        "title": "曺 대법원장 탄핵소추단 구성… 단장 서영교·간사 박주민",
-        "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231153"
+        "title": "김민석 \"소득 증대 특단 대책 필요\"…초과세수 '국민 배당' 재언급",
+        "url": "https://biz.sbs.co.kr/amp/article/20000352589"
       },
       {
-        "title": "한동수 前대검 감찰부장·해병특검 특검보 출신 이금규도 거론",
-        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1455750"
-      }
-    ],
-    "headline": "조희대 탄핵 대리인단 9명 구성",
-    "generated_at": "2026-12-20 17:28 KST"
-  },
-  "지진": {
-    "sections": [
-      {
-        "heading": "홋카이도 앞바다 강진",
-        "body": "12월 18일 밤 홋카이도 동쪽 해안 앞바다에서 지진이 발생했다. 일본 기상청은 잠정 규모를 7.2로 발표했고 미국 USGS는 7.1로 기록했다. 현재까지 즉각적인 피해나 부상 보고는 없는 것으로 전해졌다."
+        "title": "與김민석 \"반도체 호황 초과세수, 소비·고용 이어질 특단의 대책 필요\"",
+        "url": "https://supple.kr/news/cmxmlv49x410rvrxh2t5m94ur"
       },
       {
-        "heading": "거대지진 주의 정보",
-        "body": "기상청은 홋카이도 등 북동부 해안 7개 현에 거대지진 주의 정보를 내리고 약 일주일간 주의를 당부했다. 규모 8 이상 지진 발생 가능성은 평소 0.1%에서 1% 수준으로 높아졌다고 밝혔다. 기상청은 이 정보가 지진 예측이나 대피 권고는 아니라고 설명했다."
+        "title": "김민석 “반도체 호황으로 더 걷힌 세금, 국민에게 나눠줘야”",
+        "url": "https://www.wikitree.co.kr/articles/1179017"
       }
     ],
-    "sources": [
-      {
-        "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-        "url": "https://www.wsbtv.com/news/world/quake-recording/NV6FAQA4HI3OXKH5MSYUXZU4RM/"
-      },
-      {
-        "title": "Japan earthquake: Magnitude 7.2 quake off Hokkaido triggers rare megaquake advisory",
-        "url": "https://www.geo.tv/latest/695632-japan-earthquake-magnitude-72-quake-off-hokkaido-triggers-rare-megaquake-advisory"
-      }
-    ],
-    "headline": "日 홋카이도 7.4 강진, 거대지진 경보",
-    "generated_at": "2026-12-20 17:28 KST"
-  },
-  "이란": {
-    "sections": [
-      {
-        "heading": "노후 유조선 제재 해제",
-        "body": "미 재무부 해외자산통제국(OFAC)이 노후 유조선 8척에 대한 제재를 해제한 것으로 보도됐다. 이 가운데 일부는 이란산 석유·가스 운송으로 제재 대상에 올랐던 선박이며, 해운 데이터상 운항이 불가능한 상태로 파악됐다."
-      },
-      {
-        "heading": "해체 길 열어준 조치",
-        "body": "알자지라는 미국이 선박이 노후해 운항이 불가능하고 해체될 가능성이 크다는 점을 해제 사유로 든다고 전했다. 연합뉴스는 행정부가 그림자 선단 일부 선박에 대한 추가 제재 해제도 검토 중이라고 보도했다."
-      }
-    ],
-    "sources": [
-      {
-        "title": "\"이미 운항 불능인 노후 유조선 해체하도록 길 열어줘\"",
-        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450940"
-      },
-      {
-        "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-        "url": "https://aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet"
-      }
-    ],
-    "headline": "미, 이란 원유 밀수 연계 제재 해제",
-    "generated_at": "2026-12-20 17:28 KST"
+    "headline": "김민석 \"반도체 초과세수로 민생 특단 대책을\"",
+    "generated_at": "2026-12-21 05:17 KST"
   }
 }
