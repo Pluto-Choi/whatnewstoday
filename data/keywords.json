@@ -1,162 +1,178 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21 17:27",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22 05:16",
   "briefing": {
-    "text": "50대 남성이 서강대교 표지판 위에 올라 약 5시간 동안 고공 시위를 벌이다 경찰에 체포되며 오늘 가장 큰 사회적 주목을 받았다.\n\n정치권에서는 이재명 대통령 지지율이 취임 후 처음으로 20%대로 내려앉은 가운데 민주당 지지율도 31.3%로 국민의힘(44.7%)에 크게 뒤처지는 조사 결과가 나왔다. 조희대 대법원장 탄핵소추로 직무가 정지된 상황에서 대법원은 권한대행 체제로도 전원합의체 심리와 정기인사를 진행하겠다는 방침을 밝혔다.\n\n경제 분야에서는 12월 1~20일 수출액이 789억 달러로 역대 최대를 기록했으며, 반도체가 전체 수출의 절반 가량을 이끌었다. 현대차는 한 번 충전에 1,130㎞를 주행하는 국내 최초 수소전기 광역버스를 출시했고, 한수원 임직원 1만 7,000명의 개인정보 유출과 한국은행 임직원 집단 반발 논란도 함께 불거졌다.\n\n스포츠에서는 스켈레톤 정승기가 월드컵 2연속 금메달을 따내며 동계올림픽 기대감을 높였고, 황희찬은 2경기 연속골로 존재감을 과시했다. 프로야구 FA 시장에서는 김호령이 55억 원에 계약을 체결하며 중견수 몸값 상승세가 이어졌다.",
-    "period": "저녁",
-    "generated_at": "2026-12-21 17:27"
+    "text": "조희대 대법원장 탄핵소추를 둘러싼 법적·사회적 공방이 대학가 결의안과 기피신청 검토로 한층 격화되고 있다.\n\n중앙대 학생총회가 13년 만에 열려 탄핵소추 규탄 결의안을 가결했고, 조희대 측은 헌재 재판관에 대한 기피신청을 검토 중인 것으로 알려져 심판 절차를 둘러싼 법적 공방도 가열되고 있다. 더불어민주당 안에서는 윤리심판원이 최민희 의원의 재심을 기각해 당원권 정지 2년과 최고위원직 박탈이 확정됐고, 최 의원은 \"민주당에 민주가 없다\"며 강하게 반발했다.\n\n대외 변수도 잇따랐다. 트럼프 대통령이 주한미군 철수 가능성을 언급했으나 군사 전문가들은 현실성에 의문을 제기했고, 이란 핵 대응을 둘러싼 중동 행보도 주목받았다.\n\n경제 면에서는 12월 1~20일 수출액이 789억 달러로 역대 최대를 기록했으며, 이 중 절반에 달하는 393억 달러가 반도체에서 나왔다. 반면 연말 증시에 대해서는 '산타랠리'가 없을 수 있다는 전망이 나왔고, 금감원장은 단일 종목 레버리지 ETF 상장폐지 논의 가능성을 언급해 투자자들의 이목을 끌었다.\n\n연예·스포츠에서는 아이유와 페이커의 '냉장고를 부탁해' 동반 출연이 화제를 모았고, 황희찬은 샬케에서 2경기 연속골로 팀의 안방 골 가뭄을 끊으며 부활을 알렸다.",
+    "period": "아침",
+    "generated_at": "2026-12-22 05:16"
   },
   "categories": {
     "오늘의 이슈": {
-      "summary": "서강대교 고공시위 발생·이재명 대통령 지지율 20%대 하락·대법원장 탄핵 후 대행체제 전원합의체 심리 가능 결정",
+      "summary": "조희대 탄핵 규탄 결의·최민희 당원권 정지 확정 · 황희찬 2경기 연속골 · 우크라이나, 크림대교 철도 운행 중단",
       "keywords": [
         {
           "rank": 1,
-          "word": "시위",
+          "word": "조희대",
           "count": 3,
           "articles": [
             {
-              "title": "서강대교서 윤석열 복귀 주장하며 고공 시위…50대 남성 체포",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wd0Fzb3lTSGR0WWU2VXlvVVVlTUtHa1kxelhxSmlUSGYyZkp6LUJfY1Vrc21MT0tBTnlEY2JnRlBkUEFtZVpDZ3RnMDIya2Vya2JhWVZHZW5oUHA2OTQ5X3pqcmhreGVfcEVoZ2FCVQ?oc=5",
-              "source": "전남일보|진일보"
+              "title": "13년만 중앙대 학생총회서 '조희대 탄핵소추' 규탄 결의안 가결",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfblI5ODRmam5LVDF3MzRJYW8ydVBlZnlEbmlHZUhSSVhuM01Sb1A5ZndEeFcyLVVvVkhVaHNxOTR6T08tYkVjdHZJVENDMmNVQVFsVGctVWplYklaYl9DUGVHMVdiaTBKOGJjVlhkelNSa2RfRG9uV9IBeEFVX3lxTFBxbm00TWRIQ0o4Qm4wS0M1dnlTLU5CSVZtdFZPRGxNUFpLQ1Vtb01HUktVSDdiRm5iaWVrclpmaHpOeFRXc1FRZ3doLU9WY0J6Vy1INXhKTVhxTHZFWWhHUHBfRmN1TjBkaEUycFMtdUtMZTNSUi1GSw?oc=5",
+              "source": "MBC 뉴스"
             },
             {
-              "title": "서강대교 시위 남성 “이재명·윤석열에 국민명령서발표” [현장영상]",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWb28zekhCTE9iZHZSbnN5ZFd1NWFJb0ktRWdjbFFXVHAxMmNick82cVU2T1Q4U2FkaW9UOW4xSWJiZzdMQnlkYkN0aTQ1bEJKZERsZXpvdzN2QTVGeEHSAWNBVV95cUxON3A0ZV91bmN1Q2pKdm9uMS1zVWx3b0R4MVlfZTdMWHcwUEtVWVZQbEo2M1p0SnBzdTF1a0VPNUF4bnd3WWdnQ1J4a1FHZWZOdnZMRVFydlUxUHRjQWVYRXRuUVU?oc=5",
-              "source": "채널A"
+              "title": "조희대측 “김상환 헌재소장-오영준 재판관 기피신청 검토”",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13X2NWLTN1bUVQb2NQLVZFTjFsRXZHRHl4clQ1OTZlY29LWTBYNmMyQVJHcG9NNzZ1RmcwTnB2X3JOSE9Rel9DcEw0bzFGRjNzdDI2Mkg0RGtDeWt0dUVISGdrQ21Ec25aMXpYWEJrQmVTX3JzclHSAWZBVV95cUxNNkdySWF3elFaR0dVb2hraFZVMW1YanF4ZFQ1ZkVTSnZxdVZhZ3FhMk5OYWR1Zmg4SkpWQlAtS2F0YUtYT1FscXU3NnlTNjhILXVQYklhRjlWRUZYSnlMU0NVRWJqYXc?oc=5",
+              "source": "동아일보"
             },
             {
-              "title": "\"윤석열 복귀하라\" 서강대교 표지판 위 고공시위…5시간 버티다 결국 경찰행",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YUnhxb0dvOHQ0aFVwZWRxX1FYTG02azZkT0E1YXItLUYzOElCd1Q5Vk5wRFgzZWVzZS1qYWhXc2VpTXd6aVFFaHFJbGo2WjFsdmJpZw?oc=5",
-              "source": "JTBC"
+              "title": "김민석 “조희대 탄핵은 대한민국 민주주의 성장통…대학생 의견 무겁게 경청”",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WVRjZEcwT202d3p3SEFGRzg1QVEyV2NuNHFTMEV4YWVZeURNUENRN2Z2R0VWYWdJZzUyRms0WHgxOVNzVENrNlc2QjN3R0pxM0VhMFJITVZ0QdIBX0FVX3lxTE5GcU1sbFZnY1dlX09BenV5cjdDV0hBZVdZSWdKVUlqR0tINEY2cnlUR0N1WkRKNE9aUkk1MU16MG1WTWh2OUo0dFBTaEFtbUhGVVVwblFxakgyQmNUTm1J?oc=5",
+              "source": "경향신문"
             }
           ],
-          "description": "50대 남성이 서강대교 표지판 위에 올라 윤석열 대통령 복귀를 주장하며 고공 시위를 벌이다 약 5시간 만에 경찰에 체포됐다. 시위 남성은 현장에서 이재명·윤석열에 대한 '국민명령서'를 발표하겠다고 주장한 것으로 전해진다. 오늘 처음 등장한 키워드다.",
-          "headline": "서강대교 고공시위, 50대 남성 체포"
+          "description": "중앙대 학생총회가 13년 만에 열려 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결했다. 대학가의 움직임이 이어지는 가운데 민주당 김민석 의원은 대학생들의 의견을 무겁게 경청하겠다고 밝혔다. 한편 조희대 측은 김상환 헌재소장과 오영준 재판관에 대한 기피신청을 검토 중인 것으로 알려져, 탄핵 심판 절차를 둘러싼 법적 공방도 가열되고 있다.",
+          "headline": "대학가, 조희대 탄핵소추 규탄 결의"
         },
         {
           "rank": 2,
-          "word": "민주",
+          "word": "트럼프",
           "count": 2,
           "articles": [
             {
-              "title": "‘민주’라는 집단의 놀라운 타락과 변신",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0VBWUNSYTVkVFVhTGFnRm1STWdjY2FyWW1uTERDXzBpbWRiRkEwY0ZSdmMwSGNoR256dUFjQThMbmNJcW1KVXlqZnAwWUJqc0NFblNlOUFqOVRaQ21XbjhMWEpoa3FUR0tBOXRnSkh1RDQxYWVvX05wWVYtMmgwSzF3cmZBSWdN?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "李대통령 지지율 29.3%, 취임 후 첫 20%대…국힘 44.7%·민주 31.3%",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yMV9KXzlrT0hPTUdOaFhDVHFwb0xiS1lkdUt1c1NBU2xzWkc5VU1sOXZwOE93Mzd5b0d5eTBXczJXUmstQVhUQ2h0NkRSVko4UG1QRXo3SnYweTBHNDZWRUlYZ2Z2TkgxcTJlZtIBckFVX3lxTE56anFtb2ltZ0RZU2RTMGw2ZlJBdk8xQWJ6aFdteGxrYl9RTG1wZEhGZlFraE9lRnFmWF93azg2NjlySkNfRGJySER1ek1jM09yYk5jcjRhVjNWN0tDSXUtY1VaYXdWeEI3S3ZIajdnZzZnQQ?oc=5",
-              "source": "머니투데이"
-            },
-            {
-              "title": "열린우리당 몰락 지켜본 이부영 “임기 2년 됐는데 싸우는 민주, 국민 잘못 알아”",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52MGhtdnpHMGdyblRXckpkd2hUVUZJWWlDcEUyd3JuMGJlQl9oU3ljbldhWHduYlVRVXdJYi1WZDdIRTA2NXd5enNvZUFEUjRqVHFLNUZsLW8tTGNDWUE?oc=5",
-              "source": "주간경향"
-            }
-          ],
-          "description": "이재명 대통령 지지율이 취임 후 처음으로 20%대(29.3%)로 떨어진 가운데, 민주당 지지율도 31.3%로 국민의힘(44.7%)에 크게 뒤처지는 조사 결과가 나왔다. 열린우리당 몰락을 지켜본 이부영 전 의원은 '임기 2년이 됐는데도 내부에서 싸우는 민주당이 국민을 잘못 알고 있다'고 비판했고, 당의 타락과 변신을 지적하는 목소리도 잇따르고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "민주당 지지율 31.3%, 국힘에 뒤처져"
-        },
-        {
-          "rank": 3,
-          "word": "대법원장",
-          "count": 2,
-          "articles": [
-            {
-              "title": "대법 \"대법원장 권한대행, 전원합의체 심리 진행 가능\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aejJNNUNlcmMyOHlQT0VLem93a0lNbTQ3bzg4V2tfSzIySnNvRnJfLUE5NEgyb3VQRVZPRUtBdWRrSzQ1WGNQUTVkWWhRMEFPQUJOc1JPYlVmenfSAWBBVV95cUxQU2lHOHRRRURLUnUxM1FqOVFUbUpxMXFNNW5KZmJaTDlwY243bktXVmpVeG5GN3dLdC02MHFJZ2FTakQ4REpuRk9NRnNERkdYV0VTRmFPamdPQVAwVjhPVVE?oc=5",
+              "title": "트럼프는 철수 운운하지만…주한미군은 미 대중견제 핵심 거점",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13U2oyUTFqT21wQXdHOEJUUnVfZUNVZkFKb3NFY3BBV1VlME5EMC1ja3BJaTJlc0Q5VFZaT05KSmljM3otM0FER2dOaGF6cERDeUR1cU9sa21KRTDSAWBBVV95cUxQUUJFdGQ3N2Y4bzZqWTVFNFg4ejd4ajM5UWJHOXd5N3gzbHhyNV9LTEZnZUEtVXhyVkM2NlZqYjZVcVVUWk1UcGZKa0ItblpYdDBhMkpRamtyMmd2U09SazY?oc=5",
               "source": "연합뉴스"
             },
             {
-              "title": "대법원장 대행체제, 전원합의체 심리·법관 정기인사 진행",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xSkozLWdYT1F1VVZhMVNEWVNJdmJFS0hNTXpaOWpYVUk4OWdtbXFfQUxzUGJETV95Wl84bTZmbFdxNmZIQXF3M0FKdGFselltSEdjWA?oc=5",
-              "source": "이투데이"
+              "title": "트럼프 행정부, 미국 유입인구 감소에 환호…“불법이민 더 체포”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hQk1jYXREYnZpU2psdXROLXNGN1JWVml3bHk3V21QLWN6RE8tOWhQMjRLdS1PZUVqU25iUjlnMW9SUVBmbjJuSHlidEo2SG8xTVRwVUZzc3A5eDA?oc=5",
+              "source": "KBS 뉴스"
             },
             {
-              "title": "대법원 “대법원장 권한대행, 재판·인사 일부 수행…선고는 시급성 따라 판단”",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84b1d1SmF3Q3NRVGNvbU5DNnJyZHYyMUZ6WWFTSkpWLWg4Z3NOZm1WUDd3eU1RY1hDa1ktWGVCLTdHWG81ejlZdmdBSFM0TER1aGJlSVZWT1VPWk0?oc=5",
+              "title": "이스라엘 총리실 “트럼프-아이젠코트 회담, 이란 핵 대응 집중”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZeTMxOWM4NWgtd2M1QUFuajZDWUhTNkhxalNscEpwZHIwZUsxdW5YdkJhbUkyVldYcjdoM1FBNWNUclQwWDVPNnFnelVaSnJrMjFLZXNHLTdpWW8?oc=5",
               "source": "KBS 뉴스"
             }
           ],
-          "description": "대법원이 대법원장 권한대행 체제에서도 전원합의체 심리와 법관 정기인사를 진행할 수 있다는 입장을 밝혔다. 다만 선고는 시급성에 따라 판단하기로 했다. 조희대 대법원장 탄핵소추로 직무가 정지된 상황에서 사법부의 공백을 최소화하기 위한 대행 운영 방침이 구체화되고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "대법원장 대행체제, 전원합의체·인사 진행"
+          "description": "트럼프 대통령이 주한미군 철수 가능성을 언급했지만, 군사 전문가들은 주한미군이 미국의 대중(對中) 견제 핵심 거점이라며 현실성에 의문을 제기했다. 국내 불법이민 단속 강화 방침도 재확인되는 등 트럼프 행정부의 강경 기조가 이어지고 있다. 이스라엘 총리실은 트럼프 대통령과 아이젠코트 간 회담이 이란 핵 대응에 집중됐다고 밝혀, 중동 정세에서도 트럼프의 행보가 주목받고 있다.",
+          "headline": "트럼프, 주한미군 철수·이란 핵 등 현안 연달아 발언"
+        },
+        {
+          "rank": 3,
+          "word": "최민희",
+          "count": 1,
+          "articles": [
+            {
+              "title": "최민희 당원권 정지 2년 확정‥민주 윤리심판원, 재심신청 기각",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtcDA3a0dHUWllN3BpVlhRVDJMZnc5TjN1b21uUDM1U1laT19SOVpyYWZvZmVvMmtZeGctTEIyWXBoNW9MRVJQNGRTbVlBVTJYR0loa0g1TURqTnJJOWM4WVlSSXd4U2IxQkRKY2l1VWFrNFFWOG94Mmln0gF6QVVfeXFMTi1yb3hCREhKRnhlRkt3RS13Y1VxMDRiUHpPRGg5Mm5QR1hfQjBkdmVTODV1QTlkUnpyR3NoU25QWEtsVFhyMEhxQllpQ3Z0M2tLdzN1M2ZtWHhJWHZLWUJsdUlnemhUU0tpS2lYbE44LXFWY2ZINkhFbEE?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "최민희 “민주당에 민주가 없다”…‘김민석·송영길 징계’ 역공",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xaW9RU2JUWURtZmdZaHE2YXIyR1RCNEx3VXJxR3B0UHB2SldJV25SZUNSZTRiYThmdVBZU2lQSjFLNW83b1JaaG5ndkhrQ1pXQmdEOWVR?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "최민희 ‘당원권 2년 정지’ 재심 신청 기각…최고위원직 박탈",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YVGtNZk5wY0E4dmQ4a0VGR2lyNmtrZU1RVlJjMHlYQkZkZ0tvTUxSV2N1bTUyc2VvbERNQnpWQVpxN192c01GLXVSZTBvSmc0Q1Q2NmlPbE11NXdWUjJqMFowa2FkZ2N6X3RwUUZPc0lnb0xx?oc=5",
+              "source": "한겨레"
+            }
+          ],
+          "description": "더불어민주당 윤리심판원이 최민희 의원의 재심 신청을 기각하면서 당원권 정지 2년이 확정됐고, 최고위원직도 박탈됐다. 최 의원은 \"민주당에 민주가 없다\"며 강하게 반발하고, 김민석·송영길 징계 문제를 역으로 꺼내며 당 지도부를 압박했다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "최민희, 당원권 2년 정지 재심 기각·최고위원직 박탈"
         },
         {
           "rank": 4,
-          "word": "탄핵",
+          "word": "황희찬",
           "count": 2,
           "articles": [
             {
-              "title": "전국법관대표회의 \"대법원장 탄핵소추·직무정지에 깊은 우려·유감 표명\"",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSUNqWU5naXBvUVFKRHl5SjlmMXRKYTBybW1PVk9rY3pHbmRkWWlRN1ZhSWVvVy1tX3pWZTNDZDA4US1WQ092b0dhalBRUDItR3NrS28yQ3d6RWpoNGkxVnFjS0g1Q2pja1JlOTZYai1vaHNDSUU4dWJmZW1Vd1JiRUNvaTF4SUU?oc=5",
-              "source": "조선일보"
+              "title": "‘황소’ 황희찬 2경기 연속골…샬케, 안방서 6경기 골 가뭄 끝내",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fM2xYNTkxMnctTEZadTZfUUZtRzJWblprQjNfUTduMHMzVTRMMFRUR0ZESkk0cmQyM0p0Tmt2NnFzSEpWZ3BaenVrNGo2Tlh5NlFhQ0ZOU3pZV0gxRy1WSGpwNmRpMWV1bk5CZlZ1WlZnTHZj0gFmQVVfeXFMT04xOHZaa2x6T2FqY2hRb3UwbVJSaUtWcWttQjBOR2FDc0VJUkdlVGMySUFVS1JuOHdXVWtOZC1ZQzdQTEkxRmV4cUVJTWNyTTRrbUNtdGcyVW93RExlT3I1WTVIMkVB?oc=5",
+              "source": "동아일보"
             },
             {
-              "title": "속보 헌재, '조희대 탄핵심판' 재판관회의 관련 곧 브리핑",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5US25VSmNqUDE5RWRqMldQMXJ0alM4MmYtWGdrc1lFa0tYNFdIcGdKTUpkZl9lc1RvZVU5UnhBaFFVSXJCZGFhYTE1Z2pxdDlYdEpJNklESDlfYmI1V0E?oc=5",
-              "source": "YTN"
+              "title": "물오른 김민수·황희찬…팀 승리 주역 된 해외파들",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2dfMHgzQ0dCYkNFWWFKb1ZiQXRaM3ZyMjVPUE85UkFaRFRHS3VZZjBheXJzMTd6MWFWR3RkZExoaXFiOFhMUUdfQ0Y1UmtaeXZ1bWFnXzllVFJVSHZ3eDQxN011ZERxeVpCYVFPRFVfdE5sdmhjZXFyaWlyb1Y2QU9hVzVJT2RPSDBBTUpR?oc=5",
+              "source": "국제신문"
             },
             {
-              "title": "조희대 측 \"이번 탄핵소추 무효...직무정지 효력 멈춰야\" 답변서 제출",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMjEzcW10S1FoaE1lRk1xM2tWUEhILTlCLWdESGtmN0FBX05lcjYyQy01Sk96ZUMtSkxnVEtYZnFHUTNzLUZlcnFfYy1oaWlzbWxKV0lCSktqM3Q4VC1LWjQyNDJmQmp0M3dWdzh4ZHNVTFM5LThQcG14eU1rVlFIY1JzSkhad1U?oc=5",
-              "source": "조선일보"
+              "title": "‘접기의 달인’으로 돌아온 황희찬의 부활 찬가",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YVXZrd1ZDWmx0WXBIbmprTi1RdHUzaWZKaE9nS0t6a3BqcU1NN0UwVXgwTmZ6eGh1YmRPRWQwcHhqTFZwZHVMNzczQmQyRS1SdDBXZG9sdHFlQ3Z4Q25BX0tGME9JZw?oc=5",
+              "source": "KBS 뉴스"
             }
           ],
-          "description": "헌법재판소가 조희대 대법원장 탄핵심판과 관련해 재판관회의 결과를 곧 브리핑하겠다고 밝혔다. 조희대 측은 이번 탄핵소추가 무효이며 직무정지 효력을 멈춰야 한다는 답변서를 제출했고, 전국법관대표회의도 대법원장 탄핵소추와 직무정지에 깊은 우려와 유감을 표명했다. 사법부 수장의 탄핵이라는 초유의 사태를 둘러싼 각 주체의 대응이 본격화되고 있다.",
-          "headline": "헌재, 조희대 탄핵심판 브리핑 예고"
+          "description": "황희찬이 2경기 연속골을 터뜨리며 팀의 6경기 골 가뭄을 끊는 데 핵심 역할을 했다. '접기의 달인'이라는 별명을 뒤로하고 완연한 부활을 알리는 활약으로 현지 주목을 받고 있으며, 김민수 등 다른 해외파들과 함께 팀 승리의 주역으로 떠올랐다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "황희찬, 2경기 연속골로 부활 신호탄"
         },
         {
           "rank": 5,
-          "word": "권한",
-          "count": 2,
-          "articles": [],
-          "description": "대법원장 탄핵 직무정지 이후 권한대행의 역할 범위를 둘러싼 논의가 이어지고 있다. 재판 진행과 법관 인사 등 주요 사법 권한을 대행이 얼마나 행사할 수 있는지가 쟁점으로 부각되고 있다.",
-          "headline": "대법원장 권한대행 범위 논란"
+          "word": "우크라이나",
+          "count": 1,
+          "articles": [
+            {
+              "title": "우크라이나 공격으로 크림대교 철도 운행 전면 중단",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56Z3lsUHVvSm83TDd2cTlQVkFMWnZXRVZCNUdCRF9vWjhmbjF6eFM0M1dwYXZ6VFFtTGtRRlpmZ1Y0eTRDSWI4TVhaQ0h2UjV2SjNyWjBUVnc0SjF3eWU1ZjBBNG8wZ19l0gFrQVVfeXFMTzNnZVdlN0xMZ0tCblhmSnpuWDNRdVVDTzBXYmhMLWVtZk9xSHU1VHBteVFMa0JZcTQwV29PQW1qeDIwZ0lZb2ZCX0JIX0IwT0ZwNHdPRVdPS2dlQlNmdkpvUW9UdzlLZWg1VkU?oc=5",
+              "source": "VOA 한국어 홈페이지"
+            },
+            {
+              "title": "우크라이나, 주미대사 찾기 난항…“아무도 맡으려 하지 않아”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41UmIwaXpWSkxWTTdqcnoteks4QlY4VFBFbnF3SlkycTVYa1otY1ljY0tTUHgzQWI1VDZtdW9weDFpWEhVSVp6STVmTEJvQ3JYSUI3VVpOWF9GRzg?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "美는 나토 탈퇴, 러는 우크라 절반 장악...\"2040년 EU 붕괴\"",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUVFocTU3RVF5bk5ub2k2RVVEblVkQWhjSUxKcHpWU2ZSQXlzbnVTVlI3eVNQLU9hNUEtVUtYRHdYSGhxUTFMWHl2akNmOWZYNjYtU2FVWXQ4SHE5UXBqZUVSTkRONzVRUWhYekpyaFdhNk5aT28tSFJiYUtpcVRGaWk3cjBHazJZSUdoa0NaZ2tNLTlXYzlQcm5xcHhyZw?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "우크라이나의 공격으로 크림대교 철도 운행이 전면 중단됐다고 보도됐다. 한편 우크라이나는 주미대사 공석을 채우지 못해 외교 역량에도 빨간불이 켜진 상황이다. 러시아의 우크라이나 절반 장악 가능성, 미국의 나토 탈퇴 시나리오 등 장기 전망까지 거론되며 전쟁의 향방에 대한 국제사회의 불안감이 커지고 있다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "우크라이나, 크림대교 철도 운행 전면 중단시켜"
         }
       ]
     },
     "경제": {
-      "summary": "현대차 주가 강세·제네시스 GV90 출시, 12월 수출 급증, 엔비디아 급등 및 美 AI반도체 수출통제법 통과.",
+      "summary": "12월 1~20일 수출 역대 최대·반도체 호조 속, 단일종목 레버리지 ETF 상장폐지 및 장기투자 세혜택 논의.",
       "keywords": [
         {
           "rank": 1,
-          "word": "현대차",
-          "count": 6,
+          "word": "산타",
+          "count": 2,
           "articles": [
             {
-              "title": "이재용 회장의 새 차 '제네시스 GV90'…현대차 주가도 '훨훨'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EUzc4cGFVbXBfMTV3NVU3bjFQRWVxWGZwd0RtaFVRNnhrSVNkNFZBeFc3d25wNHdqbDBTSUJIRktXSXJJSEYtRDFUNWRLN1JWX2g1LWQ0VkR6UQ?oc=5",
-              "source": "한국경제"
+              "title": "이번 연말엔 ‘산타랠리’ 없을지도…수요일 밤 美 발표에 주목하는 이유",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MQ1Azc2NERlVzSmZXMjlyMkJPb0pSbWF5WmZVV2h5dXpNeDRHTk9BdVVfenpLRFVoaVlvNzg4dmNrQW00bnBDVWFnM08xNDNRUXc?oc=5",
+              "source": "매일경제"
             },
             {
-              "title": "현대차, ‘일렉시티 수소전기 광역버스’ 출시 | 뉴스 | 현대자동차그룹",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFNlU1E0N0p1M1Jhek1nRk03aUE4bWJyYTlPUFBpcG1Da3J4ODg1WEpqZTF1dFozWHJjV3V0RGlUbjRKMnhnUEF6REp3c1J4eV9tNUNrTDVzd0ZvMHpseEQ4ODR5UHFTcFpsVzVsMjlCc21Ob1pkMjZQeWVOZnloZm5fZEFOM3Z3cDJiR3RyQXZxQ2tRYlYxSDhzMjNHb0RFVTBfOGx0SXdGdXRoYURFVENn?oc=5",
-              "source": "Hyundai Motor Group"
-            },
-            {
-              "title": "현대차, 국내 첫 저상 수소 광역버스 출시…한번 충전에 1130㎞",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11WUR2MldRUEZqcHk5SVNES2NwREtFVWJWNXJ5YzE5MVd3OWE3WmtuMERjd0xadXBOUllCS1dkQ09iRGJ0ZHRxWHZxTmdLbGRhcXJtZU1VbG9TR1cyZ05lalhqRGctS1g3cnpud9IBckFVX3lxTFB0NnhtX1NfRnZ6dFVmV1Y5aGpBSGN6cjl5U1cyNXl5UGxpcG1UQ0pibGtnWFg3YnJWNFZ0VV85WnFTY1ZKZ1ZITHJHNUFLSWUxb0QwYVB6dTRGUWh1ck5sUndwS2hpTDI2MEhWcXFrNXlOZw?oc=5",
+              "title": "\"내 산타야\" 팬들 설렘 폭발…카리나 이어 안유진 '산타걸' 변신",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DWDJGZ3BrTzBId0NKT3BOU0hpdlNxSnVhV214ejhKTFBIblVRalVHZGJhWW5ITDdUa1VFVnEwMTh0LWFyVzBOSV93dk9KeVRiQnZfajRBcllTeUZVRGNjNmI5SDZqRlA0OGVSdmJ5TUphTE3SAXhBVV95cUxQNGs1Sm10NW5Tdzc4SkFTUld2RWQyQlk3NlY0VXFDbGNrTnR2TWJ3NkJNc2FmU0RiYTVGYkg1dmlhQVhlZ0l0R203MXh3SzhfX2N0MXVnaWpvMm94d3RXUXFEU3NHTnRfM0xMUlJnZ19Qd2d1bERlVHM?oc=5",
               "source": "머니투데이"
+            },
+            {
+              "title": "대구 이월드 \"산타와 함께하는 크리스마스 어때요?\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44S1ppWnhmSVRVU3p2LS11MkZlRnRRc08yYnoyc2FhZVlSdXhGNW1FUHFSNUYxdFVKVXExd1ZWOW1oUGR1cmVKVmU0Z1l3Q0twWFZSNTRBX1NhaFXSAWBBVV95cUxQalhRVjZWWE9SdmluTGRManpZd09MNVBFdFJRNkdJYk1kczcycnpFOHBrMzRYcmtfRXZUSVVoLXNwYVdUeEQ4am9UQ2hCS2hWbGhyYlFkcnVJZjJCeXlxTVY?oc=5",
+              "source": "연합뉴스"
             }
           ],
-          "description": "현대차가 한 번 충전으로 1,130㎞를 달리는 국내 최초 저상 수소전기 광역버스 '일렉시티 수소전기 광역버스'를 출시했다. 기존 수소버스 대비 주행거리를 대폭 늘려 광역 노선 실용화에 한 발 다가선 모델로 주목받는다. 한편 이재용 삼성전자 회장의 새 차로 알려진 제네시스 GV90 공개도 맞물리며 현대차 주가가 강세를 보였다.",
-          "headline": "현대차, 국내 첫 수소 광역버스 출시"
+          "description": "올해 연말 증시의 전통적 상승장인 '산타랠리'가 없을 수 있다는 전망이 나왔다. 이번 주 수요일 밤 미국의 주요 경제 발표가 증시 방향을 가를 변수로 꼽히며 투자자들의 시선이 쏠리고 있다. 한편 연말 분위기를 타고 아이돌 카리나에 이어 안유진이 '산타걸'로 변신해 팬들의 화제를 모으고, 대구 이월드 등 테마파크도 크리스마스 행사로 열기를 더하고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "올 연말 '산타랠리' 없을 수도"
         },
         {
           "rank": 2,
-          "word": "수출",
-          "count": 5,
+          "word": "반도체",
+          "count": 4,
           "articles": [
             {
-              "title": "美상원서 中 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsSnJFRUJKQWxaWUtTd1RUOXVSclJZOExiM00xTkhObWhvNkphX0M3WDFlRjU4aGlnRmc1Q0o2YThKWGxsUTRHWGpLU2w5UHZsYk1VdGpwYVVXQ1HSAWBBVV95cUxPeGtlWDRUOUhIWW91SmRRZjRtd0JybHlVdWdqN2pZMjFEeVBRcjliWExlN3RoWVBkZ0J4WlFEdGlJc09fejNLM3RseWs4LWRGdVZ2OFhOY0ZNQm1IeGdjQUM?oc=5",
+              "title": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0M1NlNmxYUUhsQlcxcFZKNmNGZG9wdVV6andhN3FQUmdodVlyQTk5WkJ5elE5UFFHSU5lUVVfdndiRFIyVENYNWREV2w4N21Fc19Fbk84WHVmS3PSAWBBVV95cUxQVlczekd3aHNXcTZETkJlUjdOQVJKU0YzYm9tdnU5MFRURUs3aWFnakJoWXdPMUkzY0tjblRRS0NGYzZzdkN5UVAzS2x4UmxPeDZwZFZ5QXlPTjBUcnNVeFo?oc=5",
               "source": "연합뉴스"
             },
             {
-              "title": "12월 1∼20일 수출 789억달러, 83.5% 증가…일평균 95.4%↑",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BUmhvUGlsVExYdzVTaHNIbFQ4cjliWTVsYzNlTWI5VkNfclBmRk1WYl82ZmEwNWRrd2QyOTI4T0tKWm9yU0RLbF9rdDFLX09LU0RpVA?oc=5",
-              "source": "매일경제"
+              "title": "12월 1~20일 수출 789억달러 역대 최대…반도체 393억달러(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5icG96eFlrNjZKTk5xY1o1Slp4MDAyeFg4WkxiTlVoSE5HS0FiVU1SUXdsUVlrUUIzMUxSVjl3dHdPQ01sc1BvTFYwTGozWHMxVEpnUXpBMVhLWUZIV3hIT9IBeEFVX3lxTFA2aERIYmNwLVIxejJlYklYMG5uZVRwY0xrN2Y0Uk9MRzJjSEIxaXpSUktPcnNxRHZqUHBOeU84TzRLOHFkZVF2YjJ4LU5xTEdGdkdqdmlhOWFDdlk4UDFnR0dvRXpjdnhTVVF4ek9kMUFZcmU2MUt1MA?oc=5",
+              "source": "뉴시스"
             },
             {
               "title": "12월 중순 수출 789억달러 역대 최대…절반이 반도체(종합)",
@@ -164,85 +180,37 @@
               "source": "연합뉴스"
             }
           ],
-          "description": "12월 1~20일 수출액이 789억 달러로 역대 최대치를 기록하며 전년 동기 대비 83.5% 급증했다. 일평균 수출 증가율도 95.4%에 달했으며, 전체 수출의 절반 가량을 반도체가 이끈 것으로 나타났다. 같은 날 미국 상원에서는 중국의 첨단 AI 반도체 접근을 차단하는 수출통제 강화법이 통과돼 반도체 수출 환경의 변화 가능성도 주목된다.",
-          "headline": "12월 중순 수출 789억 달러, 역대 최대"
+          "description": "12월 1~20일 수출액이 789억 달러로 역대 최대를 기록했으며, 그 절반에 달하는 393억 달러가 반도체에서 나왔다. 수출 성장의 핵심 동력으로 반도체가 다시 한번 존재감을 입증한 것이다. 올해 삼성전자·SK하이닉스의 반도체 설비투자 합산액은 120조 원대에 달할 것으로 전망되는 등 중장기 투자 경쟁도 본격화하고 있다.",
+          "headline": "12월 수출 역대 최대, 절반이 반도체"
         },
         {
           "rank": 3,
-          "word": "임직원",
-          "count": 3,
-          "articles": [
-            {
-              "title": "청와대 \"한은 임직원 반발, 국민이 이해 못할 것…집단행동 적절한지 의문\"",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zeVNDLTZQRUw1YXJOOFZyVWkzVWl5Z2xhSnhGRzFaZFdoMFZ6UnluMkxmb3JzczVxaU1HbHlYOG9EZUtIMHczNVZ2WkFOZmtpUWpzcA?oc=5",
-              "source": "JTBC"
-            },
-            {
-              "title": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45d2puZzhCTGxXR0taaC0xYmZYVkdMMHk3RDc5MjgwblJleFlJVnl5ODFNQ1EtdlExMDlnMGpoNldnUHNKNm1GeUNHbHpRRmFkNHFBa0RaZmVPbHRPNzJ1Z1lhVlNoRlBxeGI0?oc=5",
-              "source": "보안뉴스"
-            },
-            {
-              "title": "'회생신청' 대동, 구내식당도 중단…임직원 오전 단축근무",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZQzByZENELUlpejRZTEdnY0NWbVRqdTR1Zmp2SENkd2pnTFltUDV2TTZEYlJsc3NHYjRfZ0dDeUhycDg0ZVEzNzBmcWhXelRBZGo4Q0JhN3J5b3lnNnJ0TTgxZFVPZTFfV3fSAW9BVV95cUxNeDRhWEREOGtoVENzSXBmM2R3SS10bHFuR3ZtSFRaRWxhZVpwaElESnRqN25GRVU2SDN6bWFaanpxcVoxVUhTbmdTbTFrdndEWUU0a0Zkc003OEIyZnNCN3hSd0FTUW1xaUhDbGxzQTQ?oc=5",
-              "source": "머니투데이"
-            }
-          ],
-          "description": "오늘 여러 기관의 임직원 관련 이슈가 한꺼번에 부상했다. 청와대는 한국은행 임직원들의 집단 반발에 대해 '국민이 이해하기 어려운 행동'이라며 적절성에 의문을 제기했다. 한국수력원자력은 전자조달 시스템 인증 취약점이 뚫려 임직원 1만 7,000명의 개인정보가 유출된 것으로 확인됐고, 기업회생을 신청한 대동은 임직원 오전 단축근무와 구내식당 중단에 나서며 경영난이 가시화됐다. 오늘 처음 등장한 키워드다.",
-          "headline": "한은·한수원 임직원 잇단 논란"
-        },
-        {
-          "rank": 4,
-          "word": "자율",
-          "count": 3,
-          "articles": [
-            {
-              "title": "자율주행·로봇 전면에…CES 2027, '피지컬 AI' 격전장 예고",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUtZeE5ndVNmbnRlcFdXM1hVci1yWmdqTk9TMVJLdk9pNTQyMEJUcHNkMDN0cjNGVFBpT25leEMtTlVYNDhRbjdlckhqUWxVd3dDb0lwRkFqSy1aUklodENfeXBRZUNpOXBtOEFBWGdKdnIwMW5uM2J0ZzZBZ3JSdA?oc=5",
-              "source": "이데일리"
-            },
-            {
-              "title": "광주發 로보택시 실험, 자율주행차 3000대로 전국 확대",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aNTE0d1NtUGRFTVdFa3drZzlWbUNrYzRDOGhtN2p2aWhRVnhpUG9PUFBjTG4xdGtESlkzcFZKRC1VM3hCSV95ZHA1UjJib19fTzVXcF9FTzU0ZHVSNldidGtNLVhqcG1RN01LVNIBcEFVX3lxTE1wTUJqSS1JS05MOF9wUzgwSkdVbl9uQl9LOWdrdjI4RG5DN0l1Nnk3WWpucEZQU1JQT2s5d192Zmd4TUMwTWJmQnpHNTlkUDZaa1NkeV82V3RtZmhBaC1KQVh0dnZBbm9ScngzcWdJXzA?oc=5",
-              "source": "전기신문"
-            },
-            {
-              "title": "서울택시조합, 자율주행 로보택시 상용화 추진…공동사업법인 설립 검토",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZzZ0Mk40VGMwWkZONXZES1FRUldtSG5sMFhaS2FBdjRZYy00a01oX0FJNUVnVmd1Qzg0WV9oYVBGck1hLWhZZl9PSDhZdw?oc=5",
-              "source": "전자신문"
-            }
-          ],
-          "description": "광주에서 시작된 로보택시 실험이 자율주행차 3,000대 규모로 전국에 확대되고, 서울택시조합도 자율주행 로보택시 상용화를 위한 공동사업법인 설립을 검토하며 본격 상용화 움직임이 가속화되고 있다. CES 2027에서도 자율주행·로봇을 앞세운 '피지컬 AI'가 핵심 격전장으로 예고돼 글로벌 경쟁도 달아오르는 분위기다. 오늘 처음 등장한 키워드다.",
-          "headline": "자율주행 로보택시, 전국 확대 추진"
-        },
-        {
-          "rank": 5,
-          "word": "엔비디아",
+          "word": "이찬진",
           "count": 2,
           "articles": [
             {
-              "title": "미 상원, 중 겨냥 첨단 AI반도체 수출통제법 통과…“엔비디아 신뢰 못해”",
-              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWl6OF9ocWllMWZBZXJuLVFjU0xQWndWa0ZrY1d3aWFkTzM0N29pU0pPNUNqdW5oSkJ6TzJaVjc3QUpTbGFZM20tdU4zY2R5cjg5NUhQaDRIbWFUNVZ5Z0FUbU43UWZPUGpSdkFhQmRkRXRQY0V0WDd4c3RwVzN6eWpB?oc=5",
-              "source": "한겨레"
+              "title": "이찬진 “단일종목 레버리지 ETF 상장폐지 논의”…거래대금 급감",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZnBWeURZWVJIQlZlalJLRWJ0SkhNektjR29fMTFVbkZ6RVRLVENRM0dMbzJzbC16czJHUFgwOUJoVU12Qll6LUtUWGNLS3cweHpTaWFn?oc=5",
+              "source": "중앙일보"
             },
             {
-              "title": "엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50QW44eE9TWU9Cb0I1TThxS3JFZjJYems5Rm5tNk1XbnF2cWhNTXA1dnJ2VktXbnlRd3FOOVlXckdnUWZWQTgwb1h2ZWRwNVlBMkZUZ04xWFByblHSAWBBVV95cUxQb0MyTkxuZk1XVFRQRGJxRVJYQ0g4WTJLTGtoNjlTSmJiV2xSdkhFSFZVOEg1dVJkVDZEeGJ6VWJDWDYxYXJodFo2ck1fNGxXbG1Sb1BoUTZJTVd6anBvN1k?oc=5",
-              "source": "연합뉴스"
+              "title": "이찬진 \"주식 장기투자 稅혜택 F4서 검토\"",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDSXRCX2V1aEdLZHR0VEh1TDlHZkl4ZGl0WUl0RVZmdGRWSzZRbU1XWTBSMG5pUU1wRVNFRFRyZ3dQVmcyYy1ncWVSYW9ib0FrcEFyZm8yeGF1UQ?oc=5",
+              "source": "한국경제"
             },
             {
-              "title": "싱가포르, 엔비디아 반도체 중국 밀반입 의혹 메가스피드 재조사",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yUkRGV0tPNW5ycU11R0V5UTVvaHVULThZNVA0YmdjV2NYWXNuUzh4ek80bzBLbXdPejQxUHRQNXlORGlHa3pTem8xWmR0cGVOOExpWWlvV1ZwM2FDd1ZNM2JBbTJRUERxaXliSkZha3g4OEN3ZHfSAXZBVV95cUxQWU5Kai0xcERuOEpZbnNOT0JCSGpLQkZEYV9uRy1PcDRzemV2R05RcVNtZjFxRmU5TzFLOHVuc18tVzRkRHBnQkRKcF9Pb0VwdGlVZkxTb1BkaGh6UERnY3ZxZUx4endKb2VLSVhmQ0I3dy1kRHdn?oc=5",
-              "source": "MBC 뉴스"
+              "title": "이찬진 금융감독원장, 지방 이전 반대 고수…\"정부에 입장 전달\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5teUZNSnNWT0o2OVpnX05JY0RXRHRlUU5YLUM3bGhiMFVwSnh0QkFsUzFVMHN4TmdGenhzcGMxUFRGekxPSnJDdkV0RUI2YWpGamplVmJEUXFDX3FBOE41LXRCSUVHQjQ?oc=5",
+              "source": "연합뉴스TV"
             }
           ],
-          "description": "엔비디아 주가가 하루 만에 11.9% 급등하며 시가총액에서 마이크로소프트를 제치고 3위를 탈환했다. 다만 미국 상원에서 중국을 겨냥한 첨단 AI 반도체 수출통제법이 통과되며 '엔비디아를 신뢰할 수 없다'는 발언이 나오는 등 규제 리스크도 부각됐다. 싱가포르 당국이 엔비디아 반도체의 중국 밀반입 의혹을 받는 메가스피드를 재조사에 착수한 것도 주목된다.",
-          "headline": "엔비디아 11.9% 급등, 시총 3위 탈환"
+          "description": "이찬진 금융감독원장이 단일 종목 레버리지 ETF의 상장폐지 논의 가능성을 언급해 주목받고 있다. 거래대금 급감이 배경으로 거론된 가운데, 주식 장기투자에 대한 세제 혜택도 금융위 'F4' 채널에서 검토 중이라고 밝혔다. 또한 금융감독원의 지방 이전에 대해서는 반대 입장을 고수하며 정부에 공식적으로 의견을 전달했다고 밝혔다. 오늘 처음 등장한 키워드다.",
+          "headline": "이찬진 금감원장, 단일종목 레버리지 ETF 상장폐지 논의 언급"
         }
       ]
     },
     "연예": {
-      "summary": "아이유·페이커 '냉장고를 부탁해' 출연 확정 · 임영웅 갤럽 '올해를 빛낸 가수' 선정 · 리센느 내년 초 복귀 예상",
+      "summary": "허경환 혼전임신·결혼 발표 · 아이유·페이커 '냉부' 출연 · 장나라 200억 기부 화제",
       "keywords": [
         {
           "rank": 1,
@@ -255,239 +223,234 @@
               "source": "연합뉴스"
             },
             {
-              "title": "페이커·아이유, ‘냉장고를 부탁해’ 동반 출연…내년 1월 방송 [공식]",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN2VHdDRHWjhDM3p1MHNtSjNLY05QR3N1WkNjOFFSaVdXemJzUENTc2lkMElKV1B5TmpoZm5TR0pkdWF1OFUxdFFlVnhybjVtTm0ySG1iVkxKLWRoQUpvcV9pbDlHZw?oc=5",
-              "source": "매일경제"
+              "title": "아이유·페이커, '냉부'서 만난다",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lN0JNWHdoVXUwbzBUUkNBbTNtX3U0NXlydUxCdERla3VvX0xzTHdTZkFWUzYwVkd4ZEtqcTloQ2J2YlVLcjhRbjhETnRGbDBzdVhjS3BXUmZNOG1pWl9NS9IBeEFVX3lxTE9yRTlQamNoUjctQjhoa1c2S0M1ZDR2QnN2VHUtSXRZQmhxOEpURVlobVd6MHhVbFdyeHFUaGhaOVhJZUhRYkNmLVFQMF9sWWduTmFVOC1OTHRYazlLXzZWSXY2VzQ5RnpVYloxY0ZPYTZ0RlR6WGNhZw?oc=5",
+              "source": "뉴시스"
             },
             {
-              "title": "페이커·아이유, '냉부해' 게스트 동반 출격…1월 방송",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WMmhvVHYzcDhmX3EweVltcDdrY05peDVqc3U2UXdncGpCNXZCTVl4eFJPVDFGcThvZ2tiRWN1ZGlCM2hXOGlhNjZfeWxBTW1UT3kzQTlBTnNOR1dzUDVFVA?oc=5",
-              "source": "뉴스1"
+              "title": "페이커와 아이유가 한자리에?…‘냉부해’ 새해 첫 게스트 역대급 조합",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WSEd1aUU2ZEQtaFEtTy0wNnpnSGFBczVhcWdSVE45WjFwQkpzNTU0U3ZzS19seTI2U0NRQnpGeVRzYWNKdV9XcUpfMUM1cDAxYVE?oc=5",
+              "source": "서울경제"
             }
           ],
-          "description": "아이유가 e스포츠 스타 페이커와 함께 JTBC '냉장고를 부탁해'에 게스트로 출연한다. 두 사람의 조합은 게임과 음악 팬덤을 아우르는 이색 만남으로 주목받고 있으며, 방송은 내년 1월 편성될 예정이다. 오늘 처음 트렌드에 등장한 키워드다.",
-          "headline": "아이유, 페이커와 '냉부해' 동반 출연"
+          "description": "아이유와 e스포츠 스타 페이커가 내달 JTBC '냉장고를 부탁해'에 함께 출연한다. 아이돌·배우와 프로게이머라는 이례적인 조합이라 '역대급 게스트'라는 반응이 나오고 있다. 프로그램 측은 두 사람을 새해 첫 게스트로 확정했다고 밝혔다.",
+          "headline": "아이유·페이커, '냉부해' 동반 출연"
         },
         {
           "rank": 2,
-          "word": "지드래곤",
-          "count": 2,
-          "articles": [
-            {
-              "title": "“이용해 먹는 느낌”…정형돈, 지드래곤 번호 직접 지웠다",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1aTdoTHJMdVBlRDdHQVJWVVR3SGxLOThmSEZHSkxEZFpfMHhmb3VCbTJsa0dYNlB6Y2ZUUXFzQUpoZ2hMNXZYbnNvNGtRX3BjalAyaG5PSHU?oc=5",
-              "source": "매일경제"
-            },
-            {
-              "title": "'불만 폭발' 지드래곤, 결국 스태프에 정색..\"왜 이 사진을 쓰는 거야?\"",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcllEXzhZVzEyTFVreG0yU3VTRTcweWQxNmFWRDZCQ3BBUmZiVEFuTGREV0pXeGJnUU1CTWlWTnl4NDRaLU1uQnREbTVTZjBNb0QtRWtOV1JwaDBSSXNzVFVmTmpfdDcwdllveC14bG1haFBsUDJBZzFNMlZuZl9JUUtuemk?oc=5",
-              "source": "스포츠조선"
-            },
-            {
-              "title": "지드래곤, 핑계고 우수상 품에 안았다…황금빛 트로피 인증",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PY1BMYW1ONzZOaS1LS0c2OEtyQkVXbVc4bFpkMXdBQUpkVk1kY1EwUU0taVp4MjFCZjlTYlFyOWpQSm5BRzhWVzBnMDBuWS1GWHNWekxacGtibVBYWjdwN1VJdmNQZw?oc=5",
-              "source": "제민일보"
-            }
-          ],
-          "description": "지드래곤이 '핑계고' 우수상을 받아 황금빛 트로피를 직접 인증했다. 한편 그와 절친했던 정형돈이 지드래곤의 번호를 직접 지웠다고 밝혀 눈길을 끌었고, 스태프가 무단으로 사진을 사용하자 정색했다는 뒷이야기도 함께 화제가 됐다. 오늘 처음 트렌드에 오른 키워드다.",
-          "headline": "지드래곤, '핑계고' 우수상 수상"
-        },
-        {
-          "rank": 3,
-          "word": "서장훈",
-          "count": 2,
-          "articles": [
-            {
-              "title": "안정환·이대호에 ‘쓰레기’ 독설 vs 서장훈·강호동엔 칭찬…‘극과 극’ 평가",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13TUJ2LVN1SktDRUR3dU5DZ0pGd3hWMTFkZDBDV1ZlVXQ5TU45bDAwZXV2UkFjVXVpY2ZvalRUekU3bk1BS3pZY21LOGhJVWtfNmhrUkVrT2I?oc=5",
-              "source": "스포츠서울"
-            },
-            {
-              "title": "“이야기하다 잘못 표현”…방송 중 사과한 서장훈, 무슨 말 했길래",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TWXhnRlVzdGNxSm5KR1JjdGI1U3FVZ09EMDhRQUhsZ1ZOVUJMelRIcC1sdWIzVkJTd0xwaHdvUWE4M20wYVNrbnNKQ1NGekpGVDlXNQ?oc=5",
-              "source": "매일경제"
-            },
-            {
-              "title": "서장훈, '싸구려 식당' 말실수에 결국 90도 사과…편집 노렸지만 실패('아형')",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdThZN2JLVDVkMjNaWlRNbUNtWFplcHotZXl3cEF1M0hiSTNoeDRiRGRmRXhWNG9oMXk0QTFDRzZFQzBGcG1zWENNT0FObkgtaTRKUG8xTGk1WGMxblRuNDB1T09wY2pmVVBPckJUX0dqZlZqd3d3NXVPVjRPT1FxYVdoZ3A?oc=5",
-              "source": "스포츠조선"
-            }
-          ],
-          "description": "서장훈이 '아는 형님' 방송 중 '싸구려 식당' 발언으로 말실수를 해 90도로 사과하는 일이 벌어졌다. 편집을 원했으나 그대로 방송된 것으로 전해지며, 해당 발언을 두고 시청자들의 반응이 엇갈리고 있다. 같은 시기 안정환·이대호에게는 독설을, 강호동·서장훈에게는 칭찬을 쏟아낸 '극과 극' 평가 기사도 함께 주목받았다. 오늘 처음 트렌드에 등장했다.",
-          "headline": "서장훈, '싸구려 식당' 말실수로 방송 중 사과"
-        },
-        {
-          "rank": 4,
-          "word": "임영웅",
-          "count": 2,
-          "articles": [
-            {
-              "title": "임영웅, 1월1일 ‘고막남친’ 출연…특별한 새해 선물",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sVGRPR2hxRmtDN2oyWWxULXptM1NnZVMweGh6OUNZLVF1dkx5VGtVMmNQZzY0dU1OeEVIUExESzNSWEl2VHBlazg5SkpWYVAy?oc=5",
-              "source": "문화일보"
-            },
-            {
-              "title": "갤럽 ‘올해를 빛낸 가수’ BTS·임영웅…리센느는 첫 10위권 진입",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwVV9HN1lsUkJld0k4LS1VOVBCNWJFSjJqVEM5OHhFSlNRa1Bocm0zN21sa09vZEhmbHZKRkMwalJSWUZsQklWTHZ1dWpGdERscXBHVlEyR3FvZnB6akZRNVRaZWU?oc=5",
-              "source": "한겨레"
-            },
-            {
-              "title": "(3)영웅시대 제주",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdHBYMlktTVJtNExoY0wtVVJyQk1kVGdiRl9VSzhsS041akVzeUNaX2JIMEo4TFJfMHU4OWpiNTZwRFFFOGRuRmowbS1aelJ5QlN0alB5a0VxNXZES0xKQVFnQ1BCcXZs?oc=5",
-              "source": "한라일보"
-            }
-          ],
-          "description": "갤럽이 발표한 '올해를 빛낸 가수'에 BTS와 함께 임영웅이 이름을 올렸다. 임영웅은 1월 1일 '고막남친'에도 출연하며 새해 첫날부터 팬들에게 특별한 선물을 예고했다. 오늘 처음 트렌드에 등장한 키워드다.",
-          "headline": "임영웅, 갤럽 '올해를 빛낸 가수' 선정"
-        },
-        {
-          "rank": 5,
           "word": "리센느",
           "count": 2,
           "articles": [
             {
-              "title": "‘안원잘부’ 긴급 회동... 리센느 원이·PD·대표 한 자리에 모였다 “내년 2~3월 복귀 예상”",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdmZwN0FVdE1wT1NiTFg5VHY2NXJxbEpVdkJrMkdmMEVwNzU3ZDRwOWJKN1k3b01hZi1pMjdORl82MUxta0ZvdUFadDNDZ1IxWmp5a2VhQnNRM3RHS1RORjdobVdsX0otSWJXVjVlT1kyMy15TlA3NlRleC1hVHA1b0VVZ042dm5MY3RxNXNkMA?oc=5",
-              "source": "조선일보"
+              "title": "10개월 만에 구독자 249만 모았는데… ‘안원잘부’ 장기 휴방에 리센느 원이 눈물",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWVwOUNjR1lFczF0N0NWMzNMNWlCTU1aVDFvUm1vSllLNWtlZkVDZ1Q1cTdDQi1wMTZNcXBncV94RERrcVFIUzhlWXUxT1QzVFBKUHJLTzJDeW1lWUVtNWl5VVhrVnJFLW9ubXhfOHN6X3V4ZmI4MjZlM19jTnhSTklPN3poNWFqMzAwZkhOdUFlbkXSAacBQVVfeXFMUFhNMTBILXEyVzBKQWNhT0d0LTZBNHFneHZ0SXkxWlFXakg3OHZYekpyS3VfUjlOTV9kMmF1R0lRWUtna2R6UmJNeWFPYzUxU2RtVTZJMEtfVnA1OXp5bUhPNWlINnU3dUZWbmN3aUdpYi1pUmxwYm9PV19ZeTdSTDBBdU1UMzhfZWd1by1FV2RqWEV5Zy1Kd21Wc2k3WTM5bm1lRGhVVkU?oc=5",
+              "source": "Chosunbiz"
             },
             {
-              "title": "리센느와 연말 시상식 무대? 이지혜 딸 ‘연예인 자녀 특혜’ 시끌",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMZnJobGxDVDVoVWcwa2RQRGNLTUZrMldCMXNxeTRZMjMwVzV1NzFEZFhmUGktYzFhbTRlSDdfTlk5Mnd1TENLNnhIWXRSNlJVYzlOdnNjRzFubGs5Q0VfSzQwM29TaGkxNFpjUlJIMzBjYndNdnfSAWZBVV95cUxPYUhfTk85QjJYXzNIdjZuRXVnT1pibzBiQUEwZjFPZFNWZkR4d25SYWg5YlZLWFZSZ2JCUVI2ZmhadEZZYjVKNDF4ZTFpZzY1dm53U3lvQTFUVXlOalhmemRsU3ZzcUE?oc=5",
+              "title": "리센느 얼마나 바쁘면… 미나미 \"안무 외우다 운 건 처음\" 고충 토로",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZcjBWTl85aGJDRDBYdEZ2M3JvQ1ZwWXRJbUFFVUJ2M2pSSHEzMVJlRWx5anB3NGRieS1vSVFNNnJwU2lIOEkyaDVzYzJxcEdQR09KN0VHc2hreUxSbjVGQy1yMTg5X25LQUloWmFR0gFzQVVfeXFMTk5SbE45NEZrb2pFeGNwMTdqdDVvZVdtNzU4SHpvT0twMnVvaTZnVVFBUDBVRFprbm0wNXlHZGM5d1ZmdE5kbkJ4MUY4TTR2TDF5dlp1STh2SWZfMXFqazRIRWFEMXhPZnVtYzdobmdLRGZKRQ?oc=5",
+              "source": "한국일보"
+            },
+            {
+              "title": "리센느 원이, 감기-발열에 스케줄 불참…미나미 “매일 1시간 잔다”",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzYWc2R1JnNVlZdGE1NXh3ZGVOOW45U1lQWl9seG12ZzJqX1VQOGNXRDJwcEtiTC1jNnNPNUwxTC0tLTVRVXlTTkg0WWxkeGRiZEdnMWNsaXZONWJCV0RWd1IydFlmanc2a1RTRDNscTRzbEt5VmfSAWZBVV95cUxQN2xSdmNSelRXX29NMmRNSWZvTkFWR1IzOF96dGROTXhYWWpRSHRzcFVrem5Bd05mdHVEakwwY0Y3TGdjWWhtSlVVUGRSTHZzanlHVExlY2ZFazlGa1RjNkVBS1l4T0E?oc=5",
               "source": "동아일보"
-            },
-            {
-              "title": "이지혜 딸이 왜 리센느와 합동 무대?...연예인 세습 논란 재점화",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbHJ5cDlEaXRVWXllMWc3d080NU02QksyV2phUUpmaEI3WFBqZWhGbG9YV2tvVGFpT1JsTmlXTDRLTlo1UkRKNU5nbmRUR28tZzl3c3VaQUhHTThKN2t3RUxhYnFhd2IwOVZnUVQtN3V5SGVaXzlPalRUX3BaS0lKdThTbFQ1RnEzYV9tWGQ5dFZpc2dm?oc=5",
-              "source": "조선일보"
             }
           ],
-          "description": "리센느 멤버 원이와 소속사 PD·대표가 한자리에 모여 내년 2~3월 복귀를 예상한다고 밝혔다. 한편 이지혜의 딸이 리센느와 연말 시상식 합동 무대에 오른 것을 두고 '연예인 자녀 특혜·세습' 논란이 재점화되며 함께 주목받고 있다. 갤럽 '올해를 빛낸 가수' 조사에서 리센느가 처음으로 10위권에 진입한 사실도 화제다.",
-          "headline": "리센느, 내년 2~3월 복귀 예상"
+          "description": "걸그룹 리센느 멤버들이 극한의 스케줄로 인한 고충을 잇따라 드러내 화제다. 멤버 원이는 소속 유튜브 채널 '안원잘부'의 장기 휴방 소식에 눈물을 보였고, 미나미는 '안무를 외우다 운 건 처음'이라며 힘겨운 현실을 털어놓았다. 원이는 감기·발열로 스케줄에 불참하기도 했으며, 미나미는 매일 1시간밖에 못 잔다고 밝혔다. 10개월 만에 유튜브 구독자 249만 명을 모을 만큼 빠르게 성장한 만큼 과부하 우려도 커지고 있다. 리센느는 어제 5위에서 오늘 2위로 급상승했다.",
+          "headline": "리센느, 과부하 스케줄에 멤버들 잇단 고충 토로"
+        },
+        {
+          "rank": 3,
+          "word": "장나라",
+          "count": 2,
+          "articles": [
+            {
+              "title": "‘200억 기부’ 장나라…10억 아파트 대출 23년 만에 갚았다",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hRkxYaGxuSmN3QnplNENhYUpkX1BtU0Y5bGJtOFZHNmpjWW1RbkJOWTNJb243aGgxM2Y4V2pRXzZ4ZzNON3lSUDIxbnRISW80TkhPMldFaGY?oc=5",
+              "source": "세계일보"
+            },
+            {
+              "title": "임지연·소지섭·김지원·장나라, ‘SBS 연기대상’ 대상 4파전",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aZkZoQ1paSmRhT3pMc2hqUXFuUEVhbHBsSXBfWkV6VFJUZGpsX0xrY0IzalotblJzQzZpSFY0TjJlUGJjd1dVMTgzSGROLU82ZW1IdFVva1hxcEdjV1V4MkN3eDNwZw?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "'SBS 연기대상' 소지섭X김지원X장나라X임지연, 대상의 주인공은 누가 될까",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QOFZ4dnA2eGVtVDQzel9PLUV1RHRtNnNJaHo3SzExYTZEdmoyUUtLMkk0eTJCc3U2enZpNzk4aWpnUC1xRy1VZkxkNjBXd3NxUzdSZE1jN3lBYWlWWE1Nd1B4MC02bGYtdmxhNTBPOHBWQ2PSAXhBVV95cUxNTy1oU0o5dE84Sm12c09YTHM2TlgzbmwtTkJlTjNZbVJaQXl1WkxGcm93bVNzeHVXXzN5MDlTNWxWWmRkVnptemxNb1FOelR5M1Nmb3lNalNBa0JqWUt1b3d1U2RUMk94alg4SHNObm9aU0FqNFhMSkE?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "장나라가 소지섭·김지원·임지연과 함께 'SBS 연기대상' 대상 4파전에 이름을 올렸다. 한편 '200억 기부'로 알려진 장나라가 10억 원대 아파트 대출을 23년 만에 갚았다는 사실도 함께 전해지며 그의 성실한 삶이 재조명받고 있다. 대상의 주인공이 누가 될지 관심이 집중된다.",
+          "headline": "장나라, SBS 연기대상 대상 후보 올라"
+        },
+        {
+          "rank": 4,
+          "word": "정숙",
+          "count": 2,
+          "articles": [
+            {
+              "title": "‘나솔 20기’ 정숙, ‘뽀뽀남’ 영호 출연에 “몇 년째 사골 끓여 먹어” 제작진 저격",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40TTBZN2pRaTdGeXl5NGNIZ29Dc1QzaTIxejlYZmpqRmJNYUk4bVl6MGVvTFNfSTczblFkY0JuYk5PN21LNHhGeUdXUWw4ZEhOLXI2cjV5clU2QkV3Uk1ZbVZkVWk1QQ?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "20기 정숙, 영호와 뽀뽀 장면 재소환에…”제작진 몇 년쨰 사골 끓여 먹어”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91S0Zzbl9iTXZDcEVZZ0ZBOTZCWk9lM0Rld3ZPVVJzUGxSMlhyQnNIM2loNmlfTUlQMW5yYTdfcWU3Vk50SjJnbzBUVnNvOWhrYjlPVzhNR0NZdDg?oc=5",
+              "source": "일간스포츠"
+            },
+            {
+              "title": "20기 정숙, ‘나솔’ 제작진·前 연인 영호 저격 “몇 년째 사골 끓여 먹어”",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YLWVJWjNaRWxvLWVDTE1wQjVRS2NNQ1lfTzNZMVhUYkltWkZ5eGZ2SGFFVTlad3pRaWVhSzVsQ3lxTFpfU0JIY2RPRHc2b0h2eHBiMk5udzZQUHF3Y2fSAWNBVV95cUxON3BURElyOFNtYVAxbDktNF9zSm81MEVBZVlJUzRRdEVCemJJNUgxNXpxV3duNTZxRTRvNGVHUFJfUXN5QjEzbUlzdU9sWkVqbEZNeU9ibUtKN2dhZGJKalUyY0k?oc=5",
+              "source": "스포츠경향"
+            }
+          ],
+          "description": "'나는 솔로' 20기 출연자 정숙이 전 연인 영호와의 뽀뽀 장면이 재소환되자 제작진을 향해 '몇 년째 사골 끓여 먹는다'고 직접 저격해 화제를 모으고 있다. 영호가 프로그램에 재출연하면서 과거 장면이 다시 소환된 것이 도화선이 됐다. 정숙은 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "나솔 정숙, 제작진·영호 직접 저격"
+        },
+        {
+          "rank": 5,
+          "word": "허경환",
+          "count": 1,
+          "articles": [
+            {
+              "title": "\"허경환 아빠 된다\" 결혼·혼전임신 '깜짝 발표'...신부는 누구?",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12eXVTOU53UXRDYXFFRGNoX2d2cG9MSlNSalRQajlZdGcyMXRfRnVyc0g4Vy1YZVBwSmVRbHFmazBGbURIeWlTd1c5R3JBZ1ZGd2NBZWJYM2pOUzZ6WEdmQURfLTU0MWtqanNGcS1SMVpjT1nSAXhBVV95cUxNZ045bklMeHh3VmdwTFBPTGQ3WGl2ZncyV2tEc0l2Uzk5SlEzR1VFZ05Qb2ZnMGNEWElyVTlPNC0tQTZ6eVFxTVQ4UjRJTnBqUm1mdUd2aDd1ZE94aHNLOHM3amtFbjF3OWFVT1doZ3RLaXhRRkJjejU?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "허경환, 혼전임신·결혼 깜짝 발표…“참 설레고 벅찬 마음”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hOWRBNkt5d3Z5bnN2RHM3bGhyRlplMnhYaUFNamZHXzlGUXJES0VfdTh0OURPSnlyWXJ2YXlFUHVTdDhKdHVLWkJNWEMySlFGRHFwSWhR?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "허경환, 결혼·임신 한 번에 발표…총각 시절은 이제 ‘이자~뿌쓰요~’",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVMHV2eWJYQjIxSm9HcDA0MDdZa3pCRU0za2tvMUl3bGlZMDhFc1h1d0t6LVYwWC1wdjNnMFBUdG1hTXFlWHowS0tNWk9mWnpmVXkxS0FKWGRIZ9IBX0FVX3lxTE1RTTZFLWJvb2RMSXJscXVpVkVhaDQ4N1dzRmlVdm9iUEtsdlRscHBnNlJjdHFRQWwxN3J3ekJkRTNSdFBveGFYdGlFeW5KNy1zUlg5akZmaEZOeHNBY3U0?oc=5",
+              "source": "경향신문"
+            }
+          ],
+          "description": "개그맨 허경환이 결혼과 혼전임신 소식을 동시에 발표해 큰 화제를 모으고 있다. 허경환은 '참 설레고 벅찬 마음'이라며 직접 소감을 밝혔고, 신부가 누구인지에 대해서도 관심이 쏠리고 있다. 오늘 처음 트렌드 키워드로 등장하며 연예계 깜짝 경사 소식으로 주목받고 있다.",
+          "headline": "허경환, 결혼·혼전임신 깜짝 발표"
         }
       ]
     },
     "스포츠": {
-      "summary": "황희찬 2경기 연속골 활약 · 이강인 아틀레티코 승리 기여 · 정승기 스켈레톤 월드컵 2연속 금메달 · 김호령 55억 FA 계약",
+      "summary": "황희찬이 샬케에서 2경기 연속골을 터뜨리며 독일 언론의 극찬을 받았으나, 사기 혐의 법적 공방도 주목받았다.",
       "keywords": [
         {
           "rank": 1,
-          "word": "김호령",
-          "count": 2,
+          "word": "유럽",
+          "count": 3,
           "articles": [
             {
-              "title": "김호령 FA 계약 믿기 힘든 2가지 사실…55억 초대박, 그것도 꼴찌팀의 지갑을 열었다",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84dUx0Rm9BSFo2dUdNd0g5d2V6X2dnSzRaSDd4WGlwalRFRFZUc3h1d1hWek1uOGNZVVZWWTdpNmtpcTR2MmtkX3BTYlZBTU1KVzdFZGZLRGh4QlpITlRqYXJvcWZZZDJBdHpwQnVOZVY?oc=5",
-              "source": "SPOTV NEWS"
+              "title": "\"아시아·유럽 안보 뗄 수 없다\"…유럽도 북중러 밀착 경계",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTGE2NjBqejI4S1NzeVN2dENHY2s4WXFYZ19ELWNzTG9jUWRLelY5czZGajkwRWwyY2JIWW1KaXNLc2VGcERBR0FKUy1RVHRtZi15cU9UMnZEeE3SAWBBVV95cUxOa3NVQzN5UEtSa2FSQUxkVDV4NG5velN5ZGQ2dFFnTFVPZ09iQlAxVEd2aWdoa0pYQnI2RWlJRjZZR0F4b25xMVpOWlFud2FtVnNvdVJKUkNjeVh4d0U5Y0c?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "'미쳤다' 정수빈 44억→김호령 55억→최지훈 67억…\"박해민급 이상 좋아진다\" 삼성 국대 우승 중견수 얼마줘야 하나, 상상도 안 간다",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pbThzTkxveTEwUlFRR2dRQWFXcHdzSDA4b1p0VXpNWnlxRFBmOHVFc1VEaUtzYlA0YjBtdUhZazFCbkpQSjJ0aHFaeTBieHp3YkdCQnNkbGxPLXB2T2pfeg?oc=5",
-              "source": "마이데일리"
+              "title": "일자리·세수 줄인다… 유럽 'AI 경고음'",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjSm5KcnhaZWR0NE94M1U4UU9MNWhKdWJqTFY5M0lneU80UWcxeWpuQUpYelJHT3haalRQT0pZSGs3SDIteVhJNXdhRzFKZG1vUVJxSk55TW1iYUljSlFaWDdzcm8wZDhC?oc=5",
+              "source": "머니투데이"
             },
             {
-              "title": "김호령 55억 계약에 숨은 20억 인센티브, 받을 수 있는 금액일까? \"수령할 수 있는 난이도\" 선수도 대만족",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GWGpYZHI1N3FJdTdvSXF0dDE4MFROQklRT0tEZUFjdmRwc2M5R21Wd3FJYmE5RFBMX1QxbFNRdUZjNEdvLWc2MC1qVl8ya3BvaHVpSUYxc01wQzNFdHVCMmtBbzdVdzZHZVdETnU2U0U?oc=5",
-              "source": "SPOTV NEWS"
+              "title": "튀르키예, EU '메이드 인 유럽' 배제 막기 총력…현대차도 영향권",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jYzh1RWNoVXBFQTg0V0dBU1FMUm9YQ0gxdk5SdUlGRUVqNnAxeDZ1RWNMTG9xZGxZOXJ5UkJlTW1obGgweUdKM1NZMDJfcEN6X0NPOUQzeWUtMFE3RnVHddIBeEFVX3lxTE9PQ3c0ejlPQ0xoeUVUQjlycThiaHdGSHRnY3VfWTFZVnFDQkhXOUMtTi14M0pYRkVTNUR4Zkh5dXdIcU41WmpxNG1jQjhZbjNZUkwxamVzSHRlaVBaQUJUaDJ0U0FGRjU3SlRmVEVzUzJXNkZqQldzNA?oc=5",
+              "source": "뉴시스"
             }
           ],
-          "description": "김호령이 FA 시장에서 55억 원 규모의 계약을 체결하며 화제를 모으고 있다. 계약금 외에 최대 20억 원의 인센티브 조항이 포함된 것으로 알려졌으며, 해당 인센티브 달성 난이도를 두고 갑론을박이 이어지고 있다. 주목할 점은 계약 상대가 하위권 팀임에도 거액의 지갑을 열었다는 것으로, 정수빈 44억·최지훈 67억 등 중견수 FA 몸값이 연이어 치솟는 흐름 속에서 이번 계약이 시장 기준점으로 떠올랐다. 어제 5위에서 오늘 1위로 급상승했다.",
-          "headline": "김호령, 55억 FA 계약 체결"
+          "description": "유럽에서 AI 확산이 일자리와 세수를 줄일 수 있다는 경고가 나오고 있다. 동시에 튀르키예가 EU의 '메이드 인 유럽' 원산지 규정 추진에 맞서 배제를 막기 위해 총력을 기울이고 있으며, 현대차도 영향권에 들어 주목된다. 안보 측면에서는 유럽 각국이 북중러 밀착 움직임을 아시아와 뗄 수 없는 문제로 보고 경계 수위를 높이고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "유럽, AI 일자리·세수 감소 경고"
         },
         {
           "rank": 2,
-          "word": "황희찬",
+          "word": "자리",
           "count": 2,
           "articles": [
             {
-              "title": "깜짝 '공식발표', '황희찬 전 스승' 한 시즌도 못 채우고 떠난다...'승격팀' 입스위치 타운, 게리 오닐 감독 경질",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFMTMzenh1aC10NTZCRHpXcjdheFpMWGdTSWZocFhuSjlnVzBBTnhPYTNhZS1US1BrR3lPdXRoSXhVcHYzRjVyd2tvRFBvdW03N3BJdFlwYVRPbFZONjF2ZFlUXzVqUVhxTzQzS3BmNFpHYXRHTERsd0ZOaGVjZw?oc=5",
-              "source": "스포츠조선"
+              "title": "'마침내 샬케에 자리 잡았다!' 황희찬 연속골에 독일 언론 극찬…결정적 추가골 기회 놓친 건 유일한 아쉬움",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwOFhRNXlxUnI3eGxtMjd4Nkl6RXFJQ0FNYXlzb0VDQXJUZG90MlJQSGprWU9kOGpYanprYkJCa0cyMUpuUnhyZkZwVXhTS3RTaGZqbTNzNDdmeGp2NzdabnFEN29fWWVDaXfSAW9BVV95cUxQVFNpeEJOQU1oRzY3ZVA0TUd4cHhwUDhSV3V5Y0V4RjRiVVRmVUt2V1ZpWm1scldsMFBDaWN5OGptc0E2Qm5naG9aWDBsMWE4X2pPT0hFYTlsNGFjNjBTaF9XSFQxMVZwMWZ2S3M2cTg?oc=5",
+              "source": "머니투데이"
             },
+            {
+              "title": "황희찬 은사 참 안 풀린다…승격 팀 부임 반년 만에 경질 위기→\"자리 걱정 없어, 성공적 시즌 위해 최선 다할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiqAtBVV95cUxPRTJ4TDVCSHcwZnV0Q3dtZU0xYjJvQXhlNmt6V3lPZnVMY2RsbUFuNXY1WUpkTEtFbXJZYjNwMk5ERUlHWTcya215UkFuVjNoeUpwTEZiSFlETjlvSEVvRE14M2F1TlRvYy1rdXNCQWk1NHZGRmdtMU5aTTNIZkpaVGxtXzZfSGRXMjdBVDVVUU1uYXk4WWNOUjRXUXJ3SW1NVmUzdFk0eEJhUVRpd0kzUmEwcDN5alpKYnowcHF0ZE9wQTIybktnZ0tUWjVfTW00dlRNeHREc1RVcmZ5LTBkRXcwc21ybGp1UmozdUVhbXlyYWN5N1FVb1pzOEJBbkNIOUdIWXR6Uy1HTXF0OURBQzU2UWdCbGhDZFRxVFRjR19TeURhM3NUc0pHdVBsbGg5Wmc2OTIwUkQ0QzR6bG1wOUxZQ0dkODFDUFZpSnJ2U0J5Y3djaF91eW45aDBkQXMxY0twSWxwclhnTmZDcUlXUklTbF9IUERVbE44U1A5MmhwcWdKdnE5Mks1cFVqNEsyejBSYzFJZFQ1QjVxaklVZG0wdm9aTGtJMTd0MGZrSWlTZ2xEQ3lFNFZXRnFzYUZxX0pBeC02NWtjWFFvYmlJdldRemRwYTlQOXA5ekxBOFVjZUlhTUVTMTVZd2Z5RGpEaGw1cGs5SThlRkplcGVMSTZRX1lOQ3lId2ppYVYweC0tRmJFcHgwbl8yOXk3empsUGhiQXFrSENsWHI1ZlZzOW1uYWlpdUlPanNjc3YtR3ZRTlUyeUg0T0NNV0ozWE5sbVMwUWo0SzZ4ekwxY3d2SGM2RXMzeXlCVlh3Tm9MeFJ3SHdNeUdMLVpZOU9qcHNmQjRBNVdGaFJNUktZLXdEM043amZNeDdYbjdlR25vZm5vOFlncEJ3UFNBVXNVQTNPSndKNTZYbF9LaGttNWtPRlQ5c1VVNTF0QUFzWU9oSDlndWlrM3R0SnBDT1JrVl94b3o4RHFidWZIUDM4ejU1NzhFRzZtbEJsTXZRWkUwUTF0VWxWalVuak9EZndnQVA0SFBscjJhQkJLMFVvLXlHQ2JFLUZhQXJLS05vdWNzcGJvS2RrelVVZnZrbmNHUzJ1RDBnU0NtaThvYkE5T20zMzlXNGpWcHhIRkNIYl96cXdIc0cyZUNTQVBLTXVWUEFsdUtxYUcwczF3R2d5TVFwcGZzZXdGT2R5TU5BRktvVjBvZk1GVlc1eGcxVWxENHRuMXJub3J0blpidHpmcVY0SnNDTmFTSDBGaGljTEI0V0wyM09YS3djd3EyNTNFdk1vTmJzcEtic2FGYUstZkg3a0x1TzdzaEduZkpyR3NDYklZSHp4UTZTaUxzMW9hdWdjUmNDTG8xUk1uc21iU21vSHFZLVBUVkNPeTJjaHRjbXpxZFZOZ191VW1YcmRJcnBwME5kS3NOTFhJOWdhZlFsb21kNnlrTUFIUXF3WVFMQ215YUZ2YjYtazFBYzA1TTBxd2hZQ3lXOHAwc09FSjZYUU9hTGdraUhMUENxaTdBTnEwQjd5S2FwNzNCVTZGdlpPYzlQNlM2eFVudU1jazlIaF9oeVhFZkZORWd2ZlBza2R2Z01lVlI1SDRuWS1rZDVpellmUWJhRnhCZGs3SEZuWWFKQzB3dzZfTjRKZzk3UEl3dXMwN1BqSWFfcVU4M0NUM0ROcHc3b0kzanp5XzA1QTR4VURtVl9aRU9adHlMZEltUHctZlZ6SHJRbzZxZGJFV2Q5eGhSdkYzVUhQRUNsRTVZNDhvSUY5V2hvQmlwRzVwM0JoNHpNNzZqd2FLa1AxSTNmZks3Z0YwWWg5RUVqT1JRaVg4SWZCU0xCQkppVEVfbzBydmRTYk1OWVA2eVlURmpQMktScVhuRFZTQTJPT0RyZzFENGJZMkpiNU83RjhrbjV0TjlWdg?oc=5",
+              "source": "Goal.com"
+            },
+            {
+              "title": "‘공식 발언’ 황희찬, 드디어 칭찬 받았다! 獨 현지 이어 샬케 04 감독까지 “팀이 자신감을 가지면 나오는 득...",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNTEU0ZzBBcEJaNU9OaFBBSlFhMWRCZFkyNERQUGZCUlJXRmxCejVFMk5vOXNyREVZREwtVURwdzVPYWFvbmVhT1ZJMWhNQkJSWVZuZ1lOR1c4LUl2UEHSAWNBVV95cUxQclc5a0RpRVpNbUMzSFd5ejQzVXByZXNzeFhFdVROOThFWDVzOHBfSG5zdzdZa0RVY3drUGI3cUh3d2lLODhsZ1hDa2phOHg0NnF1YTlpMU5tR3ZBekpWZEtzQ0E?oc=5",
+              "source": "스포츠경향"
+            }
+          ],
+          "description": "황희찬이 샬케에서 연속골을 터뜨리며 독일 언론과 샬케 감독으로부터 극찬을 받아 화제다. 오랜 기간 자리를 잡지 못하던 황희찬이 연속 득점으로 팀에 자신감을 불어넣으며 존재감을 각인시켰다는 평가다. 한편 그의 은사는 승격 팀 부임 반년 만에 경질 위기에 처했으나 본인은 '자리 걱정 없다'며 시즌 완수 의지를 밝혔다. 오늘 처음 등장한 키워드다.",
+          "headline": "황희찬, 샬케서 드디어 자리 잡다"
+        },
+        {
+          "rank": 3,
+          "word": "황희찬",
+          "count": 2,
+          "articles": [
             {
               "title": "‘황소’ 황희찬 2경기 연속골…샬케, 안방서 6경기 골 가뭄 끝내",
               "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fM2xYNTkxMnctTEZadTZfUUZtRzJWblprQjNfUTduMHMzVTRMMFRUR0ZESkk0cmQyM0p0Tmt2NnFzSEpWZ3BaenVrNGo2Tlh5NlFhQ0ZOU3pZV0gxRy1WSGpwNmRpMWV1bk5CZlZ1WlZnTHZj0gFmQVVfeXFMT04xOHZaa2x6T2FqY2hRb3UwbVJSaUtWcWttQjBOR2FDc0VJUkdlVGMySUFVS1JuOHdXVWtOZC1ZQzdQTEkxRmV4cUVJTWNyTTRrbUNtdGcyVW93RExlT3I1WTVIMkVB?oc=5",
               "source": "동아일보"
             },
             {
-              "title": "레인저스 김민수 2경기 연속골 폭발, 황희찬도 시즌 2호 골",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbnN1eDZHcnc3VGR1dG1rUHh0d2pHY1p1MnhwLXZZRzJDLVkwVWNOMTBpOW9iWHJLRmRmdzBIUjlTX3ppdXI1eTVaSFkwRXBRUlhla3J4WldnSlIwd2hXU1htNE40NVFsZEVmSGpTM0dQbzN1ckRUWHhqVXVnMXBqaXJzZmUzYUh1ZTdn?oc=5",
-              "source": "조선일보"
-            }
-          ],
-          "description": "황희찬이 2경기 연속골을 터뜨리며 시즌 2호 골을 기록했다. 한편 그의 전 지도자인 게리 오닐 감독이 입스위치 타운에서 한 시즌도 채우지 못하고 경질되는 소식도 함께 전해지며 황희찬 관련 화제가 집중됐다. 오늘 처음 트렌드에 등장한 키워드다.",
-          "headline": "황희찬 2경기 연속골 작렬"
-        },
-        {
-          "rank": 3,
-          "word": "월드컵",
-          "count": 2,
-          "articles": [
-            {
-              "title": "정승기, 0.01초 차 역전극…스켈레톤 월드컵 2연속 금메달",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UdVE3eldLNE10ZmVGVy1sNVE5SWxqT1kyOVRqY1RSa3hDdjRreDY4NDlZWlJ1ZUVaUnZKVnZVeTBGVmozdW9OMEkwakxCQ191Nm5GTQ?oc=5",
-              "source": "이투데이"
+              "title": "물오른 김민수·황희찬…팀 승리 주역 된 해외파들",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2dfMHgzQ0dCYkNFWWFKb1ZiQXRaM3ZyMjVPUE85UkFaRFRHS3VZZjBheXJzMTd6MWFWR3RkZExoaXFiOFhMUUdfQ0Y1UmtaeXZ1bWFnXzllVFJVSHZ3eDQxN011ZERxeVpCYVFPRFVfdE5sdmhjZXFyaWlyb1Y2QU9hVzVJT2RPSDBBTUpR?oc=5",
+              "source": "국제신문"
             },
             {
-              "title": "'스켈레톤 월드컵 연속 우승' 정승기 귀국…\"성장하는 걸 체감했다\"",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wTFRRTlRTWFhWVU1xRmFLZHRnUzF1MEVYM0xCYWpEZzZUUWtnU1p2QlBpdXR6d3QxUFhucE5FeGhXUGNQNERWWHdmZzZ5VmhsYU9mSEotYVlEQ2FJ?oc=5",
-              "source": "뉴스핌"
-            },
-            {
-              "title": "'월드컵 2연속 金' 스켈레톤 정승기 \"올림픽 트랙서 애국가 울려 뿌듯\"",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nRllQbm1hbHhtNVdKdUZtWUhfRTJid3ZVZW1YMUdSZmJsb2ZzWVJ0Tk50MzczU2hMTmlKM2ZKbVZXbE91OVVTSlY1SDN5TmN1NDNMeGM4ZU1Ja1FqRGc?oc=5",
-              "source": "뉴스1"
+              "title": "‘접기의 달인’으로 돌아온 황희찬의 부활 찬가",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YVXZrd1ZDWmx0WXBIbmprTi1RdHUzaWZKaE9nS0t6a3BqcU1NN0UwVXgwTmZ6eGh1YmRPRWQwcHhqTFZwZHVMNzczQmQyRS1SdDBXZG9sdHFlQ3Z4Q25BX0tGME9JZw?oc=5",
+              "source": "KBS 뉴스"
             }
           ],
-          "description": "스켈레톤 국가대표 정승기가 월드컵에서 0.01초 차 역전극을 연출하며 2연속 금메달을 획득했다. 귀국 후 인터뷰에서 정승기는 \"성장하는 걸 체감했다\"고 소감을 밝혔으며, 올림픽 트랙에서 애국가가 울린 것에 대한 뿌듯함도 전했다. 동계 올림픽을 앞두고 연속 우승으로 기대감이 높아지고 있다.",
-          "headline": "정승기, 스켈레톤 월드컵 2연속 금메달"
+          "description": "황희찬이 샬케 소속으로 2경기 연속골을 기록하며 팀의 안방 6경기 골 가뭄을 끝냈다. 부진 속에 '접기의 달인'이라는 오명을 받기도 했던 황희찬이 물 오른 활약으로 부활을 알리고 있다는 평가다. 김민수 등 다른 해외파들과 함께 팀 승리의 주역으로 떠오르며 한국 축구 팬들의 관심이 집중되고 있다.",
+          "headline": "황희찬, 샬케서 2경기 연속골"
         },
         {
           "rank": 4,
-          "word": "맨유",
+          "word": "결정",
           "count": 2,
           "articles": [
             {
-              "title": "‘EPL 최하위’ 맨유, 90년 만의 성탄절 굴욕⋯포체티노 “강등 없다”",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KU2FFX1VRdEt3RVctcTJGa3h3dlloaDVnci1hSm5wR1N5bjMwLUYtMDBITlZfOGlMMXRKVTNtYUczZmJKcTRsbWQzTFp4R0hRSDc3VQ?oc=5",
-              "source": "이투데이"
+              "title": "‘황희찬 벤치로 내렸다가 1-8 대참사!’ 결국 도마 위에 오른 감독의 선택…前 샬케 감독까지 일침 “제코를 최전방에 배치한 것은 잘못된 결정”",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DRE4yUGJFaTNHZVJhNlVmYnBfTWhRVGdZMndfdU5rUDBSQ1ZIaUpPenBaZE82TU1OR2hISmlYem5ZNnFvMzEyNWNvWXczMUNWNkxGVHo4cWJZQmhjRXNwd0o1OTliS1ZKdWt2NTVoclJxbTRq?oc=5",
+              "source": "인터풋볼"
             },
             {
-              "title": "‘테베스 고별전’에 뜬 박지성, 맨유 동료와 뜨거운 포옹···메시는 멀티골 ‘현역 레전드’ 위용",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JVzBma241SUJnc0tOdTBfTkZEWndHeGRDa0M4VnRrZFFwQzRMay01cG5hb3hhTGpuZDRQWWhQS2tfYjBfZThJb0Y0M2pBT1BWblNfcnloS1I4ZGFiMkHSAWNBVV95cUxORmZ1eHJyYklzME96UDVoNHJVc2g1RVJoNGNTcFQzUm12RWxVQ2JmZ2pmZWVQNWM0bmY0dVZ2WG9RTllmZjBwNThpR2l1M01oemdVdm9UbHZiS2JCbUZaT0djMXM?oc=5",
-              "source": "스포츠경향"
+              "title": "'사기 혐의' 고소 당한 황희찬…법적 공방 새 국면 [지금이뉴스]",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rSXVjYUJpUmVkYkNXNEtDNGtWOFdKRk82TVFRMG1HZUV1VEU4SFRKSFFUdjc4QXRZemxhY1U5T1Y0eGhubHpWcUxvZW1oNVhsV1JUNFlHUmRZM3BjLWc?oc=5",
+              "source": "YTN"
             },
             {
-              "title": "‘크리스마스 꼴찌’ HEY 맨유! 어디까지 내려갈 거예요? ‘1등 적중 단 1건’ 축구토토 승무패 76회차 결과 발표",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DS21CQnpudmc5ZExfTENQX0J1S1QycjhQV1d2eC0xTUFuTzhWdkxoWXBkRWVhTkljWmNWSTlCdVlmRmdmbktuYVBHYWpvQ3ZxOTM1QS1KQ2I?oc=5",
-              "source": "스포츠서울"
+              "title": "“현재 퍼포먼스 기준 뽑힐 자격 충분해” 모레노 감독의 결정에 의문 표한 팬들…황희찬 발탁에 “‘은퇴소동’ 논란 떠나 이젠 실력 자체가 안 되는데”",
+              "link": "https://news.google.com/rss/articles/CBMikw5BVV95cUxOOVdlNVZVUjJjcWhTNFJOTWt6enBYZUNEalpvN3h5dnZCOHdTVXR1S0hhU2o5Z0hZb3BUMEl2cVZyRWMzTmZpWjJfNkZodjhHZGhXS25MQTN2N0ZwN0FRZmFGU3BTYXg2WUJaRDcySEtDdXBWR0JqNzg5cmVsUkppeml5MFZmc2xjQVNnQXpsaHE2dWhJaFFUd2UwaTFfaEZwdkpud18tZ0YtSXBmU3QyMVc3X0VQY0p3TWhkWk15UXNqdUtFY3Rnbl9oZEIwNURTdDk1T0dmQWtoQjUzTTJZY2NNMHF0eXRUdFNla0I2dGxUUXYxbkhUV2JjTEZLS2ZuUHU1QWlpMzl5dk82eVNqellEZTF5WTJzUEJXVmljTjJ3YnlrTWgwLWdvcmFLZWZmRF9uR2R2TnE1S0wzSlNMbGwyWklvWTNWdHJjaUpCb2N3ekR5cjJGZ0xSQTFSdDAwVUxUeDZmUjlmTk53d3lsTjdwbnh6dVctcEF2UXVzOEZTbV93VVVFc2JVTGVJbTMzQ1NOSmFJWXE1X2liZ2pvNkxfMzFYZ2ZUS2pFMTFOZWw5dTluVnhyQ3ZlcXBZWFJtaUFKS3d1QmRDZllTamtBTkFTeHE1ckhncllUQmtNWFNkUG84X3pWMzc3Sjdxdk51X01EcWZuTHgySHI2R3NKMXBDS28xQmNVdTdlLVAtTFE5LW9kOGc0d3M4Sm5rZ0Z0akUyWlJLelZhQktvZFViOFd5cHJJeXNOMWVCbUM5N0tlYi1lWTBqdmVqck9Ld21vZnYtS2NNN3d5d0k0Q0J1TTlJdnNpTVBEOUFfM2lkc0JvLWQ2MjBidzdwcWVhNThyWlRFd0FteDVPaS1QRXVEVDZVSUdqRzFTMC0xN1FjTzhrUTlnRG9sVG9UcUZsSWFaVmRjSUNGdlZqRm1PV0tmMmVZZXF2VmdzV0x3YkxvRHA1Z0p0eFplWWdkSjc5MUpuQ09MWW4yRHd6OVpzZllOd0JqWWYyNy1xcjBXb3owQ1dxcWIzSDZ2MGp0MW5pR1VPUlpfa0tYZDBKRF83NTJWR3VxaWpiVEg5RS14QkVEeVMxV0cyQzVnQ2s5emFxbVljeVphQ01mU1A2R29FdjFISFNiMERJakVQaEdhNFBIdXVOQWpSNmFtTFJfSTVrNFhZZG4zUGJzU3VXZHMtajlDbHpTdVhMVi1Oam0tR1FtNkxmZDNZTUtfWUwybG5hYmpaOHpQaThYNzhHcGk1SFByVDVUdTQ3TXY3R0w1WTJRZWZ5N3BUUHlSb0NNLVB4eTFvR3I4NVJYZ0lUUFc4Wjc5WjBLazRYWEo3Yml0U1RyRWxuMTByQ3dJdVZxLTRvXzU4NHFxVmhmeHNZbGpLQllPeUVWM3dROWVGZHpVN1JfcnRNZFBEblY1SDFYUzRyZ0pkMVFUR0FxX1RIbXRoLWlETHFVWFdfSnpwekl6SVhmRlhWdDNWSk9JV04xVkxsc3JwN20zTFN1WEZnODBQSnExWHI5Y3ExTzladUV5VG50c1VyQmtGbkFkRlZGS3FQbzJnZC1BNlpuY0hWSnpnM0RwNnhjQVFkSWpzN2IyYld1MHo4ZlI3U2ZoVnJ6cDBKaDYxYkN1V19oYWF2clQybndvVUNMNFAwNHhLNVU2MVh4ZU1hcmc1dF95Vy1PZjczMzM3TnBJdTRNZ3d2Nmg0eHhnNWhtMy1ad0trVGJZTGxkRDNyUGExRzJ3QnhqdGx1UjY4bTdKcnM1b0IxTTFhX3ZUTGRaNU9pRXF5SFl0OXFMeVhrN0xBcFAycndaVUFDQ3BEZGdZR1FpTG9sWWplUlhLWXp6NHZBTmhYTWp5Rl9zU3RpOXo1Y0pPSEdRNUsyUHllSnRSWTFNM3p3eE9sS0JMVkd0SE9QRmgycWdLMmU1SFdzeWJCZ0lFSFdKSURFcHV1LXNfbThnM05Zamd1R3BxcS1nWE5wWHd4eXFaa0F0RzExUmJIUzIwVmwyd05oTmNleVhzcUswcWdPVndhdmRnUFhlc0RXTmZiM0hxbzNkaWZxc1lqamFQaU9NNzVqcTJXOUI1UldPeHVRNGNnRTVscVdocEUwNDd1Q3g1U1pHaUh3aWVOSHpoQlhHNHRKd1lyRFFhY08tVmt2cmgzRXRXUkxzU2VpY3A2dGFIcy1SM0lKajdXSXJUcWgxbEdISFdXQlNxVy0yaTZjX25HUDZEZXpreERXM0pFZVI4bWhPNEh0dGN3Q3BfakU1aWxPaXVPNmx4VzVOUTQ2MEhPY3R1cFh5RXRsUHRCUEotdjR2SlV6UXJsemZVMjIyRHlIZHJiVkpHWThRbkVJWjhRUi13NFBEeXIyVV9kZGZrSXJ6MWZKLU9ZMHA4NGx6ZGNHRzhvWjQ4QWt2U2JEaWhpa01mRm5nMA?oc=5",
+              "source": "Goal.com"
             }
           ],
-          "description": "맨체스터 유나이티드가 EPL 최하위로 크리스마스를 맞는 90년 만의 굴욕적인 상황에 처했다. 포체티노 감독은 \"강등은 없다\"며 진화에 나섰지만, 추락하는 성적에 팬들의 우려가 커지고 있다. 한편 박지성이 테베스 고별전에 맨유 동료들과 함께 등장해 눈길을 끌기도 했다. 오늘 처음 트렌드에 등장한 키워드다.",
-          "headline": "맨유, EPL 최하위로 성탄절 굴욕"
+          "description": "황희찬을 벤치에 내린 감독의 선택이 1-8 대참사로 이어지면서 전술 결정을 둘러싼 비판이 쏟아지고 있다. 전 샬케 감독까지 나서 제코의 최전방 배치를 '잘못된 결정'이라고 일침을 놓으며 논란이 커졌다. 한편 국가대표 발탁을 두고도 '은퇴 소동' 논란을 넘어 실력 자체가 기준이 돼야 한다는 팬들의 의문이 제기되는 등, 황희찬 관련 여러 결정이 동시에 화제를 모으고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "황희찬 벤치 결정, 감독 도마 위에"
         },
         {
           "rank": 5,
-          "word": "이강인",
+          "word": "박동",
           "count": 2,
           "articles": [
             {
-              "title": "‘이강인 69분’ 아틀레티코, 셀타 비고 2-0 제압…4경기 만에 승리",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QY0dSWkNSVDhiWkJoZUNXUVlHUVhBT0pRVEtpeUVKbmwxZ2tqUnJIUUp3RE4tY0VIdlVqcHdSbDFxQlkyUV93R1JEeVRRaWZlVTBYN1RtNG9JbjNQeWlNY19fTTFzUkd3aERncE5LaTJieDNJ0gFmQVVfeXFMUGxURU5WWDd1TEZOaHhIa0JySDVyNjdwOVZmb2FZLU1yM2N1N2djS0t2SGtqY1pJR3Vaa09Ob0xLZGFGd0tLQVphVWh1cUs3QjN0d0kyNlE1RzZ4N2VSU21MY1RTdVJn?oc=5",
-              "source": "동아일보"
+              "title": "심장 박동 신호는 동방결절에서 시작해 심실로 이어진다",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rQ0x2amVaTFdJRWNMQ2k0bEhDM2MwZHpzQ2ZiUExMeHhpbmhfZEU2RF9DMjNmMThJVnBoc2VIdTZESlNybmthSlE5QndHX05wRmV5QkpMWjFFX3hDZmtua2J3VmJjUQ?oc=5",
+              "source": "비건뉴스"
             },
             {
-              "title": "韓 축구 최고 재능 '에이스의 상징 7번'→환상적 데뷔골 환호 이강인…각종 비판 속에서도 3골-4도움, 아틀레티코 마드리드 전반기 마감",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNENJS2d6RlVUak5sMF9fTDZvMkJfdVVjd21FU2JzMUlFaC00UmpYTFFPOXFOUWx3NkJKN2ltZVk2MEZvakUxU0IxSVpUT3l3S3hQMllOUFp6YTJCZFpqeERIVkY2MzUxUTk5UGxHZUhxczNFQ1VLcDJ1aTV5SGJyMG9NeDVWZEY1OWdJ?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "'충격 최악 혹평' 이강인 평점 3.5점 '대굴욕', 선수단 중 꼴찌 \"공 너무 자주 뺏겨, 시간이 지날수록...\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NNmJ6WFh3d21ZQ25WTHM2S1ZhWGt0eDdPalhsQVAxNmc4Y25vV0dMY2hpM2F6ZFpZOHJlMFd2djY5dnB4NGtCa19YRUVQUGRwcFJSMGVBWE90MEkyYXEzdHhhcnpUZDc2TWfSAW9BVV95cUxPa0c0NlhjTUxWS2lFaXpEZFBJLW9HY29CNnpQdUs4NTNyMGdPM0tjLTNTbjM3NHVncUxxQ2lEbElyZWRNb0s5amhWVE5RNkdWZ0s4QTFRZ0tVWTlCZHdldDhYcHJyX05nczFMOHVrZXM?oc=5",
-              "source": "머니투데이"
+              "title": "참치캔 모자쓴 박동원고 아기참치 채이",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15bjJ5c3lkTl9CczNyY1IzaTFPbWdSZmZxa0RrbDhBTUl1NEhNRDctR2l1cy13dXRfc1JVcXhDZG9RSDNhWDlwRWw3T0xpbEtxVGh4RTVPS2EyQ2l4cVZGMVFDQ0NvMHVRZDBhZkdYUWY1R0VpM1o3eVVLTEpqQQ?oc=5",
+              "source": "스포츠조선"
             }
           ],
-          "description": "이강인이 아틀레티코 마드리드 이적 후 전반기를 3골 4도움으로 마감했다. 셀타 비고전에서는 69분 출전해 팀의 2-0 승리에 가담하며 4경기 만의 팀 승리를 이끌었다. 다만 일부 경기에서 평점 3.5점이라는 혹평을 받는 등 기복 있는 활약이 과제로 꼽히고 있으며, 적응 과정에 대한 평가가 엇갈리고 있다.",
-          "headline": "이강인, 아틀레티코 이적 후 3골 4도움"
+          "description": "오늘 '박동' 키워드는 심장 박동의 전기 신호 전달 원리를 다룬 기사와 박동원 관련 가벼운 소식이 함께 등장하며 주목받고 있다. 기사들이 서로 다른 맥락을 담고 있어 단일 사건으로 묶기 어려우나, 처음 등장한 키워드로서 관련 검색이 유입된 것으로 보인다. 오늘 처음 등장한 키워드다.",
+          "headline": "박동 관련 다양한 기사 화제"
         }
       ]
     }
