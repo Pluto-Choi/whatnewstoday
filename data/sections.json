@@ -1,34 +1,30 @@
 {
-  "핵심": {
+  "사용자": {
     "sections": [
       {
-        "heading": "3년여 만에 이뤄진 대미 갈륨 수출",
-        "body": "중국이 2023년 갈륨 수출 통제를 시작한 이후 처음으로 미국행 갈륨 수출을 재개한 것으로 전해졌다. 로이터는 소식통을 인용해 중국 당국이 1톤 미만 규모의 미국행 선적을 승인했으며, 이는 트럼프 대통령과 시진핑 주석의 회담 무렵 이뤄졌다고 보도했다. 중국 해관총서 자료를 인용한 보도에서는 지난 11월 대미 갈륨 수출량이 505kg으로 집계됐다."
+        "heading": "가족 외 제3자 계정 3개 제기",
+        "body": "국민의힘 장동혁 대표 측은 한동훈 의원 가족 계정 외에 같은 고정 IP를 쓴 제3자 계정이 3개 더 있었다고 주장했다. 이 3개 계정이 작성한 게시글은 총 979건이라는 것이 장 대표 측 설명이다."
       },
       {
-        "heading": "왜 갈륨이 핵심 소재로 불리나",
-        "body": "갈륨은 레이더, 미사일 유도 장치, 위성 통신 등 정밀 군사 장비와 반도체에 쓰이는 핵심 소재로 꼽힌다. 중국은 전 세계 원생 갈륨 생산의 약 99%를 차지하는 것으로 알려져 있어, 수출 통제가 공급망에 미치는 영향이 컸다."
+        "heading": "삭제 의혹과 한 의원 측 입장",
+        "body": "장 대표는 게시판 접속이 막혀 있던 동안 해당 계정의 글이 삭제되고 계정이 탈퇴 처리됐다고 주장했다. 한 의원 측은 이를 부인하는 입장으로 전해졌다."
       },
       {
-        "heading": "남은 불확실성",
-        "body": "추가 선적이 승인됐는지는 아직 분명하지 않다는 것이 로이터 보도의 설명이다. 미국 싱크탱크 CSIS는 무역 휴전 이후에도 미국 산업계가 중국산 갈륨을 확보하는 데 여전히 제약이 있다고 분석했다."
+        "heading": "실제 작성자는 수사 영역",
+        "body": "장 대표 측도 실제 작성 주체와 계정 운영 경위는 경찰 수사로 밝혀져야 한다는 입장이다. 장 대표는 한 의원의 징계 효력정지 가처분 심문기일에 직접 출석할 예정인 것으로 알려졌다."
       }
     ],
     "sources": [
       {
-        "title": "China approves first US gallium shipment since 2023, sources say",
-        "url": "https://www.thestandard.com.hk/finance/article/350765/China-approves-first-US-gallium-shipment-since-2023-sources-say"
+        "title": "장동혁 ‘당게 여론전담팀’ 의혹 제기, “한동훈 가족 외에 3명 더 있다. 한 IP서 8개 ID 작성”",
+        "url": "https://weekly.khan.co.kr/article/202612181629001"
       },
       {
-        "title": "First Chinese gallium shipment to US since 2023 signals trade resumption",
-        "url": "https://www.alcircle.com/news/first-chinese-gallium-shipment-to-us-since-2023-signals-trade-resumption-122437"
-      },
-      {
-        "title": "레이더 등 정밀군사장비 핵심 소재…美는 자급 못하고 中은 무기화",
-        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457459"
+        "title": "YTN 당원게시판 관련 보도",
+        "url": "https://www.ytn.co.kr/_ln/0101_202612181837302634"
       }
     ],
-    "headline": "갈륨 수출 재개·라이스 재계약 등 화제",
-    "generated_at": "2026-12-23 19:08 KST"
+    "headline": "한동훈 당게 의혹, 제3계정 수사 확대",
+    "generated_at": "2026-12-24 05:17 KST"
   }
 }
