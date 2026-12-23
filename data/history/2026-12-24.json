@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24 05:16",
+  "briefing": {
+    "text": "국회 본회의에서 고성과 욕설이 오가는 충돌이 빚어진 가운데, 조희대 대법원장 탄핵 촉구가 학계로 번지며 정치권의 긴장이 고조됐다.\n\n기업구조조정촉진법은 여당 주도로 본회의를 통과했으나 야당의 필리버스터 예고로 일몰 법안 처리는 난항을 겪고 있다. 중학생 방문단이 지켜보는 가운데 의원들 간 욕설이 오간 장면은 별도의 논란이 됐다.\n\n경제 분야에서는 정부가 내년 바이오·의료 R&D 예산을 8736억 원으로 15% 늘리기로 했으며, 외국인 편법·불법 부동산 거래 543건이 적발됐다. 13~14일 연속 순매도를 이어가던 외국인이 순매수로 돌아서며 코스피는 2% 반등해 5220선을 회복했다.\n\n연예·스포츠에서는 엑소 '첫눈'이 빌보드 캐럴 차트에서 머라이어 캐리를 제치며 K-캐럴 열풍을 이끌었고, 송혜교는 드라마 '크리스마스' 방영을 앞두고 화제성 2주 연속 1위를 기록했다. 바둑계에서는 세계 챔피언 출신 강동윤·오유진 9단이 결혼하며 한국 바둑 사상 최초의 '세계 챔피언 부부'가 탄생했다.",
+    "period": "아침",
+    "generated_at": "2026-12-24 05:16"
+  },
+  "categories": {
+    "오늘의 이슈": {
+      "summary": "국회 본회의서 여야 고성·욕설 충돌·한동훈 당원게시판 실사용자 수사 확대·트럼프, 반도체 수출통제법 무역전쟁 경고",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "국회",
+          "count": 3,
+          "articles": [
+            {
+              "title": "한준호, 국회 본회의 첫 인사... 국힘 \"거짓말\" 일제히 외쳤다",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONHFvMklETlc3OFhBUnhqYy1aUWlYb1pmamlRaUtveWxTSHY5Sm1yOEtFbG5nWXctSVRELUdLOENvN2NULUJwNU5Pa3pVajBoSEliRVUwS2FGNnNlQWU4V1cxcTMwU2JvUHItZm5ZVVhXVTdGYmo1QVVpZVlibVZJWHd1NWljQQ?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "중학생들 지켜보는데‥고성·욕설 오간 국회",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KSG9ESXFMRm5udkE1NXZRLUpnQnRQc2hhNld2dDFqY1lFUkpvcTZzZlAyVXFiY1NrOFc2X1VPaEhXS3ZMbkVkRExsQlN6NFB2WmpBRENDb0d3MVFuUWxnNGdSUUVoNF9wX0E4R21RWUFHUWRPOThKS0Q0ONIBe0FVX3lxTFBSQURuTE5uM1RId0VvbHZyenhnMnM3SUgxWUdQSlp0amhMeVZyQ0FVNUFrcmJKemRadkg1TGIwSzZUVGZGaE5VMndDdjRVWFRHUlFhTUsza3FtcDJKTWlKRHF2ZlJHZERycEJ0RmhxX2dQQmswZzRqOWtuQQ?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "기촉법 與 주도 국회 본회의 통과…野 필버 예고에 일몰법안 처리 난항",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BR2szbF9sYnpnVGp6b2lEMC12WUhNUXFwdVQyYkcwdmY5emYySHFOWExrZVdlQ0UwbVpvckt5OTZDbXRGU1lGck5OWUhIeVZwR1JyS0M4RGtBTGNxQ0w3YWYzX01paVBmZjl2V29IQV8?oc=5",
+              "source": "연합인포맥스"
+            }
+          ],
+          "description": "국회 본회의에서 한준호 의원의 첫 인사를 두고 국민의힘이 '거짓말'을 일제히 외치며 고성과 욕설이 오가는 충돌이 빚어졌다. 기업구조조정촉진법(기촉법)은 여당 주도로 본회의를 통과했으나, 야당의 필리버스터 예고로 일몰 법안 처리는 난항을 겪고 있다. 중학생 방문단이 지켜보는 가운데 벌어진 장면이 논란을 더했다. 어제 4위에서 오늘 1위로 급등했다.",
+          "headline": "국회 본회의, 고성·욕설 충돌"
+        },
+        {
+          "rank": 2,
+          "word": "탄핵",
+          "count": 2,
+          "articles": [
+            {
+              "title": "“부모와 의절 각오로 나왔다”... 전남대도 ‘탄핵 규탄’ 의결",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZWg3dEt6NXVkSXp6bEYtY1VIbldMZDBJbTNjUjVaaUpNNTVUc2s4RTYzTjZFV21uTWh5d2F5R1FFRURMRjN1Rm01QjlCU0lqUVZCRXZ4THlRRjQxOXY0YndaaERZVWJNSm85dHZMOXQtaU9QUktNenJOaGtESDRXZ0NYUEVwLV9BN2VqN2hiRHA?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "조희대 탄핵, 내란청산과 사법개혁의 출발점이다",
+              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1adjVMTHR3NkhFNTl0U3A2cV9NZzFyTXhheUhBSFVuaTdXRk10VFJjYzdicEl6NHhtQ0llWlVEeUhaZDdVdS04Y3dhWE4?oc=5",
+              "source": "민주노총"
+            },
+            {
+              "title": "교수·연구자 500여명 조희대 파면 촉구…학계로 확산한 탄핵 논쟁",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LLWNxeUhuTmV4NnRwYkxyUS1JUnlmLTcxdVY0cG11OUN5Z3lOREJlMG5IZzh4RXROaUUydkJEd1FFMUN3TnlJazJObGxMaGRJTHgtN0dVOXl2WGVrM3FKYW1iNWbSAWhBVV95cUxOY0hFWXRSZHhqakpVdDNqZU5jX05PejR1OFU0UDJ2bVhuWFNhNTVSM05xZ1hNcHZMeU55eHg3UENzWnZtQV9ERGVvbHl2TklvdFV3THRKTzBLczNCVE5xNDFGNlY3ZGFXVA?oc=5",
+              "source": "법치뉴스"
+            }
+          ],
+          "description": "교수·연구자 500여 명이 조희대 대법원장 파면을 촉구하고 나서며 탄핵 논쟁이 학계 전반으로 번지고 있다. 전남대에서도 학생들이 '부모와 의절을 각오했다'며 탄핵 규탄 의결에 참여해 대학가의 움직임도 이어지고 있다. 조희대 탄핵을 내란 청산과 사법개혁의 출발점으로 봐야 한다는 주장도 제기되며 논쟁의 무게가 커지고 있다.",
+          "headline": "조희대 탄핵 촉구, 학계로 확산"
+        },
+        {
+          "rank": 3,
+          "word": "목소리",
+          "count": 2,
+          "articles": [
+            {
+              "title": "‘대단한 사람들’의 정권에 민심이 떠난다 [조형근의 낮은 목소리]",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52MU40QTVRSjRBYVlDZU0yVUJVZHpIOUxqeUNrZEJZZ2tCMkRiWXZlSE5tb1NpWG1Oa2xCUlVGMzB2dnRlNXpLblJQUFFqNk13NEZzZ3dUZTZFa1hQSm9nNDNTMVliZw?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "배려라는 이름으로 서로를 지울 때 [조형근의 낮은 목소리]",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5reXdtRlVDS2trcnhmUXh2WE5Wal92cDZpaW1Kem9vdGpoWF9qVXQ4LVVUcVJocjhjQjhCNzY2YWJOTi1iWklmd1hIYkJnTkVRdklvVDl0ZFZaRC1fNlVqUWxrcVRIdw?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "당신들의 복지국가를 위하여 [조형근의 낮은 목소리]",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SZUI5M1JYbGVJVFRrZ2NoU0RYN001X25fQ2ZoR2djVkhROVBUVDF3WTlYOEJPZ1N1OXNMYnhkQVc0Y3o0RmRfcEwwLXUxaURsNXhtNjZDNzdCSWdGZzVYS09LNEN4QQ?oc=5",
+              "source": "한겨레"
+            }
+          ],
+          "description": "경향신문 조형근 칼럼 '낮은 목소리' 시리즈가 오늘 화제를 모으고 있다. 정권에서 민심이 떠나는 흐름을 짚은 글과 복지국가·배려를 주제로 한 글들이 함께 주목받으며 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "칼럼 '낮은 목소리' 연속 화제"
+        },
+        {
+          "rank": 4,
+          "word": "사용자",
+          "count": 2,
+          "articles": [
+            {
+              "title": "‘한동훈 당원게시판’ 가족外 3개 계정…경찰 실사용자 확인 나서",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zaWdHOVBLcEpudEZRUTFHa2tpM0ZqVkFtQmVFY0UxREYybWNNajBlOVdYazNuNXY4ancyc09pU1VLQlNoU0JJTWpsQWUxNHhkVzNOeTV3?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "한동훈 ‘당원게시판’ 수사 확대…가족 외 계정 3개 실사용자 누구?",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rMzE3RWNlWFB2QXZUaHZQbExKaTR3T0lac09XX0NDbURYSzFtczcxNV8yMUZIbklOQWtQQ2RjMm1HNy03Z2hQMHZkM2FMMUFfZUliaXhNSUNsZjlEMEZsa1k4dXVYc1NYVnRB0gFvQVVfeXFMTXJQSVZlbzhiMDlFa0Ftamk3M3pBal85NU1iVE9JMVdzbmdDc09FV3lIS3luUGdleG5na0g4aTV2SzAtVnhHeHIyRWcxOURCNkdvMjg3M2h3U0JVZERiQWpYR1hHY0VjejhPbTNEOGRV?oc=5",
+              "source": "더퍼블릭"
+            },
+            {
+              "title": "한동훈 ‘당게’ 의혹, 가족 넘어 제3자 계정까지…장동혁 직접 법정에",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90enFtbi12eEY0aW0weEwxelc5OThwYlk4WFZoRHNKd3AxMXdfNklzQm95dGNHNUpvbDQ4Y1pOUmxidlZFQVF4bkhta0ZBdWR3ZzdIeFVDVW52VXJLSEHSAWtBVV95cUxOMmhDcDZrcWppQzhDN2Q2N1lpclVSNlczRXdQdDV5ckF0V1Y0TFVpTWp6WmV0TzhZTHhFNG9LXy14d1ZlblNpcHVwS3VHRUkyUTJPdzc1Rm9fVjhiYVZRRG8wVFRzcHBScjRYcw?oc=5",
+              "source": "시사타파NEWS"
+            }
+          ],
+          "description": "경찰이 한동훈 전 국민의힘 대표의 '당원게시판' 관련 수사를 확대하고 있다. 가족 외에 3개의 추가 계정이 확인됐으며, 경찰은 실제 사용자가 누구인지 특정하는 작업에 나섰다. 장동혁 의원이 직접 법정에 나서는 등 의혹이 제3자 계정으로까지 번지며 사건이 새 국면을 맞고 있다. 오늘 처음 트렌드 키워드로 떠올랐다.",
+          "headline": "한동훈 당게 의혹, 제3계정 수사 확대"
+        },
+        {
+          "rank": 5,
+          "word": "트럼프",
+          "count": 2,
+          "articles": [
+            {
+              "title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RdjNCdlI3ajhUdjBETWFJUWpCMEx4cWlweGZFdWM4Y3JYUVFfQnJHUC1GVERfYndoeTVKRDhESXFzREFwbjJHTEtKRFh5ZV8yUVBrVk82ampzSnfSAWBBVV95cUxNMjZ3SXBHN2FZdHBENWo2d2JJR1BmYWVtVGRnU1JDZzdSZzdjTFFFLXA5eS05WFdIb3laT3BUcWFuRkpqYWxpVm1IMWlOeHE0eVhOUVJIRkRIU2gyRW5GUU8?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "美 민주당, 의회 장악 앞두고 트럼프 일가 정조준…\"G20 수익 공개하라\"",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNHZROW4xMGUwM0tKSVY5U2p6dHBETWpYYnJTWEhMdGptTkdHODloSFZQOVRzZENtMHlVUDJTTVNBaHlQaExFUnptZ2RHUFR4SXZPQ3FTTjlZMHJmU0FKLURIVVhOVXVyR21jdVlab2V0aDczWngzVXBMaHp1bFJiN21TTTAzX2FfYmtQYmVzNUlKVXVoVlhFQmV3MXkydw?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "UAE 실세, 트럼프 가상화폐 사업서 철수…美민주 조사 대비 관측",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZmpZLWU0QkxENXhjc3NDcVBoNFhlbVBhQWxCX1FWeUpfWFVCelJTRzFRbWhfTXpERl8tUlIyYXlSOTMyMV96TUR3N2JrSDFTbnpEOWFxU1ZDTmfSAWBBVV95cUxOTVc3Z0gxQnNtYmlDTUcyUkJXWkVVSVpCLURwZmsyM2JnaHNacWlEemNQYzJyQWtDMmwzUEtadUJEeGxLTEZOc2FWNndLX3VEZzNudk1SNzVBTm53cGF2OGQ?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "트럼프 대통령이 대중국 반도체 수출 통제법이 대규모 무역전쟁을 촉발할 것이라고 강하게 경고했다. 한편 미국 민주당은 의회 장악을 앞두고 트럼프 일가의 G20 수익 공개를 요구하며 압박 수위를 높이고 있다. UAE 실세가 트럼프 가상화폐 사업에서 철수한 것도 민주당 조사를 의식한 행보라는 분석이 나와 관련 논란이 복합적으로 맞물리고 있다.",
+          "headline": "트럼프, 반도체 수출 통제 강하게 반발"
+        }
+      ]
+    },
+    "경제": {
+      "summary": "코스피가 기관 매수에 2% 반등·외국인 불법 부동산 거래 543건 적발·현대카드 계좌 보안 취약점 노출",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "의료",
+          "count": 3,
+          "articles": [
+            {
+              "title": "보건의료연구원은 원주, 의약품안전관리원은 청주로",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LNWg1aFMxejVtb3lKYUFlOUVwbWh3d1FuYW9GQzZuOTV3QkdSRzMyWWxLWGZXaVdWdmF5OVN0VUFXMGN1VHNfUHptbkotTlRKZjE4SV93Z3N0TlZlZnpjVkIyRUl5bUotMWQ0?oc=5",
+              "source": "히트뉴스"
+            },
+            {
+              "title": "내년 바이오·의료 R&D에 8736억원… 전년比 15% 확대",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPekxFNU95cTU3Tks3a3Q4YlVTMXBzYW9VSEJMc2o0Z05MM1REVGwxOFZnUy1rclJwZ21IRXlveXluTEpzeS1zMTFpMzZOUUtNelhfa1hsd2VpZElRYXo5VGhDUzRZV0NhZ1pVVzl3LTAzZ2R2dzIzTkxnYkZYd3JrVXhYOGRLNlA0X1VrMdIBoAFBVV95cUxOU0VfdjdiMF8yT3VfeDliMEhPZlRNWDA0cUxWYzJ1WkdJT0Z1ZEFubzBrR0w1QjhhRjRnSzV6OFNkcUM1ZjExcWVCZ0hJLU9zZW4wb3JXUzBVTzA0ak5tM2FLQlMybURMa0lFa1g4eDU4WlNrWHY0Y1dtSElWVjFmclJmVTF6WTZSd18yeENyYm1zNmdkaFNGUThQd0ViQU9X?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "AI 맞춤형 의료 등 보건의료 대표기술 30개 선정·육성",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lZVlwTHZ2dENoUVNMRGpFZmhQV1Q4WTZsOEpnbXVTZlhUMWtlVGFzNTNKakE0VlRtSldDVDBMY0RESUlOZS1pX3pzYzFRSlVUWTVXU2dvZFNTNmc?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "정부가 내년 바이오·의료 R&D 예산으로 8736억 원을 편성해 전년 대비 15% 늘린다. AI 맞춤형 의료를 포함한 보건의료 대표기술 30개를 선정해 집중 육성할 계획도 밝혔다. 보건의료연구원은 원주, 의약품안전관리원은 청주로 이전하는 기관 재배치도 함께 추진된다. 의료 분야 국가 투자 확대와 기관 재편이 맞물리며 오늘 화제에 올랐다.",
+          "headline": "바이오·의료 R&D 예산 15% 확대"
+        },
+        {
+          "rank": 2,
+          "word": "외국인",
+          "count": 3,
+          "articles": [
+            {
+              "title": "자기돈 0원으로 18억 아파트 산 외국인… 국토부, 편법·불법 543건 적발",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblhjcVNESUlCYW9OZUxPVFdFallXS0poYkcyT2N2T20yTzdNclZzUTZheldwVEpWdm9rU1EyY1pWRGVvRUcycmpUVWdscnB6RHUwRklJMTE3OUtfRmREb0dYNmtzRFZGTXpGOWp5WkZSb2p0VGhHeHp0Mng4SVkyRFc1dWpncUFMMl9Zb2hUZVBaLTM3NlEzRtIBrAFBVV95cUxQUG1uSE9nSkJKaW9YYVRXSEV5cG1ZX1pVa3dBZS1BQ3BNbXZZOXlUb1cyVDQ0SngwOWRRVDhMVjRWTk5KT1pXem5vWmNyUlEzNVN6X3B4MlVFdFQyWTJXXzBVamFMczBiN3pzYUNOWC1MbVNwaXNBN0xHRjc1SDZ1MUFPSGdzRmdmQ3JuUzAzVmh4ME5QZnBKUjNYN3UzcXZFa2twN1J0dmpOV3A1?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "\"차라리 일본 간다\"…한국행 기다리던 외국인들 '돌변' 무슨 일이",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KcnVfdkdnek1YSGFCVlpvdGxOaXZ6NGtCNU1BVmNWQmhIUDBWb2RnelIyTWpRbWxnaU1xdjI2YldwYUdPaXgteVF1cFNoSmM2a2tYU05pNUdWZw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "“이런 웅장한 풍경은 처음” 외국인도 감탄한 연말 ‘인증샷 성지’",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45MEQ3N2VfT1FwTnRYa20xSU1kc3E0Q3pHVndUb0RPMDFGY3ZjOWN4T1dLUERoVVhNZ0RlSFpuRWNTUTluS3FNbnhiOEtUcHJVVmlmT1l3?oc=5",
+              "source": "중앙일보"
+            }
+          ],
+          "description": "국토부가 자기 돈 없이 18억 원짜리 아파트를 매입하는 등 외국인의 편법·불법 부동산 거래 543건을 적발했다. 한편 한국행을 기다리던 외국인들이 돌연 일본행으로 선회하는 움직임도 포착돼 관광 경쟁력 우려가 제기됐다. 반면 국내 연말 명소가 외국인 사이에서 '인증샷 성지'로 주목받는다는 소식도 전해지며 외국인 관련 다양한 이슈가 동시에 화제를 모았다.",
+          "headline": "외국인 편법·불법 부동산 거래 543건 적발"
+        },
+        {
+          "rank": 3,
+          "word": "코스피",
+          "count": 3,
+          "articles": [
+            {
+              "title": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81RnRob3d2dy1PQktiMzdZQkk3NkNmaGJZdElZMHh6YTVsYnFVOUtZdUpJeFB2VlY4Wk9tZ0FTVWtZRkE1M3pmaDlkTmIwdnBfMGtyR2RsMThWUQ?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbjVFRkZQYTFncnlKaHRBcXRfUmUwTjhaOW9sT19haDRrNWg5ekdJWE8yRmZmNmYza0I1bkt4TGhHRlVWdnlrLV9VOGdYLUsySnkyMkdaV3V6aFhsMG9OVjgtMTRRczZz0gFuQVVfeXFMUHZic3dKN0lzU3NsWk9QQnF0YzBzcFhSTUd2NlVKaWVnUEJfcWFrcnJoeHJpdENkWUpzc1ppY0pYR2ZfblNmMkFaQTdMcDlJdXVxLVJRR0NOdUl1OVgzU0pONUFGeHhhWjdMMHpPRUE?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "내년 삼전닉스 260조 주주환원 전망 … 코스피 수급 판이 바뀐다",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kQ1pHSllVZjdOdkdOMlp5eHJhT0d4SlM4ZzNmX1pxNkxYX0ZiRzdNWFpOQ2NrT1huYkl6ZDM4VTdSclc4aC1KbzVlUzRDNE8xZUE?oc=5",
+              "source": "매일경제"
+            }
+          ],
+          "description": "13~14일 연속 순매도를 이어가던 외국인이 'K주식 줍줍'으로 돌아서며 코스피가 2% 반등, 5220선을 회복했다. 기관도 1조 원 규모를 사들이며 수급 개선에 힘을 보탰다. 내년에는 삼성전자·SK하이닉스의 260조 원 규모 주주환원이 전망되며 코스피 수급 구조가 바뀔 것이란 기대감도 커지고 있다.",
+          "headline": "외국인 순매수 전환, 코스피 2% 반등"
+        },
+        {
+          "rank": 4,
+          "word": "계좌",
+          "count": 3,
+          "articles": [
+            {
+              "title": "고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fMVNvc0pacWlwUXAwQkdBTENsUGg4ZFhLOTJ6VERKbDdJRlVhYVpRbmVDTjVvRDBubHctVFMwYmVQX2x2ZF9tVzIwcUVtX3UxckdHU3Rrc1c3WThWeEJyeHJQXzUyZw?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "“로또 1등, 은행 안 가고 계좌로 받는다”…달라지는 복권",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SQzg4UWx1aUh3V04tMUJUOGdZcjJWVWVyQjFQdktycWtsbGZnek5aRURYZklyZ0ZyUGdad3NCMlFGUWZPdS1rVlFkWWJMS210V3hwMGlR?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "자고 일어나니 계좌에 40만원…머스크, 美 아동 920만명에 스페이스X 주식 선물",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRanU1eFNha3QzTl9RTE9NWnZ1WXZ1M3pTckE4d3dOVzBlcUVMMXZBSzh2MWtqQnlzSllsdlFEMHVvVFRmR21ONE1NVmYyMVpYWVFFU1RFVEw1NFJjZkt2NjFVa3N4cXBPZ0Jr?oc=5",
+              "source": "주간조선"
+            }
+          ],
+          "description": "현대카드가 'F12' 개발자 도구만으로 뚫려 암호화된 계좌번호까지 노출된 보안 사고가 알려지며 충격을 줬다. 한편 로또 1등 당첨금을 은행 방문 없이 계좌로 직접 수령하는 방식으로 복권 수령 제도가 바뀐다는 소식도 전해졌다. 일론 머스크가 미국 아동 920만 명의 계좌에 스페이스X 주식을 선물했다는 해외 소식도 더해져 '계좌' 키워드가 오늘 처음 화제에 올랐다.",
+          "headline": "현대카드 해킹, 암호화 계좌번호도 유출"
+        },
+        {
+          "rank": 5,
+          "word": "수출",
+          "count": 2,
+          "articles": [
+            {
+              "title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RdjNCdlI3ajhUdjBETWFJUWpCMEx4cWlweGZFdWM4Y3JYUVFfQnJHUC1GVERfYndoeTVKRDhESXFzREFwbjJHTEtKRFh5ZV8yUVBrVk82ampzSnfSAWBBVV95cUxNMjZ3SXBHN2FZdHBENWo2d2JJR1BmYWVtVGRnU1JDZzdSZzdjTFFFLXA5eS05WFdIb3laT3BUcWFuRkpqYWxpVm1IMWlOeHE0eVhOUVJIRkRIU2gyRW5GUU8?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "한인마트 넘어 현지 식탁으로⋯aT, K푸드 수출 판로 넓힌다 [공기업+]",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94WGNYNGVYcXhEX1pvV0JVNHV6MkpoT0tSeUtad2cwOGRqUkQtU3l6dmtKRkZiUzhmWDdFRXFvTnZBeDl5U29QbEZGVFZWbVFtaG9aZA?oc=5",
+              "source": "이투데이"
+            },
+            {
+              "title": "\"대한민국 수출 사망\"… 코트라 부산 이전에 근조화환 보내고 시위 나선 노조",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObHFqMWd0Q1dKTWlUWDhGWVcycHhqS1NrQWRDWVZFeVVOdGFHSG5pcmRGR3c3cE5MSHVXRWliQS1OZTBCMW5BTVFsLV9ESXRfSVA2bzJ2N01jMDFuZU9KNHVGdkMzZUpFQ0lCMVlBdlFRbFdRRDlod21taEpVY1hOLWpVeHBRRlZOX1lpSnpqaw?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "트럼프 전 대통령이 대중 반도체 수출 통제법이 대규모 무역전쟁을 촉발할 것이라고 경고하며 수출 규제 논쟁이 재점화됐다. 국내에서는 코트라의 부산 이전에 반발한 노조가 '대한민국 수출 사망'이라는 근조화환을 보내며 시위에 나서는 등 수출 지원 체계를 둘러싼 갈등도 불거졌다. aT는 K푸드 수출 판로를 한인마트 너머 현지 식탁까지 넓히는 전략을 추진 중이라고 밝혀, 수출 관련 다양한 이슈가 동시에 주목받고 있다.",
+          "headline": "트럼프, 대중 반도체 수출 통제에 무역전쟁 경고"
+        }
+      ]
+    },
+    "연예": {
+      "summary": "엑소 캐럴이 빌보드서 머라이어 캐리 제치며 화제 · 심형탁 아내 사야 쌍둥이 임신 발표",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "캐럴",
+          "count": 2,
+          "articles": [
+            {
+              "title": "K-캐럴 전성시대…엑소 ’첫눈’, 아리아나 그란데·머라이어 캐리 제쳐",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yU2FlcDhMTTFBanhmVUZ5emNkVG5xNXlHZnJOZUxnTWlzcmhWelMyOVlFcFNvZ1NjZmdNaHVTV1FuSzhTMFhoUkpFQzFfMmJVRTdicV9NZUpTQTlxX2ZJM0QwOW1MSDA?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "캐럴로 물든 美 빌보드…머라이어 캐리 등 1∼29위 휩쓸어",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4Z2d0T0htU25jWl96UFJWR2FicUpKQ1FfN3pjaEc0RnhsWm1oeEFBcVlrVnR3TTNnTTBVQUNWcWJLRnJEaTBkWVZHejNnUXpLWHNjLTYwdG9Oa2vSAWBBVV95cUxNbkxTMEM2SFNQOWdtWDMxZmRxMFNnSEJoNUIzVUc5WkJxam5xdTVkamxCRklTX3dMMXZTN3pVMXJaeGNOWXozdnVRWjJDRkNCOExqSG5OUkdfT195WVZLRE4?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "구두쇠 스크루지는 달라질 수 있을까…뮤지컬 `크리스마스 캐럴` 공연",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41Q2MzWlNHV1Z3WkFTUkVnVVR2emVaOXlnLXYxeFl2Z2YxeXpuc215QmJNQ0oxdzhwWmwwLTBXQUd3SDBHSDRtd2dkb1hYWTc4aUU5SFFKWUJCb3pjRURXTXl3?oc=5",
+              "source": "매일신문"
+            }
+          ],
+          "description": "엑소의 '첫눈'이 미국 빌보드 차트에서 머라이어 캐리와 아리아나 그란데를 제치며 K-캐럴 열풍을 이끌고 있다. 한편 빌보드 캐럴 차트는 머라이어 캐리 등 팝 클래식이 1~29위를 장악하는 등 연말 시즌 캐럴 경쟁이 한창이다. 국내에서는 뮤지컬 '크리스마스 캐럴' 공연도 화제를 모으며 연말 분위기를 더하고 있다. 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "엑소 캐럴, 빌보드서 머라이어 캐리 제쳐"
+        },
+        {
+          "rank": 2,
+          "word": "유재석",
+          "count": 2,
+          "articles": [
+            {
+              "title": "폴드8 '거침없이' 접는 유재석, 아이폰 듀오 '조심스레' 접는 유연석",
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hV3NkSGtOamtlaXFnbjBQYnE5V0lITUI5QmtZM0hkS3p0dFEtZVFBRGhxNDJ0Y1ZKUEJJNGR3R2d1SkZwdmYxOGwxTQ?oc=5",
+              "source": "아이뉴스24"
+            },
+            {
+              "title": "유재석이 무서운 이유…아침엔 시상식·오후엔 지예은 결혼식, 그 와중에 감사 전화까지 [엑's 이슈]",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZclhEWFMtcmFHcy1WUmlNRlJEQVRSNWxzbklxT1gydm1rMVZmei1FOExtQ0NXVnpnX0trSjRLX1ZZWWZfeTVjbDY2NTlrekFpWmhacw?oc=5",
+              "source": "엑스포츠뉴스"
+            },
+            {
+              "title": "유재석 “수지와 같은 체육관…오는 순간 다른 느낌”",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zN1I4dFc1eFpVMmlYdF9EMkNnZ3NOaC0xU0dXbTNsbXJXcUZUc3ZIWU5UY1drNXZzOU9nc284THBRTjUzOHkxYUVQLWZ5Nk9fWUZlMHpfVngxWEQ1YndBb09jRUxOMnJxd2tKeVFlVlZiN1BnaDYxZkxhSHJad9IBZkFVX3lxTE9hYTFLeU82ZUw5Y0luVDVRb2VzekJveGRaWkF2TXdYcjFnXzZFdUF5QUE3WkhrSm9HWmxsWG5hZVowaWdjMklWUzZYbl9PTThJVWJtRG5ZeVJJZ0xVa0xScnZhX0JEdw?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "유재석이 아침 시상식부터 지예은 결혼식 참석, 감사 전화까지 하루에 모두 소화하며 화제가 되고 있다. 삼성 폴드8 광고에서 거침없이 폰을 접는 모습이 유연석과 대비되어 눈길을 끌기도 했다. 수지와 같은 체육관을 쓴다는 사실을 직접 밝힌 인터뷰도 관심을 모았다.",
+          "headline": "유재석, 시상식·결혼식 감사 전화까지 하루에 소화"
+        },
+        {
+          "rank": 3,
+          "word": "송혜교",
+          "count": 2,
+          "articles": [
+            {
+              "title": "공유·장나라 다 제쳤다…송혜교, 크리스마스 파트3 앞두고 화제성 2주 연속 1위",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tQ092WVdEWXptYzYyS0toV0Qza0swalRPSzllU2NQREtBQWg4M3RYdm5HSENjZnFDRi1kN0lQNkJQcVNlcmxGbkRyRjlyRzc5NHJra3h0UjdyTnN3ZjlZOWRqeXZLOFU?oc=5",
+              "source": "제민일보"
+            },
+            {
+              "title": "송혜교, ♥박경림과 이런 사이였나…직접 찾아가 껴안더니 크리스마스 선물까지",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWloxaDByZGhVZ1JQWHF5ZGNsMGtEU2JPOWttWHROd1c4bnBKNlV6Y3hpTDNuYjVQUS1kanVldUdpRmwtU1BJN1RNM21jYUd2dzBRdWRtOW1jVVNEUjRrcGYxWGRtSlFQR0JTTHVQUGJ0UDloeTlHU2Eyd1d4dEREaEwxeHBPMXRVbmdHNXptblRGVEt5?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "송혜교, 쿨한 ‘인간관계’ 소신 발언…“에너지 안 맞는 사람 굳이 안 만나”",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDWU5DNzV3LWFYaG0wenFQQ1hNaHhlby1tR1BkeDdOcDJENGpOaDFCbkxtS0lkOUNWS2NxQVVPbldxQVVEejhZMUFhWWozRG5jWlHSAVNBVV95cUxPTkZtQXpJY3Jkam1CNHB6TnZwSDBCN0R6T1NkRVVRS0NxMXJub0VLbzRfTmhqdG5zVllNODFXbTRzcnYtUFFsaTJFWjRDT1BmbDNYdw?oc=5",
+              "source": "서울경제"
+            }
+          ],
+          "description": "송혜교가 드라마 '크리스마스' 파트3 방영을 앞두고 공유·장나라를 제치며 화제성 2주 연속 1위를 기록했다. 박경림과의 돈독한 우정을 직접 찾아가 껴안고 크리스마스 선물을 건네는 모습으로도 화제가 됐다. '에너지가 안 맞는 사람은 굳이 만나지 않는다'는 인간관계 소신 발언도 주목받고 있다.",
+          "headline": "송혜교, 화제성 2주 연속 1위"
+        },
+        {
+          "rank": 4,
+          "word": "심형탁",
+          "count": 1,
+          "articles": [
+            {
+              "title": "22개월 아들 하루 어쩌나… 심형탁 “딸 낳고파” (슈돌)",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qQjU1TW9WNW9IQnhkT2YycENoQzhWa1VUc19YaUNKS2ZaaDFSaE5KVlRLQ1JLV0dqUUZ5dGYwUWhucXI5QlRJS1RTZmRYeUVzdGYzOEs1bnU5NzAxVGRXekpnejdRTTFzVUo1TnZ3?oc=5",
+              "source": "스포츠동아"
+            },
+            {
+              "title": "빵도 먹고~ 시원하게 볼일도 보고~ 굿즈까지 쇼핑몰 제대로 즐기는 하루 | KBS 261223 방송",
+              "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQblRPa3RjN2prSGZaeXdnenFrYjl1VmRXbjZybVMwZVhLbU9lWXpsWDIyekhVbzNWbGNwdkpnQURuUGpfMU1sVEUyRl9tNjVZd21WYm1yLVljLXpNTFdoNms2Y2R0d2gwQVJsUkJ2azlOMGVDdXhMbi1OWjZNRFJhR2M2bS0tekl6UGV3WE1hcVkxX3RmS3ROaDA2N3NsMTI4Y3I3a0JkdUYtallocldwVGttMVA4OEFKOFZmVzdxNFVhdW5VUzBfNThrd0owdllpWC1feUEycEpCLTk1cGViQzcxa0s5TTRsbWNFN2NvMkF0S1A4aWdFVkZEU1NDVDhtNU5Wb3NudzBuUElfV0pSU21HbkFnSjk4SENXelRkV3ZHMTB1eDd3VDFWdGo4S3hNSWEzbVRORTY0Qi1HQVA0aw?oc=5",
+              "source": "대한민국 대표 공영미디어 KBS"
+            },
+            {
+              "title": "산타 중 제일 귀여워…'기욤 딸' 레아X'심형탁 아들' 하루, 빨강·초록 산타복 변신 (슈돌)",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbGIzdUJfSjJmX3RDM041M0xsaVgycWNoZ1cyNjllaUxaU1VjMG5xbmc4cktsTWlPQ2l1OXNvNW9tZUVkZkFMaThRRzdiMHJlS3BMaVlTTUVhRjFIZEdHa2F0dzRDb2J0YS03SWlINGFwUmJoS2dlbExtQnA3S0gxWUdwcUfSAZgBQVVfeXFMTXo3TVIwZ1ZxV2VVREw5SF9NczhuS2FMR3pKLVBvdXU0SU5jYlJTLTJTdWJXOEc5VU9Hbmo0NWdCcjBPUTh1MmRTR0MtNUN3cFZNdWpVWF9wZGJsdDk3WHdqcU1QdUFMeFdUVFNQLWw2eEtiVG9DLTFIY1FZNy1jY2ZKSVBmM1dUTTIyWERUdzRvV3JyWGNOZkI?oc=5",
+              "source": "Chosunbiz"
+            }
+          ],
+          "description": "배우 심형탁이 아내 사야의 쌍둥이 임신 소식을 공개하며 화제를 모으고 있다. 현재 임신 5개월이 넘은 것으로 알려졌으며, 이미 22개월 아들 하루가 있는 심형탁은 세 아이의 아버지가 된다. KBS '슈퍼맨이 돌아왔다'에서 딸을 원한다는 바람을 밝힌 직후 쌍둥이 임신 소식이 전해져 더욱 주목받고 있다. 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "심형탁, 아내 사야 쌍둥이 임신 발표"
+        },
+        {
+          "rank": 5,
+          "word": "사야",
+          "count": 1,
+          "articles": [
+            {
+              "title": "심형탁, ♥사야 쌍둥이 임신 발표 \"5명 가족 완성\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HUGlPUm5fc1VmaWdxSWw5b0ZKT2pNMEcySWdVM3RlbVpPdEFsMVh2RWE5aWUtS1lwWUtzbDVlVk1udXVLcG5aRG1MOE1pNGdPWVZYSktsUE12QmhXWXdac9IBeEFVX3lxTE1NX2RFUUlqTTJmY1FZLTItdkN6Ri0tLWc4amY4NVJIQXBUSUVxYW4walgxRm1rLV96OUlja29NTHRwMDJ5T3MyOTB6WUU3TkhJWFRyWmhub0Q1aXFlcUI5dFY5Q3U4c3pZNFJZZ2FEc1A3emc2Nk5pdQ?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "'심형탁♥' 사야, 쌍둥이 임신 직접 고백",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mMXlYcVk0Rm1kQjFYbFhSZHRQOTVzb19aR05mRGZrbUpSMk5vOXVmZU5UZVl6Zi1NcnZldXEzcjR0TlNZRDNaTkx3Uy1XV2JjTmVaT3VkcnEzdXczaFBGVXV5dzc5dHA1bzFGMUl3?oc=5",
+              "source": "국제뉴스"
+            },
+            {
+              "title": "48세 심형탁, 애 셋 아빠 된다…\"사야, 쌍둥이 임신 5개월 넘어\"",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45Z2NtREZnS29zWTluZ2N6Y2NtTjJHUE9DY2hlYlY5ajhpSENQZWVwWnpDcHNHTUEzLS1sNmJPSEtBR3Brbm9BUU1wQzExSTNtNVZ4UE80dlBFY1RTTVIzSWRocjdUVmlENklZV2NGb0x4SGvSAXhBVV95cUxPQjlHMzNrcXFKc2RQamN0SlZsMzI4eWhNNDV3QmJaWDRkWFJJQ2UxOUxqX2RCQUpqMzdWQ21GS1pjZnpmQ3hYTkZ6bHZXdTFaZ2hKbFRsbGsxRjFPNTlWaTRmd0tZalhaMndHWEYyTnNkUzVXTlFEWmg?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "description": "심형탁의 아내 사야가 쌍둥이 임신 사실을 직접 고백하며 화제가 됐다. 현재 임신 5개월이 넘은 상태로, 이로써 심형탁·사야 부부는 아들 하루에 이어 쌍둥이까지 5인 가족을 이루게 됐다. 48세의 나이에 세 아이 아빠가 되는 심형탁의 소식에 팬들의 축하가 이어지고 있다. 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "사야, 쌍둥이 임신 5개월 직접 고백"
+        }
+      ]
+    },
+    "스포츠": {
+      "summary": "바둑 세계 챔피언 강동윤·오유진 결혼 · FC서울 김기동 감독 재계약 · 박지성 인종차별 논란",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "소노",
+          "count": 3,
+          "articles": [
+            {
+              "title": "소노, 213cm의 정통 빅맨 나지어 브룩스 영입...‘수비와 높이 보강’",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XaWpWYV95N0pnWGxoY2dHY25OODlia1VaY3JuMXhzbXlsd2Fjd3dUNWVKUjZTTGNIQmVZeHZJSHp6Z3RKZHpmQXg3bC04OUV6SmVodFluODd0UkhTMXByVmxQQjd2S2VGTi1KeUQwdTNfaHFpNFZz?oc=5",
+              "source": "바스켓코리아"
+            },
+            {
+              "title": "‘5연승 질주’ 한국가스공사, 소노전 원정 5연패 끊을까",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oYWx1d0FFeklkbmdzWlZwZldnaFV2c3o1QTM0Nk5peVFJNHRyTF9IWkVZUzdBZzQ1c2JLMnY0anQwMm00d1NtT0l0Uk5ndUFmb3FHSg?oc=5",
+              "source": "이투데이"
+            },
+            {
+              "title": "\"라떼에 바삭한 달고나\"…소노, 겨울 음료에 무안 고구마 담았다",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5ZWlQNW1mMjJKZlRzX25Ib0t6NElEVlB3azdfYnZKWkNrWVozLXBTenpaRHhERnRoS0FYMXh5bUNMUVZLcTdfSkNnM3lFZFlia3ZFdTJIM3NHcGNpaEZtcQ?oc=5",
+              "source": "뉴스1"
+            }
+          ],
+          "description": "프로농구 소노가 213cm의 정통 빅맨 나지어 브룩스를 영입하며 수비력과 높이 보강에 나섰다. 소노는 현재 한국가스공사와의 경기를 앞두고 있으며, 5연승 행진 중인 가스공사가 소노를 상대로 원정 5연패 탈출을 노리는 구도가 형성돼 주목받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "소노, 213cm 빅맨 브룩스 영입"
+        },
+        {
+          "rank": 2,
+          "word": "탄생",
+          "count": 2,
+          "articles": [
+            {
+              "title": "강동윤·오유진 9단 백년가약…바둑 '세계 챔피언' 부부 탄생",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvdnhsTWsyQlBIcElRclVNdU5qb19MZmxEWVUxeE0zLXRWMTI0MF9fUXpJM1BaSXlVeHBCcXl3b19ndzJrekhKbEJTYS1QdExZSkMwTnMtT3E3eDDSAWBBVV95cUxNczJQLVRxd0tuODdKNEtiSDhvWTM2RV85TXotRUp6bmJNaUoyZWZmaEFuS282ekgwejhpRkZMT0hNa3lxX3hUc0RKYUFISzNDUUZkWkdrdzlmUjJPOXhZTTc?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "한국 바둑계 첫 `세계 챔피언 부부` 탄생…강동윤·오유진 4년 열애 끝 결혼",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03QlFCaUN6WTRLY1VHQWhBaVkybGk2RmE1Y2RGaEFWWEVEYk1Sbk5fN1JsOGJXN2UzaHVyQlJxdXdQLV9PakhqNmg2TndUNmpaZmRKSlFCcS14UTZwc2hOLXhR?oc=5",
+              "source": "매일신문"
+            },
+            {
+              "title": "‘바둑 세계 챔피언’ 부부 탄생... 강동윤·오유진 결혼",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QemZsMkRLdXdTYWYtSFhNRUxua3hrbmJvNTJlMWtOdFZyUzFROHozcWVMdU94WGVNSGNObG1Cd0pYU3FLMDViWEM0WTRWZjQzTlHSAVNBVV95cUxQM1VlV09xb3dOWWhlakdmaTRPeFItX21yMnp5aktZZUR4NjBGVzZaMmFCMTk4MlVjOVlrbUZPNjVLVGE4bk15bjNDbU83ai0xcXQ3VQ?oc=5",
+              "source": "서울경제"
+            }
+          ],
+          "description": "바둑 세계 챔피언 출신인 강동윤 9단과 오유진 9단이 4년간의 열애 끝에 결혼하며 한국 바둑계 최초의 '세계 챔피언 부부'가 탄생했다. 두 사람 모두 세계 대회 정상을 밟은 최정상급 기사로, 이례적인 커플의 결합에 바둑 팬들의 관심이 집중되고 있다. 어제 4위에서 오늘 2위로 올라섰다.",
+          "headline": "강동윤·오유진, 바둑 챔피언 부부 탄생"
+        },
+        {
+          "rank": 3,
+          "word": "김기동",
+          "count": 2,
+          "articles": [
+            {
+              "title": "'10년 만의 우승' FC서울, 김기동 감독과 재계약 \"단단한 뿌리 내릴 것\"",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JdVpwOHppbkxFb21IYlBkdmFSR3N2RmxXclVTRkRPalJYSGFWbDI0VDNnOTF5ZDJmc0liVVRBeFU2TVIyWm5nTjBOSVM0Sm5HU3JrOG5Idm9zaXUwb1hWLVlpTHJnTHdlY3dBUmtob2ZTMlNkTUxFdw?oc=5",
+              "source": "네이트"
+            },
+            {
+              "title": "'올해의 감독' 김기동이 모레노에 건넨 진심 \"어깨 무거우실 것…주위 신경 쓰지 말고 원하는 축구 했으면\" [상암 현장]",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxMk9jOV9fNzh4MGcxUTZMdXlmYmVaRzlqSk9adEZmRVpPdW5TOVJkOHJCS2lhNHNyMjlPdWdSX1FJWG94MzBkekt3eU00OHVLdWFibVVMUE9ZQ2F6R1JjTFY3c254dFI4LVNNZDdxWF9KSjRybkN0Mg?oc=5",
+              "source": "네이트"
+            },
+            {
+              "title": "'재계약 힌트' 김기동 감독, FC서울 팬들 향해 입 열었다 \"개인적인 욕심보다 팀이 잘되기를\" [오!쎈현장]",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLTFQQkhhOG9iMXZKM0pjeExMM01TY1NLc0VSX2J5NWlxazNKTWNMR2h4WnFIcC1ITzZvYndhamNXWVA3YU1LV19pQ09PWHNWM3d4MTZWVkZNemRnUEYtQk9NWnA4cEQ5a2FGeEo4V0FreWkzMHl3LVhWMmlmMmw1SWI5bw?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "10년 만의 K리그 우승을 이끈 FC서울 김기동 감독이 구단과 재계약을 체결했다. 김기동 감독은 'KFA 어워즈'에서 올해의 지도자상까지 수상하며 한국 축구 최고 지도자로 공인받았고, FC서울은 같은 시상식에서 손정범의 영플레이어상까지 휩쓸며 2024시즌의 성과를 다시 한번 확인했다. 오늘 처음 등장한 키워드다.",
+          "headline": "FC서울, 김기동 감독과 재계약"
+        },
+        {
+          "rank": 4,
+          "word": "비판",
+          "count": 2,
+          "articles": [
+            {
+              "title": "비판 딛고 우승한 김기동 감독의 조언… 모레노, 원하는 축구 하길",
+              "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQRTBIMEJnN3F1YTh3Z19HV1p4NWFQZTBfNkNJVkhDOU9adS1wR0FiR3BfYTQ0THQtUG4tMldTOTU1NjV1N2xOUDlMRE5OS1FWS0pxLVlPM3JqdVZ4TUV4LW1XNVU5dGxFeHZZN2hGS1dhLUx3ZmxmUWVNTmR4VHVkMHZxQThCUFptbF9rTDBtTnVqSG5xSjh6MlNqcDFEU3NBa19jVUxfMkpxdUNoc0hyVWV5clh2SFdoOExqdEdyS0lxSV9idFo5RVJXRFBiSUxoN1c4R3ZERHdfdmM2VGZaMkxWWGFEamdXOGItRlFsLVQyNFhMeHNTTXNPLXdMMmZzU0lmQnhmRnhsRUtIN2tTY3FHM0dVaWpiZXMyY3hnUGxOZnRDOGRfSG50Z1lDVE1LRHRsWllPYTYwTFBoX0t3OW5YQ2RjMTBKbDhmRFFyS2FBWmFoT0dzaHFPTXhPTVRhcHhCc21pSk9STG52aUNqZlhGNEhpR2VZVUNhNWdfNDRGMVQwTGlyMFZYTjJhX29lRjR1RFljTVhsQQ?oc=5",
+              "source": "MSN"
+            },
+            {
+              "title": "김기동 감독, 한국 축구 최고의 지도자로 우뚝 [KFA 어워즈]",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBldHFDY0h0QThmMW9ldE1JVmhQYkdjZ2RzZ1NaQ24zQ0dRaUs2LWprQ2VjdzNGX1pMdHVvM3JNSXFNN25MUHVDMllWNG50SVoyNmwyT1Z6S2VUWndMbGFpTGMzRWczUmUxWmc?oc=5",
+              "source": "스포츠Q"
+            },
+            {
+              "title": "상복 터진 FC서울 'KFA 어워즈'마저 휩쓸었다…김기동 '올해의 지도자'·손정범 '영플레이어' 기염",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aQUFPRkpqZkpTaFk3bFRWSkNDZ25VMVVWbGN5S1hCYll0eEpFejVlNVNzVTBuZktmMWJpVWROYmtpS1ptRnBvdjY2cjhQMlBmMVM5YXlKdHZucmRJZ09ock5sRkMzMzJiZUNBYzZQYnlqMjI5NkZPLU4xNTJlZw?oc=5",
+              "source": "스포츠조선"
+            }
+          ],
+          "description": "시즌 중 각종 비판을 받으면서도 FC서울을 10년 만의 우승으로 이끈 김기동 감독이 KFA 어워즈에서 올해의 지도자로 선정됐다. 김기동 감독은 시상식에서 새로 부임한 모레노 감독에게 \"원하는 축구를 하길 바란다\"며 조언을 건네기도 했다. 역경을 딛고 거둔 우승의 가치가 재조명되면서 오늘 화제를 모으고 있다.",
+          "headline": "비판 딛고 우승한 김기동, 올해의 지도자"
+        },
+        {
+          "rank": 5,
+          "word": "차이나",
+          "count": 2,
+          "articles": [
+            {
+              "title": "박지성 사인 중에 ‘틴타 치나’…“모욕적” 인종차별 논란 부른 영상",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OSTdZWnpRUm5ESk15Z1J1ZGdvb0t1S2phTGRoMHFwLVY5NVZBTElBdjJpdnV5WlJtQ3hCeVhqU09uRnFGUzRaSGRuZENndlhYRF9QQ1VB?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "박지성이 중국 사람? 테베스 자선 경기서 '틴타 치나' 배경음악 논란",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0QVJVUVUyd0cxNExMMHdtT092UHg5c1dQRFBuUDROR0xDV0xCeUF0UVRRM3gxNmFJX1lxVk9TbHZKMEd0NkdoRFM4SzZaNWhCUnVnUUQ0YTV1cUtvMGJYZA?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "박지성 향해 \"차이나~차이나~\" 황당 인종차별 논란…절친 테베스 은퇴식 찾아갔다가 봉변, \"한국인인데, 중국을 언급하네\" 비판",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xQU9YQXh1bGVMMzVTWU00X2ZPYmg5RFdmV05LcHVBR3IwcFZyTkFhcjQta0VIMmxxQm1nREE5UFRMODQ3ZDg2U0t5V3ktUk9NbG1pMmZZTzM5bXJWSENIUVhISHRyR0MwNGVwUUZ3a2k?oc=5",
+              "source": "SPOTV NEWS"
+            }
+          ],
+          "description": "박지성이 절친한 친구 테베스의 은퇴 자선 경기에 참석했다가 '틴타 치나(China ink)' 배경음악과 함께 '차이나~'를 외치는 황당한 인종차별 상황을 겪었다. 한국인인 박지성을 중국인으로 혼동한 연출로, 국내외 팬들 사이에서 \"모욕적\"이라는 강한 비판이 일고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "박지성, 테베스 은퇴식서 인종차별 봉변"
+        }
+      ]
+    }
+  }
+}
