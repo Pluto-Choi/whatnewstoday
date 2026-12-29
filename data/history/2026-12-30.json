@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30 02:31",
+  "briefing": {
+    "text": "헌법재판소가 국회 측에 탄핵소추 사유별 보완 자료를 요구하며 윤석열 대통령 탄핵 심판 절차가 본격 궤도에 올랐다.\n\n이재명 대통령은 세율 인상 없이 세 부담이 늘어나는 '스텔스 증세'를 바로잡겠다며 소득세 물가연동제 도입을 시사했다. 해외에서는 트럼프 대통령이 쿠바를 향해 추가 공습을 경고하고 쿠바가 강경 대응으로 맞서면서 양측 긴장이 고조되고 있다.\n\n네이버클라우드 해킹으로 공공기관 200여 곳이 피해를 입은 데 이어, 대한의사협회 홈페이지도 해킹돼 의사 면허번호를 포함한 회원 개인정보가 유출됐다. 반도체 업황은 호황을 이어가고 있지만 기업 체감경기는 2년 만에 최대폭으로 하락해 현장과의 온도 차가 뚜렷하다.\n\n스포츠계에서는 대한축구협회 전력강화위원장 현영민이 전격 사임해 차기 국가대표팀 운영에 불확실성이 생겼고, 배구연맹과 OK저축은행은 '구단 해체 협박' 발언을 둘러싸고 공식 분쟁으로 번지는 양상이다. 탁구 주천희는 종합탁구선수권 여자 단식에서 2연패를 달성해 16년 만의 기록을 세웠다.",
+    "period": "아침",
+    "generated_at": "2026-12-30 02:31"
+  },
+  "categories": {
+    "오늘의 이슈": {
+      "summary": "헌재가 조 대법원장 탄핵 사유 보완 요구·트럼프, 쿠바 추가 공습 경고에 쿠바 강경 대응·이 대통령, 직장인 스텔스 증세 개선 의지 표명",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "탄핵",
+          "count": 1,
+          "articles": [
+            {
+              "title": "헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkw5VFlrX2EyR2JBUTdQMkNDSkR6Vloxdm0zLVNQd3hjQzBYU1J5NXhoN3B0MHhOQjljMENMbnQ0dHBKMVoxeUMtOGFJYS15N2tZQXFvM19tRElfNU5YdTI5WkhnNTU1Z2x6ZkN2d0lzcGM1NWtnZDJWWm5nbjB1MXlaRXRTVkk?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "계명대·국립경국대 대법원장 탄핵소추 규탄 결의안 가결(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DYlJ6Ukx0SEtRYXBuRkE1UzBPYTBuWnFLd0o1UUN4VXA5MnBiOGJXdkZhc0FidmRCMUxCRm02c2xpWkxLUXVRYUdxdlJGYmZyY0NzM19PUmNES0HSAWBBVV95cUxQRUlYOFU4S0lLSkppYTg3dDExcEpfMGdZOFJfcjN4Y1kzR2ZJQU9aY2FwWE15eUZDWlMwZFdBcVhRUTNrV014QnZ2ckEwN29IdDJDS2xIZWxxeUU0bkppNzk?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "임기 만료 앞두고 제주대 총학생회장 탄핵…찬성 76.2%",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuSks5RF9xWGJFc25XNUlpc28tZjIteDNMeFB1VDdQSmQ5a0ZJV2UzY3JUNjFlVmwwZ1pZcEI3YXZDX1hBZGU4cEVyeVNpSVVTc25XaG9MNi1yemY3Y1RsRjA4WFRDcEV1c3Y0?oc=5",
+              "source": "제주의소리"
+            }
+          ],
+          "description": "헌법재판소가 국회 측에 6개 조 탄핵소추 사유별로 보완 자료를 요구하며 탄핵 심판 절차가 본격화되고 있다. 대학가에서도 탄핵 관련 움직임이 이어져, 계명대·국립경국대가 대법원장 탄핵소추 규탄 결의안을 가결했고, 제주대에서는 총학생회장이 찬성 76.2%로 탄핵되는 일도 있었다. 헌재 심판 일정과 정치권 동향이 맞물리며 탄핵 이슈는 최근 2주간 꾸준히 상위권을 유지하고 있다.",
+          "headline": "헌재, 탄핵소추 사유별 보완 요구"
+        },
+        {
+          "rank": 2,
+          "word": "쿠바",
+          "count": 2,
+          "articles": [
+            {
+              "title": "트럼프 \"공습 끝 아니다\" 경고에…쿠바 \"강경 대응\" 맞불",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBRS1JNE8tN0N3aGVHYkZnTHhFWExVNkxhSDZwUHliWWNWMk9jQ2JzbDBkdFBZVGU1ZUNXUmZJMDlfOWJiZkQ3VHd1T2M1Q28zOE1kVA?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "마두로 잡고 하메네이 제거했던 트럼프…쿠바선 ‘핀셋 공습’ 왜",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtZGJaTWkwS1R1U2I3SVJScURscmJGa1pTM1hjOW40Nk5oNXJCb1FtRkxxVThlRHF6QVZWemF1Z3lpVE5NVjNlQlpXMXI5OUd2Vk5LTWtR?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "'드론 위협'은 구실일뿐…본질은 패권주의적 서반구 전략",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BbkJWQ2NTdlRoNWNtUDVpXzZmVVdzZDRGVlVzWlgxcWc0eUhSVTNCekE4STRGSElWV3F3anhqMkpHNFRYQVdXdm1rVndKalNBdWtTNHIydE01Um_SAWBBVV95cUxPOWNyNFJhTFMwTzdqQTQzdHEteEhyQUVPRmhtVWMtdmNMTUhtRV9pMDl2bXNoaHZCVWVLZzRtMERhQlpQSS1KZXFGcVFSVWptalVtekFTYVYzYkFpQk94TU0?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "트럼프 대통령이 쿠바를 향해 '공습이 끝나지 않았다'고 경고한 가운데, 쿠바가 강경 대응으로 맞불을 놓으며 양측 갈등이 고조되고 있다. 마두로 베네수엘라 대통령 제재, 하메네이 이란 최고지도자 제거 등 강경 외교를 펼쳐온 트럼프가 쿠바에 대해 '핀셋 공습'을 택한 배경에도 관심이 쏠린다. 분석가들은 이번 압박의 본질을 패권주의적 서반구 전략으로 보고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "트럼프 쿠바 공습 경고, 쿠바 강경 대응"
+        },
+        {
+          "rank": 3,
+          "word": "증세",
+          "count": 1,
+          "articles": [
+            {
+              "title": "靑, 직장인 ‘스텔스 증세’ 손본다…“소득세 물가연동제 구현”",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcHVkSlZDRVVUVmVYNzVYU05SdFZ6NWhfQUFObkw5NVpBTUM0TVQwa3VWcEFoMTJod2lmQVFqNVFMNHQ0LXR5cEowZEZPX3RadmpyakxR?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "李대통령 \"재정여력 생겼는데 직장인 '스텔스증세' 방치 못해\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xNkxnN19oZG9rWmRRblZoS2VyZnh5cUZ3N05ISjlxd2ctMUliUnJUSl9KTlY5ZWRfeWtoVUw1ZWo5RkhiQ3RsMTlrSGctLUFwUUgtajEtZHJYZVnSAWBBVV95cUxNdjd4SjRyUDRqblp1N1RVaWN3cndJRjNoczcyeG9LVEN5NGlRVlNtQUVURS1CaUZpTE1pQ0VtMVZHMlc3Z0Y5d21lLXBlb3h0ZDFocGlaaDRVSzA2TVhKS2k?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "‘스텔스 증세’ 막아라···연봉 5천만원 직장인 세금 19만원 줄어든다",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OU5reWZqR2pldWVEU1RPLVdyY3F4ZEdsZl9TU2luMnctZ0dUNk9UWlFTMzA4QkJ3MDZaWm1feVl3ZU1jcGNaWXNUQ0N5XzBjREdkcENiVFdLQdIBX0FVX3lxTE43TDVzcmFMM3haTG9zMXhuTzlHX3U1dm53ZnNubkFrLVVsUi0zR0tCQl82YU5qZHM3RGFUQ1hIUGtWa05zOEk0N2xjWTUzRGdFR0Y0Q2FLMC1LSVRZek5v?oc=5",
+              "source": "경향신문"
+            }
+          ],
+          "description": "이 대통령이 직장인 '스텔스 증세'를 방치하지 않겠다며 소득세 물가연동제 도입을 시사해 주목받고 있다. 스텔스 증세란 세율 인상 없이 물가·임금 상승으로 과세 구간이 올라가 세 부담이 자동으로 늘어나는 현상을 가리킨다. 소득세 물가연동제가 실현되면 연봉 5천만 원 직장인 기준 연간 세금이 약 19만 원 줄어드는 효과가 예상된다고 보도됐다. 오늘 처음 등장한 키워드다.",
+          "headline": "이 대통령, 직장인 스텔스 증세 손본다"
+        },
+        {
+          "rank": 4,
+          "word": "방글라데시",
+          "count": 1,
+          "articles": [
+            {
+              "title": "‘사형 선고’ 방글라 전 총리 귀국 무산…국경서 발길 돌려",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aT1lwbWZobXZpMWlhZ2MxZHpramlfSGpweGhIRjV5dFpaWGZEQkpQSm9kcGVyQ3lBOXNLV1JwTXF4UDVwTUJzMzlWbTQwbHB1Z3NIQ1BtSkVGNnN2MC1rWGY5d3pFdXh4dVRNUEpKMzgyV1ZC?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "방글라데시, 中 J-10CE 20대 도입 계약",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vcXFGaktFTThLcWtjelVWdHFHTGE4dkdpTW9yZ00wSVZNdFlkN2EwZVhQdzdaMVVTekVQb3hkSHhxeTdoTXlHV21abnZYZWtLRjh0aFIxaEVES3Z0Yy02RlpzOXd3UXZta2pHWFVKWTU?oc=5",
+              "source": "데일리방산"
+            },
+            {
+              "title": "하시나 귀국 문제와 인도의 선택…방글라데시 관계를 가르는 정치적 정당성",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZSjJPLXh4bzlWZ040OEUzcHpDWUVuOTZ5TzJ4UkF4c1RwR21TLXJwSFZ2X1k5YnJGdzB3VG5rcXZoWVNDM0k1cXlnNm50OUZNcWl2S0gyODRjRVU?oc=5",
+              "source": "데일리연합"
+            }
+          ],
+          "description": "사형 선고를 받은 셰이크 하시나 방글라데시 전 총리가 귀국을 시도했으나 국경에서 발길을 돌리며 귀국이 무산됐다. 하시나의 귀국 문제는 인도와 방글라데시 관계를 가르는 정치적 쟁점으로도 부상해 있다. 한편 방글라데시가 중국산 J-10CE 전투기 20대 도입 계약을 체결한 사실도 전해지며 역내 안보 지형 변화에도 관심이 모인다. 오늘 처음 등장한 키워드다.",
+          "headline": "사형 선고 하시나 전 총리, 귀국 무산"
+        },
+        {
+          "rank": 5,
+          "word": "푸틴",
+          "count": 1,
+          "articles": [
+            {
+              "title": "러 크렘린궁 \"쿠바 공습 사전 통보 못 받아‥푸틴-트럼프 통화 계획 없어\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFaEpvcU1rSVQzSzkzUDR2OXNMc0dkMXY0bFl6Rl9KcmRWZV9Ec2FDRnNqdC04U0QxRTQ3NlhzQVpJRGpxLUE1VHprQVE5bkY3MlEtU3pvRjdacVB6VG5IRTNYQ25OOURaejdaT0J0eUZYUjBlY2fSAXZBVV95cUxOUFNBYTg2S05PSFA4V01mUlVCd0tQdDlZZ1Zvc3VxSjNCSF81V1FGR0NFU1JYcVVsSjR6QjYwS0xaMlRiS3lBck9aYmZIc3JwRU9Oai1pRmt3ZFF5V3U1czdWOHE2ZGRyTnZpWHprYndjRjVBbWRR?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "푸틴, 러 미사일 핀란드 침범 인정…\"기술적 결함 탓\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNURkMTlkRU80NHJPTUhwNW1EMDRjQkZwXzZTX1hqVXVVb0dZNmR1QklZZWdrVGVMeHRXLXJnZnZQTFdiSTViTGNtVWZQeldYa2ZoVkM2MjdyZHPSAWBBVV95cUxPZTFoX2xuc2tEd2JaYTl4WUFLdkphVjhiTjJ6N0UxN2w0OExwVTVpdUFaWjdOeDBmbVBYSTVWMFc2dEdwSDltaXpETE1PVEIyaVZtVVdUcjhJM0EzX1FmRFk?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "슬로바키아 총리, 푸틴과 이례적 만남…EU 제재 비판",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82aUFUbWF6N2RYQ2pxTGtmNmtZWVdRb3lpa0NPN0ZwZzBzLU8zanRnYUZBd21IMTRPXzFOQURhbW43eFpnWGJIVkY4NkNPRU81T3Z1RjJyTzhZcmPSAWBBVV95cUxPelBmZENCck0xUUNWU2FSam9QR21HSHNOeTh2aGZyVDc1UHNGTFVUTV9ibTU2Y0R1QndhdGQ0MEtpZl9qZ2tZVWFFX0kzZmhHNk91T0U5LUROX1JocWs2SEg?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "블라디미르 푸틴 러시아 대통령이 자국 미사일의 핀란드 영공 침범 사실을 인정하고 '기술적 결함' 탓이라고 해명했다. 한편 러시아 크렘린궁은 미국의 쿠바 공습에 대해 사전 통보를 받지 못했다고 밝히며 푸틴과 트럼프의 통화 계획도 없다고 선을 그었다. 슬로바키아 총리가 푸틴과 이례적으로 만나 EU 제재를 비판하는 등 유럽 내 균열 조짐도 포착됐다. 오늘 처음 등장한 키워드다.",
+          "headline": "푸틴, 러 미사일 핀란드 침범 인정"
+        }
+      ]
+    },
+    "경제": {
+      "summary": "네이버클라우드 해킹으로 공공기관 200곳 피해 · 반도체 소부장 미국 진출 비용·수요 이중고 · 서울 마곡역에 AI 제설로봇 첫 투입",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "해킹",
+          "count": 5,
+          "articles": [
+            {
+              "title": "네이버클라우드 해킹, 공공기관 200곳 영향권",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56U3dXWUVWRmRKUFctdE94anhTRWpnSVpMZnUzX3RXRmNNTTJoVWx4V2dZUUpIeDRydWlBenVnaXNzMlNRUjB1RGpzWXBXRHliSGZQMl9rN3g2Q3NoNkdBTFBMYzhqVXdoUHI3T2IzdUlYY2VIclHSAWZBVV95cUxOTjBQMzRiRmdZRi1CQThweW5NMkhsczBDVEFZTjY1YW95TEtpOGViOU03QUM4TUJpMTRxbk84cGFpQ2s4VDAyQU1aYXdlaFJXcGFhZzRybjRFWS1EaVZGd2dYTFJhUlE?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "의협, 홈페이지 해킹에 협회원 개인정보 유출",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HME13VGUtUUFIQk5jYXRvTy1oemJKeXhOb3hMSUthM0k4elFLeHdYRXlRV0xsdVFRc3oyWi1NTXVSTmR4Q3ZSZUlMV1RONXZQeDl5ak45aUlnUmtoRjZKVnhUVWpNY0Y5ZXdZ?oc=5",
+              "source": "보안뉴스"
+            },
+            {
+              "title": "의사 면허번호까지 털렸다…의협·메디스태프 잇단 해킹",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNXQ2QldOLUZxbklwblVYVHp1dkR1T0RHZEpfVy0yWUZkYlZPS2pPRjBZanJ4TlNKM192eWx3TW9Pa0R6NnlVdWczeFFZX0pNUXJ4VWRocjFlNE43THVaSEo3Y2tDY1FUWU1fQnRCNEdlRTBqajhrSjVJc1k4UEcwQw?oc=5",
+              "source": "이데일리"
+            }
+          ],
+          "description": "네이버클라우드가 해킹 공격을 받아 공공기관 200여 곳이 영향권에 든 것으로 확인됐다. 같은 날 대한의사협회 홈페이지도 해킹 피해를 입어 회원 개인정보가 유출됐으며, 의사 면허번호까지 털린 것으로 드러났다. 의료 플랫폼 메디스태프도 잇달아 피해를 입으면서 의료계 개인정보 보안 우려가 커지고 있다. 공공·의료 분야를 겨냥한 해킹이 동시다발적으로 발생해 보안 대책 마련이 시급하다는 지적이 나온다.",
+          "headline": "네이버클라우드 해킹, 공공기관 200곳 피해"
+        },
+        {
+          "rank": 2,
+          "word": "반도체",
+          "count": 5,
+          "articles": [
+            {
+              "title": "반도체 소부장 '아메리카 드림' 흔들…비용 부담에 수요 지연 '이중고'",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05d0F0ekMxRmFRdzR6TmpLdmFHM0t4ZDRaWVFBWndHb3NDQ0hhTkZHUFMyckNFcUVFaGRPTW5RdGRFMVgtanNlam1ieTliQQ?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "반도체 호황에도 기업 체감경기 2년 만에 최대폭 하락",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pTkIzei1zZ1RGSFdXOXRHemtUcWo1b0tjR3VfVDlrSjFVZTN5OVhzbkJvZVFJeDlVS1lJWG9IRy0wVGxTR0x3M2tVMVlVOTQ4VFcwZQ?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"반도체 포기하겠다\" 백기 선언…靑 강제 빅딜이 낳은 기업들",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sTUVwa2gzZW5hTTJ5ZGZGVmNCNnJBX09GRTdwcE5vQTUwMHlnZkpKSzlHWWFpZjBtX3pTSWE5ZjhNTlJHSzFhZDZUWUJkcjJna2JibjVLaGw2QQ?oc=5",
+              "source": "한국경제"
+            }
+          ],
+          "description": "반도체 업황이 호황을 이어가는 가운데도 기업 체감경기가 2년 만에 최대폭으로 하락해 현장 온도 차가 뚜렷하다. 미국 내 반도체 소부장 투자에 나선 국내 기업들은 비용 부담과 수요 지연이라는 이중고를 겪으며 '아메리카 드림'이 흔들리고 있다는 평가도 나온다. 과거 정부 주도의 강제 빅딜로 반도체를 포기했던 기업들의 사례도 재조명되며 산업 정책 논쟁이 이어지고 있다. 반도체 키워드는 어제 4위에서 오늘 2위로 올랐다.",
+          "headline": "반도체 호황에도 기업 체감경기 2년 만에 최대 하락"
+        },
+        {
+          "rank": 3,
+          "word": "로봇",
+          "count": 4,
+          "articles": [
+            {
+              "title": "서울 마곡역에 처음 등장한 ‘제설로봇’···스스로 눈 쓸고 제설제 뿌렸다[서울25]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTdkptb2NWU0x3U21iYnh2SWZyMnVyZUJ4Nmwza3JROEhCWXBfbk9HQXd6V2ktWUhVLWNzLXEwS1BuRmlsTXg4UVNPVjg5bzBsVHdPNUhqYl9sZ9IBX0FVX3lxTE83SmhpZkJHOUc5NmpOUk1idUtpcGlHamdLMTB5cmVvbjNqX0ZoQlVOVS01Yk12bGVsY2VjbTFXQUhjLWVDR0ZqVzNQS0dCZEpOWlhJMEVpdDhaX0xsSUEw?oc=5",
+              "source": "경향신문"
+            },
+            {
+              "title": "강서구, 전국 최초 '인공지능 제설 로봇' 시범 투입",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1naFhtdWF0cG5NRFA1TW00ZE1QQ0tUbFZ6ZXNVTEFDZXluZDhJbDVEci1CaHlDWGpmZTNwdWNZVHUtTFlqT3c4ZjRmU05LQQ?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "서울 강서구, 마곡역 인근 '인공지능 제설 로봇' 시범 투입",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1SndHbDhqWV9TbWlIQmp0bWpyUU5NODNSZVJsVW9VRmFBbFhoZEg0VmJVMjRsc3ZzVEdHb0JkUll2TDJ4U01HT19zVnZtY2tRdTA5ZDFGamNJWEM5ZkFuadIBeEFVX3lxTE1FMjQyV080N1dPUUZYUkthUXlBMU5LemRDTUx5cnRTYXFvWXBNR1k1YVV4eXFaNnZkQmsyR1l2dkdBdkFqNkZIZEJEU2pCV2Q5cllTRnNvaXh5R0I5dzhZbTJZd05VeXUzWnk4UWFfRFpEempQYklOSg?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "서울 강서구가 전국 최초로 인공지능 제설 로봇을 마곡역 인근에 시범 투입했다. 이 로봇은 스스로 눈을 쓸고 제설제를 뿌리는 자율 작업이 가능해 주목을 받고 있다. 사람이 직접 제설 작업을 해야 했던 기존 방식을 대체할 수 있을지 현장 검증이 본격 시작됐다는 점에서 의미가 크다.",
+          "headline": "서울 마곡역에 AI 제설 로봇 첫 투입"
+        },
+        {
+          "rank": 4,
+          "word": "쿠바",
+          "count": 3,
+          "articles": [
+            {
+              "title": "트럼프 \"공습 끝 아니다\" 경고에…쿠바 \"강경 대응\" 맞불",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBRS1JNE8tN0N3aGVHYkZnTHhFWExVNkxhSDZwUHliWWNWMk9jQ2JzbDBkdFBZVGU1ZUNXUmZJMDlfOWJiZkQ3VHd1T2M1Q28zOE1kVA?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "마두로 잡고 하메네이 제거했던 트럼프…쿠바선 ‘핀셋 공습’ 왜",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtZGJaTWkwS1R1U2I3SVJScURscmJGa1pTM1hjOW40Nk5oNXJCb1FtRkxxVThlRHF6QVZWemF1Z3lpVE5NVjNlQlpXMXI5OUd2Vk5LTWtR?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "'드론 위협'은 구실일뿐…본질은 패권주의적 서반구 전략",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BbkJWQ2NTdlRoNWNtUDVpXzZmVVdzZDRGVlVzWlgxcWc0eUhSVTNCekE4STRGSElWV3F3anhqMkpHNFRYQVdXdm1rVndKalNBdWtTNHIydE01Um_SAWBBVV95cUxPOWNyNFJhTFMwTzdqQTQzdHEteEhyQUVPRmhtVWMtdmNMTUhtRV9pMDl2bXNoaHZCVWVLZzRtMERhQlpQSS1KZXFGcVFSVWptalVtekFTYVYzYkFpQk94TU0?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "트럼프 미국 대통령이 쿠바에 대해 '공습이 끝나지 않았다'고 경고하자 쿠바가 강경 대응을 선언하며 양국 긴장이 고조되고 있다. 트럼프는 앞서 마두로 베네수엘라 대통령 제거, 하메네이 이란 최고지도자 제거 등에 이어 쿠바에도 '핀셋 공습'을 단행한 것으로 알려졌다. 전문가들은 드론 위협이 표면적 구실일 뿐, 본질은 서반구 패권 재편을 겨냥한 미국의 전략적 행보라고 분석한다. 오늘 처음 등장한 키워드다.",
+          "headline": "트럼프 쿠바 공습 경고, 쿠바 강경 대응 맞불"
+        },
+        {
+          "rank": 5,
+          "word": "공급",
+          "count": 2,
+          "articles": [
+            {
+              "title": "내년 27만여 가구 민간 공급, 절반이 수도권…서울 1.7만채",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DSEZwVWpFSUVDY3JSb2RUMlBIM2tlMUItNmk0MnUxbXpoTlV5WHk5OC1TNzZheXcxS2dyUXBhZHV5QkVNdVJ2bmtxTGtaMmczTzNNYThBZzJxdw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "튀르키예 첫 원전 3년 늦게 시동…내년 봄 전력 공급 예정",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0aER2aXRTN2lqNHBBQzRBNEJ6bzk0Qk91TEpieVVUOU95Q3hSZXQyZ2JDYll3djFWdjZWUHZHZWZvX3NzdUZGbThmRnU2NXFDQlo2MmlhaXBGU0HSAWBBVV95cUxNSFo5VkNpSUFSdkp2WjVOUF9WUXVNbzItRmFCSml3Zkh3RDJGSWtQcmhCZlFXbG5GTGZPN1BvOVFSeGFUTE02dTFXSnR4QzByUkJsZjBnbTl0Sl9qSXNXM0Y?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "설비 줄여도 공급과잉, 이익 늘어도 빚…석유화학·건설 내년도 ‘흐림’",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU1ZYeDJ2cWtVVWVQbEdDRlcyOUZDX3NNaE1UVHMyaTVfYTJZYVFxcnd2c2hJeTE4NzJncUZDdnRCT2o0dy1fZkY4RjQ1ckJlcExyX0N4V1c0akVlaU83ckJOX21kSm1NXy03X1M5cTBUdE01Z3E4RjI5bW9Ub05oVg?oc=5",
+              "source": "이데일리"
+            }
+          ],
+          "description": "내년 민간 아파트 공급 물량이 27만여 가구로, 이 중 절반이 수도권에 집중되고 서울에만 1만 7천 채가 공급될 예정이다. 에너지 분야에서는 튀르키예 첫 원전이 당초 일정보다 3년 늦어진 내년 봄 전력 공급을 목표로 가동 준비 중이다. 한편 석유화학·건설 업종은 설비를 줄여도 공급과잉이 해소되지 않고 이익이 늘어도 부채가 쌓이는 구조적 어려움이 계속돼 내년 전망도 어둡다는 평가다. 오늘 처음 등장한 키워드다.",
+          "headline": "내년 민간 아파트 27만 가구 공급, 절반은 수도권"
+        }
+      ]
+    },
+    "연예": {
+      "summary": "배우 김민 출연료 전액 기부·신인상 파격 수상, 아일릿 악플러 추가 고소 강경 대응.",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "김민",
+          "count": 2,
+          "articles": [
+            {
+              "title": "‘동두천 자연인’ 배우 김민, 방송 출연료 1000만원 전액 기부",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHpTQXZwYTg0RFQyaVhEeFFIeVlTYVR2enc4TE9Ob25OMTNlVUJlTy1fLU1LQUVJWVRUelJsdC1Qb1J0b1BIcFQ2S1ROVlJIQ09tYVcxUENfZm9WeV9Ybzk1MGhsZ1RDRVZDRjRJQnJCTHBDNEhFTTBRakc3S3prcGo5MEdWcmhBOWhmQ2IwdF9FWEJQ?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "수상 소감도 없었다…'연예대상' 신인상 받은 김민 '파격'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zSGIxWnBTZjJYYWd2UldkX3QxSVRVdDQ2M0NRaXZUZ0p2TmU0cU9TVFdnLThicFVYTGNYbVV1emNYQWFrSl84bnAyQlpvWTdicHhYR280R0JTQQ?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "‘산불 막은 배우’ 김민, 예능 출연료 1000만원 전액 기부",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0eDBpcGo4dnZWdUQ1RE5oTERVSF9WNU5XUTM4Mm53LUFqdmdTaThKX3VSUnQ3MjZyaVVjRFZ6Mzd1aTZick5CV004eUNfZmpuRUlSWlRiLXJldzlrY1h0YWlKeC1idHQwdV9UUUZITzZJeFdVd1HSAWZBVV95cUxOR2pTWDlDYjZHcVVJbWtFMi1WN2YtdDJTcTg4bUF4ckNDWURZT0YwaEFNcEdmT2lDUmRVQjBqRmdQZ0ZfeFRyMzhNSjRvdnZZOEEwZzUxbnpNVGpaZ1VHUENDOGdhdUE?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "'산불 막은 배우'로 화제를 모은 배우 김민이 방송 예능 출연료 1000만원을 전액 기부해 주목받고 있다. 최근 연예대상에서 신인상을 수상했음에도 수상 소감 없이 자리를 떠나는 파격적인 행동으로도 눈길을 끌었다. 선행과 겸손한 태도가 겹치며 오늘 처음 화제 키워드로 등장했다.",
+          "headline": "김민, 출연료 1000만원 전액 기부"
+        },
+        {
+          "rank": 2,
+          "word": "2026",
+          "count": 2,
+          "articles": [
+            {
+              "title": "조선일보 선정 2026년 국제 10대 뉴스",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlJkQXJtZjhsbHZzZWV4U0g1VVJOTmY3ZS1fdmJtVmpYVWpoSnFyWFhuT05EWDBlNDZyOHMyZmxOR3JUbTdjd1NBQmcySGw4U2RsbnlRVjhKNUt1V3hEVVVnU3lpMzBYRENsM2xyNkJUYWhnZnlHdjR2MmFLb3Z1SjhyaXRjenBWUENTekNRcnY3YlpTNDRkU0pmbW5BUQ?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "'100만원 당첨' 하하, 경사 터졌다..마지막 대상 후보 등극 [2026 MBC 연예대상]",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2hKemtuMnB5TTZoSU9VQV9ZeEx5aVIxQWRxOC14MUFDeWp2Y2habFR3MWxkb1FWaEZvTkFQTURQZkZlZ3pQWUk0VEdrOXY0c0J5NE40SUZTZ3M3dmxDeWNfNllEbmwtdmNrbUY5clRYaS1td2htcEN0ck16ZTZMZlROcDRHSXFQZWQ0d0UtdXN5dDTSAacBQVVfeXFMUG15VmZxcmZLakptUTJxcVkyQ1pBdTJEX3FhbTh0dUZMS3o1WmhXSlBZSkM2YXBaRUowaUhTZ3ZMbTJiTHlEYnQzb2F6Ri1OZHdJcnlzOHp4RzF5SlJYcGdYM0o5ZmU1dmJDdFJjQWo5TXlvQzJsVUUxTWtUNUtHMmxCR3ltOE8xM3ZvS0EySGQ5QnFvQVY3TUI1eFJsS2dxVGgzbFJLMWM?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "2026년 12월 30일",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaW85OGE0ejQ0eWtWX3N1OHlSSC0wTm1Ic0dYRlBDR1NHYzhkSmJ4QWhQeVhuOHJRQkFveXpON2piVDlhVnY3SF9SR1dCcEJhdjlkdzd0Wk5SenMtejlWR3l3ZkJnTWRRSWh5aElfLW43LUpqellqeFhlZUIzY1BPcWphZG1lZ1NmMzhKUkVtY1lON1lCMjVN?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "2026 MBC 연예대상에서 하하가 마지막 대상 후보로 등극하며 화제를 모으고 있다. 100만원 당첨 소식과 함께 경사가 겹쳤다는 소식이 전해졌으며, 연말 연예대상 시즌을 맞아 각 방송사의 시상식 관련 소식이 잇따르는 가운데 '2026'이 오늘 처음 트렌드 키워드로 등장했다.",
+          "headline": "2026 MBC 연예대상, 하하 대상 후보 올라"
+        },
+        {
+          "rank": 3,
+          "word": "김영희",
+          "count": 2,
+          "articles": [
+            {
+              "title": "‘KBS 연예대상’ 김영희, ‘옥탑방’ 뜬다 [공식]",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yeFEzVHBiYXdBSjNIRDNwOWhRejFlMU1GMHhTQVlidkp3ZmdWSXJlUllNQWJ4N0NlOEU0TG9RaTRwRV9RTmFaWDJWZWJoWFJQbHU5czh5RjdUc0diSkR0a3c5eHVSdw?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"남동생만 자식인가→축의금 돌려달라\" 김영희, 母 차별에 결국 울분",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTS1kQXliTmRlRmhjaUFaZUN4dnJEcjctQ1BUc3FHQ1E4N0tjdENib3k2eEdnSFhyUUFGajRmQnpMMkc1b2NQNzEtQ0VULVFHWEZJaHlQUGpsOEo5MTRBWi02VERma3I1TERfbFJrRjlja1RoTHVGTmF1UWtPSDZGNUQtR2x5MzJGYlJLUDI1bDNxSE3SAacBQVVfeXFMTTExQWJ1a250YlcxLTM1WlFIcDlOVzhkVHFCbVRuNHZqTWdEZUJZY3NETHVPcndlTTN0WXdMd3RWSmVVcVdRMGo4U0tzUUhTTnFPV3FDNHM2dktaTWc3UFkyQnJTdXZWWWhUVm1mQ2FJeEM3SmxTeXNEcFRjUGtyTTZaVGN3bEg2OFJyZ3YxU2s3NXh5bHZ6enhZbWdTemtMeElXUnh2OWc?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbUc3UDU4OHdMa1V3RXlBRU9UWUxuRGw0cmJzc2xIa1R6Z2xmQl9PSmU3NnpqTEpaX1FjV18za2FQVHZhVngtMnZDcThjeUl0OU9kRnhpTnRUWEnSAWBBVV95cUxNaW5UV05RRDB6dm4wb2VYbU5yUzljd1lnbHkyRXJKNzlZX01tY01YSG9oTnU1MVh3N3FHTEZqbGJrUlN0RUI1djY2MTFjRHBXTldUY1ZDLUktb0lTYlZ2cVk?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "개그우먼 김영희가 KBS 연예대상에서 눈물의 첫 수상을 하며 화제다. 수상 소감에서 '후배들에게 희망이 됐으면 한다'고 밝혀 뭉클함을 자아냈다. 한편 사적으로도 어머니의 남녀 차별에 울분을 토로한 사연이 전해지며 더욱 주목받고 있다. 수상 이후 KBS 예능 프로그램 '옥탑방' 출연도 공식화됐다.",
+          "headline": "김영희, 첫 KBS 연예대상 수상 눈물"
+        },
+        {
+          "rank": 4,
+          "word": "유재석",
+          "count": 2,
+          "articles": [
+            {
+              "title": "유재석 결국 돈 썼다, AI 유료 구독 “답답해서 안 되겠어”",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGV25nWTdULThsbTNGbDVqMGxVazRWWHh3NGhOUjY2NkZsSzVacFJNYWtRdTRKd0FnT1Z3WFFST3pPZ3M1c2JPVmNHN0J5bmJxcXAwNDlETDZCcV9sb3UyeURuVnNldDFBa0E2cmN3?oc=5",
+              "source": "스포츠동아"
+            },
+            {
+              "title": "유재석,'MBC 사랑해요'",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXNjVjc0ZXVhc0k0N2p3VjVabm1fMURLMERRU2R5Y1BaX2tDZWkzbjc3aG9sUHZMbWY0UXM4Q1doYVozUEJPWGk2c0tSZDlGeE01YzJoRVBFbnFOUW5VeUZPQXp5YVlLOFNjV0VfVDhsbWQ3cHJhMGh1RU10ZU9QaVBHaGZwX1dYd0tHMUhHMWNnTEF5UTUxLW4tc9IBrwFBVV95cUxNUEVhanhUSU1GS1VZWm1RRFpqbms2Nk82UXRHZUhyQUM4YzJJM1k3dGdheWx0UlJpbGU4cWRFLVpZemdYZjZLMGozWmt2Y1BRaDBpVElZbkpJYVhZQ2tsdFY4aDhPUmFrWVlxc1pCZmRId3UwLUlZQXFvWERCQklhSWdTX283UjJfeGRvaFRQZE51bGtOZGR0b3JrLW45NE84MHN0TkxfLWxXSWlUSzE0?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "유재석, 올해도 연예대상 후보",
+              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtdThQamdnazlaX1ZIMUNyRUdkOU5XTWhsU3Y3bzJSUkh4SGNudTdqcGMzOWhOWFhFbGlYcWxTNjVxRGpvUVF1eEk3azRVcmhmZko4?oc=5",
+              "source": "매일경제"
+            }
+          ],
+          "description": "유재석이 'AI가 답답해서 결국 유료 구독을 결제했다'고 밝혀 웃음을 자아냈다. MBC 연예대상 시즌을 맞아 올해도 대상 후보로 이름을 올렸다는 소식도 함께 전해졌다. 연말 시상식과 예능 활동 소식이 맞물리며 유재석 관련 기사가 집중되고 있다.",
+          "headline": "유재석, AI 유료 구독 도전 화제"
+        },
+        {
+          "rank": 5,
+          "word": "아일릿",
+          "count": 1,
+          "articles": [
+            {
+              "title": "“벌금형 받고도 성적 모욕”…아일릿 측, 악플러 추가 고소 ‘선처·합의 없다’",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xbC1nZjlFZjJ0VDlTajFyWVk0NENZYWZqRTAtUEpkZ0xHNnBtVzJEMzhJeEpBUFZxTmhxZjFXWk5lN3luRld1dXptY2gyTzJQTVHSAVNBVV95cUxPcVZOV0VtaXlyMy16OVlDdkJCdm1KOW9uMnNqVVJUbXk4VjFaVWdndkVJdWlIa21UYXplOGVoWVFXRmc3SnVuN0ZnVUlhVXZFVXRRTQ?oc=5",
+              "source": "서울경제"
+            },
+            {
+              "title": "아일릿 모카가 글릿에게 띄운 겨울 인사, '사일런트' 커버",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DT2ZTSkFkejByczJFZ2RCZmo3a0pleTRrUnJGU0c5NnZ6X1ZqVUV3cWZ5Q0tpb2NIbzEtZUl4UjVHclllSG90STduZVJzQQ?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "아일릿 모카, 겨울밤 물들이는 청아한 음색",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81R0JWUnlFbGNkZ3Q4ZnFCNFZsUnl4WVFoQ3lpWFNkTmNNOXVoVlJrOWFGMW5tZTJSQXpOVmdGejhPaTI0X21yTm5xbWN5c1NMSUJtUHBHZUI?oc=5",
+              "source": "스포츠서울"
+            }
+          ],
+          "description": "아일릿 측이 벌금형 판결 이후에도 성적 모욕성 악플을 지속한 가해자를 추가 고소하며 '선처·합의 없다'는 강경 입장을 밝혔다. 멤버 보호를 위한 단호한 법적 대응이 이어지는 가운데, 멤버 모카는 겨울 인사를 담은 '사일런트' 커버 영상을 공개하며 팬들과 소통했다. 아일릿은 오늘 처음 화제 키워드로 등장했다.",
+          "headline": "아일릿, 악플러 추가 고소·선처 없다"
+        }
+      ]
+    },
+    "스포츠": {
+      "summary": "현영민 축구협회 전력강화위원장 사임 · 배구연맹·OK저축은행 해체 협박 논란 · GS칼텍스, 흥국생명 완파로 선두 추격",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "전력",
+          "count": 3,
+          "articles": [
+            {
+              "title": "현영민 대한축구협회 전력강화위원장 전격 사임",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lYkR2RVY4dG5lS3BSUE1MNzZDX2RWTXEybUNiQVVRVFMyZHVIYUhDU0FIMWloZXRKeEhwSHluRUpScU1GOUxJeWlKeUprOE4yNXdVeXdfTXAyQmFlc1lzRG8zRHc4dlU?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "'역대 최연소' 전력강화위원장 현영민, 일신상의 이유로 사임",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DMUtmeVNlVWtuVzVWYmJsSnBMOFBkMUVrS1M3OXNXWS14bjNkVkkxdWJMYkRFLWlqd1Y5UThRMnRRd05VU3FLaUhBb29ETVhPSmFDZkRQc0xMa09NRGR2RlEyZ1JDWVJoWmdLaFdLZk05ZnhOemU40gF3QVVfeXFMTWN1VVcyMlRYMHRlTE96ZzhhY2RPQkFJU2llWk5qWkRxclg5SWJzZndmNzFOS2JOYm0wbllzQzIzejloTGRvdHJab0hfcDdhU3Y3Q3BVV3dzTGtXYmZzQ3hpU3NXdm9nS3VxZ25MNkhtLWNaTU5MejA?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "현영민 대한축구협회 전력강화위원장 사임…박충균 대행 체제",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxQW9wbDh4c0JwWEI4ZHJZVkduek83WktOblNLc3ZWcFRBMDhkMDU2dXFZNGZzSFJtNDJGcmlITk1VbFdxaTNDemhtOXlBSWR4akMyckxxV1RlOVHSAWBBVV95cUxQWFU0aXBzUHdVMHBjOXhpck1fR1dTVnBkQ3ZOS1BlVWJaMHh0ZFpSUTNYT0VNRTRxVnFiWkwtbE03d0ZYZF9xM2I5SWQ0UExDOTFsYVlSYnlkUURjVE5zd0U?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "대한축구협회 전력강화위원장 현영민이 일신상의 이유로 전격 사임했다. 역대 최연소 전력강화위원장으로 취임해 주목받았던 그가 갑작스럽게 자리를 내려놓으면서, 협회는 박충균 대행 체제로 전환됐다. 차기 국가대표팀 운영 방향에 직접적인 영향을 미칠 수 있는 사안인 만큼 축구계의 관심이 쏠리고 있다. 오늘 처음 화제에 오른 키워드다.",
+          "headline": "현영민 축구협회 전력강화위원장 전격 사임"
+        },
+        {
+          "rank": 2,
+          "word": "해체",
+          "count": 2,
+          "articles": [
+            {
+              "title": "\"구단 해체 협박\" vs \"총재가 반말·고성\"…배구연맹·OK저축은행 정면충돌",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0a0x1ZWVnRTYybklfZmxlSm0yOVQwWVoydkxjbGdxU1dvb0xGVzVwVnVPNmNYNUswZHNqNGV5aFVzclV0cUFCeXRmT3BsbU5hTS0xd3I2bXFoS0s4dGNrUkFDVDFXM0E?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "\"해체 협박\" vs \"사실 왜곡\"‥배구연맹·OK저축은행 '정면 충돌'",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CeEFGRHhuVnNJS2J0Q1o0UXNoMGNRRldLZUl1VTRpQ2FWeGVEbVZpZUZYMmZPWXNFa2E2SjZJdlE2cjZCMUJNSTY0dDBLMWg3WjN6TUFDVE9NRk5XTm4yUVZSci15S3dsa2RKWkVwYi1pRG5OdmE40gF3QVVfeXFMUHBFNG96V3FQU0lRZmQ2T09BZkFRb1hMc0JGMjdyNXgtTGh1NFYxX2hrd3lRa1JJcC1UeHlEY0RPVzZpRGViMVR1X3JldV95MTlHQ084aGJ5VHJsMWdPaE1qS0lLREYtWEtZNWQzd1NfaGpKQWY3ZmM?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "한국배구연맹, 구단해체 언급한 OK저축은행에 공식 입장 요구",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrWXMxMG5OMTUxVVVCZHNGVTM5NFdFZkV0VXNnYVJZem5FQTFEVkJHall1Wm5aWlNRcUVzalRIN1JiYUR2TkEyMEZhN1BmZmFoalRwekduVnJiRFHSAWBBVV95cUxORnRtb1NRdlVMWUtjcnBDa0RLLUVibzF0aVh5MVNRaGNUc25yUzBBNG0yLWFPak5CTFJiZFVvSFZldEQwcXFfRWQ5M2dnVV9yamQ5bmJ2bENGSzRYcnZ1ZTk?oc=5",
+              "source": "연합뉴스"
+            }
+          ],
+          "description": "한국배구연맹과 OK저축은행이 '구단 해체 협박' 발언을 둘러싸고 정면충돌했다. OK저축은행 측은 연맹 총재가 반말과 고성을 쏟아냈다고 주장한 반면, 연맹 측은 사실 왜곡이라며 맞섰다. 연맹은 OK저축은행에 공식 입장 제출을 요구하며 사태가 공식 분쟁으로 번지는 양상이다. 오늘 처음 화제에 오른 키워드다.",
+          "headline": "배구연맹·OK저축은행, 구단 해체 발언으로 정면충돌"
+        },
+        {
+          "rank": 3,
+          "word": "단식",
+          "count": 2,
+          "articles": [
+            {
+              "title": "주천희, 종합탁구 여자 단식 2연패…국가대표 직행",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vS084TVZBVGhKYUtHbnNQaDBmMFZUVU5PX3VYVWlMd292OWVxSFgxY2pvVWZIODQzOTUzb2VUckFnUkt2QWo4YWlCTDMwQzZXV2ZabVJiWWdMejjSAWBBVV95cUxQMjVfVUluOV9zXzZmQjVsX2ZsNWwxMWdjb2JwT2RYMmFGTUg2UE9ONXZMRDVpZ1NTcVdzQTFncGJlVjB6TkRZT1NRblpxQnR4NGpaV3dBQXJBaE9IUlJnakE?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"나혼자 우승해서 미안해\" 女단식2연패 삼성생명 주천희 눈물 펑펑...\"전날 단체전 우승 놓쳐 아쉬움...새해 대표팀서 더 멋진 모습으로\"[종합탁구선수권 현장]",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWVkyUDVrQ2ppc2dJeWo4UzdfN0JFTjc4Ny1UNnZUWEJvRnpaRGNHQmRZY1ZMTlJoYWRyM1NRbWRZdGZxdUo2Q0d3c0wxZGx6d3h3M1VQc0lCdlY0amlNZ0tkYzlldmhvX1R6N2tVMFRiQ3I4WHBRYUNvdjFJZS1hbkpBVmNLcjFBZmlz?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "탁구 주천희, 16년 만에 종합선수권 여자 단식 2연패...2027년 태극마크도 확보",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQTJ1YWJzd0pBY1BYQjQ3NFpDS2NBU1hUQzhlcFdnQ3VqbEZZUUdrZGYyZEFqVUJfUDdLaHJDdFIwbFk3Um9ueG5ZX0JxWUMzU05PMXBwRDdFTzFG?oc=5",
+              "source": "뉴스핌"
+            }
+          ],
+          "description": "탁구 주천희가 종합탁구선수권대회 여자 단식에서 2연패를 달성하며 16년 만의 기록을 세웠다. 전날 단체전 우승을 놓친 아쉬움 속에서도 개인전 정상을 지켜낸 주천희는 감격의 눈물을 흘렸다. 이번 우승으로 2027년 국가대표 직행 티켓도 확보해 향후 태극마크 활약에도 기대가 모인다. 오늘 처음 화제에 오른 키워드다.",
+          "headline": "탁구 주천희, 여자 단식 16년 만에 2연패 달성"
+        },
+        {
+          "rank": 4,
+          "word": "GS칼텍스",
+          "count": 2,
+          "articles": [
+            {
+              "title": "29일 KOVO GS칼텍스-흥국생명전 기록, GS칼텍스 공격 성공률 51.65%",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zMFZGNUczY0pQWmV6V2pjSmNTb1VMeHFNcTRvc2hma3dQZ29BdnR0anAydUZtRnpRN09wdU53S2NzeVNkaThjSm5KeHpmMkVDdFF3SHRvOFVPZjM2?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "‘실바 23점·삼각편대 49점’ GS칼텍스, 흥국생명 3-0 완파…승점 32·선두 1점 차",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nbDJneGJGam11dXNpMHBZOVczZm52NGV6c0FvdFBwRm1oYXZiSi1NS3VnZkNTVnMwOERWbjVvWTVSOVhMakVVM1JiMDhqblhPOUcxYkVJVTIyb1l5R0tlQnZYb1FzZw?oc=5",
+              "source": "제민일보"
+            },
+            {
+              "title": "실바만 막는다고 될 일이 아니다…권민지·타나차까지 터진 GS칼텍스, 흥국생명 완파",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GLW1oX3VKUDVaaTlIV0ZUdXN0bFpHUUVWU3RzMjgyX1l1SDk0NW12LU1wUUFiX1RNeU5LUkE0ampoUnU1VVh4dS05cnRxNEhGX2w5YW5FRHZWN0k?oc=5",
+              "source": "일간스포츠"
+            }
+          ],
+          "description": "GS칼텍스가 흥국생명을 3-0으로 완파하며 승점 32를 쌓아 선두와 1점 차까지 따라붙었다. 외국인 에이스 실바가 23점을 올린 데다 권민지·타나차까지 가세한 삼각편대가 합계 49점을 쏟아내며 흥국생명 수비를 무너뜨렸다. 이날 공격 성공률은 51.65%를 기록했으며, 올 시즌 흥국생명 상대 전승 행진도 이어갔다.",
+          "headline": "GS칼텍스, 흥국생명 3-0 완파…선두 1점 차"
+        },
+        {
+          "rank": 5,
+          "word": "흥국생명",
+          "count": 2,
+          "articles": [
+            {
+              "title": "\"실바 그대로 두면 안돼\"…앞선 2연패 설욕 노리는 흥국생명 감독, 킨델란 어디에 세울까? 끝까지 연막쳤다",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWl0cGtudW5GdXhxTmE5MHM1OF83bWVHODlfR1pEUnZxQUxFZlpSUlpMa3c3VXdrX0I3VDFkc3RLNWVIdk1GS3lzUjh2d2J4VnV4Y2FUaTJqanZQT0h1ZWI2UTdNR2pCVTBNVW5KYTFhMkZvNG82UW4tcjJSaGQ2Vw?oc=5",
+              "source": "스포츠조선"
+            },
+            {
+              "title": "든든한 권민지, 시즌 최고 활약… GS칼텍스, 흥국생명에 올 시즌 전승",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoZXJGdUVsSDlUdU1YWlZBcXJQUXpMLU5Dci1sUXpYcGRDWnJnYXBxZld4cTRKVE5NSlNPMzBsOV9KN2dTU2xHeTh2dnNhSGVFQUdWTnRyTzlHbWQ3ZEhXVHpn?oc=5",
+              "source": "스포츠월드"
+            },
+            {
+              "title": "29일 KOVO GS칼텍스-흥국생명전...GS 실바 흥국생명 킨델란 막을까",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZNUZHdGY0U0FrVDdDdjZ4SUFqYjNtMnd3MGx1Yy15b0hSNzdqb05qUXhYeW9uWDNKY2FIN3NaVGFfUi1mNnZWcFpNdWhUMmxSYzdhMEpUdzBsRkdN?oc=5",
+              "source": "뉴스핌"
+            }
+          ],
+          "description": "흥국생명이 GS칼텍스와의 맞대결에서 0-3으로 완패하며 올 시즌 GS칼텍스 상대 전패를 기록했다. 경기 전 감독이 외국인 선수 킨델란 배치를 두고 연막을 치며 GS 실바 견제를 예고했지만, 실바뿐 아니라 권민지와 타나차까지 살아나면서 역부족이었다. 이번 패배로 선두권 경쟁에서 GS칼텍스와의 간격이 더 벌어지게 됐다. 오늘 처음 화제에 오른 키워드다.",
+          "headline": "흥국생명, GS칼텍스에 0-3 완패…올 시즌 전패"
+        }
+      ]
+    }
+  }
+}
