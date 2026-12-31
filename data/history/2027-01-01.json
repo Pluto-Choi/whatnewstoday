@@ -1,0 +1,511 @@
+{
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01 05:17",
+  "briefing": {
+    "text": "서울 체감온도가 영하 23도까지 떨어지는 혹한이 새해 연휴를 강타했다.\n\n새해 첫날 한파특보 속에 취약계층 보호 대응이 긴급히 이뤄졌고, 귀성·귀경 차량이 몰린 고속도로에서는 서울~부산 구간 최대 6시간의 정체가 발생해 이중고가 겹쳤다. 서해안과 제주에도 강설이 예보되는 등 혹한과 눈이 겹치는 기상 상황이 이어지고 있다.\n\n경제 분야에서는 GPU·NPU 통합 칩 'GPNPU'가 처음 시연되며 차세대 AI 반도체 경쟁이 본격화하는 신호를 보냈고, AI 스타트업 앤트로픽은 외부 해킹 차단과 스페이스X의 무단 도용 적발이 겹치며 주가가 장중 6%대 급락했다. 서울 임대차 시장에서는 11월 거래의 70%가 월세로 채워지며 전세 위축과 지방 미분양 5만 가구라는 주택시장 양극화도 확인됐다.\n\n연예계에서는 장혁과 남궁민이 KBS 연기대상을 공동 수상했으며, 남궁민은 지상파 3사 대상을 모두 석권하는 그랜드슬램을 달성했다. 유재석은 SBS 대상 수상 소감에서 \"언젠가 조용히 사라지겠다\"고 말해 잔잔한 여운을 남겼고, MC몽은 결혼 이틀 앞두고 파혼설에 휘말렸다가 직접 부인하며 해명에 나섰다.\n\n스포츠에서는 올림픽 메달리스트 출신인 김동현과 김미정이 각각 국제봅슬레이스켈레톤연맹 선수위원회 공동위원장과 스포츠윤리센터 이사장에 선임됐고, 세계배드민턴연맹의 15점제 전환 추진이 안세영의 독주에 변수가 될지 주목된다.",
+    "period": "아침",
+    "generated_at": "2027-01-01 05:17"
+  },
+  "categories": {
+    "오늘의 이슈": {
+      "summary": "K게임 지형 변화·강추위 한파·트럼프 중국차 금지 서명·KBS 연기대상 남궁민·장혁 공동 수상",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "게임",
+          "count": 4,
+          "articles": [
+            {
+              "title": "PC·콘솔 흥행에 경영구조 재편까지…달라진 K게임 지형도",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vTDJDdUhMcGhTTGdoaHU1Z0YwOEdXNVd6TXY1V2FtZGxib0VQaTA3YlhGdThTY2tpNFEwZkF5TDVudHp6Q1pqdnlVLXJkNUZrelFVX1h3aF9qdw?oc=5",
+              "source": "아주경제"
+            },
+            {
+              "title": "죽었다 살아나는 게임들, 서로에게 총을 겨누는 게임사들",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sSXoyZDNkV2o1RS1kU0t2UXBEdU9yTFhQQjJ4WXYwWXo1dk9uYTVOQWhxZ2xYX0p3bXJmRDZBX2NOLWRQQWxoTkNITnR5YXdFRVpwYw?oc=5",
+              "source": "디스이즈게임"
+            },
+            {
+              "title": "2026년 글로벌 흥행 새 역사 쓴 K게임…다음 과제는 ‘산업 양극화’",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvc1VOSVpvdWhlVC1YRWpYdm5TcUNHOEZ1emw4T0VsQ01YSVV6OGtBNGNOMmlYSW1QbFJSMkdlQ1Z6TGE1Q2E2NlFvWDBmc3dyNnRtTmJvQk5rZHQtcVN2dkQ5TkJSLVotdnJId2l3?oc=5",
+              "source": "아시아투데이"
+            }
+          ],
+          "description": "2026년 K게임이 글로벌 흥행에서 새 역사를 썼지만, 산업 양극화라는 다음 과제를 안게 됐다. PC·콘솔 시장에서의 성과와 함께 경영구조 재편이 이뤄지며 K게임의 지형도가 달라지고 있다는 분석이 나온다. 한편으로는 서비스가 종료됐다 부활하는 게임들, 게임사 간 경쟁 격화 등 업계 내 명암이 엇갈리는 흐름도 포착된다. 흥행 성과를 산업 전반의 성장으로 이어가기 위한 구조적 논의가 주목받고 있다.",
+          "headline": "K게임, 글로벌 흥행 뒤 양극화 과제"
+        },
+        {
+          "rank": 2,
+          "word": "영하",
+          "count": 2,
+          "articles": [
+            {
+              "title": "서울 체감 ’영하23도’ 강추위…서쪽 강한 눈",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hbXYweU4wdEU3SExBeUVZSFltQVE0TmtqV3ZSZnBiM0pCdEFzV2ZicWdtYWVBX29xWkg0RE5DeU1mOHpnU3RjTWQtNVBRUTQwaWV4U1lqVS1hb0F0cU15a1FZSXppblE?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "내일 서울 체감 '영하 23도'‥서해안·제주 많은 눈",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByUEx5WkF0MEE1UUhlakhQTl8yTEFZbU9VTGplT2ltUWJHZ1dVcnZuNlRkYU9NcTZURUZaZXJsd3lKZy1TOHpHdWh1Ym1QVlJtemVQUks3dk1XcEZpY29yN2pCa1d0dld6NDhOSjBGR2JsejhkY1E4V21n0gF6QVVfeXFMUGRuRDFpQnU0Vm51YXVIVjVuRFR6Y0NxTWg1bm9KeDlUb0g1dXRGV3JjZlpqQWYyTEk4VkNXMVpkYmd2WnJCd3ctZ3BXdi1yNGoxZnA4aUJJOTdkcmlzTVMwcHFfMG9GZWR5WFhxdVRVZXJoSmxGLXpjM0E?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "새해 연휴 꽁꽁… 서울 오늘 체감 영하 23도",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6VmduZFhMRnVHQm01cFZTOGE3Z2dHUXk5eldOVTdkSFlFRTV4TGcxQzEzeWlaMDlMWE03TFJLUWJfVzJVVU9IQzVlRE5FTzBHQWs0eXpSVWlkUUNEUVZseU0yeFp6MHR6cnQ5eTYtT3d5OG1VaGfSAWZBVV95cUxNZ1FZbllWSFluT2pzbVVHbjFOSlFMU2tOajBMM21mZExCaXA5S0d1VDRscDB0bVZYOWlGSW13OUVDQW1ueGxld1F6X3VkSjZXdDJMWEZjSkY5cDZlbDR6V084c3dlVnc?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "서울 체감온도가 영하 23도까지 떨어지는 강추위가 새해 연휴를 강타했다. 서쪽 지방에는 강한 눈이 내리고 서해안과 제주에도 많은 눈이 예보되는 등 전국적으로 혹한과 눈이 겹치는 기상 상황이 이어지고 있다. 오늘 처음 주목받기 시작한 키워드로, 연휴 기간 갑작스러운 한파에 많은 이들의 관심이 쏠리고 있다.",
+          "headline": "서울 체감온도 영하 23도 강추위"
+        },
+        {
+          "rank": 3,
+          "word": "첫날",
+          "count": 2,
+          "articles": [
+            {
+              "title": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvOVhldW5JVWF2VzAyZFVtOWh6N2Zyd3V4cG5WSy1idkFQSURUMGtRdWNjcEhZdEdRSXloUVFLYUwzVjNheXVJcGFFLURmbFFHTi0wNGdqQ21EaHfSAWBBVV95cUxQa0NFVkNMNHR5MHZ6ME1hYU54YkxxaEV3NnlRenJNUGxBdVBTN29JM2laMzMwY2QxSEVCQUFzWDFJbDlfWDN1amFnYVc4V2c2NzAtNkx4a0hxaXFwZ1lvTXY?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "새해 연휴 고속도로 혼잡…첫날 서울~부산 최대 6시간",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zbjhaUjN2UW8tNkVqR1cweGtnR3NSWTltOGdmOHdpUTViMFZYWnpRRlR6V0dzSy1rM0VaZF9pLVZIVy1xWGJ5cTIwRVdqZUlHMHdfRUV6czV5VWM1V3A0cktVZzlJc0VKeTBCZg?oc=5",
+              "source": "뉴시안"
+            },
+            {
+              "title": "오늘 밤 전국 곳곳 한파특보‥새해 첫날 서울 영하 14도",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OaFhreGcxb09NRFZuN2RUaFBQZkhUZXZCUHBOaG5tWjNWSEdYQWJtWXgtbWVqOGR6T1JVaWxVTmx0eE5sYU9xdTBKZFhJX0xzX0lIS0pCWUNCMmtlTW1DTVdHeTNnLWQ5dEhWUS04bGthTE1sa1gxetIBeEFVX3lxTFB5WUpGdUU5RVdCa0l5dGVGOUVVbkJYdXBsWmdWZXJLdEt3VXlQU0tjZkZiZ2EtT3R1S1hRMy01dXV2akt2SkZxSEVyT2c2WFhnb3VXV1dhenphNDBzN0x4M1pVd2tXMW1sNXNZTFZEcm1QOUd6WWxTdQ?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "description": "새해 첫날 서울에 영하 14도의 한파특보가 내려지며 취약계층 보호 등 한파 대응이 긴급히 이뤄졌다. 연휴 귀성·귀경 차량이 몰린 고속도로에서는 서울~부산 구간 최대 6시간의 혼잡이 발생해 이중고가 겹쳤다. 강추위 속에서 맞이한 새해 첫날의 풍경이 화제를 모으며 오늘 처음 주목받은 키워드로 떠올랐다.",
+          "headline": "새해 첫날 서울 영하 14도·고속도로 6시간"
+        },
+        {
+          "rank": 4,
+          "word": "트럼프",
+          "count": 2,
+          "articles": [
+            {
+              "title": "트럼프, 중국차 美판매 금지법 서명…정제구리 관세 15% 부과도",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rNDBELUpXa1Jhano5NUlJaThBOEdTbHdnTk9QdWZtMDZVQ3BtZ2FFWlV0ZURYc045R3Q2UDFuSmlYSDJCVWluanlsQnBaS2pud09yQjllWmtTWm_SAWBBVV95cUxNTmNxU3NlWXpBUENqWllQWlB0S0lvTkgwekRtVklYYWl6dTB4QVotRlZLLWVFcFY4Rkl6QzI3WjZYWDMyclBhNTlBeFhBV0JyY1hOTzVLZm13ME9ibGl2XzI?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "중국차, 2042년까지 美서 못 판다…트럼프 서명, 현대차·기아엔 호재?",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSlBULVU0N2Y0b21majY5VmZFUTgtUW5mc2E5bVJ4Rzk5ZWtqVWxKUnRYbkNJM0lvTHhGOUo5aGdEekZlYWJhRVJMQjFrU1k2V0VCdHN2UGFKRHlnVlUwci13TGI5RFhVamdXQVlock1vSk1sS1R4cWZMcUFDN0QwbA?oc=5",
+              "source": "이데일리"
+            },
+            {
+              "title": "중국차 미국 시장서 2042년까지 퇴출…트럼프, 판매 금지법 서명",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHcDV6TEg1MXRoR0hjQUFnMVE4SnNybW1pNFdjcUcxSlkzR2h6Zm9xdVNYUkFBbFhhTlFpSkYwNjdWV2NZV01yS3V0Mzc4cTJjX3M4cGJR?oc=5",
+              "source": "중앙일보"
+            }
+          ],
+          "description": "트럼프 대통령이 중국산 차량을 2042년까지 미국 시장에서 퇴출하는 판매 금지법에 서명했다. 정제구리에 대한 15% 관세 부과 조치도 함께 이뤄졌다. 이번 금지 조치로 미국 시장에서 중국 자동차가 장기간 배제될 것으로 보이며, 현대차·기아 등 국내 완성차 업체에는 반사 이익이 기대된다는 분석도 나온다.",
+          "headline": "트럼프, 중국차 美판매 금지법 서명"
+        },
+        {
+          "rank": 5,
+          "word": "연기",
+          "count": 2,
+          "articles": [
+            {
+              "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xdVdmRkVxQXhvRGtGZVF4bUpzRzVVZ0RfNzE5bHZQd1lHOU9QNmY5b3lWa09pVVhZQ19MSDZUWkhFeERnQVlpUUMzeDJlSWhhWnVnTFJzd2NmWTDSAWBBVV95cUxNMnNPVWlTWXZYWXNPdDc1dlZ6M20yYmQzOFlJenpkWjBnOU1HT1U4Nmx1T0tOVVNjUXMxZmJLVktkdWRxcHdGQldiWExJblMtTXVyUF9kUmE1dFdnU1lWYVc?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "남궁민·장혁, ‘KBS 연기대상’ 공동 대상…그랜드슬램·16년 만의 영광",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55bC1QNEFGOU1ISUw0NkNOTWppbVFVNzdEdE01bmlqTUNZeVhNOVgxYldjVUtrSzdaaklJaFZRUFBlcDR4VllPUVdXNmVMTnVQemdHZw?oc=5",
+              "source": "JTBC"
+            },
+            {
+              "title": "배우 남궁민·장혁 2026 KBS 연기대상 공동 수상",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUEV4Qk5JbDhpN3h0d21tcnJNOVpPQzZSb2VjUUdMZnd2NjROZ1BIUzFhcHZRZ3FTNEhYQmJ4YTRBektUZFdES1hDYnJMRlVsSFF2ODR3?oc=5",
+              "source": "중앙일보"
+            }
+          ],
+          "description": "2026 KBS 연기대상에서 남궁민과 장혁이 공동 대상을 수상했다. 남궁민은 그랜드슬램을 달성했고, 장혁은 16년 만의 대상 영광을 안았다. 두 배우는 수상 소감에서 연기에 대한 각별한 애정을 드러내 화제를 모았으며, 오늘 처음 주목받은 키워드로 등장했다.",
+          "headline": "남궁민·장혁, KBS 연기대상 공동 수상"
+        }
+      ]
+    },
+    "경제": {
+      "summary": "AI 반도체 통합 칩 첫 시연 · 앤트로픽 해킹·무단도용 차단 · 서울 월세 비중 70% · 트럼프, 중국차 미국 판매 금지 서명",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "반도체",
+          "count": 5,
+          "articles": [
+            {
+              "title": "\"AI 반도체 병목 없애\"...DFC 담은 GPU·NPU 통합 칩 'GPNPU' 첫 시연",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pNTBsbzA2RzBJZXJhUVotRWtJWjBzbG5qZVF5aU5zTklybmUtSlR1T2lsaldqRG10d2FVc1VVS1FQeHJZR1I0NFNTOFNjeXRkeUppVVF3?oc=5",
+              "source": "지디넷코리아"
+            },
+            {
+              "title": "폼팩터, AI 반도체 검사시장 공략…HBM 생산 확대에 기술 경쟁력 주목",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByY0xwOGNnd2NPWDV3bUZweHN5LU1LNWpYbTFSclFBQVNoSzFONVVzVmRBSDVHQXBGemNtRHN0WFJTMGFOR0J5bFNiVUItbFd4R1EwR1BaX1hGQWpGOU1NS2hLM2w0QQ?oc=5",
+              "source": "제민일보"
+            },
+            {
+              "title": "반도체 초호황 이후는… “장기계약 늘리고, 다른 주력산업 경쟁력 키워야”",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsaVItUXR0UDNHaDdOS2hZVWRYRzRQWXpnNmdoa1hLSW5ocWwwekh1dGFaRzR4cURlZDZTN2tCal91NVFsaTB2VHFBeVl3R2pGcXh4ZWNwZ1N6WWdHNGw1bndTNGp4Umh0ckM0Y05n0gFzQVVfeXFMTmdzcWZiTnVsNkRNUU5jcHl1UVY5ajBERmk0T3RaTVVuaHRlOS1TaUh2bkpOSVBjT0FHckY2X1lBaWxSQzZpSDRQd1h4UGx3TktEWlNIREF0Sk04UHZiQ3YxeHkzWkNBcGo0eDBPRjRLN3hBVQ?oc=5",
+              "source": "한국일보"
+            }
+          ],
+          "description": "AI 반도체 병목 현상을 해소할 GPU와 NPU 통합 칩 'GPNPU'가 처음으로 시연되며 주목받고 있다. DFC(Direct Fabric Connect) 기술을 탑재해 AI 연산 효율을 높인 것이 핵심으로, 차세대 AI 반도체 아키텍처 경쟁이 본격화하는 신호로 읽힌다. 동시에 HBM 생산 확대 흐름 속에 반도체 검사 장비 업체들의 기술 경쟁력도 부각되고 있다. 한편 초호황 이후를 대비해 장기계약 확대와 주력산업 다변화가 필요하다는 업계의 중장기 목소리도 나왔다.",
+          "headline": "GPU·NPU 통합 칩 'GPNPU' 첫 시연"
+        },
+        {
+          "rank": 2,
+          "word": "앤트로픽",
+          "count": 4,
+          "articles": [
+            {
+              "title": "구글 이어 앤트로픽도 해킹 시도…침입 차단",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mQjAzWUl6YnBrUmN0RkNwdmhMZDNfVkwzS3NyX0dCZGFVN081ZjVCSUx6M0V0OXl0T1dRQTdQZU5BMW5MUGYyXzUzYmNvMlI4WDZscTJzcG1SNUs3T1YzODZZcElOU1JQOU5YRF9VaElYMkFVOXJSR0U2aW1nWWs?oc=5",
+              "source": "YTN 사이언스"
+            },
+            {
+              "title": "스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMlVjMkZQV1M0N1NwS29UMmt0M1lkVE80UE5waUdzWmlqZ3ZMQXRxbHFhRXlWR19NanV0RlNpMi1YUld3TTNCRGpNZlVKTUl2WURNWTRtZ1hEdlHSAWBBVV95cUxPd0FOUHdQZmNzQ0t0S0NobFVFWVV0d3hvWnd5UHpIVXN0MnlKUjYyUlpZUnZTRlVXTmI1ZWRnMnFVUm1xT25vZ3R2VzB3dDhucUtXdnlUSjh3amdlaGl2UXY?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "잘 나가던 앤트로픽 '세밑 날벼락'…장중 6%대 급락에 무슨 일",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EcmRmcTZRV0d3Tzc1WFN0eGxGU3FXV3g1S1ZDd1BJeG16QXhXYVg3d0Y3WS1OSnEtX0FIMHkwN0x4OGpWOHdJQThnMzlCbUZTVHR3RTVHN0IyUWhSZWlLcmFSakxiNE5zcVhKYnVvVl8?oc=5",
+              "source": "연합인포맥스"
+            }
+          ],
+          "description": "AI 스타트업 앤트로픽이 구글에 이어 외부 해킹 시도를 차단했고, 스페이스X가 앤트로픽의 AI를 무단 도용한 사실이 적발돼 접속이 차단됐다. 악재가 겹치며 장중 주가가 6%대 급락하는 등 투자심리도 흔들렸다. 보안과 지식재산권 이슈가 동시에 불거지면서 AI 업계의 데이터·모델 보호 문제가 다시 수면 위로 떠올랐다. 오늘 처음 등장한 키워드다.",
+          "headline": "앤트로픽, 해킹·AI 무단도용 연이어 적발"
+        },
+        {
+          "rank": 3,
+          "word": "월세",
+          "count": 3,
+          "articles": [
+            {
+              "title": "“12억짜리 집 살 바엔 월세 100만원 내고 100년 살래요”…집값에 등 돌린 사람들",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MUjFjUlZrR1pnbHpPZXJ5NkFQN25ndWVqY1U2T1ZDOWRTSGJfSE9SenF1QURTSGEya1ViR1NoN2prNktiY29JWVZqMnVpLXRkWGdycGZ3?oc=5",
+              "source": "헤럴드경제"
+            },
+            {
+              "title": "11월 서울 임대차 거래 70%가 월세…전세는 5년 평균보다 31%↓",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FOEZHWU1wVHhSYWNiVG5uMmhFNlE3cjVtME5JR3VoQTFPVnktNFpOMFdraF9FeDMwRUxYVGFkMUp1bmItalZVYmVFWXVsRnJiY1NMb1hHOTlGM3fSAWBBVV95cUxNOXlST1hnaWI1eFRvdTZjbW9Ca1FEendEMTEtaWhZWlZpVHV2Ri1rRzhhWmJ2THNGS3c4cEtJZ0cxODF3dTVJQVhNNS1nQnFVUEtNQkpERWFxV08yZ0tBbXg?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "서울은 월세 70%, 지방은 미분양 5만가구… 엇갈린 주택시장",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjNm0zejQtTjNXOHNvVUVhNElmeXRJOU80ZzhBUzc0R0Fhd2hKS1hSdmNUWTNBQ0gwbXZIVloxd1l2cXJBeXZqSFM0dDNKakdnQ3g0OUM2Q1VBVnlxRFE?oc=5",
+              "source": "기후에너지데이터뱅크"
+            }
+          ],
+          "description": "11월 서울 임대차 거래의 70%가 월세로 채워진 반면, 전세 거래는 5년 평균보다 31% 줄어 월세 전환 추세가 뚜렷해졌다. 치솟는 집값에 매수 대신 월세를 택하겠다는 인식이 확산되면서 '12억짜리 집보다 월세 100만원이 낫다'는 반응도 나오고 있다. 서울은 월세 쏠림, 지방은 미분양 5만 가구라는 엇갈린 주택시장 양극화도 확인된다. 오늘 처음 등장한 키워드다.",
+          "headline": "서울 임대차 거래 70%가 월세로 전환"
+        },
+        {
+          "rank": 4,
+          "word": "트럼프",
+          "count": 2,
+          "articles": [
+            {
+              "title": "트럼프, 중국차 美판매 금지법 서명…정제구리 관세 15% 부과도",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rNDBELUpXa1Jhano5NUlJaThBOEdTbHdnTk9QdWZtMDZVQ3BtZ2FFWlV0ZURYc045R3Q2UDFuSmlYSDJCVWluanlsQnBaS2pud09yQjllWmtTWm_SAWBBVV95cUxNTmNxU3NlWXpBUENqWllQWlB0S0lvTkgwekRtVklYYWl6dTB4QVotRlZLLWVFcFY4Rkl6QzI3WjZYWDMyclBhNTlBeFhBV0JyY1hOTzVLZm13ME9ibGl2XzI?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "중국차, 2042년까지 美서 못 판다…트럼프 서명, 현대차·기아엔 호재?",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSlBULVU0N2Y0b21majY5VmZFUTgtUW5mc2E5bVJ4Rzk5ZWtqVWxKUnRYbkNJM0lvTHhGOUo5aGdEekZlYWJhRVJMQjFrU1k2V0VCdHN2UGFKRHlnVlUwci13TGI5RFhVamdXQVlock1vSk1sS1R4cWZMcUFDN0QwbA?oc=5",
+              "source": "이데일리"
+            },
+            {
+              "title": "중국차 미국 시장서 2042년까지 퇴출…트럼프, 판매 금지법 서명",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHcDV6TEg1MXRoR0hjQUFnMVE4SnNybW1pNFdjcUcxSlkzR2h6Zm9xdVNYUkFBbFhhTlFpSkYwNjdWV2NZV01yS3V0Mzc4cTJjX3M4cGJR?oc=5",
+              "source": "중앙일보"
+            }
+          ],
+          "description": "트럼프 대통령이 중국산 자동차의 미국 내 판매를 2042년까지 금지하는 법안에 서명했다. 정제구리에 15% 관세를 부과하는 조치도 함께 시행돼 대중 압박이 한층 강화됐다. 중국차가 미국 시장에서 사실상 퇴출되면서 현대차·기아 등 국내 완성차 업체에는 반사 이익이 기대된다는 분석도 나온다.",
+          "headline": "트럼프, 중국차 2042년까지 미국 판매 금지 서명"
+        },
+        {
+          "rank": 5,
+          "word": "삼성전자",
+          "count": 3,
+          "articles": [
+            {
+              "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50eXJ6aXdIZ0NreHo2cmtvQ3VCZmNvNkdib1U3d2p1VVNCWDJQRFZNQWdrUVB5cld3dktKVXdnc2dyd2FnenNrcjFWYml1czdld0g2ZXNIZVlCUQ?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "삼성전자, GaN 생산장비 DB하이텍에 매각 검토",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NNVp5NDljTTFHMGhsa1dUZm0yZkt5OXhRMjJXMWxhSTdjRlV2RFhnSHRHRHBtMGtfdEZIcm96ZTJZNFliN2NGX2NhNlotV3FRTFE1U0RocUNOQTJ6dGNtaEFsekFTdw?oc=5",
+              "source": "디일렉"
+            },
+            {
+              "title": "삼성전자, 2027년 폴더블폰 'S펜' 부활 검토",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XT2pEOEgtSnp6U01CWG9jQmZ3NjJXeTFFdFQ3M0JrdnFQQ1dEVktRZjVFbmhQVUJkeXBZSll1X1M4ZUhkVERSdUdneXc2el8xcTNwZmx3?oc=5",
+              "source": "지디넷코리아"
+            }
+          ],
+          "description": "삼성전자가 GaN(질화갈륨) 생산장비를 DB하이텍에 매각하는 방안을 검토 중이며, 2027년 출시 폴더블폰에 S펜을 부활시키는 방안도 살피고 있는 것으로 알려졌다. 사업 구조 재편과 플래그십 경쟁력 강화를 동시에 모색하는 행보다. 증권가에서는 삼성전자 주가가 현재 대비 2배, SK하이닉스는 3배까지 오를 수 있다는 새해 전망을 내놓으며 반도체 업황 회복에 대한 기대감을 드러냈다.",
+          "headline": "삼성전자, GaN 장비 매각·폴더블 S펜 부활 검토"
+        }
+      ]
+    },
+    "연예": {
+      "summary": "KBS·MBC·SBS 연기·예능 시상식에서 장혁·남궁민·유재석·김연경이 대상 수상 · MC몽 파혼설 해명·아이유 신곡 방송 부적격 판정",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "장혁",
+          "count": 2,
+          "articles": [
+            {
+              "title": "남궁민, 고두심 이어 26년만 지상파 3사 연기대상 석권…장혁은 16년 만에 대상 [2026 KBS 연기대상 종합]",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EYV93eTY0eUdaZ08zUEFaVjctWGVDMko3TVZzUUVBMVdDLURJeGZ0Unhld1hvNEx1YkdjVFc0dV81Mm0zbFlsSHpCMi1LWFY3VU9KTXlIZDR3U3hKcHNuck54cTdYdw?oc=5",
+              "source": "매일경제"
+            },
+            {
+              "title": "'KBS 연기대상', 또 공동 대상… 지상파 3사 석권 남궁민·2번째 대상 장혁 [종합]",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DaVJqQnctTFlmN3JrcHJRcUxDS2pLUUNRQlZXa053Vm4yWE0yREZDcUVEandfRzhTUENTa0VKNURiWnJaeFdIWVFIM0lYQ0xNU3FMN1ZwX21OR2RBalZjQWlaSll2QlF6WFJlRnRB0gFzQVVfeXFMUDE0b0kxR1haTmQtMUFxWjJkcDNvcHlYX05Db1hXWVhYeTBwUHBkbWJiMlZuVkJRenFTeXRNNnVvejE3RWxYVzNpWnk1eGhPMjU3UTNOZEZiaWQ0bWdHZy03N3Iya2xOeENUOWoycm1MWUpSYw?oc=5",
+              "source": "한국일보"
+            },
+            {
+              "title": "남궁민·장혁, ‘KBS 연기대상’ 공동 대상…그랜드슬램·16년 만의 영광",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55bC1QNEFGOU1ISUw0NkNOTWppbVFVNzdEdE01bmlqTUNZeVhNOVgxYldjVUtrSzdaaklJaFZRUFBlcDR4VllPUVdXNmVMTnVQemdHZw?oc=5",
+              "source": "JTBC"
+            }
+          ],
+          "description": "장혁이 2026 KBS 연기대상에서 남궁민과 공동 대상을 수상하며 16년 만에 다시 대상의 영광을 안았다. 남궁민은 이번 수상으로 고두심에 이어 26년 만에 지상파 3사 연기대상을 모두 석권하는 그랜드슬램을 달성해 더욱 화제를 모았다. 장혁 역시 오랜 공백 끝에 되찾은 대상으로 뜨거운 주목을 받고 있다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "장혁, 16년 만에 KBS 연기대상 수상"
+        },
+        {
+          "rank": 2,
+          "word": "MC몽",
+          "count": 1,
+          "articles": [
+            {
+              "title": "결혼 이틀 앞두고 \"없던 일로\"…MC몽, 파혼설에 내놓은 해명",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TaWNLYXhCV2VzOTBVMTNwYUc5RGxUYWZsV2M5ZVJmTENCdEF2QktjbzdFRERJQjR1cktJX2FwLTF5VTgzT1ZFSmIyR21MYndTMUJ6N3ROVGx2bUNwazR3WFc2NlJBYng0dzFpVXlDbExOSmfSAXhBVV95cUxPa1cxOWY1VmZzQXN6czViMExhSm1haXgyeTNxN1ZueWpiYUJTcGMzT1dwVDBJVllHbWdiTkZBeDduN1YtMm1LWjhmUm5SSVRQbnBLQlNka3lFU0E3NzRNSlFVWmRTVFpKSFU4MkJnUHNUY2hTVXBiOGo?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "MC몽, 내년 1월 연인과 결혼…\"소중한 사람과 예쁘게 살겠다\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Iem13SHczdHg5WFNnQU1qNVBfaTM3MzR0ZEFXejRuVjZseVZJUDd0UnRHX2dvQmF6OUdBSnZGLUFHX2lPb2JBWUJLYU9vemRVdUpwNkp1NzRHRk3SAWBBVV95cUxPVWMwTlVVdUhxeVRHOEtJTlNYRUpZbGdrWGtuUV95bGlnVG5tcUxVT1ZIa0pIYUVOTzQtZTc3VmQtUVdaOFpUcC1USXotZ3Uxb0FpQzBCTjQwY1duVmlJN1A?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "MC몽, 결혼 이틀 앞두고 난데없는 파혼설…“맹세코 제가 올린 글 아냐”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1TktlR2szY0Z0Z3BhZjhpTnU3U1JINFpfa0NVZUhnb2QtdEhOeEhBRGFDTE5qclVTVm5YNkZMVHl0bmhhT0hGN0Jnb2lpVkNnZ3VqQlhzd1VoYXc?oc=5",
+              "source": "일간스포츠"
+            }
+          ],
+          "description": "MC몽이 결혼을 이틀 앞두고 갑작스러운 파혼설에 휘말렸다. 그는 직접 해명에 나서 \"맹세코 내가 올린 글이 아니다\"라며 파혼설을 강하게 부인했다. 앞서 MC몽은 연인과 내년 1월 결혼 소식을 알리며 \"소중한 사람과 예쁘게 살겠다\"고 밝힌 바 있어, 이번 파혼설 소동이 더욱 주목을 끌고 있다.",
+          "headline": "MC몽, 결혼 이틀 앞두고 파혼설 휘말려"
+        },
+        {
+          "rank": 3,
+          "word": "유재석",
+          "count": 2,
+          "articles": [
+            {
+              "title": "유재석, SBS 대상…“언젠가, 조용히 사라지겠다”",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11OUxfNEYwdWcyc2pQYW53aFhVaTRtVzZwZktsdUFyUVFBSHhmVmFwMy12cVViM20zLUJXODVVOV84UlF5NWU2RnlJcF91cDFrd2VUbFRVZDZFSjN5ZmfSAWNBVV95cUxNZlN4VGV3Mlh2Qmg0WjdWREZmVFhCcU5tdDVVMXI3UTI2aWFSSnJCZG9kaVlqUy1mUG1tbE0zalJaWEhmUDFqeWtQQXlDSDhlWGM0cUl0VFpLWUNaTjJpeEJSWVU?oc=5",
+              "source": "스포츠경향"
+            },
+            {
+              "title": "유재석, 결국 AI 유료 구독…“답답해서 안 되겠더라”",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51bDByZUhUTWtNaUJxLVBab1d0cmRWUTNWUXVnQkR3azFGZm1PMW9EMlVYbTR6a1FPcDM3WVZRSWl4b3gtTDNNOXFsVkZWVklsVnBNS3lieW11TmlGNkNud3ZiNDNEeWdPTHR4NHdEQ2EwNUtJdGfSAWZBVV95cUxOX2VfbFZqOUE3NnJtRVZlNERMWG1jNVdzMmFTd001Y0hKSk1fSHlGZmgwS0RlaWlzUkotMldiRWZiczEwMlJ0aENfRkZCNUVHMlRhMFZ2Q21xa3RKM3lPNVhSNHczNVE?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "‘데뷔 35년’ 유재석, 여전히 열일하는데..“은퇴할 나이” 순순히 인정",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX09GQlpDbWRLbmE5b05xM0FEbnJnaTVXWUZEMFJlcklMelJYSWxHQm5LSkdGX1kyejUxdmN6ajJ4amQzTlVnNmRlcmdBbmtLaXJWRi1nT0wzZTl2enB1Q1VaYjh4VmQ4N0FLZEd6NFNPOU5ReWJwMWRNMTdleFIyVm1hcjBzbU5fOXBvaDZQbjRpOW_SAacBQVVfeXFMUFlwTjVsLVV1c29zZXpBemFvSWh6dUotQklTUmhwRXRMVVVpSEdRS0NOMmVYRXBZM3ZiRUt6dTJVb2ZMXzBsbTVTdkc1c053MDBraEhpdUE0R1NmNndXclNrRVFIVjVXWm1KR2FoYmxnVnEtcERZdHdpMVc2T2NMejZ4SlNCVzFFREpVb1dPd2ZkSTBRTjd6UHZ0YUExcFZfbF83cEJpSXM?oc=5",
+              "source": "Chosunbiz"
+            }
+          ],
+          "description": "유재석이 SBS 대상을 수상하며 연말 시상식 무대를 장식했다. 수상 소감에서 \"언젠가, 조용히 사라지겠다\"고 말해 잔잔한 여운을 남겼다. 데뷔 35년 차에도 열일하는 그는 최근 AI 유료 구독을 결정했다고 밝히기도 했으며, '은퇴할 나이'라는 말에 순순히 공감하면서도 왕성한 활동을 이어가고 있다.",
+          "headline": "유재석, SBS 대상 수상…은퇴 질문엔 인정"
+        },
+        {
+          "rank": 4,
+          "word": "아이유",
+          "count": 2,
+          "articles": [
+            {
+              "title": "아이유 신곡 ‘굿 걸 레시피’, KBS 부적격 판정…가사 어땠길래",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00eWdFbVVqRTZzOUVia3FKQ3hqajlxRklVRUNCTTdUVG1jNUotUWw3ZVdSRDJBSUhXRkRqMU96SlRMaUpNUC1IbVFIUXR2eURIRm9WMzF3?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "아이유, 연말 맞아 3억 기부…올해만 9억 ‘사랑 나눔’",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwZElNaWgzM1RDd3diekFMVG91bEdqTjFVUnYtbGlNSHZGUWFNYjVtSGhjcjZScnFCZklZdVFUSzZvX0FqdUtQVmVHY1pRNmVRRUN6TEdGd3RmSTlOU1hUQWEtTzh1NGpFbUNqZmY3MDc0TE5Ca1HSAWZBVV95cUxOU3c1Mi1KckkzekFHc1RIVVdja2VoZkxuakxIZ05uYmthQUdTeVMyck9qYU5KVjVxclJqUnhDUGlQRk1PYlA3WE5vTk8xN2daakUwMzBxTXgtc3JXSHU4cEZ3dkFWZVE?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "아이유, 6년 만에 지상파 음악방송…정규 6집 내고 월드투어",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95U2Q0czJHNUx5THYtQkpxR2RUcnJsY3o4YUpUNUQtQXQtWGh2YlBDZU93VTFxSzE1VlVNd3M4OEtrcGp6dlZsX1lWSzhSb3Y2N0cyVW9NcDIzcnpOLVNIbTV2bGplWkk?oc=5",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "description": "아이유의 신곡 '굿 걸 레시피'가 KBS로부터 부적격 판정을 받아 가사 내용에 관심이 쏠리고 있다. 한편 아이유는 연말을 맞아 3억 원을 기부했으며, 올해만 총 9억 원을 사랑 나눔에 써 훈훈함을 전했다. 정규 6집 발매 후 6년 만에 지상파 음악방송에 출연한 데 이어 월드투어도 진행 중이어서 연말 내내 다양한 화제를 모으고 있다.",
+          "headline": "아이유 신곡, KBS 부적격…연말엔 9억 기부"
+        },
+        {
+          "rank": 5,
+          "word": "김연경",
+          "count": 2,
+          "articles": [
+            {
+              "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vTkVHREdIWENtVW9QakdTbTF2bThIdkJqakxzOUJfektXZEM2a1dlWFg4N0pQMkd6ODRTdm1ZR0FEY3MybWtEOW9ISUEzcGs5ZUtGSHV4U2NrcUnSAWBBVV95cUxObWlfVVYyYVNmdmtWeU9DLTdVUmlzV3V2ZUUtUS05LXV4MFJnNDZvZHctOExXUDBjQ2s3b2JNTmhNZnNCVDV3UkNVck1SSDJ1dFpTUmhuQlo4VXpJSVJROVY?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "김영희·김연경 택한 KBS·MBC... SBS와 차이 확연",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6dWJRUUFpbGFrZHVGalF6NkJxZXJFRU53aHFoSElDcHA4NlMtOHJTYjQzWkhBOVBQMUNFbGVPbFBCMmhaSU83SWhnSENfcHl3T3ozSm5Zbm9JWVBlNHItWHVzOUJNSnVsaEd1ZXZRVdIBc0FVX3lxTE4yRGNwcmRMZnN0Mjd6clp4QUpKSmhVSVRQUGFYajZacWkwOTNIaXMxcjJ1WExycEdzVkppZ1hQTDg3R0ZzbzA0MWlscGVmSFI4N2ZhQjJZQXdmQ0hHcmF3YUg1VDlyRGxtenozRUVyM00tNTA?oc=5",
+              "source": "여성신문"
+            },
+            {
+              "title": "'최강야구' 언급에, 김연경 소환까지…하루만에 또 입장문, 팬들 피로감은 커진다",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZWNUb1pRakJlQkJLV1NvTmdtUDIxeFhJd296M0FUcmZObEplaDhDd3QwNXo5bVRyd3RvZE9FTVV1N1N1dkxtSHBxQ21OWXZaMzU5UEg3Rkd0dVBaMk5tZXpMUHRvZTZEcndfdGpLbWk1cDRxa2xPd1RHLVR2MmRjT0ZiVzhGUQ?oc=5",
+              "source": "조선일보"
+            }
+          ],
+          "description": "배구 스타 김연경이 여성 운동선수 최초로 MBC 연예대상을 수상하며 화제를 모았다. 수상 소감에서 \"함께해서 행복하다\"고 밝혀 훈훈한 반응을 얻었다. 한편 '최강야구' 관련 언급에 그녀가 소환되는 등 별개의 논란도 불거지며, 하루 만에 또다시 입장문이 나오는 상황에 팬들의 피로감도 커지고 있다는 지적이 나온다.",
+          "headline": "김연경, 여성 운동선수 최초 MBC 연예대상 수상"
+        }
+      ]
+    },
+    "스포츠": {
+      "summary": "안세영 15점제 전환으로 독주 변수 · 디플러스 기아 임금 체불로 LCK가 참가권 매각 착수 · 삼성 구자욱 이적으로 원태인 거취 주목",
+      "keywords": [
+        {
+          "rank": 1,
+          "word": "손흥민",
+          "count": 2,
+          "articles": [
+            {
+              "title": "손흥민, '예쁜 아줌마' 화제되자 입 열었다…고소영 \"아줌마라 한 적 없다고\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zMEc5NFRXRmdhUWNzSzRpbTJvdW1yZWxhS1hhcU9zWmJnUzV1aW41TmR2TkFaVGRxYXc1WlEwUGV1RVl4ZjBsNHpEaWRfT2ZKZlh1Mg?oc=5",
+              "source": "엑스포츠뉴스"
+            },
+            {
+              "title": "고소영, 손흥민 '예쁜 아줌마' 발언 오해 풀었다..\"마음에 쓰였나 봐\"[스타이슈]",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yNDRMMjNISHNwdU5uQ0ZBVTFZYmZfSlFWSFBUcmp1SEQ3YU01VDVuZWFBNmFRWGh4akZpNEFVTmhFWVdsZFVEZ21uWHVaUncwUmo5aUlfSnlmQmIycUpxUXphNGFLSUNtRmlrLTR4QWNTNVU?oc=5",
+              "source": "스타뉴스"
+            },
+            {
+              "title": "고소영, 손흥민에 '예쁜 아줌마'라 불렸다더니…뒤늦게 전해진 해명 \"나 아줌마잖아\" [핫피플]",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wM3JHY043RzQtVGVYNnhvQU5UMHR1MHR6Y0hCYjczVDhPR1dTR01Sd0NJYnZZbXB6d0d5YVRETndtNldHQy1lZDhXaGxwT1lNMzRBeQ?oc=5",
+              "source": "OSEN"
+            }
+          ],
+          "description": "손흥민이 배우 고소영을 '예쁜 아줌마'라 불렀다는 발언이 화제가 되자, 고소영이 직접 해명에 나서며 오해를 풀었다. 고소영은 손흥민이 아줌마라고 한 적 없다고 밝혔고, 손흥민도 직접 입장을 전한 것으로 알려졌다. 고소영은 '나 아줌마잖아'라며 너털웃음으로 상황을 정리하며, 큰 갈등 없이 해프닝으로 마무리됐다.",
+          "headline": "손흥민 '예쁜 아줌마' 발언, 오해로 해프닝"
+        },
+        {
+          "rank": 2,
+          "word": "올림픽",
+          "count": 2,
+          "articles": [
+            {
+              "title": "'올림픽 봅슬레이 銀' 김동현, IBSF 선수위 공동위원장 당선",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlbUs1MFJzN2NBZHl3ZkFaUVM5U001Qlk1azNfU0RSTFIySkRtdlBSUElweHpydFZidFV6OEwzMEtOTzZRWkVlRWtpMlFjbVBOYjJUc1JOVEFiUkw0Rk9kYdIBeEFVX3lxTE1KTG5TRk91eWFva0Rsd1E4VlRFbGEyV3FyMlpCQmpQWGFHS1dsRGl6YW5fSHNZLXNlaDlMYnpFcUF6Rk5vUVhCekhVUmNaUGt2d2dCWUpQTVp6YWJzSllMTXhGSWRtVVp6aU40eWtpem83RjVyeVpjcA?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "올림픽 유도 금메달리스트 김미정, 스포츠윤리센터 이끈다",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UdDlsLWlvYXhBdklyUV9tTkZsSnA0WnhHb3JNMmt3MDZVSXFpQ0RxNDB0b2UxSlNrdkJqbUpWQllGbF9PbjdYRzNqRWlSS05SUVVGQw?oc=5",
+              "source": "이투데이"
+            },
+            {
+              "title": "올림픽 유도 금메달리스트 김미정, 스포츠윤리센터 이사장 선임",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aRzJQZGViMlN5Q2p3RkpJVlNFTVdTM2VUMUdZTWxneXczX3VjNGZFYUEyT3JRUjFId1BSQ2E4ZHRBdTFEazY4WDUtU3F3bVRSNmE3LWRFdTNkTGkwTFhHR3ZFZUpWcTBiNDlGUWJHU3dEZkpt0gFmQVVfeXFMTlNRcXpkQ013ZkF2YkNVUFVHREZyVm54UTYzbjl2QWhpQUdKMFlLQk9IU0Q0ZkhUSjA4c1FYYkRYQ0oybnBQVDRDbWtyN25hODNJUkxkMGNEMU54akdRSW00WWpRaF9B?oc=5",
+              "source": "동아일보"
+            }
+          ],
+          "description": "올림픽 봅슬레이 은메달리스트 김동현이 국제봅슬레이스켈레톤연맹(IBSF) 선수위원회 공동위원장에 당선됐다. 올림픽 유도 금메달리스트 김미정은 스포츠윤리센터 이사장으로 선임되며 체육계 행정 수장 자리를 맡게 됐다. 선수 출신 인사들이 국내외 체육 기구의 주요 직책에 연이어 오르며 주목받고 있다.",
+          "headline": "올림픽 메달리스트들, 체육계 요직 잇달아 선임"
+        },
+        {
+          "rank": 3,
+          "word": "안세영",
+          "count": 2,
+          "articles": [
+            {
+              "title": "'73승 2패' 안세영 독주 끝낼 기회 왔다? 中 벌써부터 기대 가득...20년 만의 '15점제' 전환에 \"높은 산 낮아질 수도\"",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tLTNVUVdwdlRXX2J4UTdJOEU2Uk1DSkYzc1BBQXJpRVg2am15NjBYOEk1czV2MjlxZ0h4QWh4ZGE1LUFsSG9tQmZacHZkNTgtaHFfYQ?oc=5",
+              "source": "OSEN"
+            },
+            {
+              "title": "이젠 15점제… ‘안세영 천하’ 이어질까",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZTV0eEVyVnpNZTBuYm1qRGJqNVRMNDNCMlNRSGtWbGZjMTR5bDNUU2JzMy0yN18yV3NBWmxNbk53NU1QTGlYdTJ2YzlJek9JcG4yYnhqUk9PMkNQRkxBR2lQaUVreURLNVR3bFh5T3BfR1otSzlCMjl5TjNldERsR0NNSHNrTVhiRTFn?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "'또 안세영이야?' 日 야마구치에겐 악몽의 순간이었다...세계배드민턴연맹 선정 역사적 명장면, 공교롭게도 두 번 모두 안세영 우승 희생양",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05REtRa0NkNU9fMTRpczRhUFc5QzFHWjhidkFMSWN2NFZOanNpOWk0WkFmNGRJZU1nckxVZzFZaHhCUkJaeXNGd2JnMy1GTXlYZ05mTXAxeW16NW1ldG9nSjZXRmxkaFRWLVRTdVZ0eXc?oc=5",
+              "source": "SPOTV NEWS"
+            }
+          ],
+          "description": "세계배드민턴연맹이 20년 만에 15점제로 전환을 추진하면서, '73승 2패'의 압도적 독주를 이어온 안세영의 왕좌에 변수가 생길지 주목된다. 중국 등 경쟁국에서는 15점제 전환이 안세영의 높은 벽을 낮출 수 있다는 기대감을 드러내고 있다. 한편 세계배드민턴연맹이 선정한 역사적 명장면에 야마구치 등 경쟁자들이 안세영에게 패배한 장면이 두 차례 모두 선정되며, 안세영의 위상이 다시 한번 화제가 됐다.",
+          "headline": "배드민턴 15점제 전환, '안세영 천하' 흔들리나"
+        },
+        {
+          "rank": 4,
+          "word": "신인",
+          "count": 2,
+          "articles": [
+            {
+              "title": "삼성 남으려 원태인도 양보했다…‘푸른 피 에이스’ 삼성 남는다",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CMDdzZVJUOEEtejdkLXNwMWJEejBZYS1iSlQzU2NBWmNudEZhTmgxQnhiem9jTVVKblFKQ05uV2ZablQ5SldRdkdETW53OGZrLVR3a0s3X2F4TTA?oc=5",
+              "source": "일간스포츠"
+            },
+            {
+              "title": "\"태인이 마음 이해해\" FA 고심→이적 택한 구자욱...'설마 원태인도 떠나나?' 삼성 팬들 불안감 높아진다 , '원구' 동시 이탈은 정말 최악",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kMVNHMXQzQTROczU1YmlVc24wdklORFE0Tk9HaDliT0hNOTFxTHlIRFdCaE1xTkM1bVpNSzJUWWZIWHd5SzQ2NmtUWl82d1FRb1EyS3AwT1R5R0RweTdlTQ?oc=5",
+              "source": "마이데일리"
+            },
+            {
+              "title": "삼성 신인 투수 장찬희, 초딩 때부터 다진 위기 극복 DNA 이젠 ‘원태인의 길’ 따라간다",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84T2ZXd1ZpdGEyNG1mdGVUVVZsaHBCUU1CUjM4OHhVUGEtdjl0cjdwOTE4MGtxY0hReUg0UElLYzBlbjlvZjI0YVBCbDZzcVpTSjd6bFExS1BqQdIBX0FVX3lxTFBoZnIyNjhjZ1N5S2xlVEY5MzViSGNjLUpTMV9xWHVLbDRqWjFoamdVVngxUnhySzdZR2FYRWtTbFFKTWNaV09BV19USGNCOUppMzRxM0dIUWYtLXlwN2Zv?oc=5",
+              "source": "경향신문"
+            }
+          ],
+          "description": "삼성 라이온즈 신인 투수 장찬희가 초등학생 시절부터 다져온 위기 극복 능력을 바탕으로 팀의 차세대 에이스로 주목받고 있다. FA 시장에서 구자욱이 이적을 택하며 팬들의 불안이 커진 가운데, 원태인은 팀 잔류를 결정해 한시름 덜었다. 원태인의 양보와 잔류로 팀 분위기가 안정된 삼성에서, 장찬희가 그 뒤를 이을 에이스 후보로 떠오르고 있다.",
+          "headline": "삼성 신인 장찬희, '원태인의 길' 잇는다"
+        },
+        {
+          "rank": 5,
+          "word": "매각",
+          "count": 2,
+          "articles": [
+            {
+              "title": "LCK, '임금 체불' 디플러스 기아 참가권 매각 권한 확보",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBidWxTZDZFSzVlM214SERZQVd0ckVhMGdhWTZUREE5VXBRcUhZSDhtaHQ0Y1hTSDRFZXdMNTlOR2huTDlPRVlDSTV5a1RRS3lZUkxiME1feHFFMnfSAWBBVV95cUxPc20tNmJ0U1NkbFBVWlp1YUxwX2xfSjUyLXNfR3FCaVd2SVM3WVVHRFhCZ3ZudFBQODAzbzZoMlFVTnFTNlp6VEVoVWgtR3BzMjFaeGtTdlVUR05SV3J4UTE?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "디플러스 기아, 자체 매각 실패…LCK 매각 작업 돌입",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VcHNJbWF6ZzdUWVR5Z09qbHhyaWlSUG9qZS13OEkzc0ZteENHMlVRSWxZa1I3cndxLVUyRGNxTkhhQ29sT0FtcHVjUElDYkJqSjcycnlEQ09zb2RWb2xVWFlfa3BFcGRFb2c?oc=5",
+              "source": "SBS 뉴스"
+            },
+            {
+              "title": "자체 매각 실패한 디플러스 기아, 임금체불 논란 속 LCK가 직접 매각 나선다",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5saUFrMm80OW5rR2xlb1pZaGJnNHVfNXRfXzZDcmxJQ0hZNkNGTG5mNkVNWVdNZS1sNDBfY2hhTXFUVEtLbERPRGtCQ2M3TXVNeTlXUlI5NS1zcElEc3F1MTZ6ZHQxenFSenNvQnJPVGrSAXRBVV95cUxOVENaWl9qREFKLWVoS0dlY09temthdEVGaDBEZXprTE5zRl9ZNU9vYUNKYjVvREFqM0VteXpfNFE3MW5ZTEpoNGFmYmtwQjFYSGlVQXBwb0dhMUNlaXlXcGFZUFBRV1NpMHFiakRuOWNTODVzYg?oc=5",
+              "source": "뉴스워커"
+            }
+          ],
+          "description": "리그 오브 레전드 챔피언스 코리아(LCK)가 임금 체불 논란에 휩싸인 디플러스 기아의 참가권 매각 권한을 확보하고 직접 매각 작업에 돌입했다. 디플러스 기아가 자체 매각에 실패하면서 LCK가 개입한 것으로, e스포츠 구단의 운영난과 선수 처우 문제가 수면 위로 떠올랐다. 리그 차원에서 구단 참가권을 직접 처리하는 초유의 사태로, 향후 LCK 판도에도 영향을 미칠 것으로 보인다.",
+          "headline": "임금 체불 디플러스 기아, LCK가 직접 매각 나선다"
+        }
+      ]
+    }
+  }
+}
