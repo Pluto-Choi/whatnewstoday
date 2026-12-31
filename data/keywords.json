@@ -1,509 +1,509 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31 05:16",
+  "updated_at": "2026-12-31 17:27",
   "briefing": {
-    "text": "헌법재판소가 대법원장 탄핵심판에서 '재판 진행 행위도 탄핵 사유가 되는가'를 핵심 쟁점으로 부각시킨 가운데, 탄핵을 주도한 여당 내부에서도 김의겸 소추위원 사임 등 균열이 감지되며 탄핵 대오가 흔들리는 모양새다.\n\n방송통신위원회가 유진이엔티의 YTN 최다액출자자 변경 승인을 직권 취소하면서 YTN 지배구조에 적지 않은 파장이 예상된다. 국제 무대에서는 트럼프 전 대통령이 러시아·우크라이나 간 포로 1,400명 추가 교환과 함께 새해 휴전을 추진하겠다고 밝혀 협상 재개 가능성에 관심이 쏠리고 있다.\n\n구글이 성탄절 해킹으로 차세대 AI 모델 '제미나이 4' 소스코드가 유출돼 FBI가 수사에 착수했으며, 앤트로픽도 클로드 데스크톱의 과도한 기기 정보 수집을 인정하며 빅테크 AI 보안 허점이 연이어 드러났다. 금융권에서는 시중은행 예금금리가 연 4%대에 진입해 저축은행 최고금리를 역전하는 이례적인 현상이 나타났다.\n\n연예계에서는 KBS 연예대상에 김영희, MBC 연예대상에 김연경이 각각 선정되며 이변으로 꼽혔고, 전현무는 최근 논란에 90도로 고개를 숙이며 공개 사과했다. 스포츠에서는 임금 체불을 일으킨 파주FC가 K리그2 라이선스를 취소당해 사실상 퇴출됐으며, 이을용의 아들 이태석은 유럽 진출 1년 만에 수원 삼성 유니폼을 입고 K리그에 복귀했다.",
-    "period": "아침",
-    "generated_at": "2026-12-31 05:16"
+    "text": "경상국립대에서 한파를 뚫고 5000여 명이 모여 조희대 대법원장 탄핵소추를 규탄하는 결의안을 98.9% 찬성으로 채택했다.\n\n경남 3개 대학이 같은 날 결의에 나서는 등 전국 대학가의 집단 반발이 가시화되고 있으며, 수원대·전주대 등도 밤샘 학생총회를 잇따라 열었다. 전국 총학생회는 오늘 후속 대응 방안을 함께 논의한다.\n\n경제 분야에서는 연준이 내년에도 금리 인상 가능성을 시사하며 '빅스텝' 카드까지 열어뒀고, 골드만삭스는 전쟁·Fed 정책·AI 사이클을 내년 세계 증시의 3대 변수로 꼽았다. AI 반도체 분야에선 GPU·NPU 통합 칩 'GPNPU'가 처음으로 시연돼 주목을 받았다.\n\n연예계에선 유재석이 SBS 연예대상 9번째 대상을 수상했고, 이혜영은 이상민의 '빚 40억 대납' 발언에 대해 공개 사과했다. 아이유의 신곡은 KBS 부적격 판정을 받았으나 새해 6년 만의 지상파 음악방송 출연이 예고돼 있어 관심이 모인다.\n\n스포츠에서는 안세영이 114주 연속 세계 랭킹 1위를 지켰고, KBO리그는 정규시즌 역대 최다인 1236만 관중 돌파 신기록을 세웠다. e스포츠에서는 임금 체불 논란이 불거진 LCK 팀 디플러스 기아의 매각에 LCK가 직접 나서며 리그 차원의 개입이 주목받고 있다.",
+    "period": "저녁",
+    "generated_at": "2026-12-31 17:27"
   },
   "categories": {
     "오늘의 이슈": {
-      "summary": "제주 해안에 유조선 기름띠 확산으로 방제 비상·대법원장 탄핵 헌재 심리 쟁점 부각·방미통위 유진의 YTN 최대주주 자격 취소",
+      "summary": "한파 속 경상국립대 학생 5000명이 조희대 대법원장 탄핵 규탄 결의안을 채택 · 트럼프, 이란 대규모 공격 재개 검토",
       "keywords": [
         {
           "rank": 1,
+          "word": "한파",
+          "count": 2,
+          "articles": [
+            {
+              "title": "한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbVJZZjM2VHZYRXc4YXZtbWFaT0dJaE4zWk5xSTBBMFhQemhFZGpBOWJVeGVDR0NzMVNvbnFSUm9DU2NiWXNSRW9aWHlKb0VTamtUaEZKSXhQOGFreHB0emNkZC1pVHh6M251VUdJa3I5TG8yUFl4WXcyQ0F2ZzJkV1FzNWtfQQ?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "한파에도 5040명 모였다…경상국립대 98.9% 탄핵 규탄",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sYVlFbW9YUTc2UEswNzNNaG9yTW16SzYyVjNJTjZYTFpmOVpCUEstZ3ZLbkZ3VGtKT1hVc0ROblZmRW5uUWtwTVljbnFnOGFPdGp1QzVrTmg2Rk9HckxhUw?oc=5",
+              "source": "메트로신문"
+            },
+            {
+              "title": "“한파에도 5000명 모였다” 경상국립대도 대법원장 탄핵 규탄",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHLUk1aUdBY01iOTkwSGhxWTdvaTEtbWF5WlZNMjdGMWFObkM1MHRINXFfdGxSbTU1c3hrSEtxSC12YkJiVXRzYUNzY3NjdTZRRjE5MjBidXJOc0FmSHpWaXR3UjZKTXFvYkxCN1pDeFp2OU9k?oc=5",
+              "source": "부산일보"
+            }
+          ],
+          "description": "한파에도 불구하고 경상국립대에서 5040명이 모여 조희대 대법원장 탄핵을 규탄하는 학생총회가 성사됐다. 10시간여의 정족수 채우기 끝에 개회된 총회에서 학생들은 98.9%의 찬성으로 탄핵 규탄 결의안을 채택했다. 혹한의 날씨에도 대규모 집결이 이뤄지면서 대법원장 탄핵 사태를 둘러싼 대학가의 반발 흐름이 주목받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "한파 속 5000명, 대법원장 탄핵 규탄"
+        },
+        {
+          "rank": 2,
           "word": "대법원장",
           "count": 2,
           "articles": [
             {
-              "title": "\"대법원장 재판 진행도 탄핵사유인가\"‥헌재가 짚어낸 핵심 쟁점",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FRkZkUmVHbnBJLXpBRDhVRWR5MHcwbmMyMXFGckZFSW83UGppSHNqbDFwaUVrUnJ4ZG15WWFwTFJDdUJ4a01yUG1PTk4waExUYlFaSklIaXA5VG82QXE0eGNILXQtSjktcjVYTXlzOFZTVXJBa013NVhR0gF6QVVfeXFMTS1Ib2xfT0NPaFQxUkhCeWRkVDBENVlpLV9NQ3NYeGlLQjg4djB6dDhWSVRJdVA2akJUdkhQRmZrejVvRWNFdmZQeHdWVndqamllM1V2RFBhQzhtQWk3LWZ6eUtSc2dYbUltZXZaSjNpeTY0NE5jQnZ2OWc?oc=5",
-              "source": "MBC 뉴스"
+              "title": "경상국립대 학생총회 성사, 대법원장 탄핵 규탄 결의",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40ZllZM0REcXNUVzVKbFYyZUp3LUFiN1JEdXljMHBoSmtXTzFFTUJqNHpRZG1qTU90OGkwbGZXSlpqUDdFeG83M1BPSDN2bE5tU2k3aQ?oc=5",
+              "source": "부산경남대표방송 KNN 뉴스"
             },
             {
-              "title": "부경대 ‘대법원장 탄핵 규탄’ 결의안, 97.4% 찬성률 가결… 정족수 미달로 학생총회는 정회",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ySUg2emFlT2VsZlRld2gxZXp4WVpWUGVCRUNRY0pYRTdRWlU0ZzRYYWxmVTNKX0ttY1ZuT094bHh5MVF3Rl9lUjRDdHA4TG1Gakh3WVdIQ0kwQUlqaTdleExfYlU4Vm9NTjk4cDFNTGhVclNYYTdNZw?oc=5",
-              "source": "부산일보"
+              "title": "경상국립대, 조희대 대법원장 탄핵 규탄 결의안 채택",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oSGVGTGVPcmwweEJqcjRhSjR3cG9KVXZqNTk4eTM2SlhxVm4tM2xYN2hZc2laWlBOeVVqREVXN0ZzUGNUR0FJdnR2dmY5MjRISzc0TEd2RDhMTEc0TXlwNXhHR05UQUVJejc0?oc=5",
+              "source": "경남일보"
             },
             {
-              "title": "흔들리는 與 대법원장 탄핵 대오…김의겸 소추위원 사임·지도부 비판 잇따라",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyTDlGdDlCaER4WUhnbnJtektQY3dPUVFKeEhLRVFhZkhZcmRnajQ5dnpWcTBrZFA2cFBLTDdWeHBvT0FqV2FTZFFrZ3N1UzV1d2VfUXB1OVpMRTdjRGlFR2h3?oc=5",
-              "source": "매일신문"
+              "title": "경상국립대 학생총회 성사, 5천여 명 참석해 대법원장 탄핵 규탄 논의",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0ybjFrRzlvenNBSlhwNUZEOUtYOXZOdjFCMkMwQUlQOUgxTU1tZWZiSHFrMW5rLXpTc1ZHMkRyTkJ1RjN3OTFTUm9XODk4S3ZuZTRwMzBhVTJ2UGpXYXl3b3FQdmx2S1hBT0dKS2RGcG5xMHhJNThv0gF0QVVfeXFMTTlyelR4TmhDRTVsNDdrM0Y3TjNrRzNhUHQ0MFFESmZrM3VtdjNKRzFvdklKZnBTTDJuUlNaQWI2T1J2VVdaYUIzcFV2UUpjZGR4Nlh6UXpReEZ0bDVYejk3UWpYME84cjhMNGdnSmFveDJVbTc?oc=5",
+              "source": "OhmyNews"
             }
           ],
-          "description": "헌법재판소가 대법원장 탄핵심판에서 '재판 진행 행위도 탄핵 사유가 되는가'를 핵심 쟁점으로 짚어냈다. 탄핵을 주도한 여당 내부에서도 균열이 감지되고 있다. 김의겸 소추위원이 사임하고 지도부를 향한 비판이 잇따르는 등 탄핵 대오가 흔들리는 모양새다. 한편 부경대에서는 대법원장 탄핵을 규탄하는 결의안이 97.4% 찬성률로 가결됐으나, 정족수 미달로 학생총회는 정회됐다.",
-          "headline": "대법원장 탄핵, 헌재서 핵심 쟁점 부상"
-        },
-        {
-          "rank": 2,
-          "word": "우크라",
-          "count": 2,
-          "articles": [
-            {
-              "title": "우크라 방공호 학생들 “한국어 배우며 꿈 찾아”",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EV0xyeGhFVjR0S29SZ2s1YW43VVpZbWJzZVBaOFdvZDJPUHFzZ2xaaHFpMFp5TDdPRkVtWHc5OG9wVW1SQkZHSmwtY1k4ZDQ3TzFEb28yYUZFbjRSNEhOV0V4dGlHdnNaQ0NlWUc1RVpodTho0gFmQVVfeXFMUF9BdTBycGJ2WkdlenFHcUJtTWY5bDJ0SzlKSDJtYlNWTzVCOGxqWFFGempGUXJKZ1RfMnIxT2lFb3FOLTB3ZVZPLU9wUEwtdTBJZEtIQlVqNnZwTjBtRGdhekVCVjRn?oc=5",
-              "source": "동아일보"
-            },
-            {
-              "title": "트럼프 \"러·우크라, 포로 1천400명 추가 교환…새해맞이 휴전\"",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVaDg2b2ExTTYzZ1k0UkxtVFpZTlJQVzJ5RFVKVHdMSlB6ZVkwVjhvSkNQTWJFWkI5T1RZMXVHdjhvX3BZbFgzQVIyZDlYb1lYbzFmWk5mdF83QkXSAWBBVV95cUxNTV9EZjA5cEppc0xHRHlyWnFGY1FFSWh5X3pqVzJTVkFxMlhLbk9vUGdya2tGSnBtS3JfbXlJd21OQXA1S3c3UENTb2lJRFU4dnJ5S2Jjc2VSOTUtekVfZ3M?oc=5",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "트럼프 \"러·우크라 포로 추가 교환…새해 휴전\"",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04MnRNX1B1czFJX2MxTV9TSDdYZXJMb3ZGc1ZHRDVPZ0lRX3FTRjFibmlrY3pndmFYMjZ1bmcyT0VMZVpmb3REM25hYXJTNzRVX2FqUzJCX3V2VjNWRC02d3pvRzdHSlE?oc=5",
-              "source": "연합뉴스TV"
-            }
-          ],
-          "description": "트럼프 전 대통령이 러시아와 우크라이나 간 포로 1,400명 추가 교환과 함께 새해를 맞아 휴전을 추진하겠다고 밝혔다. 전쟁이 장기화하는 가운데 협상 재개 가능성에 관심이 쏠리고 있다. 한편 전쟁 속 우크라이나 방공호에서 생활하는 학생들이 한국어를 배우며 꿈을 키우고 있다는 소식도 전해졌다. 오늘 처음 등장한 키워드다.",
-          "headline": "트럼프, 러·우크라 새해 휴전 추진"
+          "description": "경상국립대 학생총회가 5000여 명의 참석으로 성사되며 조희대 대법원장 탄핵소추에 대한 규탄 결의안을 공식 채택했다. 대법원장 탄핵이라는 초유의 사태 속에서 전국 대학 학생총회가 잇따라 개최되고 있으며, 경상국립대도 그 흐름에 합류했다. 전국 총학생회는 오늘 후속 대응 방안을 함께 논의할 예정이다.",
+          "headline": "경상국립대, 조희대 탄핵 규탄 결의"
         },
         {
           "rank": 3,
-          "word": "YTN",
-          "count": 1,
+          "word": "탄핵",
+          "count": 2,
           "articles": [
             {
-              "title": "방미통위, 유진이엔티 'YTN 최대주주' 자격 직권 취소",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JNW5VUHkzSmJrby1CYm00T1BaWlJuZ1hqT0h1ZVZQVDFWUHNYSzdOZEduOW9TdEJ4dHNOYWt4TFAwWUZVX2lqWGxlWEdEQndLdk40Q2gwSmpsVFZ0NGFtd19PNkNuRkxEejBaR3h3SzdnSjlPc0HSAXZBVV95cUxNSkw4Sl9DU1A4d0czNnZTc2RxcF94bDBDU2tnWjZZdkZBVEw4ZXdFRk1rVTIxXzcwT19EVVlnWjBOZ1czSndZZEdwaUE3clZ4dTIxTzQ5TXdxUWJYRVBDWFduYnFXa0RXTTJuQm1yQk9UU3daQUxB?oc=5",
-              "source": "MBC 뉴스"
+              "title": "경상국립대 학생총회 10시간여 만에 개회… 대법원장 탄핵소추 논의",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Qd0l4RGd6OU5vYzRFajBHcXo0dVVVWGZHTHl1R2FtRC1BNU9EUXctMFZMb0FIUGZCZ19vQ0xuOEZGeF9VRHdLTWF5d2hJSW9TWnpjZnJESVJMMGJJaUlYLS0xdzB1Z1ZMSzRvOVpaR01iTzhy?oc=5",
+              "source": "부산일보"
             },
             {
-              "title": "방미통위, 유진 YTN 최다액출자자 변경승인처분 취소",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Mak5UYzlFQkd1YmpCYjV0VkJYYUd5YmxLYmlJV1FrOC1LT2hwcUhxeG9ROGhSd21uUGlPaHBhMmtGM1ZRZU9Fd1pfcUZ5cS1IRDhoX1FSTl9mMHfSAWBBVV95cUxNTk1SX0hUVDNrbHBiVzlkOGFBN0hud3d5ZlJDUFhrTk9zVE9Dd2lTTlFIcGZfN1FQRVRCbTZ6eFhNcTFjbGZ4Tk11bjFaSVJmenZIbWdZZHlMMkV4Nkw5bWg?oc=5",
+              "title": "자정 넘겨 5천명 모인 경상국립대…경남 3곳 '曺탄핵규탄' 결의",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wVW11MkZxa0hmNHpRRjdvOE9GS1pvMnJBWVU4a0NVRlBJWmktR0hwS25uVVdrb09yc0Juc29sOVR1U1FGNzVJMTk4NG9yUXM1MGhuOEVsOVloeUnSAWBBVV95cUxQRElOWGVhVkZHeU9VM1JDa0NRaThiekxma25NaXlCeW9KRzVjVnZzeHRqUFlRZEFZU045ZEFkR0ZWY2JJZi1Yb1NObS1nWmZxUDBkTzlYeXpScHEwTzJUR2M?oc=5",
               "source": "연합뉴스"
             },
             {
-              "title": "2026년 12월 31일 띠별 운세",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xS09iSks0SE4yajJQTHM4eWpYZnlOTkI1dUFEUGI1eG16VkUxMkVOSjB1R3hJZWFvSmZpaXNjd0xsNjVQQlk4bnZrVXkzOE1CQXkySHJfYklBUlhHdXc?oc=5",
-              "source": "YTN"
+              "title": "경상국립대·수원대·전주대 밤샘 탄핵 규탄…전국 총학 오늘 후속 대응 논의 [초유의 대법원장 탄핵]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMemlvOWxzWlpDX29kWWpyaXJOMzIwR0JrUGEzQ2hIYjBXdnZzb1E4SktNYzVYUmh5UkdJXzNtMnRxX2FRN2J3R2FXSEZhcGVDLUVJVU9zWHZtUQ?oc=5",
+              "source": "파이낸셜뉴스"
             }
           ],
-          "description": "방송통신위원회가 유진이엔티의 YTN 최다액출자자 변경 승인 처분을 직권으로 취소했다. 이에 따라 유진이엔티의 YTN 최대주주 자격이 박탈됐으며, YTN의 지배구조에 적지 않은 파장이 예상된다. 오늘 처음 등장한 키워드다.",
-          "headline": "유진이엔티, YTN 최대주주 자격 취소"
+          "description": "경상국립대·수원대·전주대 등 전국 여러 대학이 밤샘 학생총회를 열고 조희대 대법원장 탄핵소추에 대한 규탄 결의를 이어가고 있다. 경남 3개 대학이 같은 날 결의에 나서는 등 대학가의 집단 반발이 가시화되는 가운데, 전국 총학생회도 오늘 후속 대응을 함께 논의한다. 최근 2주간 꾸준히 상위권을 유지하고 있는 키워드다.",
+          "headline": "대법원장 탄핵 규탄, 전국 대학가로 확산"
         },
         {
           "rank": 4,
-          "word": "제주",
-          "count": 1,
+          "word": "지방",
+          "count": 2,
           "articles": [
             {
-              "title": "유조선 사고 기름띠 확산…제주 해안선 사수 총력",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LeHZpakZPYVVjdGpEYnNvT2dwLUpiVXQzTmRxT3BSTy1HMEZMQndFVnNJbFJkRm5WVUZwSkhiTkY4Y2NpX0xrYjR0ekhyMjh5Wi11NjR3OHZQUTg?oc=5",
-              "source": "KBS 뉴스"
+              "title": "공공기관 지방 이전…의외의 나비효과",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pbUtyYXZEeU9CZXYtV0hKZk50ajNtaGttbzRYcFdRNENIMGpaVjVNbEJMMEZuUHlIY2Z1UTg3cmVaZWJuLXhFY3B4WjZGZGdSbGV3SA?oc=5",
+              "source": "매일경제"
             },
             {
-              "title": "진도 선박사고 유출 기름, 제주도 해안까지 뎦쳤다...방제 초비상",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yZGlZOEpGQkJCOHJNM0Y2d1VMeWl2NXVsWnplaTlaMXBGeUtZSmtxbGZxNmtBczNCRW4wN2I3V2lIdHM0QmFobHMwZnh0RHZrdFVDZTZzcTR2Z1IxdWxYbldBYTEtX0MybjIzMlp2SmQ5V0E?oc=5",
-              "source": "헤드라인제주"
+              "title": "국힘, '지방이전 반발' 기관 노조와 간담회…\"필요시 국조 추진\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtMUJXU1RZZ3lFQVFvV2Joa1dFbGJiZEhsMldUWkNJUFI3UHE3VUk0V1QtcUhHQ1Q0MUtUUmdWOXVjNkZ3ZnhuX1R0T2wxdk04UVBXaE80dTEydEHSAWBBVV95cUxPX1BHaWVvenpVME9OQjhkc0d0TEJrUHcwTW43VEg5X1BBQ003QjB4ME9wbnotbURRNVVncnJ2NFQwRTZWcjc4Y0c2OS1aelBMTHNzUFcwcGJhck5VVW5odno?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "‘시커먼 꾸덕 기름’ 덮친 제주 발칵…“해삼·전복 어장 어떵해”",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nY0FyUjN2bnN3eUp0SURlNjhKV191QTBEOVc3SlRXdloyOWh0MVlaUGRFeWRYWlByUGVUT1E3NUNDQkthNE1pOXd5UmE2RkMxN3hVTllR?oc=5",
-              "source": "중앙일보"
+              "title": "지방이전 대상 기관 노조 불러 모은 野…국정조사도 거론",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TcFNCaVhNYUZpMDI2SnoxMVNKclJMd096eTVZLUh1Wmo3YlBPakVfcnZFaGxQa2c2NUJYblRfTG9SRDlsWW4tU1BHVzZJeHFIcEJ6UHhvdEhRdw?oc=5",
+              "source": "파이낸셜뉴스"
             }
           ],
-          "description": "진도 인근 선박 사고로 유출된 기름이 제주도 해안까지 번지며 방제 작업이 초비상 상태에 돌입했다. 시커먼 기름이 해안선을 덮치면서 해삼·전복 등 어장 피해에 대한 어민들의 우려가 커지고 있다. 당국은 제주 해안선 사수를 위해 총력 대응에 나선 상황이다. 오늘 처음 등장한 키워드다.",
-          "headline": "유조선 기름 유출, 제주 해안까지 확산"
+          "description": "공공기관 지방 이전 방침을 둘러싸고 대상 기관 노조들의 반발이 거세지며 정치권 논의로 번지고 있다. 야당은 반발 노조를 불러 간담회를 열고 국정조사 추진까지 거론했으며, 여당도 필요시 국조를 검토하겠다는 입장을 밝혔다. 이전 정책이 불러온 의외의 파장이 주목받는 양상이다. 오늘 처음 등장한 키워드다.",
+          "headline": "공공기관 지방 이전, 국정조사까지 거론"
         },
         {
           "rank": 5,
-          "word": "네이버",
-          "count": 1,
+          "word": "트럼프",
+          "count": 2,
           "articles": [
             {
-              "title": "네이버, AI로 매일 글 100만건 분석…저품질 블로그 노출 96%↓",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yaE8wWGxacFI3YnhaampTam1FNEkzRTNoZkozcVRyZnNoM2VJYkQtZUE5S2dwMTdwbWdtN2dQZ2xxR3pRREQ2aTlNcnh1U0V2NlFPdTItMmp4ZEFOTXAtZ9IBeEFVX3lxTE02SlBFY3N1Nlg0WVdHazNXMXJxbzRMWmtXUklBb3NWZ2pFc19TNVcwM0tSNGtVdW1XbmFnWmx3RWZ4OVVoRkdtWE15YTZZc1pYb2N2czlqd2Jjb0tYWE9TUkhONTNRSEZzTnhOZGI3SDR2a3NtNU1JOA?oc=5",
-              "source": "뉴시스"
-            },
-            {
-              "title": "공정위, 네이버·두나무 합병 불허…시장 독과점 우려",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUaWZTakJpSVpCSHZIU2pfMUxEdTdzdTZBSmh0cllSVWpINHVBOVJOTUhMV0hFNFFBdVItcTRjQkhiU2tYMTFEM25YYXZwOUUxbWNzSEE2NEhMeTDSAWBBVV95cUxOZ3JvTkpJTExzUm9JcHpkVF9lV1ppUWw0R1hxNmoyTDFDb1BKVWhFdTZwZ09lNGVpa21yclJRanhsaVh0aTg3cEpzTkpRc1M4MkxQUUFqaGIzSXFhR3o2ZVk?oc=5",
+              "title": "\"트럼프, 이란 대규모 공격 재개 검토…오늘 각료회의 소집\"(종합)",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pZVJwR045aEFiQl9OZFRJdUxuVmQ3QTdKSTBObGZaOTFjOGE5TlJZNU1aNTlZMV9GbG1jeTgzWW1wTE5uMlE3a0QzLUJOeXNlR2pYNUhEcXRtc2fSAWBBVV95cUxQMWhJYjg0VGlmeG00d1Nuak5vOHR0QktyTUVyYmdIUzFMOHRrSjdBc2pXM25FVjRMTHBnXzltMHhHQ2UzMzhzcFl2OGt3T28tUlRjUHhRQ1FtUW1lRmtnU3o?oc=5",
               "source": "연합뉴스"
             },
             {
-              "title": "네이버·카카오 등 '정보유출·서비스 장애 면책' 약관 고친다",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RVFR6UzA3bmwwUjlmWFl0QmE2ZGNfaHd6aG1kLXp6MEg5N0VWME5LQmNPSS1YSmpCQUFOV1hHRDN6d2RJTVUzRUUwS3RyNXd2VmtuR29nVjFyaHPSAWBBVV95cUxOd1FTblNDUU1WMGFURUVZM3hodDVHNGFxelVrdXlvY1AzaFdQSUp5UFRWcnB6eTJzX25oOEVQLUlESmFpZ0Qtb25wZHBqVjNRLTl6V29FNXhwS2cxaFpjSmM?oc=5",
-              "source": "연합뉴스"
+              "title": "\"트럼프, 이란 대규모 공격 재개 심각하게 검토\"",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xaGRQN3p4aWtmcmk3cTR4UENWTTI1RWpaeTJCMWNVRHNRNDB6VDdTbDVBWmMta2dHczlVaHZUZkJ4clU3Slc1WUtYeDNkUEpnSnRNM2xCX2ZEelJteTFCeU5DeW1uLU0?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "뉴욕타임스 \"트럼프, 이란 대규모 공격 재개 검토‥오늘 각료회의 소집\"",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Tb1lxLWxJWFdIMmgtbDlkT1ZZM3NXaUxzajhwa0NYbGZwTDBXUHhxMDQtVFhIRHVmdGkwY1Z6WUZUVGdPTUlwSm9sWEV4RE8zeTRkSUo3LWNxX0p5WnhzT0RiSEhBZ0FBanc5UWRUZ19HNnllb2fSAXZBVV95cUxQak95aElQOGhRR1Zzc2ZLNEJQR250ck9WYmVaTEJXQmszMUYycV9OZ1ZPSlRDSmZ0ZXBuZDlIdzB2QmtyUFEzX2tGYkZwbU5kRFZ5a2p5NUxINmNMY0t0blhHclRqM3hpdUNFa3dPa2FhRUcxWEhR?oc=5",
+              "source": "MBC 뉴스"
             }
           ],
-          "description": "네이버가 AI를 활용해 매일 글 100만 건을 분석하는 시스템을 도입한 결과 저품질 블로그의 노출이 96% 줄었다고 밝혔다. 한편 공정거래위원회는 네이버와 두나무의 합병을 시장 독과점 우려를 이유로 불허했다. 또한 네이버·카카오 등 플랫폼 기업들의 정보 유출·서비스 장애 면책 약관도 개선될 예정이다. 오늘 처음 등장한 키워드다.",
-          "headline": "네이버, AI로 저품질 블로그 노출 96% 감소"
+          "description": "뉴욕타임스 등 외신에 따르면 트럼프 대통령이 이란에 대한 대규모 공격 재개를 심각하게 검토 중이며, 오늘 각료회의를 소집한 것으로 알려졌다. 이란 핵 문제를 둘러싼 미국의 군사적 옵션 재검토 가능성이 제기되면서 국제 사회의 긴장감이 높아지고 있다. 복수의 외신이 같은 내용을 보도하며 신뢰도를 더하고 있다.",
+          "headline": "트럼프, 이란 대규모 공격 재개 검토"
         }
       ]
     },
     "경제": {
-      "summary": "은행 예금금리 연 4%대 돌파 · 네이버·두나무 합병 무산 · 홍대 라멘집 일본어 주문 요구 논란",
+      "summary": "강남 재건축 부담금 폭탄 현실화·한강벨트 아파트 매수 실종 등 부동산 침체 속, 고유가로 소비자물가 3년 만에 최고치 기록.",
       "keywords": [
         {
           "rank": 1,
-          "word": "새해",
-          "count": 4,
+          "word": "물가",
+          "count": 3,
           "articles": [
             {
-              "title": "\"그대로 복사해서 보내세요\"…센스 있는 2027년 새해 인사말 20가지",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zOGs5c21yNUYxSUQ2U1prbWluNkdzSnlBTXJuYlJLblRhRmQ0UVhMcjlZWndBcktiWnRlUWJIUkdKYTAxNmJ2TVJ3UE5PX2lCNEJXTTFBLXRPUQ?oc=5",
-              "source": "아주경제"
+              "title": "올해 소비자물가 2.7% 올라…고유가에 3년 만에 최고",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9la0ZiQnV6RVRzaFlkTHN4OWpxZXE2eEFPY0JqWGZFelVaV0pDdFlnSHVHd3JEak5IazJTb25pZjkwUnBvLWNoSmpfYmRUc1gxUlZTNQ?oc=5",
+              "source": "JTBC"
             },
             {
-              "title": "2027년 새해 인사말 총정리...부모님·상사·친구·기독교 새해 덕담 : 일반",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmNk1MQjc1WjJzVE01RzZoeWdlRWdXMkFhbGFpNzRvS3d4TUxxbFFRSkpoQ1lBMTFDLVlkQXpNYmtUWVVvNkFwRUNETmQwNUJTWmJCSUxTdw?oc=5",
-              "source": "크리스천투데이"
+              "title": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능”",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTzZ2VFpkZnQ2Y1AwaFlrTUJjamZmS0V5ZFBoUklIb1RaNmxHRFRPTnJjdTAzLWt3bkFPY29iTkRpTFVHQTVkS25MQlE0SWt6cGFSR05hcE11STA?oc=5",
+              "source": "KBS 뉴스"
             },
             {
-              "title": "보신각 타종, 광화문·DDP 카운트다운…서울 곳곳 송년·새해맞이",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JSDItS1UwNTdRR1ZEcmtwM1BVN1c3dWk2MTA3YWxDR2Q0eXpRVFVmcWtWNlA5Z0p3QWRyVnh6TVRER3I4VW84bEk0azNDMnpZWkNjRnpSVTFGUlXSAWBBVV95cUxQblNTWFFhZXdoR2VxdGt3aHlibXBCUDVRZzJqeTU1Nmh5cEhITHk5NHJubTc5R1FETlVBSm9rX3Y4anRnR0JOdWNYTkdmRzJBRzM4VVdCWXEtTTlXYnVrZXE?oc=5",
-              "source": "연합뉴스"
+              "title": "Fed, 12월 실제 '빅스텝' 검토…물가 2% 복귀 전망 1년 늦춰 [Fed 워치]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzcjRpbmVya09BNnVnMUxUekdFSEY2bTVpSDlEb2diaEoxMjcwVzkwN2VxN0k5OUdCeUV6X3lBV083WlZ1dUlHM0Vma1IwTVRqVk45U0dWdDdtdw?oc=5",
+              "source": "한국경제"
             }
           ],
-          "description": "2027년 새해를 맞아 보신각 타종과 광화문·DDP 카운트다운 등 서울 곳곳에서 송년·새해맞이 행사가 열렸다. 온라인에서는 부모님·상사·친구 등 대상별 새해 인사말 모음이 주목받으며 관련 검색이 급증했다. 오늘 처음 등장한 키워드다.",
-          "headline": "2027년 새해, 서울 곳곳 카운트다운"
+          "description": "연준이 내년에도 금리 인상을 이어갈 수 있다고 밝혔다. 물가가 잡히지 않으면 '빅스텝'(0.5%p 인상)도 가능하다는 입장으로, 12월 회의에서 이미 빅스텝 카드를 검토한 것으로 전해졌다. 올해 소비자물가는 고유가 여파로 2.7% 올라 3년 만에 최고치를 기록했으며, 연준은 물가 2% 복귀 전망 시점도 1년 늦춰 잡았다.",
+          "headline": "연준, 내년도 금리 인상 시사"
         },
         {
           "rank": 2,
-          "word": "코드",
+          "word": "반도체",
           "count": 3,
           "articles": [
             {
-              "title": "구글도 뚫렸다…해킹에 '제미나이 4' 2종 코드 털려",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56V0tUcWxoM1JpblczcENWN1gtMUExckJpN2lsNVcwQ0J4UGFaLTVhaENLNHZZeFdWRDNZRGxCUWs5NmNtX1dfRjNPTnJVZw?oc=5",
-              "source": "전자신문"
+              "title": "“반도체 공장에 돈 쌓이면 뭐합니까”…동네 상권은 코로나 때보다 싸늘",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xclBkS0JKZTR6TGctUnZqY01meGNIc09BNnEyY2xsOHNnTk9tSUtzaHQ3WnNlMlB2eEJDenJacEVBdVdDN09FOUFibHJvdGFQVDVXRA?oc=5",
+              "source": "매일경제"
             },
             {
-              "title": "앤트로픽, 클로드 데스크톱 기기 정보 수집 시험 범위 공개... 코드 과도했다고 인정",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yNFNpdXc1aXJEakc5aW83aDdtRTFKR2ZuQVJHaC1RVUJaSC1oM0pHZTBfRk1NenF1M2w3OFVzRlNxNDg4U3VOMlRsYXlWRzBXMnF3LTAzaGhuWlRCdW5ob3NBTGM5VkJSb05B?oc=5",
-              "source": "보안뉴스"
+              "title": "\"AI 반도체 병목 없애\"...DFC 담은 GPU·NPU 통합 칩 'GPNPU' 첫 시연",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pNTBsbzA2RzBJZXJhUVotRWtJWjBzbG5qZVF5aU5zTklybmUtSlR1T2lsaldqRG10d2FVc1VVS1FQeHJZR1I0NFNTOFNjeXRkeUppVVF3?oc=5",
+              "source": "지디넷코리아"
             },
             {
-              "title": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LcDBKWFJaRURrdzNJOXRkWkpYeHhrU01kQXptd2szd292SEF2SjNXbklsUVpZZmxQSnY4NjFiaHBwejZ1S3BvcndhSzRVQ3dyS3AwSG1Selp3Q2PSAWBBVV95cUxNNng0ZFdYc184Y2s5RHoyS2FKb2NJU3pWdEktUjRNT2dJTElvdDNVSnJ0Z1V4MVo4c0h0NXN2OE5FWUZVVE84OFRyZnpvVl92azg0eXRrSkw0cWE5YWJjeWc?oc=5",
-              "source": "연합뉴스"
+              "title": "조방원·반도체 다음은…내년 증시 키울 주도주는 어디?",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFcDYyeERYN0w3R1ZreEYzdlViM3ZXLWJ1cFBpM0ZneTlCZVF1TVlrNUdYS2VjcUkwcC1HcXJnS0ZGc3NvVXQxamFnUU1nWlo5UDloVlFyelFMQQ?oc=5",
+              "source": "한국경제"
             }
           ],
-          "description": "구글이 성탄절 해킹 공격을 받아 차세대 AI 모델 '제미나이 4' 소스코드 2종이 유출됐고, FBI가 수사에 착수했다. AI 업계 전반에 보안 경고가 울리는 가운데, 앤트로픽도 클로드 데스크톱의 기기 정보 수집 범위가 과도했다고 인정하며 논란이 더해졌다. 빅테크 AI 개발의 보안 허점이 연이어 드러나면서 업계 전반의 긴장감이 높아지고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "구글, 성탄절 해킹으로 제미나이4 코드 유출"
+          "description": "AI 반도체 병목을 없애기 위해 DFC를 탑재한 GPU·NPU 통합 칩 'GPNPU'가 처음으로 시연됐다. 한편 반도체 공장 인근 지역 상권은 코로나 시기보다도 침체가 심하다는 지적이 나오며, 대규모 투자가 지역 경제로 이어지지 못한다는 비판도 제기됐다. 내년 증시 주도주로 반도체가 다시 거론되는 등 시장의 관심은 여전히 높다.",
+          "headline": "GPU·NPU 통합 칩 'GPNPU' 첫 시연"
         },
         {
           "rank": 3,
-          "word": "금리",
-          "count": 3,
+          "word": "분석",
+          "count": 2,
           "articles": [
             {
-              "title": "은행 예금금리 연 4%대 진입…저축銀 최고금리 추월 '역전 현상'",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMDRfYmJLTUwxV2lCUkZsbGFfLXhkT29GM3lRYVZoMkdLMWxXWm0xUUliQngwMnBKbVJ3Tlc2NUl2ejl0SXJlNkxfVC14N1lST2FWRVVXNlJYYTllcHN5MW42TUo5X1lHWUMwWThLNGxIOUk3U2tYb0pvcEw5NHp3R3EzUDU?oc=5",
-              "source": "글로벌이코노믹"
+              "title": "토지적성평가 프로그램 내년부터 무료화…분석시간도 8→1시간",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fMEtIaHF5aGFKSGE3LUtsbEQ1TC0wZEJjZHpkNC03SWs5NnFhOEhDTks0amtldU9aaExuMkdZbHFtNnQ2RXNkUUh5NVRsTG9VYTdjY0d3WlpmbFXSAWBBVV95cUxNajRsWGxtMVdqbUZfWUx1UXdtVnByUHVpUGpYZWN0Wmh1enVEUDNMYVppcUF0OHgzbjJoSVNCVTlpT01TTVpUVUE0MmJRNk5oTnQwTHlBVlRZcU9tVWdKSkU?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "1억 넣으면 329만원 챙긴다…발빠른 부자들 꽂힌 '이곳'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsMW96bUI3T25KV05ZNUtDRnJNQmFSb25TeTlkV3ZTM0U0RkFmbGs2VWxFVG9JVHVGd1I2UlAwRzZuNWFNQ3Jhd0N2bWVXYV92V2N4a0VZeEZjUQ?oc=5",
+              "title": "개인정보위, 1월 기술분석센터 개소…신기술 위협 직접 살핀다",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWlBBTXZVRHRjRXU1NjY1U0doVG1IU3ZXZ3FDMUwwLVA5RE9aVlFCZEVoYlpwRVJYMnpLUWVXdTRjRWF5VkhlNS1TY1JsdzQ2cnhmaGxsZXBnRUxrdmRjUHhPX1dwRjJCUnZLdkh3NnJEbnhDbFgtc2loVmo3UHhvRw?oc=5",
+              "source": "이데일리"
+            },
+            {
+              "title": "전쟁·Fed 변화·AI 사이클…세계 증시 3대 변수 분석 [골드만삭스]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qRktGNXVIdUFIdWlhck5EdGUtOW54aTExVC1oRmU0Y245OTlsMjNxek5RLS1DeXFNV2Q3ZTJ2akVDS2I5eWZ1LWhVME12MThMVmtIR2J6dVVMQQ?oc=5",
               "source": "한국경제"
-            },
-            {
-              "title": "한화투자증권 \"은행 4분기 예대금리차 제자리 전망, 정기예금 비중 확대 부담\"",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZLVBxZ201Vmk3TGtlZzBNdUlXNXdodmZQek9rbTFYTGNXTUVGc29XN25zMTNjamRBakM0NHVTZVQ4SUJHeExsNjFIdHpQclp6dW5xNWdQaHdnT3RldktPT3NVMmYtdHZMeXBueVVHdXVCcEE?oc=5",
-              "source": "비즈니스포스트"
             }
           ],
-          "description": "시중은행 예금금리가 연 4%대에 진입하며 저축은행 최고금리를 역전하는 이례적인 현상이 나타났다. 1억 원을 맡기면 연간 329만 원을 챙길 수 있다는 분석이 나오면서 고금리 예금 상품에 자금이 몰리고 있다. 한화투자증권은 4분기 은행권의 예대금리차가 제자리를 유지하고 정기예금 비중 확대가 부담 요인이 될 것이라고 전망했다.",
-          "headline": "은행 예금금리 연 4%대 진입"
+          "description": "골드만삭스가 전쟁·Fed 정책 변화·AI 사이클을 세계 증시의 3대 변수로 꼽으며 내년 전망 분석을 내놨다. 개인정보보호위원회는 1월 기술분석센터를 개소해 신기술로 인한 개인정보 위협을 직접 점검할 계획이라고 밝혔으며, 토지적성평가 프로그램은 내년부터 무료로 전환되고 분석 시간도 8시간에서 1시간으로 대폭 단축된다. 오늘 처음 등장한 키워드다.",
+          "headline": "골드만삭스, 세계 증시 3대 변수 분석"
         },
         {
           "rank": 4,
-          "word": "테크",
-          "count": 3,
+          "word": "아파트",
+          "count": 2,
           "articles": [
             {
-              "title": "‘20조 핀테크 공룡’ 불발...‘합병 무산’ 네이버·두나무 \"깊은 유감\"",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PRTRBY1JIZU1PekJrbDVFc0ZIYVVTMzlCMVlSWFBVVjQ1WGRWOXNOQmNDNi1vcHhrTDF1cWZoLTF3WnQ1UVRjZjd2dzVMZXI0Z184QQ?oc=5",
-              "source": "JTBC"
+              "title": "\"4억 내려도 안 팔려요\"…한강벨트 대장 아파트 매수 실종",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kOFRwb052M0plYXgzaXE1QkxVLWJKR3I5YWVOS2U2OXI3X3NqTW9OWmN5ZmxPNHVnTTFZWmd5TnBuNi16NnRwU2VRa0RBZUJyYV82YXo4VmpxOGdTWWc2ZdIBeEFVX3lxTFBFYUxSbjBySlZHYUZ4bUEwYmk3WXJ5RXBNMWlrUDdsSHdyRGxMV3RoUTYxVHdQZVhxemJ6T0RhcU95UFo1d0VTZW9kbG1WMmlLU2tHUmVQU3lsNE5HWDdLSjFSWGFJUE5IUWlodEg5bTBKaVVfWUZuSw?oc=5",
+              "source": "뉴시스"
             },
             {
-              "title": "테크엘, 156억원에 디지티 경영권 인수 추진…AI 가전 부품 공략",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxR2w4MjNyTHhQWGFtS2N0ckk2ZndQWkRHbURTdDdfYnlyVEJnSk93RFdLNUxIeUNFcDF2R1JFT0hoS1RLNS1zdGU2Ym5SZw?oc=5",
-              "source": "전자신문"
+              "title": "31억9000만원→26억7500만원…내 아파트도 아닌데 '초긴장' [주간이집]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LZnZxX3dOTHZSVm9HczZERWZucUpQQk4yYzk4blh2bkhaczJtalVvaUhQTEJfeUotdU9WUVpiRU1WOU9CRFc2U0JhVmQzSVUza1VEQ184b3prZw?oc=5",
+              "source": "한국경제"
             },
             {
-              "title": "젠슨 황 복귀에도 엔비디아 AI 독주 ‘균열’… 빅테크 이탈 움직임",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NVUdGYXpCMlNBLVVFT2tUQmZGNVJIcW50ZGlfc29iTjkxUGp3bkZZVWRiUjhoU0JoNjNyOHFyRWxGWmlCZm5aZkNHWW00dHBjeWtyVF9QOENPeG5vaW9fWUFaUUxKSmZ4U1ZBUTItalRwNzhCZHfSAWZBVV95cUxPM2k1c0x5eWhvRFlwZUVrNTFVU1FuUE13MGpJUFN1SXFoYU14RXZsYXlPUUEwX28zSWRhMTg1cFo3U0ZwNEM0aXFYNGxGekx4T1Fhem1Hc0lwOGFRaG0tOUw0UG90NGc?oc=5",
-              "source": "동아일보"
+              "title": "반포현대아파트, 재초환 부담금 부과…1인 평균 부담금 2억 초과",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02ck02ODFsbDVyWEx1Q2RUQlktaDM2OEZ5TmlUSG5sWTJfTHlZaUFuV0ZFOW03STV6NDZLN0xnWUo0NV9KOS1wTFJEclNuYzgySlE?oc=5",
+              "source": "매일경제 마켓"
             }
           ],
-          "description": "네이버와 두나무의 합병이 최종 무산되며 '20조 핀테크 공룡' 탄생 시나리오가 불발로 끝났고, 양사는 깊은 유감을 표명했다. 엔비디아는 젠슨 황 CEO의 복귀에도 불구하고 빅테크 이탈 움직임이 포착되며 AI 독주 체제에 균열 조짐이 감지됐다. 테크엘의 디지티 경영권 인수 추진 등 AI·가전 부품 분야 M&A 소식도 더해지며 테크 업계 전반에 굵직한 변화들이 이어지고 있다. 오늘 처음 등장한 키워드다.",
-          "headline": "네이버·두나무 합병 무산, 20조 핀테크 불발"
+          "description": "한강벨트 대장 아파트들이 4억 원을 낮춰도 매수자를 찾지 못하는 등 고가 아파트 시장에 한파가 몰아치고 있다. 한 아파트는 31억9000만 원에서 26억7500만 원으로 5억 원 이상 하락해 인근 단지 소유자들의 긴장감도 커지고 있다. 반포현대아파트에는 1인당 평균 2억 원이 넘는 재건축초과이익환수 부담금이 부과되며 시장 위축 우려에 불을 지폈다. 오늘 처음 등장한 키워드다.",
+          "headline": "한강벨트 대장 아파트, 4억 낮춰도 거래 실종"
         },
         {
           "rank": 5,
-          "word": "주문",
-          "count": 3,
+          "word": "강남",
+          "count": 2,
           "articles": [
             {
-              "title": "“노 스피크 코리안”…일본어로 주문 요구한 홍대 라멘집",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YZ3hfVUZ4UTBtdFYtV25YRFI3ZHBZLW9fQmJIb1A2WnFvR3BvY1ZxVER6ZUVMeEFNekktZ1h3M2ZEOHNIYURKeVFkV1ozX0FaaUdwTXRXTF9DMFh4dHZJOW5Qc0ZCdVo5andXOGwyYWlrZVFxZ3fSAWZBVV95cUxNUjluZnVOeGVZdzlmelR5Rm4wLS1IWVdBQWxqT29mZ0lGU0xCa0k3b0p3MHdmWUV1ODI0UmdlYWxoeFExR2tnMW1KcDNUeExxc1lIRkx2OEE1TE5KR3N2LWRFNmFWZWc?oc=5",
-              "source": "동아일보"
+              "title": "1인당 2억1850만원…‘강남 1호’ 반포현대 재초환 부담금 부과",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wWmd4eGdMaG1oaGF1QlJtSnpTM29WRHRjRzVCUjdWTU82ZXd3OGlnMkdfR2pwaWVlR3RPMzEydUdVSXlsZHdlVWFUTURxaFdrdjYxSw?oc=5",
+              "source": "매일경제"
             },
             {
-              "title": "한국 식당인데 \"노 스피크 코리안\"…일본어 주문 요구, 무슨 일?",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aSnVsb3RfY3BtYzVDVTlXbFA0d0haMlFFQ3VuRFRKU00zLUdJWGpZMVVESWNOQkt0VkFnS0l2VjhXX3U0dE91OEI4VmJyR09kZzZnaA?oc=5",
-              "source": "JTBC"
+              "title": "반포현대에 날아든 2억짜리 고지서…강남 재건축 ‘부담금 폭탄’ 현실화",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hZHRVcGlTNS1mSEJHNmV3am15R0x3dG9XRmZyQ3VjSkU1R3cxVFFLeXFTSHo0QkVzeU91dHlqUjN0YVgxSm80NUppQU1reWk5THhLZGxQSHJkc2M1ZXQ3eG9oZGxRREZuOFRJ?oc=5",
+              "source": "주간조선"
             },
             {
-              "title": "홍대 라멘집서 한국어로 주문하려 하자 \"노 스피크 코리안\" 일본어 요구",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pUjQ3MkRaVDlSVGdla0FTWG9TenM1bzByUnpXSlNKMldGLW5iaDZPN2VwVWg1SGVvSUo4UzVnd2hHcHlCNloxWE03NndlXzk2LWlTX2RybjAybm9tTEVjZzFR?oc=5",
-              "source": "뉴스1"
+              "title": "강남 ’1인당 2억원’ 재초환 부과…“공급 위축 우려“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNSlVSTUpCck5SeHNqWlROLXZTdGJzRzlIY0hNeUFFNk9PajR0ZGotMDRnSklITXpteV9qUjVqSDRsMFZINWM1cDQxRUJiZjF2RzRFVmlMR2VsUTY2dmhHOUhPN2F5ZDA?oc=5",
+              "source": "연합뉴스TV"
             }
           ],
-          "description": "홍대의 한 라멘집이 한국인 손님에게 \"노 스피크 코리안\"이라며 일본어로만 주문하도록 요구해 논란이 일고 있다. 한국 땅에 있는 식당이 한국어 주문을 거부했다는 사실이 알려지며 온라인에서 거센 비판 여론이 형성됐다. 오늘 처음 등장한 키워드다.",
-          "headline": "홍대 라멘집, 한국어 주문 거부 논란"
+          "description": "강남 첫 재건축초과이익환수 사례로 꼽히는 반포현대아파트에 1인당 평균 2억1850만 원의 부담금이 실제로 부과됐다. '2억짜리 고지서'가 현실화되면서 강남 재건축 시장 전반에 부담금 충격이 번질 수 있다는 우려가 커지고 있다. 업계에서는 이번 부과가 재건축 사업 추진을 위축시켜 주택 공급에도 악영향을 미칠 수 있다고 경고했다.",
+          "headline": "반포현대, 1인당 2억 재초환 부담금 부과"
         }
       ]
     },
     "연예": {
-      "summary": "전현무가 최근 논란에 사과했고, 김영희·김연경이 KBS·MBC 연예대상을 수상했으며, 대만 배우 임옥서가 33세로 사망했다.",
+      "summary": "유재석 9번째 SBS 연예대상 수상 · 아이유 신곡 KBS 부적격·3억 기부 · 이혜영, 이상민 빚 대납 발언 사과",
       "keywords": [
         {
           "rank": 1,
-          "word": "6 EDIT",
+          "word": "이상민",
           "count": 2,
           "articles": [
             {
-              "title": "맥주 최강자를 찾아서, 서울 수도권의 브루어리 펍 6",
-              "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE54Qmc5dDFldW84ai1OckhLb3N3THVOTGFFb0hsRWU3eU0zT3RCTC1rZFVWRHJ4WVNycXBlUGMwYUxfQQ?oc=5",
-              "source": "디에디트"
+              "title": "이혜영, ’이상민 빚 40억 대납’ 발언 사과…“부정확한 표현 탓“",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kRmlsUW1xYzl6WjBzT0hJeXI0V2l3b2pzbkIyYmY4ZzZaWEVJYUtiTDBtR04tOU84OEo1TGtCVlExS2d3WWp6TDNod2RidmF2cTFNcmVDU2pHZWdFWUpSSFdTanZEMXc?oc=5",
+              "source": "연합뉴스TV"
             },
             {
-              "title": "인스타그램, 숏폼 편집 앱 '에디츠(Edits)' 맥(Mac) 데스크톱 버전 무료 출시",
-              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXg3VDdZMmdsWmk1V0VrcmZGblBHazRRb2Rscm83WXNQX3ZidjVJeGE2R3VLYVVsNENfSHFTSVpUV3RlSjd0UklkMk1wMkNPc2dyeHVIRTJlSG1kbmNONFdqVkZNTEttZ2x4V1J5UmdGTXRmcDFTN3V6NkItdlBCamdSeGhkMFlSMzluMg?oc=5",
-              "source": "Hypebeast.KR"
+              "title": "“미안하다 수찬아” 차태현→‘빚 공방’ 이상민, 울컥…‘SBS 연예대상’ 달군 3인",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05aUs3ZG90RGNBQUZ1VGJ3RWJfdDFJNzh4bkRGWVI5cUIwdTFwdURVNnJRMmJqLXZvVGMxSzNWb1VULU1nVTZKbmZzN2FxSkw2Z3p4UmpfWjM?oc=5",
+              "source": "스포츠서울"
             },
             {
-              "title": "풀리, 미국 세포라 입점…K뷰티에딧서 6종 판매",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTZVFUaXBoSEpQbElOTTlXdG1QQmw5cnlNZ2Q3QkVyNEpsb0lWOTlhUzZCWVRNWkhRM1B1R3R5RldROXpGdUEzb1V2anlVSHpSMWJVVl9NTXF5YVhjc0JWXzAwcUk3dw?oc=5",
-              "source": "푸드투데이"
+              "title": "이혜영, 이상민 채무 변제 논란 사과…\"부정확한 표현에서 비롯\"",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96MjBoZlRBYzg5NC1fa0tDTjNwSU9mS1FPQUkxYjhWSWNFbFk2SVBpSEJTRGtuLXNiRWo0X2U4MHNhekNEeFlNUHRWRVcxdWd1eDF5T2k4aDVqbEFw?oc=5",
+              "source": "뉴스핌"
             }
           ],
-          "description": "인스타그램이 숏폼 편집 앱 '에디츠(Edits)'의 맥(Mac) 데스크톱 버전을 무료로 출시했다. 에디츠는 인스타그램이 선보인 영상 편집 전용 앱으로, 이번 데스크톱 지원으로 활용 폭이 넓어질 전망이다. 한편 K뷰티 브랜드 풀리가 미국 세포라에 입점해 6종을 판매하는 등 국내 콘텐츠·뷰티 업계의 글로벌 행보도 이어지고 있다. 오늘 처음 화제에 오른 키워드다.",
-          "headline": "인스타그램 '에디츠', Mac 버전 무료 출시"
+          "description": "이혜영이 이상민의 빚 40억 원을 대납했다는 자신의 발언에 대해 공개 사과했다. '부정확한 표현에서 비롯된 것'이라며 논란을 수습하고 나선 것이다. 이 같은 채무 변제 공방은 SBS 연예대상 현장에서도 화제가 됐으며, 이상민은 무대 위에서 울컥하는 모습을 보이기도 했다.",
+          "headline": "이혜영, '빚 40억 대납' 발언 사과"
         },
         {
           "rank": 2,
-          "word": "김영희",
+          "word": "유재석",
           "count": 2,
           "articles": [
             {
-              "title": "김영희·김연경 택한 KBS·MBC... SBS와 차이 확연",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6dWJRUUFpbGFrZHVGalF6NkJxZXJFRU53aHFoSElDcHA4NlMtOHJTYjQzWkhBOVBQMUNFbGVPbFBCMmhaSU83SWhnSENfcHl3T3ozSm5Zbm9JWVBlNHItWHVzOUJNSnVsaEd1ZXZRVdIBc0FVX3lxTE4yRGNwcmRMZnN0Mjd6clp4QUpKSmhVSVRQUGFYajZacWkwOTNIaXMxcjJ1WExycEdzVkppZ1hQTDg3R0ZzbzA0MWlscGVmSFI4N2ZhQjJZQXdmQ0hHcmF3YUg1VDlyRGxtenozRUVyM00tNTA?oc=5",
-              "source": "여성신문"
+              "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HYVRwbm1DMkRnemtOMm5HMjV2NUUwREpraGpveGhhWlprVTgzcmd2VTg2aExsOVpsVnVyRzBSbFZBUmRjMndaQWNncTNvanV1NWY3Vk5QeEVsNDTSAWBBVV95cUxNcVFEM1pPOHJYMHFLMHo4aWZKWmFsQVlaN01QNXRNcnFLVWpsNEpmUl9waEV6NEhoOV9meXdpQ2dPdkFYTUNOcm5Zb29zZ2RacDBxZHBvenJGaHBjRnZwOHo?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "KBS 김영희, MBC 김연경⋯ 연예대상 품은 새 얼굴",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vV3NfSVFjNnpXNk5SYWxaNWVOb3gtSWJxMXFmZGhxUVgxUlNWbGhwdFE4bTZweFR0LTRlNVlmdVBjc0hYNTM3REJTRzB0SVVMLXQwcnM1bk8?oc=5",
-              "source": "국민일보"
+              "title": "유재석, 결국 AI 유료 구독…“답답해서 안 되겠더라”",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51bDByZUhUTWtNaUJxLVBab1d0cmRWUTNWUXVnQkR3azFGZm1PMW9EMlVYbTR6a1FPcDM3WVZRSWl4b3gtTDNNOXFsVkZWVklsVnBNS3lieW11TmlGNkNud3ZiNDNEeWdPTHR4NHdEQ2EwNUtJdGfSAWZBVV95cUxOX2VfbFZqOUE3NnJtRVZlNERMWG1jNVdzMmFTd001Y0hKSk1fSHlGZmgwS0RlaWlzUkotMldiRWZiczEwMlJ0aENfRkZCNUVHMlRhMFZ2Q21xa3RKM3lPNVhSNHczNVE?oc=5",
+              "source": "동아일보"
             },
             {
-              "title": "유재석 아니었다‥김영희 김연경 받을만 했지만 깜짝 놀란 연예대상 결과, SBS는 누가",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oV0lGWnFwWUxlLXF1WHM4R1ZweXBBaGpSZUk2QVJxQnByRU82d3FWUkxEU2h2akNfTDhFZUdsaWtIWTE4Y3JUVEJmUVMxY0Rlc2wxZ1pfM01YQXJWd2g2bVVnbjdkSVRr?oc=5",
-              "source": "뉴스엔"
+              "title": "유재석 \"김원희 결혼식은 아비규환\"…여전한 동갑내기 케미 [RE:TV]",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GQUlzcHp2VkM1TUNxWVlNVzVjVFlMVmZUSzMzSFlVaExXZk56ano4WmlhUkhhaU1qLU92RzZzQUtEa042SjF2Yk12SUlLSm9zOFNMOTZRN3pKQQ?oc=5",
+              "source": "파이낸셜뉴스"
             }
           ],
-          "description": "KBS 연예대상을 김영희가, MBC 연예대상을 김연경이 각각 수상하며 올해 연예대상 시즌의 이변으로 꼽히고 있다. 유재석 등 기존 강자들이 아닌 새 얼굴들이 대상을 품으면서 시청자들의 놀라움을 샀고, SBS 연예대상 결과와의 차이도 화제가 됐다. KBS와 MBC가 새로운 얼굴을 선택한 것에 대해 '받을 만했다'는 평가와 함께 의외라는 반응이 엇갈리고 있다. 오늘 처음 화제에 오른 키워드다.",
-          "headline": "김영희, KBS 연예대상 수상 '깜짝 결과'"
+          "description": "유재석이 SBS 연예대상에서 9번째 대상을 받으며 수상 소감으로 '허락하는 순간까지 최선을 다하겠다'고 밝혔다. 한편 그는 AI 유료 구독을 결국 시작했다고 고백해 눈길을 끌었으며, 동갑내기 김원희의 결혼식 뒷이야기를 전하며 여전한 케미를 과시했다.",
+          "headline": "유재석, 9번째 SBS 연예대상 수상"
         },
         {
           "rank": 3,
-          "word": "전현무",
+          "word": "아이유",
           "count": 2,
           "articles": [
             {
-              "title": "결국 '90도 사과'..전현무, 최근 논란에 고개 숙였다..\"다 제 책임\" [순간포착]",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObjJiVW8yY05NcU9VNFNHWEpKRkFBNXlGbzl5el9NZHRwR3k2NHI3QlctRThPWFNtM2tXMlRFTWU3MS1SZWhFcncwM25TNThyeUZCSTktc28wMzQ4aktWUGFWVWxVMUFONVZYYlRjUGZwWmpyRXBRVE1jZ09CXzFvV1A1YVBZejZKUlBuU1A5RQ?oc=5",
-              "source": "조선일보"
-            },
-            {
-              "title": "차태현·주우재·전현무 '완벽한 케미'",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hcVdueDVTTFJUa2UzRmpEdFUwak8waWFXTTRLNDhlNGNBbGNFSW1pQUpVd0NLRldEQUxVTGNlQTlCcnQ1bW9uR3lLZw?oc=5",
-              "source": "뉴스1"
-            },
-            {
-              "title": "전현무, '하트 멋지게'",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0NNdF9jVERvYk9MOHpKR1F5TTN6clJQSkIwS245MXhnY2k5d09kV2pESWVDdEtpaWtORGZYQzNUWUJYaVZzUVhKQ3hScDZlQmw4aWp1aUVGa3l3NldjNm1tOTJDbVdqNUZMSGkxWFNFV1hyR0FQSGFPclZKM2RDUnJQdUViY2lKTTNDcWZwQ2hMQjEweFlhcHpTTdIBrwFBVV95cUxOZHk0V1RBb1ZuVXJIQ29vd0Q3Z1ZxLVhRczBDQTVoODBkXzQyZVpIczdMZzg0SFNiWmNubW9tYnE1d3FNSHliSnJDLTVXVS0wcE9kSTlRTk9UVm9IdF84LUIzWE1DZ3BLMXhUWkFNWXpTa01IMWdZNF8tcllQOG5fWHplWW1fRk1rbERsY1d5R2g0VjRkOGw4QkZsY2NUNXpjU2VYaHNXNF9VVnMtQWJn?oc=5",
-              "source": "Chosunbiz"
-            }
-          ],
-          "description": "전현무가 최근 불거진 논란에 대해 90도로 고개를 숙이며 공개 사과했다. 그는 '다 제 책임'이라고 밝히며 논란의 책임을 본인에게 돌렸다. 한편 차태현·주우재와 함께한 예능 활동도 이어지며 케미가 화제가 되는 등 다양한 방면에서 이름이 오르내리고 있다.",
-          "headline": "전현무, 최근 논란에 90도 사과"
-        },
-        {
-          "rank": 4,
-          "word": "김민",
-          "count": 2,
-          "articles": [
-            {
-              "title": "배우 김민, 침묵 소감 해명 “최민수 선배 좋아해 따라한 것”",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tSTZfdDhoanRzLU04c3NLRldnbU9hQjhkbGtXTmtQLXltVUo1ZlZhd2oxZGxkbHQ0eFROdzRPempvMS1VN2xLeFg5Q2pnY1BNVzV4N1Nn?oc=5",
+              "title": "아이유 신곡 ‘굿 걸 레시피’, KBS 부적격 판정…가사 어땠길래",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00eWdFbVVqRTZzOUVia3FKQ3hqajlxRklVRUNCTTdUVG1jNUotUWw3ZVdSRDJBSUhXRkRqMU96SlRMaUpNUC1IbVFIUXR2eURIRm9WMzF3?oc=5",
               "source": "중앙일보"
             },
             {
-              "title": "‘동두천 자연인’ 배우 김민, 방송 출연료 1000만원 전액 기부",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHpTQXZwYTg0RFQyaVhEeFFIeVlTYVR2enc4TE9Ob25OMTNlVUJlTy1fLU1LQUVJWVRUelJsdC1Qb1J0b1BIcFQ2S1ROVlJIQ09tYVcxUENfZm9WeV9Ybzk1MGhsZ1RDRVZDRjRJQnJCTHBDNEhFTTBRakc3S3prcGo5MEdWcmhBOWhmQ2IwdF9FWEJQ?oc=5",
-              "source": "조선일보"
+              "title": "아이유, 사랑의달팽이 등 6곳에 3억원 기부…올해 누적 9억원",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BSFZFUnNXZWRSRWhLSTNwc0JLRXNsMURTbzgwbHZiSERja3pEQjd5NmF5MUd2Ui1vZEZpQ19vVERSenNYT0d0MEhtS3hyVHFmbGVtTG5pUG9DQTDSAWBBVV95cUxPMGJuT2JfQ0tCSTB6YlpNNzFkQ01hNlVJaFRFOHhlWGRGV3hrXzdxdXJDTkdJWmF1MkxKWDhhNXlDWHRsc1ZTSzc3THVidXotSHZTR2lnazFnQ1ZNZDJYbDE?oc=5",
+              "source": "연합뉴스"
             },
             {
-              "title": "김민, 야생 의인 말합니다",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YdUdadzFSX21aN045RlQ2ZzU5MFVfWXdORVdDNjNSZDM3OUFGRkgxaGZHb2VvZXFIXzU2OUVFdG9fQkExY1lKSjEwTnM5NVQ2QkhfaEN0R0FmMmRWenp3bg?oc=5",
-              "source": "iMBC 연예"
+              "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nak1NSnFSR3RSZVZKd2pCc0JxWmRqVllKS0RWbkNBdF9aSDBiOXpwdmFPWFVWMG1vc1hQcjhsZGJmWWw5X0pZMkNMb2xPaWhQaW5JdU14bV9IdUXSAWBBVV95cUxNQl9JQk5KVm0xVUpVUVdvd3lOLVQyS2VJS1pobmhVM0hpRFlIRnhtVmRZOVpMSk4xdnZMeTFMSTc3QTNEYjdYSElfV1dyYjZnbHhQQlZpbXBzakh2VnU3UzM?oc=5",
+              "source": "연합뉴스"
             }
           ],
-          "description": "'동두천 자연인'으로 알려진 배우 김민이 방송 출연료 1000만원을 전액 기부해 화제다. 그는 또 시상식에서 침묵으로 소감을 전한 것에 대해 '최민수 선배를 좋아해 따라한 것'이라고 직접 해명하기도 했다. 소탈한 행보와 선한 행동이 겹치며 긍정적인 반응을 얻고 있다. 오늘 처음 화제에 오른 키워드다.",
-          "headline": "배우 김민, 출연료 1000만원 전액 기부"
+          "description": "아이유의 신곡 '굿 걸 레시피'가 KBS로부터 부적격 판정을 받으며 화제를 모았다. 새해 컴백을 앞두고 6년 만에 지상파 음악방송 출연도 예고된 상황이라 판정 결과가 더욱 주목받는다. 아이유는 사랑의달팽이 등 6곳에 3억 원을 기부해 올해 누적 기부액이 9억 원에 달하는 것으로도 전해졌다.",
+          "headline": "아이유 신곡, KBS 부적격 판정"
         },
         {
-          "rank": 5,
-          "word": "임옥서",
+          "rank": 4,
+          "word": "리센느",
           "count": 2,
           "articles": [
             {
-              "title": "'사망설' 사실이었다…33세 배우 임옥서, 타이베이서 숨진채 발견",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04OHkzYWxxZE1jcG9UMjRmdjVPb3Y5WTJxNlRrdWFQcFF3Y0pKVTl6TFFncWxIMzh1cDF6ZHhLV3VKZEZHa21LNnpBMF9uZw?oc=5",
+              "title": "리센느, 예능에서도 '야호'…MBC 신인상→베스트 커플상",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wUmktaGRnSkpnbnN2TC0wME1mTzRlYnRNaVBHSHNHYW1JamNBejFCaU5wOUpOSDJPdndPZXRjTFpQLTJNZFEzUHRiQmd4dw?oc=5",
               "source": "전자신문"
             },
             {
-              "title": "사망설 휩싸였던 대만 배우 임옥서, 자택서 숨진 채 발견…향년 33세",
-              "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOYUc0ZFpsNkMwZlRqRndod0pGMHlTaDY0dWdkbFotRkhsVnJaVng5UFVzUWsxckVIcTByYTVxSnRVZzVaNmZpZV9zakthTGp2aEd4VWN1Zi0xNjBYVldUUnI4YkktdmlQTW1oWUZqUmVicE9Xc0kzTUJrc2R4V2VSX1A2bWFKQy0xY2FlY18yVFgxVXg0TnN5WVBvTTduV1R1NVZpQmZQaFNJdUIzbEJnU0liV3Q2dEV3RTRsSWxoVDRva3VkdVlxSTVuX3M5Yk1TZU9CaWc0LUpSU2Y5RU5pd1JvSWFvc1ppX0VvcHZFcGs0cFJmMWVkc1lJalhPQzNHWHFoQ2VUMjdaVU9tdXY1M09kWXR0VGhR?oc=5",
-              "source": "데일리안"
+              "title": "이지혜, '딸 특혜논란'으로 취소한 리센느 무대에 열광 [2026 SBS 연예대상]",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQck1FS0hIdGJsSENsOS1iQXdtOTdkTU9uWDdwOU5jdVpGaDQxS1lISmJ0ajJOWTJIajdReE1fMDNkMzVNTmZxT092R000Qm93U1AwdkVGYXBSaFE5U2RWOERQTUNIY3hlREZMYXBwVHEyVjNkdndYdVY2Q1RwN1VrX3lfZy00VUhIUk5tQTdaYWJSVWfSAacBQVVfeXFMTjl5Ulh6dHJ0V2FmOTBhcTNLQXZXd1JMUGpUd1FyTzBSZXE0bk56VlpLTF8wbFdrbTR0Z3VZMEJBZHNsUHYzck1qU0dzQ1RQS2Exc2h2OUg2SG04U0R2SVlIaDhNTU9SbXdFVWUxdEYxb19MVDFJMm1sdUljXzR2Q0FUZHZjVUxqN1hPWTd3aFk5d3NYeEVydzR2ZzdTaGJqLV9wR2NNVFE?oc=5",
+              "source": "Chosunbiz"
             },
             {
-              "title": "‘사망설’ 임옥서, 33세에 숨진 채 발견…룸메이트가 최초 발견, 타살 혐의점 없어",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbXdhNXhGYVRxaWhVeWdNMDBfblZLTWZ0Z3ZJSVBWczZpY01sdFJJYS1md3YySV9SLXBiMGtBeGgxXzMwMW5paV9RYXJNdENhajBvcDhrSW1Ia3hTTVJnZU1MSjgxajhKUWJDcjdhVmpfV1YtbzlfMllaVXpOU2c2UlU5TFZRaG1Pd1lmOG9ZRmVFZ2d6?oc=5",
-              "source": "조선일보"
+              "title": "딸 '특혜 논란'에 무대 취소한 이지혜…리센느 공연 보더니",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DMmk1eHpWVExmN2FobXdUenhWM3ZmaDJWQ2FodEJMQXRNTkxBbmZjVHhRSHJXNXlEdnVaMXFudXNXMGM2MFJHZjMwQkcxUTA5UjU3bmRhWl9MQQ?oc=5",
+              "source": "한국경제"
             }
           ],
-          "description": "사망설에 휩싸였던 대만 배우 임옥서가 타이베이 자택에서 숨진 채 발견돼 향년 33세로 사망이 확인됐다. 룸메이트가 최초로 발견했으며, 경찰은 현재 타살 혐의점이 없다고 밝혔다. 젊은 나이에 갑작스럽게 세상을 떠난 소식에 안타까움이 크게 퍼지고 있다.",
-          "headline": "대만 배우 임옥서, 33세로 숨진 채 발견"
+          "description": "걸그룹 리센느가 MBC 연예대상에서 신인상과 베스트 커플상을 받으며 예능 신인으로 존재감을 드러냈다. 모체인 이지혜가 '딸 특혜 논란'으로 무대를 취소했던 과거가 재조명되는 가운데, 이지혜가 리센느 공연을 직접 관람하는 모습이 공개돼 감동을 더했다.",
+          "headline": "리센느, MBC 신인상·베스트 커플상 수상"
+        },
+        {
+          "rank": 5,
+          "word": "왕사남",
+          "count": 2,
+          "articles": [
+            {
+              "title": "‘왕사남’ 박지훈 “만족스러웠던 2026년…늘 올해만 같기를” [연말결산 인터뷰]",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vMmNBOWpnSUpxNm9IcGluZXN3VzlxZzZmOXdkYVNLWERVd1Q5bThXOXlyV1ptZTRKb19MU1o5RDNKZE4wbVhkd2dhaTdNOUlvS0c2YWczWGpQRG8?oc=5",
+              "source": "일간스포츠"
+            },
+            {
+              "title": "BTS 컴백·‘왕사남’ 신드롬부터 AI 차트 정복·사생활 논란까지…2026년 ‘스포츠경향’ 선...",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xQlk3MFBlY1UtMjVUdnBjQzhtYXg4d2NOWGN3a1pPaG1ZUThlZGMtNkJIMnllMWgzVGdPWmdoMUVmU2hEd1dWdldXT0xsY21YbDFfUlQ5MTMxT2hqMFHSAWNBVV95cUxOY1MxWHgtQTZmczE5NVhQdDE4Y1hCZjRyWDRJTnN5U3c5VmZzQnhTbTZWX3hoUHFkWlRENFhKRlBUUHYtODZpTnpLSUxoWnVDMHgwUDVYX3g1U1FBMzBuYkhUN2c?oc=5",
+              "source": "스포츠경향"
+            },
+            {
+              "title": "극장가 외화 흥행 일색…'왕사남', '군체' 겨우 체면 차렸다",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhazBQYUY2NXZEUXExeWJELVZYWEo2VUQtai1fVi1paEo4elEyX1FaN2RxWVl0c1h2QXVGcTljVkhMczZudV9fQklaQU5XWndfWW1Uc0xLWU5VUmpM?oc=5",
+              "source": "뉴스핌"
+            }
+          ],
+          "description": "박지훈 주연의 '왕사남'이 2026년 연예계를 돌아보는 각종 결산 기사에서 '신드롬'급 화제작으로 거론됐다. 외화 흥행이 주를 이룬 극장가에서 '왕사남'이 한국 영화의 체면을 세운 작품으로 평가받기도 했다. 오늘 처음 트렌드에 등장한 키워드다.",
+          "headline": "박지훈 주연 '왕사남', 2026년 흥행 돌아보다"
         }
       ]
     },
     "스포츠": {
-      "summary": "임금 체불로 파주FC가 K리그2 라이선스를 박탈당했고, 이을용의 아들 이태석은 유럽에서 돌아와 수원 삼성으로 이적했다.",
+      "summary": "안세영 세계 랭킹 1위 114주 연속 수성 · LCK, 임금 체불 디플러스 기아 참가권 매각 돌입 · KBO 정규시즌 최다 관중 신기록 달성",
       "keywords": [
         {
           "rank": 1,
-          "word": "임금",
+          "word": "안세영",
           "count": 2,
           "articles": [
             {
-              "title": "‘임금 체불’ 파주FC, 라이선스 취소로 내년 K리그2 못 뛴다",
-              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjRfVUJMdXJhNU1oZkRzUWhmX2xhYnY3OURNNDBZTTZjSkdXNWV3b2J2aHhadlR4a004MjdYb3YtN3VBMHJIOFVyV0k0WlRYVTU4S2t6VlBFaGJTMDdqeXJWZk5LSGh4OWYwVDJPU2JyU0E2MnFHZjN4a00tVUJ2X3BiRkJ0eHlnSTVvZmlaMUo?oc=5",
+              "title": "\"15점제라 21점제보다 체력 여유 있을 줄...\" 안세영도 참고해야 할 日 배드민턴 새 여왕의 고백",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdE9nTFFPUVFGTXh6U3U2NXh1eFZxLXg0d2RfR3JqM05sY01RSmh5UmxoXzAtakZnRlloeGdOeFQxZ1k4Tlg0NW9CWDVzN2htNkNaYzhoUE9DYnItM3AzcXpsWmd5MFNDby0td0o0cTVQM0FsMnhhY2NIRTN4TldQcTNsbm9SNkU1SGpz?oc=5",
               "source": "조선일보"
             },
             {
-              "title": "’임금 체불’ 파주FC 내년 K리그2 못 뛴다…자격 박탈",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83UHQ1SENnUGNybEoxOG5rRzVITnhPVUtZSU5aVVlIUDlNZUVYVDN3QzB0UHJnT2VnR3FGd0dPU2NrbVRGWVU1WDRwX0h3djJfUGdNdVhPMUg1RnptT0FrNEtmOVhyX1U?oc=5",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "'임금 체불' 파주FC K리그2 퇴출…김포FC는 '조건부 생존'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BYml0X0JWZHZQamdmYWlFM3BLSnhydW1NYzlZekRGUkJpYnh2LWtNamFzRFBvR1BQUXNtTjFWeHR3andiVDhvc3kteF9aalZ3LUpWenlEczNPcVnSAWBBVV95cUxNRlczUW9DRGdfbllVWWN2SS1GV1lvbkYzcDRYakwxSExFR0JCZE52VGJLSkhkUjViQ1FlRUsxYXZHN010SnkzeHg5M2traV90TGp3TnlrdGtHNXhFMVVySjM?oc=5",
-              "source": "연합뉴스"
-            }
-          ],
-          "description": "임금 체불 문제를 일으킨 파주FC가 한국프로축구연맹으로부터 라이선스를 취소당해 내년 K리그2에 출전하지 못하게 됐다. 사실상 리그에서 퇴출된 셈으로, 같은 사안으로 제재를 받은 김포FC는 조건부로 자격을 유지하게 돼 두 구단의 명암이 엇갈렸다. 선수단에 대한 임금 체불이 프로구단의 존폐를 가르는 결정적 사유가 된 사례로, 하위 리그 구단들의 재정 관리 문제가 다시 한번 수면 위로 떠올랐다.",
-          "headline": "파주FC, 임금 체불로 K리그2 퇴출"
-        },
-        {
-          "rank": 2,
-          "word": "박동원",
-          "count": 2,
-          "articles": [
-            {
-              "title": "'두산→LG' 박동원 보상선수, 애틋한 작별 인사…동료들도 뭉클했다 \"전력으로 승부하자, 지훈아\"",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9acXp1YkdjVFJuS2NHSEZzd2ZoWmhnazBZZ0wzaUNCRWV4Tno2dW1UVnhoYkdEbDdsTXpXcWFoMThUa3NyN3UtYW1hdW5HYjd0M1kzdmNMdWlyNjI1d1o4b3hZa0NSMnlrRUHSAW9BVV95cUxOMFc4SXhZN1dxZjFXY1RDNEV0dzg4ZlJReElJZC1DVXBDNG1faGhadTM1cGp1YXQwc2dfbTJneUh5Y3ZzSjlfaktsSDJPMkMyQWpWWHUtTi1hcDg0Q3p1RzFBWWZGaTAtQmxLOVpIV1E?oc=5",
-              "source": "머니투데이"
-            },
-            {
-              "title": "'LG 우승 주역 3총사'였는데…박동원(두산)·신민재(LG)·홍창기(KIA) 그래도 뭉쳤다! 대전 고교 야구부에 2870만원 상당 훈련용품 쾌척",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HTm9FOUdndjAwOE1DM01pR2RhaFNYQ2h0ZFU1RUw5aFVkWjZjYm84MDhIblM0YTJWeGRXRzFxRGtpS1V6RDZidWdBaEk0R0VwTm9qUw?oc=5",
-              "source": "엑스포츠뉴스"
-            },
-            {
-              "title": "프로야구 LG, FA 박동원 보상선수로 내야수 박지훈 지명",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Pb1ZvWlNVQW1TaWtaOEY0TGdzbzhDMzJGdkVtLXJYWkNGQnpISGdyLVI5X01WNThaYVl5V0k5ZDk1S1pSU0RiTW9KUzdMWkg1YVlqb2J4TEZ5UG_SAWBBVV95cUxPRWNhVHVIMnY4ZE51TFN6YXp5anJGV0hUUDFtTzM0ZEdxZDBobFVsNzMtbFlIMkxWUjFnVEI3em1rQkVudm9valc3elZsaTVCMnVQZDliNGR2YmR4aktlaFQ?oc=5",
-              "source": "연합뉴스"
-            }
-          ],
-          "description": "LG 트윈스가 두산 베어스로 FA 이적한 포수 박동원의 보상선수로 내야수 박지훈을 지명했다. 박지훈은 동료들에게 애틋한 작별 인사를 전했고, 이를 지켜본 선수들도 뭉클한 반응을 보인 것으로 전해졌다. 한편 박동원은 LG 우승 주역 시절 동료인 신민재, 홍창기와 함께 대전 지역 고교 야구부에 2870만 원 상당의 훈련용품을 기부하며 훈훈한 소식도 남겼다. 오늘 처음 트렌드에 등장한 키워드다.",
-          "headline": "박동원 FA 보상선수로 박지훈 지명"
-        },
-        {
-          "rank": 3,
-          "word": "이을용",
-          "count": 1,
-          "articles": [
-            {
-              "title": "'이을용 아들' 이태석, 수원 이적…유럽행 1년 만에 K리그 복귀",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nTTZueTE2RGg0VmRkX3BtaG5vQV9ocFExZEZWVmNQeHlFYmFpazhkU1ZOc3VhQnQwdEdLUVJweS1sV0ZkSG9zcUtTWFd2dThWZlR2Rkxn?oc=5",
+              "title": "中·日 비교 불가! 안세영, 2026년 마지막 업데이트서도 독보적 선두 수성…114주 연속 세계 랭킹 1위, 신기록 작성 초읽기",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oUk1naDZQXzJQRm84WWRBdkRwakJ4MnZZQUpNclZ2VzR6ZVBCaWhSVGhQbWhGaGdCRHBaYTJWU0lNRnJ5Y05BRTh1SzREMHdUNjljdHRR?oc=5",
               "source": "네이트"
             },
             {
-              "title": "'이을용 아들' 이태석, 수원 삼성 이적…이정효 감독 부름 받고 K리그 복귀",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52SDhzOWNsQ3B0TFowTjVpWVdaUmxxQXZUMjEwbFlRSzJGT21Cc29INmE3b21ESnNTcG5VX29WUTBfQ01LQ3RIaFJXbmxjaGRnbGFOZNIBWEFVX3lxTE5nSTFHUGhHUFhqUjZJTlJqQmVUcDVzekJPZ0MzcHlzVTVUUGd0NDQ2TkdERGFaQVU4NW83dUoyTi1FQV9WZDhTVTJLT2dleHVjdXN4WnQ4YWQ?oc=5",
-              "source": "미디어펜"
-            },
-            {
-              "title": "‘이을용 아들’ 이태석, 이정효 감독 러브콜로 수원행…유럽행 1년 만에 K리그 복귀",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qRGxFcTBkOENfQWRxZktXQXFKU0RfWVI2SXFXalVTRTdXRGhmTlY1M2tReDlJaDFCUURha1hvY1dvcVhwZWxxdnhGb2R5RFh6WDVLc1BhUWhTdTA?oc=5",
-              "source": "KBS 뉴스"
+              "title": "올림픽 종목 2026시즌: 안세영부터 최가온, 최민정까지 팀 코리아 월별 주요 하이라이트",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMC0xeUZPY2VMck9GSXFVN3RXVE8tMVVPeEtyQTFCTnZvVTloakhSd0FZWFA4WFdTVGRxaE53dXFCa01heExMcmFUaVE1enBmZlpQUWotaTA5dU5VTWFqTDg1MXlSMXBzOERFYWNhTzctN1RPTHRhd09Gb3lua0hEa0NJUXh0enhManlpV0t3?oc=5",
+              "source": "Olympic Channel"
             }
           ],
-          "description": "전 국가대표 풀백 이을용의 아들 이태석이 유럽 진출 1년 만에 K리그로 복귀하며 수원 삼성 블루윙즈 유니폼을 입게 됐다. 이정효 감독의 러브콜이 결정적 계기가 된 것으로 알려졌으며, 서울 유스 출신인 이태석이 수원으로 향한 점도 화제를 모으고 있다. 오늘 처음 트렌드에 등장한 키워드다.",
-          "headline": "이을용 아들 이태석, 수원 삼성 이적"
+          "description": "안세영이 2026년 마지막 랭킹 업데이트에서도 세계 1위를 지키며 114주 연속 정상을 기록, 신기록 작성을 눈앞에 뒀다. 중국·일본 선수들과의 격차를 벌리며 독보적인 선두를 수성 중이다. 한편 일본 배드민턴의 새 여왕이 15점제의 체력 부담을 고백해 눈길을 끌었으며, 안세영 역시 새 점수제 적응이 주목받고 있다. 2026시즌에는 최가온·최민정 등 팀 코리아 선수들과 함께 올림픽 종목 무대에서 활약이 기대된다.",
+          "headline": "안세영, 114주 연속 세계 랭킹 1위"
         },
         {
-          "rank": 4,
-          "word": "이정효",
-          "count": 1,
+          "rank": 2,
+          "word": "매각",
+          "count": 2,
           "articles": [
             {
-              "title": "‘이을용 아들’ 이태석, 이정효 감독 러브콜로 수원행…유럽행 1년 만에 K리그 복귀",
-              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WUXM2eWdLd0dyMFctOHMtbFpFVk5qdmF6dVlDcWJBUFdkTkJkU0NtZDJ2bjd3Zi15MTk1U2RLSVpPSko0aS1xVUFXQlRSeC1xQjBYMktlNDRGX09mOEJjVU1tQjNOZw?oc=5",
-              "source": "KBS 뉴스"
-            },
-            {
-              "title": "'이을용 아들' 이태석, 수원 이적…유럽행 1년 만에 K리그 복귀",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hV05ZMmR0LVNkRlFiQmJ4M0hKVGJNNVZydXRkYWFuWUhWTC1LMFA5NzBDMlJlbGZnV3BuMlg1V2RoSS10SG5UYjVXODNYalc4UzBKbmRNUWgycXPSAWBBVV95cUxNV3JOU2YtVXc1RTVTd2kzMU5QRUJiUzdYWHJQN0kzLTItWXo4S3R0RjhBSlAwM0tVLUl5cDVIMmZvNkFSc3NTVGx5YXFDV0dOYVlzaGYyWjc1VmRvVEVKWW4?oc=5",
+              "title": "LCK, '임금 체불' 디플러스 기아 참가권 매각 권한 확보",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBidWxTZDZFSzVlM214SERZQVd0ckVhMGdhWTZUREE5VXBRcUhZSDhtaHQ0Y1hTSDRFZXdMNTlOR2huTDlPRVlDSTV5a1RRS3lZUkxiME1feHFFMnfSAWBBVV95cUxPc20tNmJ0U1NkbFBVWlp1YUxwX2xfSjUyLXNfR3FCaVd2SVM3WVVHRFhCZ3ZudFBQODAzbzZoMlFVTnFTNlp6VEVoVWgtR3BzMjFaeGtTdlVUR05SV3J4UTE?oc=5",
               "source": "연합뉴스"
             },
             {
-              "title": "\"파란 유니폼 입을 줄 꿈에도 몰랐다\"… '이을용 아들' 이태석, 유럽 1년 만에 '이정효호' 수원 전격 합류",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MSmZrdzR3OU16ekVwOW5ndEw2Wm53ZGsxQVgxdlV0UTdyVWpKYlJ5cVQxXzZzdFVlTmdVOVpkelBGdURMX1JxYXRVbkN2N3pIcFhQWjZjVzNaQQ?oc=5",
-              "source": "파이낸셜뉴스"
+              "title": "디플러스 기아, 자체 매각 실패…LCK 매각 작업 돌입",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VcHNJbWF6ZzdUWVR5Z09qbHhyaWlSUG9qZS13OEkzc0ZteENHMlVRSWxZa1I3cndxLVUyRGNxTkhhQ29sT0FtcHVjUElDYkJqSjcycnlEQ09zb2RWb2xVWFlfa3BFcGRFb2c?oc=5",
+              "source": "SBS 뉴스"
+            },
+            {
+              "title": "자체 매각 실패한 디플러스 기아, 임금체불 논란 속 LCK가 직접 매각 나선다",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5saUFrMm80OW5rR2xlb1pZaGJnNHVfNXRfXzZDcmxJQ0hZNkNGTG5mNkVNWVdNZS1sNDBfY2hhTXFUVEtLbERPRGtCQ2M3TXVNeTlXUlI5NS1zcElEc3F1MTZ6ZHQxenFSenNvQnJPVGrSAXRBVV95cUxOVENaWl9qREFKLWVoS0dlY09temthdEVGaDBEZXprTE5zRl9ZNU9vYUNKYjVvREFqM0VteXpfNFE3MW5ZTEpoNGFmYmtwQjFYSGlVQXBwb0dhMUNlaXlXcGFZUFBRV1NpMHFiakRuOWNTODVzYg?oc=5",
+              "source": "뉴스워커"
             }
           ],
-          "description": "수원FC 이정효 감독의 러브콜로 이태석이 유럽 진출 1년 만에 K리그로 복귀했다. '이을용 아들'로도 잘 알려진 이태석은 수원 유니폼을 입게 될 줄 꿈에도 몰랐다고 소감을 밝혔다. 이정효 감독의 적극적인 영입 의지가 이번 이적을 이끈 핵심 요인으로 꼽힌다. 오늘 처음 화제 키워드로 등장했다.",
-          "headline": "이정효 감독, 이태석 영입 러브콜 성사"
+          "description": "임금 체불 논란에 휩싸인 LCK 팀 디플러스 기아가 자체 매각에 실패하면서, LCK가 직접 참가권 매각 권한을 확보하고 매각 작업에 돌입했다. 선수단에 대한 임금 체불 문제가 불거진 가운데 구단 스스로 해결하지 못하자 리그 차원에서 개입에 나선 것으로, LCK 운영 체계에 대한 관심도 함께 높아지고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "LCK, 디플러스 기아 직접 매각 나서"
         },
         {
-          "rank": 5,
-          "word": "러브콜",
+          "rank": 3,
+          "word": "돌파",
           "count": 1,
           "articles": [
             {
-              "title": "'서울 유스 출신' 이태석, 수원으로…유럽 생활 접고 K리그 복귀",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtd3FMbmJsME9yenpEcHNneGZlQTU3UElXQXhIc19CQno0NzVydDEzRHpTYmozMzh3dEVWWWxMX2xmV2JJOHJOUGFqVVFsUDlSYkdINg?oc=5",
-              "source": "뉴스1"
+              "title": "韓 야구 새 역사 썼다! '1236만 관중 돌파' KBO리그, 정규시즌 최다 관중 신기록 달성…역대 최다 매진 경신도 '눈앞'",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON1JFODZwUExKMlFBanZEUUxYbG1xNEs0UVpCRnlEb1ozTERLRzJGWGtLSzY0TldHNjdiMUM1NVU4bTJkYnlMN20zVjJWUVpCcm9kQmg4a2JOS3ZOSkp5Mkp0QW9vaFhkR1djYVI3ZXVTSXo5am9PQXAzU3hLTFBKbmcwYw?oc=5",
+              "source": "조선일보"
             },
             {
-              "title": "\"파란 유니폼 입을줄은 꿈에도...\" '이을용 아들X서울 유스' 이태석, 이정효 품으로…'승격' 수원 삼성 19년만의 우승 정조준",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxVmFuQ1JRcDAtcnJFYVdablFfaXFHMGplT3hjYWxfckVrY3M1RU1jTGdIMzVuS1NUVGdSV0RMU3lrRThhVDU3a1lkNkVKTThwQVpRZVFRYlZBYVljNDU3QWY5T0dsa3EtUDVHbFhhY1d0X29aQ1NyZG5DMnVHdw?oc=5",
-              "source": "스포츠조선"
+              "title": "연평균 50억 돌파도 시간문제...KBO 최초 기록을 깰 유일한 후보는 김도영?",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIUWNPSkFpdWtmeVlqbml5MndHaFpDem5tMm9NeTdUZEVEbUVRMW5JQzFuY0dncjdVc0ItS3p2SVNSYnNIZnVZYXhtc2FZaW82QkUyY1k4R1FiREg0Y1M5aU41MGY0TURNbUhUVTI2Wlczd2VfdGkwX2pJUQ?oc=5",
+              "source": "마니아타임즈"
             },
             {
-              "title": "'월드컵 부진 논란' 韓 국가대표 윙백, 빅리그 깜짝 러브콜... 이을용 아들 이태석 '함부르크 이적설'",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHVUtiTVdZbHBCZHIzSnVCRDRPOGN3TDk3LS1Ra1JIaUdpQ2pubF9vX2FjRU50Ni1sSWZfc0t1c0JYdHNvLWgtUXNuYllhYjBTczhEN2l2dVFuTTkxbXBBdGRGdkpwWk52c1HSAW9BVV95cUxPd0pTVmVfUmozajdidzdGTm50UHF1UUhLVHM0QVpCcHVMUEEyZzNFOVhzdUFSRXNQY0xzakxTd09OY2J0RjNYNEpobkxTV0RzdlJHS3MyZ2JuZ0lPVnRuUkRleDRsN3VFUjBBTGx0LTA?oc=5",
-              "source": "머니투데이"
+              "title": "최단기간 '400만 관중' 돌파...KBO 역대 최다 관중몰이",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44X2JnZnhDN3pPLWQwdXBhLVVLU3hrT3lUeTJsSDVQaWt6NkExdTJ2ejRWMG5yRHR2ZHk5bXZ3X1VjMndndjdrMVFiNzRRenNMaU9qV3lPX2NNQlNjbE1jdg?oc=5",
+              "source": "KBC광주방송"
             }
           ],
-          "description": "유럽 무대를 경험한 이을용의 아들 이태석이 이정효 감독의 러브콜을 받고 수원 삼성에 입단하면서 '러브콜'이라는 단어 자체가 오늘 화제 키워드로 떠올랐다. 아울러 월드컵에서 부진 논란을 겪은 한국 국가대표 윙백이 빅리그 구단으로부터 뜻밖의 러브콜을 받았다는 함부르크 이적설 보도도 함께 주목받으며 관련 관심이 집중됐다. 오늘 처음 트렌드에 등장한 키워드다.",
-          "headline": "이태석, 이정효 감독 러브콜에 수원행"
+          "description": "KBO리그가 1236만 관중을 돌파하며 정규시즌 역대 최다 관중 신기록을 달성했다. 역대 최다 매진 경신도 눈앞에 두고 있으며, 최단 기간 400만 관중 돌파 기록도 함께 화제다. 연평균 연봉 50억 돌파 역시 시간문제로 거론되는 가운데, 김도영이 KBO 최초 기록을 깰 유일한 후보로 주목받고 있다. 오늘 처음 등장한 키워드다.",
+          "headline": "KBO, 정규시즌 최다 관중 1236만 돌파"
+        },
+        {
+          "rank": 4,
+          "word": "FC서울",
+          "count": 1,
+          "articles": [
+            {
+              "title": "'FC서울 관심' 린가드, 결국 FA 임박! 계약 만료 D-1…'34경기 2골' 브라질 도전 처참한 실패, K리그로 돌아올까",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYnFkU2wtbDN2NkVnaERtWUlhd3BTX1M2VnBwNldhVjF0MXpDeTVaX0lrYVBsUUVkZnZvc1F4TlktZVFOZFNFaml6RWVpeWpyMjNia3RnQ3o0RFB1OXZIY05vU0U0U25KN0ppZlhITk50b1dyaTltRjR2aDhLOGxBUXdn?oc=5",
+              "source": "스포탈코리아"
+            },
+            {
+              "title": "'우승했다고 멈추지 않는다' FC서울, 160cm 왼발 스페셜리스트 김현욱 품었다...왕조 건설 시동",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ENVl1SXNwX3hSUFlCT3drY2VsWkJrUmxDekZobW1vTjVXLUh2alZocmQyRzA2NjY1elpFSWFPUjBrYXR0NVRid0h3a1hRWjJQaVRHYzVQUEhoOEFQMjRlb2NONEJiLTdiWHfSAW9BVV95cUxQM1pzRlFKakZnMUxYY3JQd1hhU0wzZG5LWE9MN3FkRE5lbW1zYkZmTk5kVlRqTTFTTHFnTVBBVmVHVnlGMm1jMzQzUnJiSF9rT2V1MHVBNDBNU0tseW5tQkd3bUV2MTYyQjRRWGJORUk?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "\"7번째 별로 보답, 소임 다해\"…서울 우승 주역 정승원 '작별 편지'",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sN1dDR0NKdEp2S0taYmh0X0hsQjVaRFpia25rdlN5TlhhN3puT1VmaTBiY19KcjZ2RHNCUW8xM1pXZUVnSHFQQWtfRGJlZzhRWWw4Qk04UHpQZm5ZNGQ0aNIBeEFVX3lxTFAwajNmdjZwc1lNTGV0Q3FJbmtjTUpjQWhNQWdVM0QtMTM1Q0VBRDRmS1k3NV96UXU2Q2R1WUtjYjMtZWVQWnZqcDNweUd5SFdXbHlTMVdwcGtvdy1Ccl9SWTJyZHJCMzRSZzRxVnM5Y1VrdUY1MXhoRA?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "FC서울이 160cm 왼발 스페셜리스트 김현욱을 품으며 왕조 건설에 시동을 걸었다. 브라질 도전에 실패한 린가드가 FA를 앞두고 FC서울행 가능성이 거론되며 이적 시장의 관심을 끌고 있다. 한편 우승 주역 정승원이 작별 편지를 남기고 팀을 떠나면서 세대교체의 흐름도 감지된다. 오늘 처음 등장한 키워드다.",
+          "headline": "FC서울, 린가드 복귀설 속 김현욱 영입"
+        },
+        {
+          "rank": 5,
+          "word": "대전",
+          "count": 1,
+          "articles": [
+            {
+              "title": "대전소방본부",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vWlB0bXdzSGUxTUJXWWFVVXkzQkhuOXkzeGRad21aZV9jUFV1UnhLUm9LaTRjZjJvSU5SYlllQkl4N1NrcXFhdTJnWXFkanJmbUpKTENCajhaTlnSAWBBVV95cUxQUXBiRmFIbXI5UEVYaVdrelhzcDMwLWpHY3M0QTNJd3dNV1NabzAzNXdiVnJHZ2JRVnRzSGJvSlFRQ3llNEdpZ0RKTHZtR2tCVURLdmZobENjQVlzM1JSN3U?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "대전소방, 소방 발전·시민 안전 기여 직원들 포상",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42ejVCM3UwN0FHVjlOQndDMjlQSjRZMnVVVjZJc1lYTXd6VkN0UFRlekhDUFcxVm5mbkc3WWcxQVNuTzFub1RzUlN4dXVaWFh5Z051WGFCZV9rNUlJ?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "대전소방본부 신임 소방공무원 임용…\"생명·안전 파수꾼\"",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ONG8zQjE5Q1JUOXJXOEp2OHJfbWk4ZU5yeGVIT0xRNWFEeS1YSjF6YjJWdGg0N19xRVBQcDlqbE1BdjV2czRqQ0xtZldkbzd0WHZKSkVrNDNHa0JYRlRoYdIBeEFVX3lxTE51UzNOS2twOG1oNmJDdUYtTzBhdXVyU3hRX3pWRlYyWkFwV0ZlYXlNdDAta0lUZUZaWFhIQ3JOSkdoX01hOHVtU3JDYUpPbEU0clpUUC1FZ1loZU9Wb2gzMDdoSWFsdVZ5TTB5a1FFSXVmeDI0dDUxdQ?oc=5",
+              "source": "뉴시스"
+            }
+          ],
+          "description": "대전소방본부가 신임 소방공무원을 임용하고, 소방 발전과 시민 안전에 기여한 직원들에게 포상을 수여했다. 신임 소방관들은 '생명과 안전의 파수꾼'으로서 역할을 다하겠다는 각오를 밝혔다. 대전소방본부는 이번 임용·포상을 통해 조직 역량 강화와 시민 안전 서비스 향상을 함께 도모하는 계기로 삼았다.",
+          "headline": "대전소방, 신임 소방관 임용·우수 직원 포상"
         }
       ]
     }
