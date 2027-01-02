@@ -1,62 +1,30 @@
 {
-  "공습": {
+  "조희대": {
     "sections": [
       {
-        "heading": "하바나 군사시설 타격 발표",
-        "body": "트럼프 대통령은 자신의 소셜미디어 게시물에서 미국이 하바나의 군사 시설을 타격했다고 밝혔다. 그는 이번 작전이 쿠바의 드론과 미사일 능력을 제거하는 데 목표를 뒀다고 설명하며, 쿠바가 보복할 경우 더 강력한 공격에 나서겠다고 경고했다."
+        "heading": "탄핵 찬반 집회 이어져",
+        "body": "조희대 대법원장 탄핵소추안이 국회를 통과한 뒤 서울 도심에서는 주말마다 찬반 집회가 열리고 있다. 진보 성향 단체는 탄핵을 촉구하고, 보수 성향 단체는 탄핵 반대를 외치며 맞서는 양상이다. 변호사 단체가 헌법재판소에 신속한 심리와 기각을 요구하는 집회를 연 사례도 보도됐다."
       },
       {
-        "heading": "전쟁권한법에 따른 의회 통보",
-        "body": "백악관은 1973년 전쟁권한법에 따라 의회 지도부에 공식 서면 통보를 보냈다. 상원 임시의장에게 전달된 2쪽짜리 서한은 12월 29일자로, 법이 정한 48시간 보고 기한 안에 해당하는 것으로 보도됐다. 서한에서 트럼프 대통령은 헌법 2조의 총사령관 권한을 근거로 들었다."
-      },
-      {
-        "heading": "법적 근거 논란과 의회 반응",
-        "body": "국제위기그룹의 한 전문가는 2조가 이번 공격의 권한을 제공하지 않는다며 위헌이라고 주장했다. 민주당 의원들은 대통령의 군사 행동을 제한하는 법안을 추진하겠다고 밝혔고, 공화당의 빌 캐시디 상원의원도 쿠바가 미국 안보에 중대한 위협인지 의문을 제기한 것으로 전해졌다."
+        "heading": "직무정지 가처분 두고 공방",
+        "body": "조 대법원장 측은 헌법재판소에 직무정지 효력을 멈춰 달라는 가처분 신청을 준비 중인 것으로 알려졌다. 다만 신청 여부와 시기는 정해지지 않은 것으로 전해졌다. 탄핵소추단은 이를 심판을 늦추려는 '시간끌기'라고 비판하며 헌법 제65조 제3항을 근거로 받아들여질 가능성이 없다는 입장을 밝혔다."
       }
     ],
     "sources": [
       {
-        "title": "White House sends war powers notification on Cuba to Congress",
-        "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+        "title": "조희대 측 직무정지 가처분 준비…탄핵소추단 \"시간끌기 노골화\"",
+        "url": "https://news.tf.co.kr/read/life/2407808.htm"
       },
       {
-        "title": "Trump notifies Congress of U.S. military strikes on Cuba",
-        "url": "https://www.nbclosangeles.com/news/national-international/trump-notifies-congress-u-s-military-strikes-cuba/3987551/"
+        "title": "진보·보수단체 광화문·강남 등에서 조희대 탄핵 찬반 집회",
+        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1453241"
       },
       {
-        "title": "trump notifies congress cuba",
-        "url": "https://commondreams.org/news/trump-notifies-congress-cuba"
+        "title": "'조희대 탄핵 반대' 변호사들도 거리로…\"사법부 독립은 국민의 방패\"",
+        "url": "https://www.mt.co.kr/society/2026/12/21/2026122112594074379"
       }
     ],
-    "headline": "트럼프, 쿠바 공습 후 역풍 맞아",
-    "generated_at": "2027-01-02 05:18 KST"
-  },
-  "탄핵": {
-    "sections": [
-      {
-        "heading": "세종에서 이어진 규탄 집회",
-        "body": "국민의힘 장동혁 대표는 12월 30일 세종에서 열린 집회에서 조희대 대법원장 탄핵을 규탄했다. 장 대표는 헌법재판소가 탄핵안을 기각해야 한다는 입장을 밝혔다. 국민의힘은 앞서 국회에서 탄핵소추안이 처리된 데 반발해 대규모 장외집회도 열었다."
-      },
-      {
-        "heading": "'성장통' 발언 둘러싼 공방",
-        "body": "김민석 더불어민주당 대표가 조 대법원장 탄핵을 둘러싼 논란을 '민주주의의 성장통'에 빗대자, 장 대표는 이를 두고 \"딱 조폭, 일진들이 하는 소리\"라고 비판했다. 탄핵 정국을 바라보는 여야의 시각차가 발언 수위에서도 드러나고 있다."
-      }
-    ],
-    "sources": [
-      {
-        "title": "장동혁, 세종서 曺 탄핵 규탄…\"청년들이 역사적 사명 무엇인지 일깨워\"",
-        "url": "https://www.newsis.com/view/NISX20261230_0003930238"
-      },
-      {
-        "title": "장동혁, 김민석 '曺 탄핵은 성장통' 발언에 \"조폭·일진들이 하는 소리\"",
-        "url": "https://www.newsis.com/view/NISX20261221_0003916996"
-      },
-      {
-        "title": "울산서 '曺탄핵' 규탄대회…吳는 윤상현 주최 서명행사 찾아 탄핵 비판",
-        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1453247"
-      }
-    ],
-    "headline": "탄핵 정국, 여야 공방 이어져",
-    "generated_at": "2027-01-02 05:18 KST"
+    "headline": "조희대 탄핵 찬반 맞불 집회 속 법적 공방",
+    "generated_at": "2027-01-02 17:28 KST"
   }
 }
